@@ -33,8 +33,8 @@ import { calloutLineFor, siteCallout } from '../content/callout'
  * clock, so an archived page shows the line it shipped with.
  */
 
-const DESIGN_DATE = '2026-11-27'
-const ARCHIVE_COUNT = 203
+const DESIGN_DATE = '2026-11-28'
+const ARCHIVE_COUNT = 204
 
 const root = css({
   display: 'block',

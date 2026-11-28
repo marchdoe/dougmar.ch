@@ -1,0 +1,283 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'design and engineering gone deep in both' (37px in the mockup) has no match in the build",
+          "facts": {
+            "text": "design and engineering gone deep in both",
+            "mockupPx": 37,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group' (21px in the mockup) has no match in the build",
+          "facts": {
+            "text": "the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group",
+            "mockupPx": 21,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "The mockup's largest text is 'spaceman' at 122px; the build sets '113-98' at 104px. Restore the mockup's hierarchy: '113-98' is 104px in the mockup.",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [
+              {
+                "text": "fishsticks",
+                "mockupPx": 122
+              },
+              {
+                "text": "15th club",
+                "mockupPx": 122
+              }
+            ],
+            "leader": {
+              "text": "spaceman",
+              "mockupPx": 122
+            },
+            "buildLeader": {
+              "text": "113-98",
+              "buildPx": 104,
+              "mockupPx": 104
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'design and engineering gone deep in both' (26px in the mockup) has no match in the build",
+          "facts": {
+            "text": "design and engineering gone deep in both",
+            "mockupPx": 26,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group' (17px in the mockup) has no match in the build",
+          "facts": {
+            "text": "the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group",
+            "mockupPx": 17,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is '113-98' (48px); in build it is '113-98' (48px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "spaceman",
+                "mockupPx": 32
+              }
+            ],
+            "leader": {
+              "text": "113-98",
+              "mockupPx": 48
+            },
+            "buildLeader": {
+              "text": "113-98",
+              "buildPx": 48,
+              "mockupPx": 48
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'spaceman' moved from (101, 535) in the mockup to (101, 770) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 360px: '113-98' still leads, but the mockup's 'spaceman' (32px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+        "- / at 1440px: The mockup sets 'design and engineering gone deep in both' at 37px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'the studio doug has worked under for a decade partnering ...' at 21px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 360px: The mockup sets 'design and engineering gone deep in both' at 26px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 360px: The mockup sets 'the studio doug has worked under for a decade partnering ...' at 17px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+      ]
+    },
+    {
+      "round": 2,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'design and engineering gone deep in both' (37px in the mockup) has no match in the build",
+          "facts": {
+            "text": "design and engineering gone deep in both",
+            "mockupPx": 37,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group' (21px in the mockup) has no match in the build",
+          "facts": {
+            "text": "the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group",
+            "mockupPx": 21,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "largest text in mockup is 'spaceman' (122px); in build it is 'spaceman' (122px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "fishsticks",
+                "mockupPx": 122
+              },
+              {
+                "text": "15th club",
+                "mockupPx": 122
+              }
+            ],
+            "leader": {
+              "text": "spaceman",
+              "mockupPx": 122
+            },
+            "buildLeader": {
+              "text": "spaceman",
+              "buildPx": 122,
+              "mockupPx": 122
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'design and engineering gone deep in both' (26px in the mockup) has no match in the build",
+          "facts": {
+            "text": "design and engineering gone deep in both",
+            "mockupPx": 26,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group' (17px in the mockup) has no match in the build",
+          "facts": {
+            "text": "the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group",
+            "mockupPx": 17,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is '113-98' (48px); in build it is '113-98' (48px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "spaceman",
+                "mockupPx": 32
+              }
+            ],
+            "leader": {
+              "text": "113-98",
+              "mockupPx": 48
+            },
+            "buildLeader": {
+              "text": "113-98",
+              "buildPx": 48,
+              "mockupPx": 48
+            },
+            "leaderLost": false
+          }
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: 'spaceman' still leads, but the mockup's 'fishsticks' (122px), '15th club' (122px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+        "- / at 360px: '113-98' still leads, but the mockup's 'spaceman' (32px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+        "- / at 1440px: The mockup sets 'design and engineering gone deep in both' at 37px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'the studio doug has worked under for a decade partnering ...' at 21px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 360px: The mockup sets 'design and engineering gone deep in both' at 26px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 360px: The mockup sets 'the studio doug has worked under for a decade partnering ...' at 17px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3241 @@
+{
+  "date": "2026-11-28",
+  "startedAt": "2026-11-28T14:09:54.895Z",
+  "completedAt": "2026-11-28T14:55:32.560Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 0.4,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Saturday",
+          "is_weekend": true,
+          "day_index": 6
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "sponsors/elementalsouls",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "sponsors/obra",
+              "description": "",
+              "language": "Shell",
+              "stars": null
+            },
+            {
+              "name": "HKUDS/CLI-Anything/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "jingyaogong/minimind/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "cursor/plugins/stargazers",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "Hero World Challenge",
+          "status": "Scheduled",
+          "leaders": []
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "Farewell",
+              "url": "https://github.com/p-e-w/heretic/issues/601",
+              "score": 368,
+              "by": "nolist_policy"
+            },
+            {
+              "title": "Claude Code sabotage: preliminary benchmarking",
+              "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+              "score": 125,
+              "by": "abedelez"
+            },
+            {
+              "title": "Audible removes download option for purchased audiobooks",
+              "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+              "score": 58,
+              "by": "DeepLogin"
+            },
+            {
+              "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+              "url": "https://scriptor-pro.github.io/luciole-mono/",
+              "score": 35,
+              "by": "BaudouinVH"
+            },
+            {
+              "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+              "url": "https://unkernel.dev",
+              "score": 446,
+              "by": "nreece"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": []
+        },
+        "lunar": {
+          "phase": "waning gibbous",
+          "illumination": 0.773,
+          "days_into_cycle": 19.43
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "728.3200",
+          "change": "11.6200",
+          "change_percent": "1.6213%",
+          "direction": "up"
+        },
+        "music": {
+          "bands": [
+            "Wet Leg",
+            "Tobin Sprout",
+            "My Morning Jacket"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "The surprising reason some people sleep better than others - The Washington Post",
+              "source": "The Washington Post",
+              "url": "https://www.washingtonpost.com/health/2026/11/27/poorer-americans-are-more-likely-have-poor-sleep-study-shows/"
+            },
+            {
+              "title": "Supreme Court to tackle AR-15 bans in blockbuster Second Amendment case - CNN",
+              "source": "CNN",
+              "url": "https://www.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment"
+            },
+            {
+              "title": "Hundreds of thousands still without power after storms hit US on Thanksgiving - BBC",
+              "source": "BBC News",
+              "url": "https://www.bbc.com/news/articles/cre3dj5n7dpwo"
+            },
+            {
+              "title": "Here's A Handful Of The Spiciest Black Friday Switch 2 Deals - Nintendo Life",
+              "source": "Nintendo Life",
+              "url": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-black-friday-switch-2-deals"
+            },
+            {
+              "title": "Stock futures rise as Wall Street gets set to wrap up a volatile holiday week: Live updates - CNBC",
+              "source": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
+            }
+          ]
+        },
+        "quote": {
+          "text": "As mortals, we're ruled by conditions, not by ourselves.",
+          "author": "Bodhidharma"
+        },
+        "season": {
+          "season": "fall",
+          "month": 11,
+          "day": 28,
+          "day_of_year": 332,
+          "month_name": "November"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "The judge used to be the user",
+              "url": "https://uxdesign.cc/the-judge-used-to-be-the-user-0a958f24bb32",
+              "source": "uxdesign.cc",
+              "description": "AI collapsed the slow middle of building models. The people who once defined correct went with it."
+            },
+            {
+              "title": "Worn into shape",
+              "url": "https://mouthprint.com/e/worn-into-shape",
+              "source": "mouthprint.com",
+              "description": "A pebble acquires its shape through contact: with water, with grit, with other stones. The objects gathered here bring that same shape."
+            },
+            {
+              "title": "The year the web industry gave up",
+              "url": "https://dbushell.com/2026/11/25/web-industry/",
+              "source": "dbushell.com",
+              "description": "The one where I lament what the web industry once was."
+            },
+            {
+              "title": "I’m a 100x engineer now",
+              "url": "https://veszelovszki.com/a/tpe/",
+              "source": "veszelovszki.com",
+              "description": "Extremely enthusiastic and about 100x faster with AI. It has changed my entire workflow, and my life."
+            },
+            {
+              "title": "Design.md VS Code Extension",
+              "url": "https://christianoliff.com/blog/design-md-vs-code-extension/",
+              "source": "christianoliff.com",
+              "description": "A VS Code extension that adds linting, autocomplete and a rich preview for design.md design system files."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": "2026-11-26T18:00Z",
+              "result": "loss",
+              "score": "35-39"
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": "2026-11-27T20:00Z",
+              "result": "win",
+              "score": "2-0"
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": "2026-11-28T00:30Z",
+              "result": "win",
+              "score": "113-98"
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:14",
+          "sunset": "16:44",
+          "daylight_hours": 9.5
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Partly Cloudy",
+          "temp_f": 46.3,
+          "temp_c": 7.9,
+          "humidity": 62,
+          "wind_mph": 9.2,
+          "wind_dir": "W",
+          "feels_like_f": 41.7
+        },
+        "date": "2026-11-28"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-11-28T14:09:54.922Z"
+    },
+    {
+      "name": "art-director",
+      "phase": 1,
+      "input": {
+        "compositionMandate": "## Composition Mandate\n\nRecency is tracked per axis, not per whole tuple: a value used on any of the last 3 builds is discouraged for that axis. The starting values below are derived from today's date — they are a specific place to begin, not an instruction.\n\n- **columns** — start from `irregular-twelve` (avoid `two-asymmetric`, `three`, `two-equal`)\n- **axis** — start from `radial` (avoid `diagonal`, `vertical`, `horizontal`)\n- **symmetry** — start from `symmetric` (avoid `right-weighted`, `lef"
+      },
+      "output": {
+        "hero_copy": "Closing the gap between what gets designed and what gets built.",
+        "archetype": "a drenched specimen index, the thesis set as a masthead over the work",
+        "composition": {
+          "columns": "irregular-twelve",
+          "axis": "vertical",
+          "symmetry": "broken",
+          "hero_zone": "full-bleed",
+          "density": "dense",
+          "rhythm": "syncopated",
+          "shell_posture": "folded-into-hero",
+          "field_ratio": "drenched",
+          "collapse": "stack",
+          "hero_object": "list"
+        },
+        "mobile": {
+          "carrier": "At 360 every zone keeps its order and stacks full-width: the italic thesis leads as a masthead, then the work index as full-width ruled rows, with saffron held for the weekend's winning Detroit lines.",
+          "first_fold": "the stacked-lg mark top-left, the thesis \"Closing the gap between what gets designed and what gets built\" at 2xl, the three nav labels, and the first index row.",
+          "order": "lockup, thesis, nav, work index, site callout, data strip footer",
+          "hero_step_360": "2xl",
+          "nav_360": "lockup stays top-left; the three small-caps labels wrap to one row beneath the thesis; mark in the first fold."
+        },
+        "chassisId": "anybody-franklin",
+        "specLength": 4956,
+        "specPreview": "### 1. Color Specification\n- **Primary hue**: 72° (deep olive). Warm yellow-green reads earthy and material, not the cool Detroit green cluster; it deviates from the 140-180° mandate deliberately because the recent window is saturated with cool greens and the repetition check flagged green proximity. Olive sits 80°+ from 152/162/187 and reads warm against all of them.\n- **Neutral palette (the olive family that carries the page)**: 50 `#f6f7ea`, 100 `#e9edc6`, 200 `#d4dc94`, 300 `#bcc862`, 400 `#",
+        "selfCheck": "1. Hero quotability: Yes — it is Doug's own curated thesis line, quotable standing alone.\n2. Because-of chain: Yes — thesis proven by the work → index leads (list) → specimen grid (irregular-twelve, broken) → confident wide grotesk (anybody-franklin) → olive drench echoing the terracotta gold standa"
+      },
+      "durationMs": 1078877,
+      "timestamp": "2026-11-28T14:27:53.817Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 4) The lead element is outside the first fold at both widths. With `hero_object: list`, the lead is the first project title, \"Spaceman.\" At 1440 the index stops at the \"Selected work\" label and two rules at the bottom edge, so no title sits inside the 900px fold. At 360 \"SPACEMAN\" is cut by the bottom of fold 1. Pull the index up by cutting the 60vh masthead, the large gap above the metadata line and the gap above the index, so the first index row sits fully inside both folds, as `f"
+      },
+      "durationMs": 237857,
+      "timestamp": "2026-11-28T14:31:52.928Z"
+    },
+    {
+      "name": "mockup-patch",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "edits": 10,
+        "bytes": 19791
+      },
+      "durationMs": 124488,
+      "timestamp": "2026-11-28T14:33:57.416Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. Freshness: the page repeats 2026-11-19 (\"Design and build on the same desk\"). Tonight's olive at 72° on a full drench sits 6° from that night's tarnished brass at 66° on a full drench. The layout silhouette matches too: irregular-twelve / broken / full-bleed / dense / syncopated / drenched, with caps type. A returning visitor would read it as the brass night recoloured. Move the primary hue well clear of the 40–75° band, or change the ground strategy, so the field itself reads new.\n\n1. Freshn"
+      },
+      "durationMs": 154523,
+      "timestamp": "2026-11-28T14:34:27.451Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 3) The masthead h1 reads \"DESIGN AND ENGINEERING, GONE DEEP IN BOTH\" at both widths. The brief's hero phrase is not on the page. Set the declared line, \"Closing the gap between what gets designed and what gets built.\", as the italic caps light centred thesis one step under the index titles. The Mobile Declaration's `first_fold` names this exact phrase at 360 too.\n\n2. (Judgment 3) The colour roles are inverted. The brief sets the index titles in olive.50, reversed out of the olive dr"
+      },
+      "durationMs": 352337,
+      "timestamp": "2026-11-28T14:40:19.788Z"
+    },
+    {
+      "name": "mockup-round-shipped",
+      "phase": 2,
+      "input": {
+        "rounds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "output": {
+        "round": 2,
+        "latest": 2,
+        "shortfalls": [
+          {
+            "round": 0,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 47.7,
+            "total": 47.7
+          },
+          {
+            "round": 1,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 0.3,
+            "total": 0.3
+          },
+          {
+            "round": 2,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 0.3,
+            "total": 0.3
+          }
+        ],
+        "reason": "the critic never approved; the latest round has the smallest shortfall (round 0 47.7, round 1 0.3, round 2 0.3)"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-11-28T14:40:19.789Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 4056,
+        "briefLength": 8776,
+        "mockupLength": 20006
+      },
+      "output": {
+        "files": [
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/FoldedNav.tsx",
+          "app/components/generated/HomeMasthead.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/WorkRow.tsx",
+          "app/components/generated/FeaturedExtras.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WeekendScores.tsx",
+          "app/components/generated/FooterStrip.tsx",
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/TimelineSection.tsx",
+          "app/components/generated/AboutStrip.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/NarrativeBand.tsx",
+          "app/components/generated/StackBand.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/MoreWork.tsx",
+          "app/components/generated/NotFound.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 272350,
+      "timestamp": "2026-11-28T14:44:52.212Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/AboutStrip.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/FeaturedExtras.tsx",
+          "app/components/generated/FoldedNav.tsx",
+          "app/components/generated/FooterStrip.tsx",
+          "app/components/generated/HomeMasthead.tsx",
+          "app/components/generated/MoreWork.tsx",
+          "app/components/generated/NarrativeBand.tsx",
+          "app/components/generated/NotFound.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/StackBand.tsx",
+          "app/components/generated/TimelineSection.tsx",
+          "app/components/generated/WeekendScores.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WorkRow.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutDossier.tsx",
+          "app/components/generated/AboutStatement.tsx",
+          "app/components/generated/CaseHero.tsx",
+          "app/components/generated/CaseMeta.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientChips.tsx",
+          "app/components/generated/FeaturedDeck.tsx",
+          "app/components/generated/Guides.tsx",
+          "app/components/generated/HomeArtifact.tsx",
+          "app/components/generated/HomeClients.tsx",
+          "app/components/generated/IndexRow.tsx",
+          "app/components/generated/MetaLine.tsx",
+          "app/components/generated/PersonalRail.tsx",
+          "app/components/generated/SignalRail.tsx",
+          "app/components/generated/TimelineList.tsx",
+          "app/components/generated/heroProject.tsx"
+        ]
+      },
+      "durationMs": 6,
+      "timestamp": "2026-11-28T14:44:52.218Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": false,
+        "error": "1 of 4 gates failed:\n\nBuild output smoke checks:\nBuild output smoke check failed:\n  - 3 token references did not resolve. PandaCSS passes an unknown token through as a literal, so these shipped as invalid CSS that the browser drops, or as a px value nobody asked for.\n\nNames that are not in any token scale:\n  - app/components/generated/TimelineSection.tsx: left: 'Experience' emitted `left:Experience`. There is no spacing.Experience token, so the declaration is invalid and the browser drops it. Use a token that exists in that scale, or write an explicit CSS value.\n  - app/components/generated/TimelineSection.tsx: left: 'Capabilities' emitted `left:Capabilities`. There is no spacing.Capabilities token, so the declaration is invalid and the browser drops it. Use a token that exists in that scale, or write an explicit CSS value.\n  - app/components/generated/WorkIndex.tsx: left: 'Experiments' emitted `left:Experiments`. There is no spacing.Experiments token, so the declaration is invalid and the browser drops it. Use a token that exists in that scale, or write an explicit CSS value."
+      },
+      "durationMs": 0,
+      "timestamp": "2026-11-28T14:45:04.531Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer repair"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/AboutStrip.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/FeaturedExtras.tsx",
+          "app/components/generated/FoldedNav.tsx",
+          "app/components/generated/FooterStrip.tsx",
+          "app/components/generated/HomeMasthead.tsx",
+          "app/components/generated/MoreWork.tsx",
+          "app/components/generated/NarrativeBand.tsx",
+          "app/components/generated/NotFound.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/StackBand.tsx",
+          "app/components/generated/TimelineSection.tsx",
+          "app/components/generated/WeekendScores.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WorkRow.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 3,
+      "timestamp": "2026-11-28T14:45:34.526Z"
+    },
+    {
+      "name": "repair",
+      "phase": 5,
+      "input": {
+        "attempt": 1,
+        "error": "1 of 4 gates failed:\n\nBuild output smoke checks:\nBuild output smoke check failed:\n  - 3 token references did not resolve. PandaCSS passes an unknown token through as a literal, so these shipped as invalid CSS that the browser drops, or as a px value nobody asked for.\n\nNames that are not in any token scale:\n  - app/components/generated/TimelineSection.tsx: left: 'Experience' emitted `left:Experience`. There is no spacing.Experience token, so the declaration is invalid and the browser drops it. Use a token that exists in that scale, or write an explicit CSS value.\n  - app/components/generated/TimelineSection.tsx: left: 'Capabilities' emitted `left:Capabilities`. There is no spacing.Capabilities token, so the declaration is invalid and the browser drops it. Use a token that exists in that scale, or write an explicit CSS value.\n  - app/components/generated/WorkIndex.tsx: left: 'Experiments' emitted `left:Experiments`. There is no spacing.Experiments token, so the declaration is invalid and the browser drops it. Use a token that exists in that scale, or write an explicit CSS value."
+      },
+      "output": {
+        "files": 4,
+        "written": 4,
+        "deleted": 0,
+        "merged": 23,
+        "success": true
+      },
+      "durationMs": 39678,
+      "timestamp": "2026-11-28T14:45:44.209Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 58,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 323px and the box is 317px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 323px and the box is 317px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 501px and the box is 291px, so 210px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 453px and the box is 291px, so 162px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 435px and the box is 291px, so 144px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 501px and the box is 291px, so 210px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 453px and the box is 291px, so 162px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 435px and the box is 291px, so 144px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 740px and the box is 511px, so 229px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 670px and the box is 511px, so 159px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 645px and the box is 511px, so 134px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 323px and the box is 317px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 323px and the box is 317px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 740px and the box is 511px, so 229px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 670px and the box is 511px, so 159px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 645px and the box is 511px, so 134px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "error",
+            "detail": "em dash in rendered copy: \"...R year 2018 role FOUNDER timeline 2018 — PRESENT status ACTIVE PROBLEM Independ...\". Use a period or a comma."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 501px and the box is 291px, so 210px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 453px and the box is 291px, so 162px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 435px and the box is 291px, so 144px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 501px and the box is 291px, so 210px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 453px and the box is 291px, so 162px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 435px and the box is 291px, so 144px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 740px and the box is 511px, so 229px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 670px and the box is 511px, so 159px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 645px and the box is 511px, so 134px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 323px and the box is 317px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 323px and the box is 317px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 740px and the box is 511px, so 229px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 670px and the box is 511px, so 159px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 645px and the box is 511px, so 134px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 501px and the box is 291px, so 210px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 453px and the box is 291px, so 162px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 435px and the box is 291px, so 144px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 501px and the box is 291px, so 210px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 453px and the box is 291px, so 162px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 435px and the box is 291px, so 144px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 740px and the box is 511px, so 229px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 670px and the box is 511px, so 159px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 645px and the box is 511px, so 134px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Approach...\" needs 740px and the box is 511px, so 229px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Outcome...\" needs 670px and the box is 511px, so 159px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Problem...\" needs 645px and the box is 511px, so 134px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 480px and the box is 291px, so 189px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 480px and the box is 291px, so 189px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 711px and the box is 511px, so 200px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 711px and the box is 511px, so 200px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 480px and the box is 291px, so 189px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 480px and the box is 291px, so 189px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 711px and the box is 511px, so 200px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 711px and the box is 511px, so 200px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 480px and the box is 291px, so 189px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 480px and the box is 291px, so 189px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 711px and the box is 511px, so 200px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > h2.md:grid-c_1_/_6.ff_display.fw_bold.tt_uppercase> holds text wider than its own box: \"Overview...\" needs 711px and the box is 511px, so 200px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 3.344213398736855,
+            "key": "contrast|div.px_6vw.d_grid.grid-tc_1fr.bd-t-w_2px > div.md:grid-c_1_/_4 > div.ff_display.fw_bold.textStyle_base.c_accent|#946a0a|#d4dc94",
+            "detail": "<div.px_6vw.d_grid.grid-tc_1fr.bd-t-w_2px > div.md:grid-c_1_/_4 > div.ff_display.fw_bold.textStyle_base.c_accent> \"▲ +0.42% today\" at 16px bold: #946a0a on #d4dc94 is 3.34:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 3.569758801106064,
+            "key": "contrast|main.flex_1.d_flex.flex-d_column > section.bg_surface.c_text.px_6vw.d_flex > span.ff_body.fv_small-caps.tt_lowercase.ls_widest|#e3a81f|#4e591c",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_surface.c_text.px_6vw.d_flex > span.ff_body.fv_small-caps.tt_lowercase.ls_widest> \"Design & engineering · 2008–2026\" at 14.5px: #e3a81f on #4e591c is 3.56:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 3.569758801106064,
+            "key": "contrast|section#work.pos_relative.bg_field.c_fieldInk.pr_6vw > div.d_flex.flex-wrap_wrap.ai_baseline.jc_space-between > span.ff_body.fv_small-caps.tt_lowercase.ls_wider|#4e591c|#e3a81f",
+            "detail": "<section#work.pos_relative.bg_field.c_fieldInk.pr_6vw > div.d_flex.flex-wrap_wrap.ai_baseline.jc_space-between > span.ff_body.fv_small-caps.tt_lowercase.ls_wider> \"Selected work\" (x4) at 14.5px bold: #4e591c on #e3a81f is 3.56:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 3.569758801106064,
+            "key": "contrast|li.d_block.md:d_grid.ai_baseline.bd-b-w_1px > div.d_flex.flex-wrap_wrap.flex-d_row.md:flex-d_column > span|#4e591c|#e3a81f",
+            "detail": "<li.d_block.md:d_grid.ai_baseline.bd-b-w_1px > div.d_flex.flex-wrap_wrap.flex-d_row.md:flex-d_column > span> \"Founder\" (x7) at 14.5px: #4e591c on #e3a81f is 3.56:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /work/spaceman, /work/fishsticks, /work/15th-club, /work/teeturn, /work/politweets, /work/twittertale."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 3.569758801106064,
+            "key": "contrast|main.flex_1.d_flex.flex-d_column > section#work.pos_relative.bg_field.c_fieldInk.pr_6vw > span.d_none.md:d_block.pos_absolute.writing-mode_vertical-rl|#4e591c|#e3a81f",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section#work.pos_relative.bg_field.c_fieldInk.pr_6vw > span.d_none.md:d_block.pos_absolute.writing-mode_vertical-rl> \"selected work · 2008–2026\" at 14.5px bold: #4e591c on #e3a81f is 3.56:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 3.569758801106064,
+            "key": "contrast|section.bg_field.c_fieldInk.pr_6vw.pl_6vw > div.d_flex.flex-wrap_wrap.ai_baseline.jc_space-between > span.ff_body.fv_small-caps.tt_lowercase.ls_wider|#4e591c|#e3a81f",
+            "detail": "<section.bg_field.c_fieldInk.pr_6vw.pl_6vw > div.d_flex.flex-wrap_wrap.ai_baseline.jc_space-between > span.ff_body.fv_small-caps.tt_lowercase.ls_wider> \"Experience\" (x4) at 14.5px bold: #4e591c on #e3a81f is 3.56:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /work/spaceman, /work/fishsticks, /work/15th-club, /work/teeturn, /work/politweets, /work/twittertale."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 3.569758801106064,
+            "key": "contrast|summary|react-engineer",
+            "detail": "7 more distinct low-contrast pairs are not listed; the worst is 3.56:1."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "human",
+            "ratio": 3.344213398736855,
+            "key": "contrast|div.px_6vw.d_grid.grid-tc_1fr.bd-t-w_2px > div.md:grid-c_1_/_4 > div.ff_display.fw_bold.textStyle_base.c_accent|#946a0a|#d4dc94",
+            "detail": "<div.px_6vw.d_grid.grid-tc_1fr.bd-t-w_2px > div.md:grid-c_1_/_4 > div.ff_display.fw_bold.textStyle_base.c_accent> \"▲ +0.42% today\" at 16px bold: #946a0a on #d4dc94 is 3.34:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "human",
+            "ratio": 3.569758801106064,
+            "key": "contrast|nav.d_flex.flex-wrap_wrap.cg_1rem.md:cg_2.5rem > a.d_inline-flex.ai_center.min-w_44px.min-h_44px > span.mr_0.25rem.c_fieldInkMuted.fv-num_tabular-nums|#4e591c|#e3a81f",
+            "detail": "<nav.d_flex.flex-wrap_wrap.cg_1rem.md:cg_2.5rem > a.d_inline-flex.ai_center.min-w_44px.min-h_44px > span.mr_0.25rem.c_fieldInkMuted.fv-num_tabular-nums> \"01\" (x3) at 14px: #4e591c on #e3a81f is 3.56:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "line-length",
+            "severity": "error",
+            "owner": "react-engineer",
+            "rank": 86,
+            "key": "line-length|main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > p.md:grid-c_6_/_13.m_0.textStyle_lede.lh_1.55",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_field.c_fieldInk.px_6vw.d_block > p.md:grid-c_6_/_13.m_0.textStyle_lede.lh_1.55> \"Kids struggle to practice spelling lists\" sets 86 characters on its longest line (3 lines, median 82.5) at 19.02px in a 727px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something. Also on /work/15th-club at 1440px, /work/twittertale at 1440px."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "line-length",
+            "severity": "error",
+            "owner": "react-engineer",
+            "rank": 82,
+            "key": "line-length|main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > p.md:grid-c_6_/_13.m_0.textStyle_lede.lh_1.55",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_bg.c_text.px_6vw.d_block > p.md:grid-c_6_/_13.m_0.textStyle_lede.lh_1.55> \"A platform for AI experiments through th\" sets 82 characters on its longest line (3 lines, median 79) at 19.02px in a 727px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something. Also on /work/fishsticks at 1440px."
+          },
+          {
+            "surface": "/",
+            "scheme": "light",
+            "kind": "mockup-hierarchy",
+            "severity": "error",
+            "route": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "detail": "The mockup's largest text is 'spaceman' at 122px; the build sets '113-98' at 104px. Restore the mockup's hierarchy: '113-98' is 104px in the mockup.",
+            "facts": {
+              "shape": "replaced",
+              "dropped": [
+                {
+                  "text": "fishsticks",
+                  "mockupPx": 122
+                },
+                {
+                  "text": "15th club",
+                  "mockupPx": 122
+                }
+              ],
+              "leader": {
+                "text": "spaceman",
+                "mockupPx": 122
+              },
+              "buildLeader": {
+                "text": "113-98",
+                "buildPx": 104,
+                "mockupPx": 104
+              },
+              "leaderLost": true
+            }
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'design and engineering gone deep in both' (37px in the mockup) has no match in the build",
+              "facts": {
+                "text": "design and engineering gone deep in both",
+                "mockupPx": 37,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group' (21px in the mockup) has no match in the build",
+              "facts": {
+                "text": "the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group",
+                "mockupPx": 21,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "error",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "The mockup's largest text is 'spaceman' at 122px; the build sets '113-98' at 104px. Restore the mockup's hierarchy: '113-98' is 104px in the mockup.",
+              "facts": {
+                "shape": "replaced",
+                "dropped": [
+                  {
+                    "text": "fishsticks",
+                    "mockupPx": 122
+                  },
+                  {
+                    "text": "15th club",
+                    "mockupPx": 122
+                  }
+                ],
+                "leader": {
+                  "text": "spaceman",
+                  "mockupPx": 122
+                },
+                "buildLeader": {
+                  "text": "113-98",
+                  "buildPx": 104,
+                  "mockupPx": 104
+                },
+                "leaderLost": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'design and engineering gone deep in both' (26px in the mockup) has no match in the build",
+              "facts": {
+                "text": "design and engineering gone deep in both",
+                "mockupPx": 26,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group' (17px in the mockup) has no match in the build",
+              "facts": {
+                "text": "the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group",
+                "mockupPx": 17,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "largest text in mockup is '113-98' (48px); in build it is '113-98' (48px)",
+              "facts": {
+                "shape": "reordered",
+                "dropped": [
+                  {
+                    "text": "spaceman",
+                    "mockupPx": 32
+                  }
+                ],
+                "leader": {
+                  "text": "113-98",
+                  "mockupPx": 48
+                },
+                "buildLeader": {
+                  "text": "113-98",
+                  "buildPx": 48,
+                  "mockupPx": 48
+                },
+                "leaderLost": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'spaceman' moved from (101, 535) in the mockup to (101, 770) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 360px: '113-98' still leads, but the mockup's 'spaceman' (32px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+            "- / at 1440px: The mockup sets 'design and engineering gone deep in both' at 37px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'the studio doug has worked under for a decade partnering ...' at 21px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 360px: The mockup sets 'design and engineering gone deep in both' at 26px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 360px: The mockup sets 'the studio doug has worked under for a decade partnering ...' at 17px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+          ]
+        }
+      },
+      "durationMs": 43391,
+      "timestamp": "2026-11-28T14:46:27.627Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5 — react-engineer: Every case study page (spaceman, fishsticks, 15th-club, teeturn, politweets, twittertale) clips its section headings (\"Approach\", \"Outcome\", \"Problem\", \"Overview\") against the column edge at 360, 820, and 1440px — up to 229px of the word is simply gone with no wrap and no scroll. This is the single biggest execution failure on the site; the display type needs to clamp or wrap to its column instead of overflowing it.\n- Section 7 — re"
+      },
+      "durationMs": 146988,
+      "timestamp": "2026-11-28T14:48:54.616Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/AboutStrip.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/FeaturedExtras.tsx",
+          "app/components/generated/FoldedNav.tsx",
+          "app/components/generated/FooterStrip.tsx",
+          "app/components/generated/HomeMasthead.tsx",
+          "app/components/generated/MoreWork.tsx",
+          "app/components/generated/NarrativeBand.tsx",
+          "app/components/generated/NotFound.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/StackBand.tsx",
+          "app/components/generated/TimelineSection.tsx",
+          "app/components/generated/WeekendScores.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WorkRow.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 2,
+      "timestamp": "2026-11-28T14:50:59.352Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 58,
+        "feedback": "**Issues:**\n- Section 5 — react-engineer: Every case study page (spaceman, fishsticks, 15th-club, teeturn, politweets, twittertale) clips its section headings (\"Approach\", \"Outcome\", \"Problem\", \"Overview\") against the column edge at 360, 820, and 1440px — up to 229px of the word is simply gone with no wrap and no scroll. This is the single biggest execution failure on the site; the display type needs to clamp or wrap to its column instead of overflowing it.\n- Section 7 — react-engineer: On a `he"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 11,
+        "written": 11,
+        "deleted": 0,
+        "merged": 23
+      },
+      "durationMs": 134144,
+      "timestamp": "2026-11-28T14:51:08.762Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Twittertale' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Spaceman' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'FishSticks' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'15th Club' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'dougmar.ch' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'TeeTurn' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Politweets' is a 317x29px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 3.344213398736855,
+            "key": "contrast|div.px_6vw.d_grid.grid-tc_1fr.bd-t-w_2px > div.md:grid-c_1_/_4 > div.ff_display.fw_bold.textStyle_base.c_accent|#946a0a|#d4dc94",
+            "detail": "<div.px_6vw.d_grid.grid-tc_1fr.bd-t-w_2px > div.md:grid-c_1_/_4 > div.ff_display.fw_bold.textStyle_base.c_accent> \"▲ +0.42% today\" at 16px bold: #946a0a on #d4dc94 is 3.34:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.021534317918453,
+            "key": "contrast|div.d_grid.grid-tc_1fr.md:ai_end > div.d_flex.flex-d_column.rg_6px.bd-t-w_2px > span.ff_body.textStyle_sm.fw_bold.ls_wider|#946a0a|#e9edc6",
+            "detail": "<div.d_grid.grid-tc_1fr.md:ai_end > div.d_flex.flex-d_column.rg_6px.bd-t-w_2px > span.ff_body.textStyle_sm.fw_bold.ls_wider> \"Won\" (x2) at 14.5px bold: #946a0a on #e9edc6 is 4.02:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.021534317918453,
+            "key": "contrast|section.bg_surface.c_text.px_6vw.d_flex > div.bg_bg.c_text > span.d_block.ff_body.fv_small-caps.tt_lowercase|#946a0a|#e9edc6",
+            "detail": "<section.bg_surface.c_text.px_6vw.d_flex > div.bg_bg.c_text > span.d_block.ff_body.fv_small-caps.tt_lowercase> \"About Doug March\" at 14.5px: #946a0a on #e9edc6 is 4.02:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.4879034142202014,
+            "key": "contrast|main.flex_1.d_flex.flex-d_column > section.bg_surface.c_text.px_6vw.pt_12px > span.ff_body.fv_small-caps.tt_lowercase.ls_widest|#946a0a|#f6f7ea",
+            "detail": "<main.flex_1.d_flex.flex-d_column > section.bg_surface.c_text.px_6vw.pt_12px > span.ff_body.fv_small-caps.tt_lowercase.ls_widest> \"Design & engineering · 2008–2026\" at 14.5px: #946a0a on #f6f7ea is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.4879034142202014,
+            "key": "contrast|div.md:grid-c_6_/_13 > div.d_flex.flex-wrap_wrap.cg_6.mt_16px > a.d_inline-flex.ai_center.min-h_44px.textStyle_sm|#946a0a|#f6f7ea",
+            "detail": "<div.md:grid-c_6_/_13 > div.d_flex.flex-wrap_wrap.cg_6.mt_16px > a.d_inline-flex.ai_center.min-h_44px.textStyle_sm> \"Visit the live site →\" at 14.5px bold: #946a0a on #f6f7ea is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /work/fishsticks, /work/15th-club."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "human",
+            "ratio": 3.344213398736855,
+            "key": "contrast|div.px_6vw.d_grid.grid-tc_1fr.bd-t-w_2px > div.md:grid-c_1_/_4 > div.ff_display.fw_bold.textStyle_base.c_accent|#946a0a|#d4dc94",
+            "detail": "<div.px_6vw.d_grid.grid-tc_1fr.bd-t-w_2px > div.md:grid-c_1_/_4 > div.ff_display.fw_bold.textStyle_base.c_accent> \"▲ +0.42% today\" at 16px bold: #946a0a on #d4dc94 is 3.34:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "human",
+            "ratio": 3.569758801106064,
+            "key": "contrast|nav.d_flex.flex-wrap_wrap.cg_1rem.md:cg_2.5rem > a.d_inline-flex.ai_center.min-w_44px.min-h_44px > span.mr_0.25rem.c_fieldInkMuted.fv-num_tabular-nums|#4e591c|#e3a81f",
+            "detail": "<nav.d_flex.flex-wrap_wrap.cg_1rem.md:cg_2.5rem > a.d_inline-flex.ai_center.min-w_44px.min-h_44px > span.mr_0.25rem.c_fieldInkMuted.fv-num_tabular-nums> \"01\" (x3) at 14px: #4e591c on #e3a81f is 3.56:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'design and engineering gone deep in both' (37px in the mockup) has no match in the build",
+              "facts": {
+                "text": "design and engineering gone deep in both",
+                "mockupPx": 37,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group' (21px in the mockup) has no match in the build",
+              "facts": {
+                "text": "the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group",
+                "mockupPx": 21,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "largest text in mockup is 'spaceman' (122px); in build it is 'spaceman' (122px)",
+              "facts": {
+                "shape": "reordered",
+                "dropped": [
+                  {
+                    "text": "fishsticks",
+                    "mockupPx": 122
+                  },
+                  {
+                    "text": "15th club",
+                    "mockupPx": 122
+                  }
+                ],
+                "leader": {
+                  "text": "spaceman",
+                  "mockupPx": 122
+                },
+                "buildLeader": {
+                  "text": "spaceman",
+                  "buildPx": 122,
+                  "mockupPx": 122
+                },
+                "leaderLost": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'design and engineering gone deep in both' (26px in the mockup) has no match in the build",
+              "facts": {
+                "text": "design and engineering gone deep in both",
+                "mockupPx": 26,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group' (17px in the mockup) has no match in the build",
+              "facts": {
+                "text": "the studio doug has worked under for a decade partnering with companies and teams sometimes solo sometimes embedded in a larger group",
+                "mockupPx": 17,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "largest text in mockup is '113-98' (48px); in build it is '113-98' (48px)",
+              "facts": {
+                "shape": "reordered",
+                "dropped": [
+                  {
+                    "text": "spaceman",
+                    "mockupPx": 32
+                  }
+                ],
+                "leader": {
+                  "text": "113-98",
+                  "mockupPx": 48
+                },
+                "buildLeader": {
+                  "text": "113-98",
+                  "buildPx": 48,
+                  "mockupPx": 48
+                },
+                "leaderLost": false
+              }
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: 'spaceman' still leads, but the mockup's 'fishsticks' (122px), '15th club' (122px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+            "- / at 360px: '113-98' still leads, but the mockup's 'spaceman' (32px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+            "- / at 1440px: The mockup sets 'design and engineering gone deep in both' at 37px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'the studio doug has worked under for a decade partnering ...' at 21px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 360px: The mockup sets 'design and engineering gone deep in both' at 26px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 360px: The mockup sets 'the studio doug has worked under for a decade partnering ...' at 17px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+          ]
+        }
+      },
+      "durationMs": 43063,
+      "timestamp": "2026-11-28T14:51:51.825Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: The mobile declaration's `first_fold` requires \"the stacked-lg mark top-left, the thesis... the three nav labels, and the first index row\" to appear within the first 640px fold. In the filmstrip, fold 1 of 6 ends at the \"SELECTED WORK / DESIGNED, BUILT AND SHIPPED\" section label; the first project row (\"SPACEMAN\") only appears starting in fold 2. Pull the first index row up (tighten the vertical rhythm above it, or trim the metadat",
+        "channel": "sdk-vision"
+      },
+      "durationMs": 210307,
+      "timestamp": "2026-11-28T14:55:22.135Z"
+    }
+  ]
+}

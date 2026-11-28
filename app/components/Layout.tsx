@@ -1,33 +1,27 @@
 import type { ReactNode } from 'react'
 import { css } from '../../styled-system/css'
-import { BrandLockup } from './BrandLockup'
 import { Sidebar } from './Sidebar'
+import { FooterStrip } from './generated/FooterStrip'
 
 export function Layout({ children }: { children: ReactNode }) {
   return (
     <div
       className={css({
-        position: 'relative',
-        bg: 'bg',
+        bg: 'bgAlt',
         color: 'text',
         fontFamily: 'body',
         minHeight: '100vh',
+        display: 'flex',
+        flexDirection: 'column',
+        overflowX: 'clip',
+        maxWidth: '100%',
       })}
     >
-      <div
-        className={css({
-          position: 'absolute',
-          top: { base: '24px', lg: '40px' },
-          left: { base: '20px', lg: '5vw' },
-          zIndex: 6,
-        })}
-      >
-        <a href="/" aria-label="Doug March, home" className={css({ display: 'block' })}>
-          <BrandLockup variant="mark-only-md" mode="original" />
-        </a>
-      </div>
-      <main className={css({ position: 'relative' })}>{children}</main>
       <Sidebar />
+      <main className={css({ flex: '1', display: 'flex', flexDirection: 'column' })}>
+        {children}
+      </main>
+      <FooterStrip />
     </div>
   )
 }

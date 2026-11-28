@@ -1,0 +1,127 @@
+{
+  "viewports": {
+    "mobile": {
+      "width": 360,
+      "height": 640,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [],
+        "bodyTextSize": {
+          "min": 16,
+          "passing": true
+        },
+        "tapTargetFailures": [
+          {
+            "tag": "A",
+            "text": "Spaceman",
+            "w": 317,
+            "h": 29
+          },
+          {
+            "tag": "A",
+            "text": "FishSticks",
+            "w": 317,
+            "h": 29
+          },
+          {
+            "tag": "A",
+            "text": "15th Club",
+            "w": 317,
+            "h": 29
+          },
+          {
+            "tag": "A",
+            "text": "dougmar.ch",
+            "w": 317,
+            "h": 29
+          },
+          {
+            "tag": "A",
+            "text": "TeeTurn",
+            "w": 317,
+            "h": 29
+          },
+          {
+            "tag": "A",
+            "text": "Politweets",
+            "w": 317,
+            "h": 29
+          },
+          {
+            "tag": "A",
+            "text": "Twittertale",
+            "w": 317,
+            "h": 29
+          }
+        ],
+        "lineLengthFailures": []
+      },
+      "score": 4
+    },
+    "tablet": {
+      "width": 820,
+      "height": 1180,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [],
+        "bodyTextSize": {
+          "min": 16,
+          "passing": true
+        },
+        "tapTargetFailures": [
+          {
+            "tag": "A",
+            "text": "‹",
+            "w": 32,
+            "h": 44
+          }
+        ],
+        "lineLengthFailures": []
+      },
+      "score": 4
+    },
+    "laptop": {
+      "width": 1024,
+      "height": 768,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [],
+        "bodyTextSize": {
+          "min": 16,
+          "passing": true
+        },
+        "tapTargetFailures": [],
+        "lineLengthFailures": []
+      },
+      "score": 5
+    },
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [],
+        "bodyTextSize": {
+          "min": 16,
+          "passing": true
+        },
+        "tapTargetFailures": [],
+        "lineLengthFailures": []
+      },
+      "score": 5
+    }
+  },
+  "overallScore": 4,
+  "worstFailure": {
+    "viewport": "mobile",
+    "check": "tapTargetFailures",
+    "detail": "7 interactive element(s) below 44×44px"
+  },
+  "buildId": "1795877725057",
+  "date": "2026-11-28",
+  "archetype": "a drenched specimen index, the thesis set as a masthead over the work"
+}

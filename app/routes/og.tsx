@@ -10,8 +10,8 @@ function OgCard() {
       className={css({
         position: 'fixed',
         inset: '0',
-        zIndex: 9999,
-        bg: 'bg',
+        zIndex: '9999',
+        bg: 'surface',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -22,61 +22,46 @@ function OgCard() {
           position: 'relative',
           width: '1200px',
           height: '630px',
-          flexShrink: 0,
-          bg: 'bgAlt',
+          flexShrink: '0',
+          bg: 'surface',
           color: 'text',
-          paddingTop: '72px',
-          paddingRight: '80px',
-          paddingBottom: '88px',
-          paddingLeft: '80px',
           display: 'flex',
           flexDirection: 'column',
-          justifyContent: 'flex-end',
-          alignItems: 'flex-end',
-          textAlign: 'right',
+          justifyContent: 'space-between',
+          paddingBlock: '56px',
+          paddingInline: '64px',
         })}
       >
-        <div className={css({ position: 'absolute', top: '64px', left: '72px' })}>
-          <BrandLockup variant="mark-only-md" mode="original" />
-        </div>
-        <span
-          className={css({
-            fontFamily: 'body',
-            fontSize: '16px',
-            letterSpacing: 'wider',
-            textTransform: 'lowercase',
-            color: 'textMuted',
-            marginBottom: '24px',
-          })}
-        >
-          doug march · 15th club
-        </span>
-        <h1
-          className={css({
-            fontFamily: 'display',
-            fontStyle: 'italic',
-            fontWeight: 'normal',
-            fontSize: '76px',
-            lineHeight: '1.08',
-            letterSpacing: 'normal',
-            textTransform: 'lowercase',
-            maxWidth: '980px',
-            color: 'text',
-          })}
-        >
-          Most golf apps are digital scorecards. This one is not.
-        </h1>
         <div
           aria-hidden="true"
           className={css({
             position: 'absolute',
-            left: '0',
+            top: '0',
             right: '0',
             bottom: '0',
-            height: '20px',
+            width: '180px',
             bg: 'field',
           })}
         />
+        <div className={css({ position: 'relative', color: 'text' })}>
+          <BrandLockup variant="stacked-lg" mode="original" />
+        </div>
+        <h1
+          className={css({
+            position: 'relative',
+            maxWidth: '860px',
+            fontFamily: 'display',
+            fontStyle: 'italic',
+            fontWeight: 'light',
+            textTransform: 'uppercase',
+            fontSize: '64px',
+            lineHeight: '1.06',
+            letterSpacing: '0.01em',
+            color: 'text',
+          })}
+        >
+          Closing the gap between what gets designed and what gets built.
+        </h1>
       </div>
     </div>
   )

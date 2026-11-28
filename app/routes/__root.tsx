@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-11-27'
-const PREV_DATE: string | null = '2026-11-25'
-const ARCHIVE_COUNT = 204
+const DESIGN_DATE = '2026-11-28'
+const PREV_DATE: string | null = '2026-11-27'
+const ARCHIVE_COUNT = 205
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -74,28 +74,34 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { title: 'Most golf apps are digital scorecards. This one is not.' },
-      { property: 'og:title', content: 'Most golf apps are digital scorecards. This one is not.' },
+      { title: 'Closing the gap between what gets designed and what gets built.' },
+      {
+        property: 'og:title',
+        content: 'Closing the gap between what gets designed and what gets built.',
+      },
       {
         property: 'og:description',
         content:
-          'Dusk-green void, 15th Club stacked in didone at the right edge, a lowercase correction set in italic beneath it, one spruce flood at the foot.',
+          'Olive drench specimen, the thesis set as an italic masthead over the work, one saffron band for the weekend in Detroit.',
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-11-27.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2026-11-28.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
       { property: 'og:type', content: 'website' },
       { name: 'twitter:card', content: 'summary_large_image' },
-      { name: 'twitter:title', content: 'Most golf apps are digital scorecards. This one is not.' },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-11-27.png' },
+      {
+        name: 'twitter:title',
+        content: 'Closing the gap between what gets designed and what gets built.',
+      },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-11-28.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital,wght@0,400;1,400&family=Public+Sans:wght@400;500;700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Libre+Franklin:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
       },
     ],
     scripts: [{ children: THEME_INIT_SCRIPT }],
@@ -315,7 +321,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 204 designs
+            Archive · 205 designs
           </a>
         )}
         <ScrollRestoration />
