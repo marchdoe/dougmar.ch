@@ -1,0 +1,79 @@
+[
+  {
+    "critic": "mockup-precheck",
+    "round": 0,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1795962213112
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 0,
+    "verdict": "REVISE",
+    "feedback": "1. (Judgment 1, Freshness) Tonight reads as a rerun of 2026-11-24, \"Clear all day, full moon all night.\" Both are a two-equal horizontal split-field with a light half against a dark half, sparse and accelerating, collapsing split-to-sequence, set mixed/roman/left with no texture. A returning visitor four days later would take this for the day/night split with new words. The cobalt adds a second overlap: hue 225 is effectively 2026-11-20's 230 blueprint ultramarine, which also ran two-equal, sparse, accelerating and field-dominant.\n\n2. (Judgment 1) To break the silhouette, the split itself has to stop looking like 11-24. The \"broken symmetry\" the brief claims has not been executed. The blue half holds six quiet rows floating mid-field, so it reads almost as calm as the bone half. Change one or both of these:\n   - Make the right field actually crammed, edge to edge: the full signal ledger, denser rules, the clause running into it, figures packed tight. Equal width against wildly unequal content then becomes the image, not two tidy panels.\n   - Move the field hue clearly off 225–230 so it no longer echoes 11-20.",
+    "channel": "sdk-vision",
+    "ts": 1795962230956
+  },
+  {
+    "critic": "mockup-precheck",
+    "round": 1,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1795962337401
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "1. Freshness: the page reads as a rerun of 2026-11-24 (\"Clear all day, full moon all night\"). Both nights use a two-equal horizontal split-field, light half left and dark half right, with a sparse hero clause on the light side. Both set type mixed/roman/left/none, and tonight even repeats the moon and weather rows. To differentiate within the declaration, make the blue half actually crammed. Today the ledger is a narrow ~270px column with empty blue below and to its right. Run the signal rows across the full field width and to the bottom edge, in denser and accelerating sizes, so the silhouette reads as empty versus overfull rather than day versus night.\n\n2. Hierarchy (Type Treatment `weight: light`): \"Life is really simple,\" renders at a regular-looking weight at both 1440 and 360. Set it in a true light cut of Source Serif 4 at display optical size, so the simple clause is visibly lighter than the complication clause opposite it.",
+    "channel": "sdk-vision",
+    "ts": 1795962358008
+  },
+  {
+    "critic": "mockup-precheck",
+    "round": 2,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1795962461879
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 2,
+    "verdict": "APPROVE",
+    "feedback": "The equal-width split carries the design: a near-empty bone field holds one light, roman \"Life is really simple,\" with Confucius in amber beneath it, and a crammed cobalt ledger of the day's losses, ticks and weather sits beside it. The idea survives at 360, where the two halves become adjacent bands, and the inequality between them makes the quote's argument without extra words.",
+    "channel": "sdk-vision",
+    "ts": 1795962479670
+  },
+  {
+    "critic": "surface-gate",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "/ @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @1440: <div.bg_bg.c_text.pt_40px.lg:pt_96px > div.mt_auto.mb_auto.pt_48px.lg:pt_0 > h1.ff_display.fw_light.lh_1.ls_-0.012em> holds text wider than its own box: \"Life is really simple...\" needs 370px and the box is 352px, so 18px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/about @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @1440: <div.bg_bg.c_text.pt_40px.lg:pt_96px > div.mt_auto.mb_auto.pt_48px.lg:pt_0 > h1.ff_display.fw_light.lh_1.ls_-0.012em> holds text wider than its own box: \"Life is really simple...\" needs 370px and the box is 352px, so 18px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/experiments @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/experiments @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/dougmar-ch @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/dougmar-ch @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/twittertale @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/twittertale @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @360: <div.d_grid.grid-tc_1fr_auto.ai_baseline.cg_24px > span.grid-c_2.grid-r_1.c_fieldInk.fv-num_tabular-nums > span.c_accentAlt.fw_bold> \"0–2\" at 14px bold: #b5700f on #0f1a40 is 4.25:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1795962783252
+  },
+  {
+    "critic": "screenshot-critic",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5 — react-engineer: Measured fault confirms the hero line \"Life is really simple,\" overflows its box at 1440px (both schemes): the text needs 370px, the box is 352px, so ~18px (the tail of the line) is clipped and does not scroll or wrap to compensate. The box width is correct for the two-equal split; the type size or a wrap allowance needs to be adjusted so the full phrase renders inside the bone cell.\n- Section 3 — react-engineer: In dark scheme at 360px, the \"0–2\" score at the bottom of the blue field renders at 4.25:1 contrast (amber #b5700f on #0f1a40), under the 4.5:1 floor for 14px bold text. Shift that figure to a token that clears 4.5:1 on the blue ground in dark mode, or brighten the ground value used there.\n===END===",
+    "channel": "sdk-vision",
+    "ts": 1795962853130
+  },
+  {
+    "critic": "surface-gate",
+    "round": 2,
+    "verdict": "SHIP",
+    "feedback": "/ @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/about @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/about @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/experiments @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/experiments @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/dougmar-ch @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/dougmar-ch @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/twittertale @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/twittertale @360: 'Index' is a 43x44px target; a thumb needs 44x44. Give it padding or a taller line box.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1795962940563
+  },
+  {
+    "critic": "screenshot-critic",
+    "round": "final",
+    "verdict": "SHIP",
+    "feedback": "===VERDICT===\nSHIP\n===END===",
+    "channel": "sdk-vision",
+    "ts": 1795963119139
+  }
+]

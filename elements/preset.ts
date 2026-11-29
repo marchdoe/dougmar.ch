@@ -2,82 +2,90 @@ import { definePreset } from '@pandacss/dev'
 
 export const elementsPreset = definePreset({
   name: 'elements',
+
   globalCss: {
-    '*': {
+    '*, *::before, *::after': {
       boxSizing: 'border-box',
+    },
+    '*': {
+      margin: 0,
+    },
+    html: {
+      WebkitTextSizeAdjust: '100%',
+      textSizeAdjust: '100%',
     },
     body: {
       background: 'bg',
       color: 'text',
-      fontKerning: 'normal',
+      minHeight: '100vh',
       WebkitFontSmoothing: 'antialiased',
       MozOsxFontSmoothing: 'grayscale',
+      fontKerning: 'normal',
+      fontOpticalSizing: 'auto',
       textRendering: 'optimizeLegibility',
     },
     'h1, h2, h3, h4, h5, h6': {
-      margin: 0,
       fontWeight: 'inherit',
+      lineHeight: 1.05,
       textWrap: 'balance',
     },
-    p: {
+    'p': {
       textWrap: 'pretty',
     },
-    a: {
+    'a': {
       color: 'inherit',
       textDecoration: 'none',
-      transition: 'color 120ms ease',
-      _hover: {
-        color: 'accent',
-      },
     },
     '::selection': {
       background: 'accent',
       color: 'accentText',
     },
   },
+
   conditions: {
-    light: '[data-theme="light"] &',
-    dark: '[data-theme="dark"] &',
-    hover: '&:hover',
+    _light: '[data-theme=light] &',
+    _dark: '[data-theme=dark] &',
+    _hover: '&:hover',
   },
+
   theme: {
     tokens: {
       colors: {
-        olive: {
-          50: { value: '#f6f7ea' },
-          100: { value: '#e9edc6' },
-          200: { value: '#d4dc94' },
-          300: { value: '#bcc862' },
-          400: { value: '#a0b03c' },
-          500: { value: '#83922d' },
-          600: { value: '#677524' },
-          700: { value: '#4e591c' },
-          800: { value: '#373f15' },
-          900: { value: '#23280d' },
+        primary: {
+          50: { value: '#EDF1FC' },
+          100: { value: '#D8E0F8' },
+          200: { value: '#B2C2F0' },
+          300: { value: '#8098E3' },
+          400: { value: '#5370D2' },
+          500: { value: '#3451BE' },
+          600: { value: '#2A41A0' },
+          700: { value: '#1F3178' },
+          800: { value: '#152350' },
+          900: { value: '#0F1A40' },
         },
-        saffron: {
-          50: { value: '#fdf6e3' },
-          100: { value: '#fbe9bb' },
-          200: { value: '#f6dd95' },
-          300: { value: '#f4ce6b' },
-          400: { value: '#ecba3f' },
-          500: { value: '#e3a81f' },
-          600: { value: '#b2800f' },
-          700: { value: '#946a0a' },
-          800: { value: '#6f4f08' },
-          900: { value: '#4a3505' },
+        amber: {
+          50: { value: '#FBF2E4' },
+          100: { value: '#F6E0BE' },
+          200: { value: '#EFC585' },
+          300: { value: '#E8A94E' },
+          400: { value: '#D98C28' },
+          500: { value: '#B5700F' },
+          600: { value: '#A85A14' },
+          700: { value: '#8A4A12' },
+          800: { value: '#6B380F' },
+          900: { value: '#4A270B' },
         },
-        neutral: {
-          50: { value: '#f8f8f2' },
-          100: { value: '#eeeee4' },
-          200: { value: '#dcdccf' },
-          300: { value: '#c0c0b0' },
-          400: { value: '#9b9c88' },
-          500: { value: '#767664' },
-          600: { value: '#5a5a4c' },
-          700: { value: '#42423a' },
-          800: { value: '#2d2d27' },
-          900: { value: '#1a1a15' },
+        bone: {
+          50: { value: '#FAF7F0' },
+          100: { value: '#F0EADD' },
+          200: { value: '#E3DAC6' },
+          300: { value: '#D0C4A9' },
+          400: { value: '#AEA488' },
+          500: { value: '#837A64' },
+          600: { value: '#6E6552' },
+          700: { value: '#4D4739' },
+          800: { value: '#2A2620' },
+          900: { value: '#16130D' },
         },
       },
       radii: {
@@ -88,52 +96,53 @@ export const elementsPreset = definePreset({
         full: { value: '9999px' },
       },
     },
+
     semanticTokens: {
       colors: {
         bg: {
-          value: { base: '{colors.olive.800}', _light: '{colors.olive.100}' },
+          value: { base: '{colors.bone.900}', _light: '{colors.bone.50}' },
         },
         bgAlt: {
-          value: { base: '{colors.olive.900}', _light: '{colors.olive.200}' },
+          value: { base: '#1E1A12', _light: '{colors.bone.100}' },
         },
         surface: {
-          value: { base: '{colors.olive.700}', _light: '{colors.olive.50}' },
+          value: { base: '#262118', _light: '#FFFFFF' },
         },
         text: {
-          value: { base: '{colors.olive.50}', _light: '{colors.olive.900}' },
+          value: { base: '#F3EFE4', _light: '{colors.bone.900}' },
         },
         textMuted: {
-          value: { base: '{colors.olive.200}', _light: '{colors.olive.800}' },
+          value: { base: '#C3BBA8', _light: '{colors.bone.700}' },
         },
         textFaint: {
-          value: { base: '{colors.olive.300}', _light: '{colors.olive.700}' },
+          value: { base: '#938A76', _light: '{colors.bone.600}' },
         },
         accent: {
-          value: { base: '{colors.saffron.500}', _light: '{colors.saffron.700}' },
+          value: { base: '{colors.amber.400}', _light: '{colors.amber.600}' },
         },
         accentText: {
-          value: { base: '{colors.olive.900}', _light: '{colors.olive.900}' },
+          value: { base: '{colors.bone.900}', _light: '#FBF4E8' },
         },
         accentAlt: {
-          value: { base: '{colors.saffron.200}', _light: '{colors.saffron.500}' },
+          value: { base: '{colors.amber.500}', _light: '{colors.amber.400}' },
         },
         border: {
-          value: { base: '{colors.olive.600}', _light: '{colors.olive.300}' },
+          value: { base: '#332D22', _light: '{colors.bone.200}' },
         },
         borderStrong: {
-          value: { base: '{colors.olive.400}', _light: '{colors.olive.500}' },
+          value: { base: '#F3EFE4', _light: '{colors.bone.900}' },
         },
         field: {
-          value: { base: '{colors.saffron.500}', _light: '{colors.saffron.500}' },
+          value: { base: '{colors.primary.900}', _light: '{colors.primary.900}' },
         },
         fieldInk: {
-          value: { base: '{colors.olive.900}', _light: '{colors.olive.900}' },
+          value: { base: '#F3EFE4', _light: '#F3EFE4' },
         },
         fieldInkMuted: {
-          value: { base: '{colors.olive.700}', _light: '{colors.olive.700}' },
+          value: { base: '#AEB9DC', _light: '#AEB9DC' },
         },
         fieldBorder: {
-          value: { base: '{colors.olive.800}', _light: '{colors.olive.800}' },
+          value: { base: '#33448C', _light: '#33448C' },
         },
       },
     },

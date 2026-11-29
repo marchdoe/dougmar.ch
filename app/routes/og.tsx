@@ -11,7 +11,7 @@ function OgCard() {
         position: 'fixed',
         inset: '0',
         zIndex: '9999',
-        bg: 'surface',
+        bg: 'bg',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -19,49 +19,74 @@ function OgCard() {
     >
       <div
         className={css({
-          position: 'relative',
           width: '1200px',
           height: '630px',
           flexShrink: '0',
-          bg: 'surface',
-          color: 'text',
-          display: 'flex',
-          flexDirection: 'column',
-          justifyContent: 'space-between',
-          paddingBlock: '56px',
-          paddingInline: '64px',
+          display: 'grid',
+          gridTemplateColumns: '1fr 1fr',
+          fontFamily: 'display',
         })}
       >
         <div
-          aria-hidden="true"
           className={css({
-            position: 'absolute',
-            top: '0',
-            right: '0',
-            bottom: '0',
-            width: '180px',
-            bg: 'field',
-          })}
-        />
-        <div className={css({ position: 'relative', color: 'text' })}>
-          <BrandLockup variant="stacked-lg" mode="original" />
-        </div>
-        <h1
-          className={css({
-            position: 'relative',
-            maxWidth: '860px',
-            fontFamily: 'display',
-            fontStyle: 'italic',
-            fontWeight: 'light',
-            textTransform: 'uppercase',
-            fontSize: '64px',
-            lineHeight: '1.06',
-            letterSpacing: '0.01em',
+            bg: 'bg',
             color: 'text',
+            padding: '56px',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
           })}
         >
-          Closing the gap between what gets designed and what gets built.
-        </h1>
+          <BrandLockup variant="stacked-md" mode="original" />
+          <div>
+            <h1
+              className={css({
+                fontWeight: 'light',
+                fontSize: '80px',
+                lineHeight: '1',
+                letterSpacing: '-0.012em',
+                color: { base: 'text', _light: 'field' },
+                _after: { content: '","' },
+              })}
+            >
+              Life is really simple
+            </h1>
+            <div
+              className={css({
+                marginTop: '24px',
+                fontWeight: 'bold',
+                fontSize: '20px',
+                letterSpacing: 'widest',
+                textTransform: 'uppercase',
+                color: 'accent',
+              })}
+            >
+              Confucius
+            </div>
+          </div>
+        </div>
+        <div
+          className={css({
+            bg: 'field',
+            color: 'fieldInk',
+            padding: '56px',
+            display: 'flex',
+            alignItems: 'center',
+          })}
+        >
+          <div
+            className={css({
+              fontWeight: 'normal',
+              fontSize: '44px',
+              lineHeight: '1.1',
+              letterSpacing: '-0.005em',
+              color: 'fieldInk',
+              maxWidth: '14ch',
+            })}
+          >
+            but men insist on making it complicated.
+          </div>
+        </div>
       </div>
     </div>
   )

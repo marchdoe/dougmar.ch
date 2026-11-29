@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-11-28'
-const PREV_DATE: string | null = '2026-11-27'
-const ARCHIVE_COUNT = 205
+const DESIGN_DATE = '2026-11-29'
+const PREV_DATE: string | null = '2026-11-28'
+const ARCHIVE_COUNT = 206
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -74,17 +74,17 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { title: 'Closing the gap between what gets designed and what gets built.' },
+      { title: 'Life is really simple, but men insist on making it complicated.' },
       {
         property: 'og:title',
-        content: 'Closing the gap between what gets designed and what gets built.',
+        content: 'Life is really simple, but men insist on making it complicated.',
       },
       {
         property: 'og:description',
         content:
-          'Olive drench specimen, the thesis set as an italic masthead over the work, one saffron band for the weekend in Detroit.',
+          "A simple truth on bone facing the day's complication drenched in cobalt, one burnt-amber thread between them, a quiet book serif holding Confucius still.",
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-11-28.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2026-11-29.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
@@ -92,16 +92,16 @@ export const Route = createRootRoute({
       { name: 'twitter:card', content: 'summary_large_image' },
       {
         name: 'twitter:title',
-        content: 'Closing the gap between what gets designed and what gets built.',
+        content: 'Life is really simple, but men insist on making it complicated.',
       },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-11-28.png' },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-11-29.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Libre+Franklin:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap',
       },
     ],
     scripts: [{ children: THEME_INIT_SCRIPT }],
@@ -321,7 +321,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 205 designs
+            Archive · 206 designs
           </a>
         )}
         <ScrollRestoration />

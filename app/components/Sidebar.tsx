@@ -1,32 +1,92 @@
 import { css } from '../../styled-system/css'
-import { BrandLockup } from './BrandLockup'
+import { identity } from '../content/about'
+
+// shell_posture: none. The shell is the ruled colophon at the foot, links only.
+// Mockup bone-400 separator has no semantic token; nearest is textFaint.
+function Sep() {
+  return (
+    <span aria-hidden="true" className={css({ color: 'textFaint', marginInline: '0.5em' })}>
+      /
+    </span>
+  )
+}
+
+const linkClass = css({
+  fontSize: '15px',
+  color: 'text',
+  fontWeight: 'bold',
+  paddingBlock: '8px',
+  minHeight: '44px',
+  display: 'inline-flex',
+  alignItems: 'center',
+  _hover: {
+    textDecoration: 'underline',
+    textUnderlineOffset: '5px',
+    textDecorationColor: 'accent',
+  },
+})
 
 export function Sidebar() {
   return (
-    <header
+    <footer
       className={css({
-        bg: 'surface',
-        color: 'text',
-        paddingTop: { base: '16px', md: 'clamp(24px, 4vw, 40px)' },
-        paddingInline: '6vw',
-        display: 'flex',
-        flexDirection: 'column',
+        bg: 'bg',
+        borderTopWidth: '2px',
+        borderTopStyle: 'solid',
+        borderTopColor: 'borderStrong',
+        paddingTop: { base: '40px', lg: '64px' },
+        paddingBottom: { base: '48px', lg: '64px' },
+        paddingInline: { base: '28px', lg: '6vw' },
+        fontFamily: 'body',
       })}
     >
-      <a
-        href="/"
-        aria-label="Doug March, home"
+      <div
         className={css({
-          display: 'inline-flex',
-          width: 'max-content',
-          maxWidth: '100%',
-          alignSelf: 'flex-start',
-          color: 'text',
-          _hover: { color: 'text' },
+          display: 'flex',
+          flexDirection: { base: 'column', lg: 'row' },
+          justifyContent: { base: 'flex-start', lg: 'space-between' },
+          alignItems: { base: 'stretch', lg: 'flex-end' },
+          flexWrap: { base: 'nowrap', lg: 'wrap' },
+          gap: { base: '22px', lg: '32px' },
         })}
       >
-        <BrandLockup variant="stacked-lg" mode="original" />
-      </a>
-    </header>
+        <div className={css({ fontSize: '15px', color: 'textMuted', letterSpacing: '0.01em' })}>
+          {identity.name}
+          <Sep />
+          {identity.role}
+          <Sep />
+          Ashburn, VA
+          <Sep />
+          2026
+        </div>
+        <div className={css({ fontSize: '15px', color: 'textMuted', letterSpacing: '0.01em' })}>
+          {/* Mockup bone-500 label: nearest semantic token is textFaint. */}
+          <span
+            className={css({
+              display: 'block',
+              fontSize: '12px',
+              letterSpacing: 'widest',
+              textTransform: 'uppercase',
+              color: 'textFaint',
+              marginBottom: '5px',
+            })}
+          >
+            In rotation
+          </span>
+          Tobin Sprout &amp; Guided by Voices
+        </div>
+        <div className={css({ display: 'flex', columnGap: '28px', rowGap: '0', flexWrap: 'wrap' })}>
+          <a href="/" className={linkClass}>
+            Index
+          </a>
+          <a href="/about" className={linkClass}>
+            About
+          </a>
+          <a href={`mailto:${identity.email}`} className={linkClass}>
+            Contact
+          </a>
+        </div>
+      </div>
+    </footer>
   )
 }
