@@ -1,0 +1,801 @@
+{
+  "date": "2026-12-01",
+  "era": "header-declared",
+  "generatedAt": "2026-12-01T08:36:01.654Z",
+  "buildId": "1796114153889",
+  "attempts": 1,
+  "brief": "A buildability spec-plate: BUILDABLE small-capped in Bricolage, cream reversed out of a terracotta field, signals radiating from the word and a blueprint-indigo footer closing the page.",
+  "rationale": "The phrase is \"Buildable before the first line of code. Faithful after the last.\" It is Doug's whole career as two checkpoints read off one act: prove it before code, prove it after ship. Because the line is a before/after measured from a single act, the composition is radial with a left-weighted anchor — BUILDABLE sits in the upper-left of a terracotta field and the deck, the signal chips and the work index radiate outward, so the page reads hierarchy as distance from the word. The hero_object is `word`: one word carries the poster, the rest is the deck, which keeps the object changing instead of shipping another marquee statement.\n\nThe chassis is bricolage-manrope, which has not shipped in the recent window and is not a condensed-caps reflex. Bricolage Grotesque gives BUILDABLE a distinctive, confident, brand-driven cut rather than a default poster condensed, and Manrope answers it as a humanist grotesque sharing its skeleton, which is the owner's standing requirement that display and body relate. I set it small-caps to get an engraved spec-plate texture that suits a buildability thesis, and heavy so the word reads as something constructed; small-caps is also off the recently overused mixed/caps/lower.\n\nTerracotta at 26° is the fired, finished material of a thing that got made, and it echoes the owner's gold-standard terracotta without repeating the recent golds and reds. Blueprint indigo is the single saturated accent — the drawing the build was checked against. The ground strategy is duotone (terracotta field, indigo closing field, warm bone between), which is the freshest permitted formula and lets the hero sit on a committed terracotta flood while the crowded index stays legible on bone. The margin rail carries the mark and nav off the hero, and the whole page holds on one left rail with tight 2px corners, a spec, not a card deck.",
+  "filesChanged": [
+    "elements/preset.ts",
+    "app/components/Layout.tsx",
+    "app/components/Sidebar.tsx",
+    "app/components/generated/SiteFooter.tsx",
+    "app/components/generated/RevealSection.tsx",
+    "app/components/generated/SectionHead.tsx",
+    "app/components/generated/HeroTexture.tsx",
+    "app/components/generated/SignalArc.tsx",
+    "app/components/generated/HeroField.tsx",
+    "app/components/generated/SignalStrip.tsx",
+    "app/components/generated/FeaturedProject.tsx",
+    "app/components/generated/WorkRows.tsx",
+    "app/components/generated/WorkIndex.tsx",
+    "app/components/generated/AboutIntro.tsx",
+    "app/components/generated/TimelineSection.tsx",
+    "app/components/generated/CapabilitiesSection.tsx",
+    "app/components/generated/PersonalSection.tsx",
+    "app/components/generated/caseFields.tsx",
+    "app/components/generated/CaseHero.tsx",
+    "app/components/generated/CaseLinks.tsx",
+    "app/components/generated/CaseBody.tsx",
+    "app/components/generated/MoreWork.tsx",
+    "app/components/generated/CaseMissing.tsx",
+    "app/routes/index.tsx",
+    "app/routes/about.tsx",
+    "app/routes/work.$slug.tsx",
+    "app/routes/og.tsx"
+  ],
+  "legacyArchetype": null,
+  "signals": {
+    "air_quality": {
+      "aqi_index": 1,
+      "uv_index": 0,
+      "air_quality_label": "Good"
+    },
+    "books": {
+      "currently_reading": []
+    },
+    "day_of_week": {
+      "day": "Tuesday",
+      "is_weekend": false,
+      "day_index": 2
+    },
+    "github": {
+      "repos": [
+        {
+          "name": "sponsors/elementalsouls",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "sponsors/obra",
+          "description": "",
+          "language": "Shell",
+          "stars": null
+        },
+        {
+          "name": "HKUDS/CLI-Anything/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "jingyaogong/minimind/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "cursor/plugins/stargazers",
+          "description": "",
+          "language": "TypeScript",
+          "stars": null
+        }
+      ]
+    },
+    "golf": {
+      "tournament": "Hero World Challenge",
+      "status": "Scheduled",
+      "leaders": []
+    },
+    "hacker_news": {
+      "stories": [
+        {
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1/",
+          "score": 573,
+          "by": "nwcs"
+        },
+        {
+          "title": "Best Buy will officially sell physical media in stores again",
+          "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+          "score": 372,
+          "by": "kartik147"
+        },
+        {
+          "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+          "url": "https://blog.cloudflare.com/open-clairic/",
+          "score": 108,
+          "by": "reddmachine"
+        },
+        {
+          "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "score": 242,
+          "by": "Skrillor"
+        },
+        {
+          "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+          "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+          "score": 132,
+          "by": "illidan1000"
+        }
+      ]
+    },
+    "holidays": {
+      "today": null,
+      "upcoming": []
+    },
+    "lunar": {
+      "phase": "last quarter",
+      "illumination": 0.497,
+      "days_into_cycle": 22.17
+    },
+    "market": {
+      "symbol": "SPY",
+      "price": "732.9200",
+      "change": "4.6000",
+      "change_percent": "0.6316%",
+      "direction": "up"
+    },
+    "music": {
+      "bands": [
+        "Guided by Voices",
+        "The War on Drugs",
+        "Radiohead"
+      ],
+      "rotation": true
+    },
+    "news": {
+      "headlines": [
+        {
+          "title": "North Korea's Kim Jong Un to visit China, says state media - BBC",
+          "source": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c6zjrp3lk84zo"
+        },
+        {
+          "title": "A magnitude 7.4 earthquake shakes southwestern Alaskan islands but doesn't cause a tsunami - AP News",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/alaska-earthquake-tsunami-warning-5c3753712fb3ece2d82b831677d5feb3"
+        },
+        {
+          "title": "Aftershocks expected to continue following California's earthquakes, authorities say - NPR",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes"
+        },
+        {
+          "title": "Morning Bid: Mr Huang goes to Washington - Reuters",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjRHNmVIUUlGVmJ2Rm1heTI2Mk5aNEwxQVFFZUgzREpjNVpmRW52WlRTTDVBMXFnWmViaHZvcm9VN1ZtN21FSlhBZUVTTUxSLWRRN1pHR01HUzVBalRSa2h1bDBxX296dUlYN0JtUWVKNXpCZjJJWmwtMHlObjdDZkxIQQ"
+        },
+        {
+          "title": "Deshaun Watson suffers 'significant' leg injury in closing minutes of Browns' loss - ESPN",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury"
+        }
+      ]
+    },
+    "quote": {
+      "text": "There's no one to perform for. There is just work to be done and lessons to be learned, in all that is around us.",
+      "author": "Ryan Holiday"
+    },
+    "season": {
+      "season": "winter",
+      "month": 12,
+      "day": 1,
+      "day_of_year": 335,
+      "month_name": "December"
+    },
+    "sidebar": {
+      "links": [
+        {
+          "title": "Who draws the in-betweens?",
+          "url": "https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe",
+          "source": "uxdesign.cc",
+          "description": "Every line we draw around AI measures the tool. Authorship has always lived in the decisions."
+        },
+        {
+          "title": "Signs of the world",
+          "url": "https://signsofthe.world/",
+          "source": "signsofthe.world",
+          "description": "A collection of universal signs and symbols. Dedicated to the cooperative spirit and the beauty of visual language."
+        },
+        {
+          "title": "Trimming the air above a capital letter",
+          "url": "https://www.carmenansio.com/articles/text-box-trim/",
+          "source": "carmenansio.com",
+          "description": "Metal type was cast on a block of lead taller than the letter, and fonts still carry that block. text-box finally lets CSS cut it off."
+        },
+        {
+          "title": "UI SDK",
+          "url": "https://ui-sdk.dev/",
+          "source": "ui-sdk.dev",
+          "description": "A library of behaviors for agents to build and drive the next generation of user interfaces."
+        },
+        {
+          "title": "The art of playing a supporting role",
+          "url": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
+          "source": "microsoft.design",
+          "description": "How character, motion, and expression help people stay oriented and in control"
+        }
+      ]
+    },
+    "sports": {
+      "teams": [
+        {
+          "name": "Detroit Lions",
+          "league": "NFL",
+          "last_game": "2026-11-26T18:00Z",
+          "result": "loss",
+          "score": "35-39"
+        },
+        {
+          "name": "Detroit Red Wings",
+          "league": "NHL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Pistons",
+          "league": "NBA",
+          "last_game": "2026-12-01T00:00Z",
+          "result": "win",
+          "score": "112-99"
+        },
+        {
+          "name": "Detroit Tigers",
+          "league": "MLB",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        }
+      ]
+    },
+    "sun": {
+      "sunrise": "07:17",
+      "sunset": "16:43",
+      "daylight_hours": 9.4
+    },
+    "weather": {
+      "location": "Aldie, Virginia",
+      "conditions": "Clear",
+      "temp_f": 37.5,
+      "temp_c": 3,
+      "humidity": 73,
+      "wind_mph": 6.3,
+      "wind_dir": "NW",
+      "feels_like_f": 32.5
+    },
+    "date": "2026-12-01"
+  },
+  "hero": {
+    "copy": "Buildable before the first line of code. Faithful after the last.",
+    "rationale": "This is lifted straight from Doug's Owner Voice candidate lines, and it has not shipped. It is the whole of his career stated as a sequence: prove a design can be built before anyone writes code, prove what shipped looks like what was designed. It beats today's quiet signals (a Pistons win, a cold clear Tuesday) because it is the thesis the portfolio exists to make, and it reads as two verified checkpoints, before and after, which the radial object renders as distance from one anchor.\nOwner's voice: Doug says exactly this, in his register, short and sequential, design and engineering as one job and not two teams passing files.",
+    "source": "content-lifted"
+  },
+  "chassis": "bricolage-manrope",
+  "adBrief": {
+    "selfCheck": "1. Hero quotability: Yes — it is a two-checkpoint credo, quotable whole and screenshot-worthy.\n2. Because-of chain: Yes — before/after drove radial axis and left-weighted anchor; the credo's confidence drove the fresh Bricolage display; \"built/finished\" drove terracotta; the spec register drove tight radii and the margin rail.\n3. Render feasibility: Yes — BUILDABLE at 150px in Bricolage is ~700px wide, fits cols 1–7 at 1440 without overflow.\n4. Canvas floor feasible: Yes — crowded index plus radial signal arc plus two colored fields fill 80% comfortably.\n5. Phone: Yes — at 360 BUILDABLE sets at 4xl (~56px), 9 caps fit the column without a cut, inside the first fold.",
+    "rationale": "The phrase is \"Buildable before the first line of code. Faithful after the last.\" It is Doug's whole career as two checkpoints read off one act: prove it before code, prove it after ship. Because the line is a before/after measured from a single act, the composition is radial with a left-weighted anchor — BUILDABLE sits in the upper-left of a terracotta field and the deck, the signal chips and the work index radiate outward, so the page reads hierarchy as distance from the word. The hero_object is `word`: one word carries the poster, the rest is the deck, which keeps the object changing instead of shipping another marquee statement.\n\nThe chassis is bricolage-manrope, which has not shipped in the recent window and is not a condensed-caps reflex. Bricolage Grotesque gives BUILDABLE a distinctive, confident, brand-driven cut rather than a default poster condensed, and Manrope answers it as a humanist grotesque sharing its skeleton, which is the owner's standing requirement that display and body relate. I set it small-caps to get an engraved spec-plate texture that suits a buildability thesis, and heavy so the word reads as something constructed; small-caps is also off the recently overused mixed/caps/lower.\n\nTerracotta at 26° is the fired, finished material of a thing that got made, and it echoes the owner's gold-standard terracotta without repeating the recent golds and reds. Blueprint indigo is the single saturated accent — the drawing the build was checked against. The ground strategy is duotone (terracotta field, indigo closing field, warm bone between), which is the freshest permitted formula and lets the hero sit on a committed terracotta flood while the crowded index stays legible on bone. The margin rail carries the mark and nav off the hero, and the whole page holds on one left rail with tight 2px corners, a spec, not a card deck.",
+    "compositionRationale": "The phrase is two checkpoints measured off one act of building, so radial is honest: the word is the anchor and the deck, signals and index radiate as distance from it. I moved symmetry off the starting `mirrored` to `left-weighted` because the hero genuinely lives in the upper-left quadrant and a true mirror would fight that anchor; left-weighted is the structural truth of an upper-left radial field and is not a recently-used value. Everything else holds the date-derived tuple because it already fits a crowded spec-plate on a single rail."
+  },
+  "tokens": {
+    "colors": {
+      "ramps": {
+        "terracotta": {
+          "50": "#FCEADF",
+          "100": "#F8D3BD",
+          "200": "#F1B08C",
+          "300": "#E78C5E",
+          "400": "#DA6F3D",
+          "500": "#C95B2C",
+          "600": "#B04E24",
+          "700": "#8A3C1A",
+          "800": "#642B13",
+          "900": "#431C0C"
+        },
+        "indigo": {
+          "50": "#ECEBF7",
+          "100": "#D7D5EF",
+          "200": "#B0AEE0",
+          "300": "#8886CD",
+          "400": "#615FB6",
+          "500": "#47459C",
+          "600": "#393781",
+          "700": "#2D2B65",
+          "800": "#211F49",
+          "900": "#15142F"
+        },
+        "bone": {
+          "50": "#FAF4EC",
+          "100": "#F3E8DA",
+          "200": "#E7D5C1",
+          "300": "#D2BA9F",
+          "400": "#B1967A",
+          "500": "#8A7057",
+          "600": "#68513E",
+          "700": "#4B3A2B",
+          "800": "#31251B",
+          "900": "#1C140D"
+        }
+      },
+      "semantic": {
+        "bg": {
+          "base": "{colors.bone.900}",
+          "_light": "{colors.bone.50}"
+        },
+        "bgAlt": {
+          "base": "{colors.bone.800}",
+          "_light": "{colors.bone.100}"
+        },
+        "surface": {
+          "base": "#31251B",
+          "_light": "#FFFCF6"
+        },
+        "text": {
+          "base": "#FAF0E3",
+          "_light": "#2A1E14"
+        },
+        "textMuted": {
+          "base": "{colors.bone.300}",
+          "_light": "{colors.bone.600}"
+        },
+        "textFaint": {
+          "base": "{colors.bone.400}",
+          "_light": "{colors.bone.500}"
+        },
+        "accent": {
+          "base": "{colors.indigo.300}",
+          "_light": "{colors.indigo.500}"
+        },
+        "accentText": {
+          "base": "{colors.indigo.900}",
+          "_light": "#FDF3EC"
+        },
+        "accentAlt": {
+          "base": "{colors.indigo.400}",
+          "_light": "{colors.indigo.400}"
+        },
+        "border": {
+          "base": "#3C2C1F",
+          "_light": "{colors.bone.200}"
+        },
+        "borderStrong": {
+          "base": "{colors.bone.600}",
+          "_light": "{colors.terracotta.700}"
+        },
+        "field": {
+          "base": "{colors.terracotta.600}",
+          "_light": "{colors.terracotta.600}"
+        },
+        "fieldInk": {
+          "base": "#FDF3EC",
+          "_light": "#FDF3EC"
+        },
+        "fieldInkMuted": {
+          "base": "#F4CEB8",
+          "_light": "#F4CEB8"
+        },
+        "fieldBorder": {
+          "base": "#D97A52",
+          "_light": "#D97A52"
+        }
+      }
+    },
+    "radii": {
+      "none": "0",
+      "sm": "2px",
+      "md": "4px",
+      "lg": "8px",
+      "full": "9999px"
+    }
+  },
+  "colorScheme": {
+    "primary_hue": {
+      "h": 26,
+      "s": 65,
+      "l": 47,
+      "name": "terracotta"
+    },
+    "secondary_accent": {
+      "h": 242,
+      "s": 40,
+      "l": 44,
+      "name": "blueprint indigo"
+    },
+    "neutral_family": {
+      "tinted_toward": "warm terracotta",
+      "name": "warm bone"
+    },
+    "mood_word": "built",
+    "color_story": "Terracotta is the fired, finished material of a thing that got made, and blueprint indigo is the drawing it was checked against before a line of code existed."
+  },
+  "shell": {
+    "nav": null,
+    "footer": "colophon block on the indigo field — Doug March / Ashburn VA / 2026, the music rotation as a standing \"on rotation\" line, about and contact as text links, a borderStrong hairline above",
+    "brand_lockup": "horizontal-md",
+    "brand_color_mode": "original",
+    "ground_strategy": "duotone",
+    "ground_material": "none"
+  },
+  "header": {
+    "placement": "right-margin",
+    "height_px": 640,
+    "mark_px": 40,
+    "wordmark_step": "lg",
+    "wordmark_weight": 600,
+    "role_line": "absent",
+    "nav_step": "sm",
+    "nav_case": "small-caps",
+    "nav_form": "list",
+    "nav": "Right-margin vertical rail, 120px. Horizontal-md lockup (mark + Doug March on one line, original colours) at the top of the rail, mark ~60px below the top so it clears the site rail, inside the first fold at 1440 and 360. Below it a vertical nav index — work, about, contact — small-caps, one hairline rule per row, 44px tap rows. No top bar."
+  },
+  "verdicts": [
+    {
+      "critic": "mockup-precheck",
+      "round": 0,
+      "verdict": "REVISE",
+      "feedback": "[check 4] The lockup is declared horizontal-md (mark beside the name), but the page sets the name under the mark.\n[check 6] At 360px the page is 396px wide, 36px of horizontal scroll. Find the element wider than the column (a fixed width, a nowrap line, desktop-size type) and fit it to 360px.\n[check 6] At 360px, text runs past the edge of the screen and is cut: \"Contact\" (x 334 to 386). Set display type in clamp() with a vw term so it fits the column, and let lines wrap.",
+      "findings": [
+        {
+          "check": 4,
+          "key": "lockup",
+          "gap": 1
+        },
+        {
+          "check": 6,
+          "key": "overflow-360",
+          "gap": 36
+        },
+        {
+          "check": 6,
+          "key": "text-cut-360",
+          "gap": 1
+        }
+      ],
+      "ts": 1796112661019
+    },
+    {
+      "critic": "mockup-critic",
+      "round": 0,
+      "verdict": "REVISE",
+      "feedback": "1. (Judgment 5) The Spaceman entry reads \"A founder's bet that a design could be proven buildable before a single line of production code — shipped as a working product, not a pitch deck…\". The record says something different: Spaceman is \"the LLC I've operated under for the past decade, partnering with companies and studios across industries\" across product design, frontend, design systems and brand, with the listed clients. Replace the description with copy drawn from the record.\n\n2. (Judgment 5) The callout says \"Every night this site redraws itself… measured against each other.\" The record says \"Each morning a pipeline of Claude agents rebuilds the site,\" and each build is scored against the previous seven builds. Correct the timing and what the build is measured against.\n\n3. (Judgment 1) This reads too close to 2026-11-25. The tuple nearly matches: upper-left / crowded / even / marginal / balanced / rail-to-band. The type register matches too: small-caps / roman / heavy / type-as-texture. Pistons score chips lead the right of the hero again, on a warm red-orange 36° from that night's Detroit red. Push the radial arrangement and the terracotta flood so this does not read as that broadsheet. For example, set the chips at increasing distance from BUILDABLE instead of in a stacked right column.\n\n4. (Judgment 3) Type Treatment declares `texture: type-as-texture`, but no type works as ground or texture anywhere on the hero field. Execute it, for example a ghosted or tiled BUILDABLE in the terracotta field, clear of the readable deck.\n\n5. (Judgment 3) The deck \"before the first line of code. Faithful after the last.\" is set at roughly `sm` in a three-word-wide column directly under the word. The brief specifies `xl`, sitting lower-right of the word so the two clauses read as before and after. At this size and position the deck reads as a caption, not the second half of the phrase.\n\n6. (Judgment 4) At 360 the Mobile Declaration's carrier says the terracotta field goes ",
+      "channel": "sdk-vision",
+      "ts": 1796112685829
+    },
+    {
+      "critic": "mockup-precheck",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "[check 2] The largest first-fold text measures 360px at 1440; the declared hero_scale clamp(56px, 10vw, 150px) resolves to 144px there (250%, over the 75-125% band). Set the hero element's font-size to exactly clamp(56px, 10vw, 150px).",
+      "findings": [
+        {
+          "check": 2,
+          "key": "hero",
+          "gap": 216
+        }
+      ],
+      "ts": 1796112944227
+    },
+    {
+      "critic": "mockup-critic",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "1. (Judgment 5) The Spaceman entry ends \"One operator proving the drawing and the build are the same job.\" That sentence is not in the records, and it contradicts them. The record says Spaceman work is \"sometimes as a solo contributor, sometimes embedded in a larger team.\" Cut the sentence or replace it with the record's own wording from approach or outcome.\n\n2. (Judgment 1) Tonight reads as a rerun of 2026-11-25.\n   - The type register is identical: small-caps, roman, heavy, type-as-texture.\n   - Seven of ten composition axes match: left-weighted, upper-left, crowded, even, marginal, balanced, rail-to-band.\n   - The hue is a near-neighbour warm red, 26° against 350°.\n   - A Pistons score is again a headline element.\n   Break at least the register. Drop the ghost-letter texture or change the case/weight, so the page no longer reads as that night's warm-red small-caps sports plate.\n\n3. (Judgment 4) At 360, fold 1 sets BUILDABLE at roughly 28px. That is well short of the declared `hero_step_360: 4xl` and the \"poster scale\" promised in `first_fold`. The 112–99 and 732.92 numerals just below it nearly match its size and compete for the lead. Set BUILDABLE at the 4xl step so it clearly outranks the chips.\n\n4. (Judgment 4) The Mobile Declaration says the signal arc \"restacks as a short chip row above the work index.\" Instead, the phone keeps three full-width stacked boxes plus the quote inside the hero field, which eats most of fold 1. Compress them into the declared short chip row.\n\n5. (Judgment 2) Fold 5 repeats the hero line at the top of the indigo footer field in a tiny indigo-on-indigo tint, and it is close to unreadable. Either set it in `fieldInk` at a readable step, or remove it.",
+      "channel": "sdk-vision",
+      "ts": 1796112982781
+    },
+    {
+      "critic": "mockup-precheck",
+      "round": 2,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1796113133860
+    },
+    {
+      "critic": "mockup-critic",
+      "round": 2,
+      "verdict": "APPROVE",
+      "feedback": "The single heavy small-caps BUILDABLE anchors the upper-left of a committed terracotta flood, and the score, market and quote chips step away from it. That makes \"hierarchy as distance\" literal. The radial idea survives at 360, where the word leads the first fold and the chips restack beneath it in the declared order.",
+      "channel": "sdk-vision",
+      "ts": 1796113166112
+    },
+    {
+      "critic": "surface-gate",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "/ @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/ @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/ @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 461px, 101px past the 360px viewport, severing \"2008 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/ @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 449px, 89px past the 360px viewport, severing \"2008 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/ @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/ @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/ @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 461px, 101px past the 360px viewport, severing \"2008 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/ @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 449px, 89px past the 360px viewport, severing \"2008 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/ @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/ @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/about @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/about @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/ @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/about @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/about @1440: 340 characters of running copy set at 81px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase.\n/about @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/about @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/about @1440: 340 characters of running copy set at 81px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase.\n/about @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/experiments @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/experiments @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/experiments @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/experiments @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/experiments @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/experiments @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/elements @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/spaceman @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/spaceman @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/spaceman @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 445px, 85px past the 360px viewport, severing \"2025 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/spaceman @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/spaceman @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/spaceman @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 445px, 85px past the 360px viewport, severing \"2025 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/spaceman @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/elements @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/spaceman @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/spaceman @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/fishsticks @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/fishsticks @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/fishsticks @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 451px, 91px past the 360px viewport, severing \"2018 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/fishsticks @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/fishsticks @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/fishsticks @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 451px, 91px past the 360px viewport, severing \"2018 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/fishsticks @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/spaceman @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/fishsticks @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/fishsticks @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/15th-club @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/15th-club @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/15th-club @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 451px, 91px past the 360px viewport, severing \"2018 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/15th-club @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 445px, 85px past the 360px viewport, severing \"2025 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/15th-club @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/fishsticks @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/15th-club @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/15th-club @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/15th-club @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 451px, 91px past the 360px viewport, severing \"2018 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/15th-club @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 445px, 85px past the 360px viewport, severing \"2025 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/15th-club @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/15th-club @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/dougmar-ch @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/15th-club @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/dougmar-ch @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/dougmar-ch @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/dougmar-ch @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/teeturn @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/teeturn @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/teeturn @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 451px, 91px past the 360px viewport, severing \"2018 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/teeturn @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 445px, 85px past the 360px viewport, severing \"2025 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/teeturn @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/teeturn @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/teeturn @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 451px, 91px past the 360px viewport, severing \"2018 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/teeturn @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 445px, 85px past the 360px viewport, severing \"2025 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/teeturn @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/dougmar-ch @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/dougmar-ch @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/teeturn @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/teeturn @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/politweets @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 451px, 91px past the 360px viewport, severing \"2018 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 445px, 85px past the 360px viewport, severing \"2025 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/teeturn @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/politweets @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 451px, 91px past the 360px viewport, severing \"2018 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 445px, 85px past the 360px viewport, severing \"2025 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/politweets @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/twittertale @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/twittertale @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/twittertale @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 451px, 91px past the 360px viewport, severing \"2018 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/twittertale @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 445px, 85px past the 360px viewport, severing \"2025 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/twittertale @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/politweets @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/twittertale @360: document is 124px wider than the 360px viewport (scrollWidth 484)\n/work/twittertale @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 484px, 124px past the 360px viewport, severing \"2026 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/twittertale @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 451px, 91px past the 360px viewport, severing \"2018 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/twittertale @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_2.grid-r_1_/_span_2.as_center.d_flex> is cut off: its right edge lands at 445px, 85px past the 360px viewport, severing \"2025 →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/twittertale @360: 'About' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/twittertale @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/twittertale @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/twittertale @1440: document is 48px wider than the 1440px viewport (scrollWidth 1488)\n/work/twittertale @1440: <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/ @360: <section.pos_relative.ov_hidden.bg_field.c_fieldInk > div.pos_absolute.inset_0.z_0.pointer-events_none > span.d_block.ff_body.fw_bold.tt_lowercase> \"buildable faithful buildable faithful\" (x16) at 13.2px bold: #b55a32 on #b04e24 is 1.12:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.pt_56px.lg:pt_72px.pb_48px.lg:pb_64px > article.d_flex.flex-d_column.gap_14px.pb_36px > div.fs_xs.fv_small-caps.ls_wide.c_textFaint> \"Featured · Founder · 2018\" at 13.2px: #a18b75 on #faf4ec is 2.97:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_1.d_flex.ai_baseline.flex-wrap_wrap > span.ff_body.fw_normal.fs_xs.c_textFaint> \"01\" (x6) at 13.2px: #a18b75 on #faf4ec is 2.97:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.grid-tc_1fr_auto.ai_baseline.rg_4px > span.grid-c_1.fs_xs.fv_small-caps.ls_wide> \"SaaS\" (x6) at 13.2px: #a18b75 on #faf4ec is 2.97:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <section#work > div.pt_56px.lg:pt_72px.pb_48px.lg:pb_64px > h3.fv_small-caps.tt_lowercase.ls_wider.fs_sm> \"Experiments\" at 14.5px: #a18b75 on #faf4ec is 2.97:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @1440: <div.pt_56px.lg:pt_72px.pb_48px.lg:pb_64px > article.d_flex.flex-d_column.gap_14px.pb_36px > div.fs_xs.fv_small-caps.ls_wide.c_textFaint> \"Featured · Founder · 2018\" at 13.2px: #90775f on #faf4ec is 3.86:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @1440: 6 more distinct low-contrast pairs are not listed; the worst is 3.86:1.\n/work @360: <nav.d_flex.flex-wrap_wrap.cg_1rem.md:cg_2.5rem > a.d_inline-flex.ai_center.min-w_44px.min-h_44px > span.mr_0.25rem.c_fieldInkMuted.fv-num_tabular-nums> \"01\" (x3) at 14px: #f4ceb8 on #b04e24 is 3.62:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @1440: The mockup sets 'buildable' at 144px over 'spaceman' at 72px, a 2x lead; the build sets them at 160px and 160px. Restore the mockup's sizes so 'buildable' leads.\n/ @1440: 'spaceman' is 72px in the mockup and 160px in the build (2.22x). Set it back to 72px.\n/ @1440: 'doug march' is 72px in the mockup and 160px in the build (2.22x). Set it back to 72px.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1796113611840
+    },
+    {
+      "critic": "surface-gate",
+      "verdict": "NEEDS-HUMAN",
+      "feedback": "Authored routes outside MUTABLE_FILES failed the gate: /work, /experiments, /elements\n\n## Measured layout faults\n\nThese are measurements taken from the live render, not observations from the images below.\nThey are exact. Do not re-litigate them against the screenshots, and do not count one fault\ntwice because it appears at more than one viewport.\n\n- [error] /work at 1440px (both schemes): document is 48px wider than the 1440px viewport (scrollWidth 1488)\n- [error] /work at 1440px (both schemes): <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n- [error] /experiments at 1440px (both schemes): document is 48px wider than the 1440px viewport (scrollWidth 1488)\n- [error] /experiments at 1440px (both schemes): <header.bg_bg.d_flex.flex-d_row.lg:flex-d_column > a.d_flex.ai_center.c_text.max-w_100% > span.d_inline-flex.flex-d_row.ai_flex-start.gap_0.42em> is cut off: its right edge lands at 1488px, 48px past the 1440px viewport, severing \"Doug March...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n- [error] /elements at 1440px (both schemes): document is 48px wider than the 1440px viewport (scrollWidth 1488)",
+      "ts": 1796113611840
+    },
+    {
+      "critic": "screenshot-critic",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 1/2/7/11 — react-engineer: Measured values show BUILDABLE rendered at 160px and the work-index titles (Spaceman, FishSticks, 15th Club, dougmar.ch) *also* rendered at 160px, when the mockup sets them at 144px and 72px respectively (a 2x lead). This flattens the hero word against the selected-work titles — the spec calls these \"mid-register\" (`3xl`) titles, not hero-scale. Restore the hero/deck/title step ramp so BUILDABLE visibly outranks every subsequent heading.\n- Section 5/9/10 — react-engineer: The document is 48px wider than the 1440 viewport on every route (home, about, work, experiments, all case studies), severing the header wordmark \"Doug March\" at the right edge on every single page. This is not a crop artifact — it's a live content cutoff on the shipped page and needs the header lockup scaled to its column instead of carrying a wider layout.\n- Section 10 — react-engineer: At 360px the document is 124px wider than the viewport on the home page and every case study, severing the work-index year links (\"2026 →\", \"2008 →\", \"2025 →\") at the right edge with no scroll to recover them. The index row needs to collapse to the 360 column width instead of keeping its desktop grid-template-columns.\n- Section 3 — react-engineer: Dark-mode hero background texture text (\"buildable faithful…\") renders at 1.12:1 contrast against the terracotta field, effectively invisible rather than a visible watermark texture. Several light-mode micro-labels (\"Featured · Founder · 2018,\" the \"01\" index numerals, \"SaaS\" tags, \"Experiments\" heading) also sit under 3:1 against the bone background. Move these to tokens that clear at least 4.5:1, or lighten/darken the respective grounds.\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1796113705082
+    },
+    {
+      "critic": "surface-gate",
+      "round": 2,
+      "verdict": "REVISE",
+      "feedback": "/ @360: <div.pt_56px.lg:pt_72px.pb_48px.lg:pb_64px > article.d_flex.flex-d_column.gap_14px.pb_36px > a.as_flex-start.d_inline-flex.ai_center.min-h_44px> \"Open case →\" at 14.5px bold: #6d6a9d on #1c140d is 3.62:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.pt_56px.lg:pt_72px.pb_48px.lg:pb_64px > article.d_flex.flex-d_column.gap_14px.pb_36px > div.fs_xs.fv_small-caps.ls_wide.c_textMuted> \"Featured · Founder · 2018\" at 13.2px: #8c7969 on #faf4ec is 3.78:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <a.d_grid.ai_baseline.rg_4px.cg_20px > span.grid-c_1.d_flex.ai_baseline.flex-wrap_wrap > span.ff_body.fw_normal.fs_xs.c_textMuted> \"01\" (x6) at 13.2px: #8c7969 on #faf4ec is 3.78:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.ai_baseline.rg_4px.cg_20px > span.grid-c_1.fs_xs.fv_small-caps.ls_wide> \"SaaS\" (x6) at 13.2px: #8c7969 on #faf4ec is 3.78:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.ai_baseline.rg_4px.cg_20px > span.grid-c_1.lg:grid-c_2.grid-r_auto.lg:grid-r_1_/_span_2> \"2025\" (x6) at 16px: #8c7969 on #faf4ec is 3.78:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <section#work > div.pt_56px.lg:pt_72px.pb_48px.lg:pb_64px > h3.fv_small-caps.tt_lowercase.ls_wider.fs_sm> \"Experiments\" at 14.5px: #8c7969 on #faf4ec is 3.78:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: 1 more distinct low-contrast pairs are not listed; the worst is 4.09:1.\n/work @360: <nav.d_flex.flex-wrap_wrap.cg_1rem.md:cg_2.5rem > a.d_inline-flex.ai_center.min-w_44px.min-h_44px > span.mr_0.25rem.c_fieldInkMuted.fv-num_tabular-nums> \"01\" (x3) at 14px: #f4ceb8 on #b04e24 is 3.62:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.flex_1_1_42%.lg:flex_none.ml_0.bd-w_1px > span.ff_display.fw_bold.fs_26px.lg:fs_40px > span.fs_0.45em.ff_body.fw_bold.ls_wide> \"W\" (x2) is set at 11.7px, under the 12px floor for any visible text. Set it at 12px or larger, or take it out.\n/ @360: <div.flex_1_1_42%.lg:flex_none.ml_0.bd-w_1px > span.ff_display.fw_bold.fs_26px.lg:fs_40px > span.fs_0.46em.va_0.5em> \"▲0.63%\" is set at 11.96px, under the 12px floor for any visible text. Set it at 12px or larger, or take it out.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1796113883790
+    },
+    {
+      "critic": "surface-gate",
+      "round": 3,
+      "verdict": "SHIP",
+      "feedback": "/ @360: <div.pt_56px.lg:pt_72px.pb_48px.lg:pb_64px > article.d_flex.flex-d_column.gap_14px.pb_36px > a.as_flex-start.d_inline-flex.ai_center.min-h_44px> \"Open case →\" at 14.5px bold: #6d6a9d on #1c140d is 3.62:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.pt_56px.lg:pt_72px.pb_48px.lg:pb_64px > article.d_flex.flex-d_column.gap_14px.pb_36px > div.fs_xs.fv_small-caps.ls_wide.c_textMuted> \"Featured · Founder · 2018\" at 13.2px: #8c7969 on #faf4ec is 3.78:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <a.d_grid.ai_baseline.rg_4px.cg_20px > span.grid-c_1.d_flex.ai_baseline.flex-wrap_wrap > span.ff_body.fw_normal.fs_xs.c_textMuted> \"01\" (x6) at 13.2px: #8c7969 on #faf4ec is 3.78:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.ai_baseline.rg_4px.cg_20px > span.grid-c_1.fs_xs.fv_small-caps.ls_wide> \"SaaS\" (x6) at 13.2px: #8c7969 on #faf4ec is 3.78:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.d_flex.flex-d_column.bd-b-w_1px.border-bottom-style_solid > a.d_grid.ai_baseline.rg_4px.cg_20px > span.grid-c_1.lg:grid-c_2.grid-r_auto.lg:grid-r_1_/_span_2> \"2025\" (x6) at 16px: #8c7969 on #faf4ec is 3.78:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <section#work > div.pt_56px.lg:pt_72px.pb_48px.lg:pb_64px > h3.fv_small-caps.tt_lowercase.ls_wider.fs_sm> \"Experiments\" at 14.5px: #8c7969 on #faf4ec is 3.78:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: 1 more distinct low-contrast pairs are not listed; the worst is 4.09:1.\n/work @360: <nav.d_flex.flex-wrap_wrap.cg_1rem.md:cg_2.5rem > a.d_inline-flex.ai_center.min-w_44px.min-h_44px > span.mr_0.25rem.c_fieldInkMuted.fv-num_tabular-nums> \"01\" (x3) at 14px: #f4ceb8 on #b04e24 is 3.62:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1796113957446
+    },
+    {
+      "critic": "screenshot-critic",
+      "round": "final",
+      "verdict": "SHIP",
+      "feedback": "===VERDICT===\nSHIP\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1796114150519
+    }
+  ],
+  "composition": {
+    "columns": "single",
+    "axis": "radial",
+    "symmetry": "left-weighted",
+    "hero_zone": "upper-left",
+    "density": "crowded",
+    "rhythm": "even",
+    "shell_posture": "marginal",
+    "field_ratio": "balanced",
+    "collapse": "rail-to-band",
+    "hero_object": "word"
+  },
+  "lane": {
+    "laneId": "linear",
+    "register": "dark-keyboard-first-density"
+  },
+  "cost": {
+    "total_usd": 6.32396,
+    "estimated": true,
+    "partial": false,
+    "calls": 14,
+    "retries": 6,
+    "byAgent": [
+      {
+        "agent": "art-director",
+        "purpose": "first",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 48640,
+        "cache_read": 0,
+        "cache_write": 45991,
+        "cost_usd": 1.50345375,
+        "estimated": false,
+        "ms": 727247,
+        "num_turns": 1
+      },
+      {
+        "agent": "art-director",
+        "purpose": "block-retry",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 460,
+        "cache_read": 0,
+        "cache_write": 52828,
+        "cost_usd": 0.341685,
+        "estimated": false,
+        "ms": 7268,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-designer",
+        "purpose": "first",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 14490,
+        "cache_read": 0,
+        "cache_write": 42718,
+        "cost_usd": 0.6292475,
+        "estimated": false,
+        "ms": 188173,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-critic",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "sdk",
+        "input": 16311,
+        "output": 2550,
+        "cache_read": 0,
+        "cache_write": 4142,
+        "cost_usd": 0.136954,
+        "estimated": true,
+        "ms": 24806,
+        "num_turns": null
+      },
+      {
+        "agent": "mockup-designer",
+        "purpose": "revision",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 18909,
+        "cache_read": 23183,
+        "cache_write": 29622,
+        "cost_usd": 0.669464,
+        "estimated": false,
+        "ms": 246993,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-critic",
+        "purpose": "rejudge",
+        "model": "claude-opus-5-5",
+        "source": "sdk",
+        "input": 16423,
+        "output": 4094,
+        "cache_read": 4142,
+        "cache_write": 0,
+        "cost_usd": 0.1492288,
+        "estimated": true,
+        "ms": 38553,
+        "num_turns": null
+      },
+      {
+        "agent": "mockup-designer",
+        "purpose": "revision",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 11143,
+        "cache_read": 23183,
+        "cache_write": 29897,
+        "cost_usd": 0.47703275,
+        "estimated": false,
+        "ms": 139651,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-critic",
+        "purpose": "rejudge",
+        "model": "claude-opus-5-5",
+        "source": "sdk",
+        "input": 16423,
+        "output": 3307,
+        "cache_read": 4142,
+        "cache_write": 0,
+        "cost_usd": 0.13348880000000002,
+        "estimated": true,
+        "ms": 32251,
+        "num_turns": null
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 43043,
+        "cache_read": 0,
+        "cache_write": 41734,
+        "cost_usd": 1.0695379999999999,
+        "estimated": false,
+        "ms": 356138,
+        "num_turns": 1
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "repair",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 1422,
+        "cache_read": 0,
+        "cache_write": 45997,
+        "cost_usd": 0.258433,
+        "estimated": false,
+        "ms": 9782,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "first",
+        "model": "claude-sonnet-5",
+        "source": "sdk",
+        "input": 28141,
+        "output": 5452,
+        "cache_read": 0,
+        "cache_write": 10926,
+        "cost_usd": 0.138117,
+        "estimated": true,
+        "ms": 67211,
+        "num_turns": null
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 15640,
+        "cache_read": 25259,
+        "cache_write": 29512,
+        "cost_usd": 0.46541980000000005,
+        "estimated": false,
+        "ms": 117622,
+        "num_turns": 1
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 1739,
+        "cache_read": 25259,
+        "cache_write": 21181,
+        "cost_usd": 0.1457448,
+        "estimated": false,
+        "ms": 12892,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "rejudge",
+        "model": "claude-sonnet-5",
+        "source": "sdk",
+        "input": 20794,
+        "output": 13725,
+        "cache_read": 0,
+        "cache_write": 10926,
+        "cost_usd": 0.206153,
+        "estimated": true,
+        "ms": 167354,
+        "num_turns": null
+      }
+    ],
+    "priorAttempts": [
+      {
+        "runId": "46578686656",
+        "attempt": 1,
+        "total_usd": 1.877022,
+        "calls": 11,
+        "estimated": true,
+        "issue": 862
+      }
+    ],
+    "night_usd": 8.200982
+  },
+  "measurables": {
+    "declared": {
+      "canvas_utilization_min": 80,
+      "hero_scale": "clamp(56px, 10vw, 150px)",
+      "color_coverage_min": 50
+    },
+    "declaredAt": "2026-12-01T08:35:53.888Z",
+    "measured": {
+      "canvas_utilization": 100,
+      "color_coverage": 81.4,
+      "hero_px": 144
+    },
+    "measuredAt": "2026-12-01T08:36:01.651Z",
+    "method": "Measured at 1440x900 on a 20px grid over the viewport at scroll position zero. canvas_utilization: % of grid cells touched by an element carrying designed content (visible text, an image/SVG/video/canvas, a background colour distinct from the page background and not transparent, or a background image such as a gradient). A background set on html or body counts as painting the page, unless it is opaque white; ::before and ::after boxes count on the same terms. color_coverage: % of grid cells whose sampled background, background-image stops or text colour is chromatic (HSL saturation > 12%, lightness 8-92%). hero_px: the largest computed font-size among first-fold elements that set visible text."
+  },
+  "surfaceGate": {
+    "ran": true,
+    "error": null,
+    "round": null
+  }
+}

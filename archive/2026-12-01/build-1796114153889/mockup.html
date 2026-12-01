@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March — Buildable before the first line of code</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF4EC; --surface:#FFFCF6;
+  --text:#2A1E14; --textMuted:#68513E; --textFaint:#8A7057;
+  --accent:#47459C; --accentAlt:#615FB6; --accentGlow:#8886CD;
+  --border:#E7D5C1; --borderStrong:#8A3C1A;
+  --field:#B04E24; --fieldInk:#FDF3EC; --fieldInkMuted:#F4CEB8; --fieldBorder:#D97A52;
+  --indigo:#2D2B65; --indigoDeep:#211F49; --indigoInk:#FDF3EC; --indigoMid:#B0AEE0; --indigoLink:#8886CD;
+  --rail:160px;
+  --hero:clamp(56px,10vw,150px);
+  --4xl:clamp(40px,8vw,72px);
+  --3xl:clamp(30px,4.4vw,52px);
+  --2xl:clamp(26px,3.2vw,38px);
+  --xl:clamp(21px,2.4vw,28px);
+  --lg:20px; --md:16px; --base:16px; --sm:14px; --xs:13px; --2xs:12px;
+  --display:"Bricolage Grotesque",Georgia,serif;
+  --body:"Manrope",system-ui,sans-serif;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:var(--body); font-size:var(--base); line-height:1.5;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  font-feature-settings:"kern","liga"; overflow-x:hidden;
+}
+h1,h2,h3,h4,h5,h6{margin:0;font-weight:inherit;}
+p{margin:0;text-wrap:pretty;}
+a{color:inherit;text-decoration:none;}
+::selection{background:var(--accent);color:#FDF3EC;}
+.tnum{font-variant-numeric:tabular-nums;}
+
+/* ---------- RAIL / NAV BAND (mobile first) ---------- */
+.rail{
+  background:var(--bg);
+  border-bottom:1px solid var(--border);
+  display:flex; align-items:center; justify-content:space-between;
+  flex-wrap:wrap; padding:12px 5vw; gap:10px 12px; position:relative; z-index:5;
+}
+.lockup{display:flex;align-items:center;gap:8px;}
+.lockup svg{height:40px;width:auto;display:block;flex:none;}
+.wordmark{
+  font-family:var(--display); font-weight:600; font-size:15px;
+  letter-spacing:-0.015em; line-height:1; color:var(--text); white-space:nowrap;
+}
+.navlist{display:flex;align-items:center;gap:2px;list-style:none;margin:0;padding:0;}
+.navlist a{
+  font-family:var(--body); font-variant:small-caps; text-transform:lowercase;
+  letter-spacing:0.05em; font-size:var(--xs); font-weight:600; color:var(--textMuted);
+  display:flex; align-items:center; justify-content:center; min-height:44px; min-width:44px; padding:0 7px;
+}
+.navlist a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px;}
+
+/* ---------- HERO FIELD ---------- */
+.hero{
+  position:relative; overflow:hidden;
+  background:var(--field); color:var(--fieldInk);
+  padding:40px 5vw 36px; min-height:82vh;
+  display:flex; flex-direction:column;
+}
+.heroTexture{
+  position:absolute; inset:0; z-index:0; pointer-events:none;
+  display:flex; flex-direction:column; justify-content:space-between; align-items:flex-start;
+  overflow:hidden; opacity:0.07;
+}
+.heroTexture span{
+  font-family:var(--body); font-weight:700; text-transform:lowercase;
+  font-size:13px; line-height:1.9; letter-spacing:0.42em;
+  color:var(--fieldInk); white-space:nowrap;
+}
+.heroInner{position:relative;z-index:1;display:flex;flex-direction:column;flex:1;gap:36px;}
+.heroWord{display:flex;flex-direction:column;align-items:flex-start;gap:24px;}
+.phrase{margin:0;display:contents;}
+.word{
+  font-family:var(--display); font-weight:800; font-variant:small-caps;
+  font-size:clamp(50px,15vw,88px); line-height:0.9; letter-spacing:0.01em;
+  color:var(--fieldInk); display:block;
+}
+.deck{
+  font-family:var(--body); font-weight:500; font-size:var(--xl);
+  line-height:1.3; color:var(--fieldInkMuted); max-width:26ch; display:block;
+  align-self:flex-start;
+}
+.deck b{color:var(--fieldInk);font-weight:700;}
+.arc{
+  margin-top:28px; display:flex; flex-flow:row wrap; gap:8px; align-items:stretch;
+}
+.chip{
+  margin-left:0; border:1px solid var(--fieldBorder); border-radius:2px;
+  padding:8px 12px; background:rgba(253,243,236,0.05); flex:1 1 42%;
+}
+.chip .lab{
+  font-variant:small-caps; text-transform:lowercase; letter-spacing:0.08em;
+  font-size:var(--2xs); color:var(--fieldInk); opacity:0.78; display:block; margin-bottom:5px;
+}
+.chip .fig{
+  font-family:var(--display); font-weight:600; font-size:var(--2xl);
+  line-height:1; color:var(--fieldInk);
+}
+.chip .fig .rs{font-size:0.45em;font-family:var(--body);font-weight:700;letter-spacing:0.08em;vertical-align:0.5em;margin-left:7px;}
+.chip.win{border-bottom:2px solid var(--accentGlow);}
+.chip .up{color:var(--fieldInk);font-size:.46em;vertical-align:.5em;}
+.pull{
+  margin-left:0; border-left:2px solid var(--accentGlow); padding:4px 0 4px 15px;
+  flex:1 1 100%;
+}
+.pull q{font-family:var(--display);font-weight:400;font-style:italic;font-size:var(--lg);line-height:1.25;color:var(--fieldInk);}
+.pull .attr{display:block;margin-top:7px;font-size:var(--2xs);font-variant:small-caps;letter-spacing:0.08em;color:var(--fieldInk);opacity:0.78;}
+
+/* ---------- SIGNAL STRIP ---------- */
+.sigstrip{
+  padding:20px 5vw; border-bottom:1px solid var(--border);
+  display:flex; flex-wrap:wrap; gap:8px 26px; align-items:baseline;
+}
+.sigstrip .mi{font-size:var(--sm);color:var(--textMuted);}
+.sigstrip .mi b{color:var(--text);font-weight:600;}
+.sigstrip .faint{color:var(--textFaint);}
+
+/* ---------- WORK INDEX ---------- */
+.work{padding:56px 5vw 48px;}
+.secthead{
+  font-family:var(--body); font-variant:small-caps; text-transform:lowercase;
+  letter-spacing:0.1em; font-size:var(--md); color:var(--textMuted);
+  margin:0 0 24px; padding-bottom:10px; border-bottom:1px solid var(--borderStrong);
+}
+.standfirst{
+  font-family:var(--display); font-weight:400; font-size:var(--2xl); line-height:1.1;
+  color:var(--text); max-width:24ch; margin:0 0 40px;
+}
+.featured{
+  display:flex; flex-direction:column; gap:14px;
+  padding-bottom:36px; margin-bottom:36px; border-bottom:1px solid var(--border);
+}
+.featured .fmeta{font-size:var(--xs);font-variant:small-caps;letter-spacing:0.08em;color:var(--textFaint);}
+.featured .ft{
+  font-family:var(--display); font-weight:800; font-size:var(--4xl);
+  line-height:1; letter-spacing:-0.01em; color:var(--text);
+}
+.featured .fprob{font-size:var(--md);line-height:1.55;color:var(--textMuted);max-width:62ch;}
+.featured .flink{
+  align-self:flex-start; font-size:var(--sm); font-weight:600; color:var(--accent);
+  border-bottom:1px solid var(--accent); padding:2px 0; margin-top:2px;
+}
+.featured .flink:hover{color:var(--accentAlt);border-color:var(--accentAlt);}
+.rows{display:flex;flex-direction:column;}
+.row{
+  display:grid; grid-template-columns:1fr auto; align-items:baseline;
+  gap:4px 20px; padding:18px 0; border-top:1px solid var(--border); position:relative;
+}
+.row:last-child{border-bottom:1px solid var(--border);}
+.row .rt{
+  font-family:var(--display); font-weight:600; font-size:var(--3xl);
+  line-height:1; letter-spacing:-0.01em; color:var(--text);
+  grid-column:1; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap;
+}
+.row .rt .num{font-family:var(--body);font-weight:500;font-size:0.32em;color:var(--textFaint);letter-spacing:0.05em;font-variant-numeric:tabular-nums;}
+.row .rmeta{
+  grid-column:1; display:flex; gap:16px; align-items:baseline;
+  font-size:var(--xs); font-variant:small-caps; letter-spacing:0.07em; color:var(--textFaint);
+}
+.row .ryear{
+  grid-column:2; grid-row:1 / span 2; align-self:center;
+  font-family:var(--display); font-weight:400; font-size:var(--lg);
+  color:var(--textMuted); font-variant-numeric:tabular-nums; display:flex; align-items:center; gap:12px;
+}
+.row .ryear .arr{color:var(--textFaint);transition:transform .2s ease;}
+.row:hover .rt{color:var(--accent);}
+.row:hover .ryear .arr{color:var(--accent);transform:translateX(4px);}
+.subhead{
+  font-variant:small-caps; text-transform:lowercase; letter-spacing:0.1em;
+  font-size:var(--sm); color:var(--textFaint); margin:40px 0 6px;
+}
+
+/* ---------- CALLOUT ---------- */
+.callout{
+  padding:48px 5vw; border-top:1px solid var(--borderStrong); background:var(--surface);
+}
+.callout p{
+  font-family:var(--display); font-weight:400; font-size:var(--2xl); line-height:1.2;
+  color:var(--text); max-width:32ch;
+}
+.callout .cl{display:inline;color:var(--accent);border-bottom:1px solid var(--accent);}
+
+/* ---------- FOOTER ---------- */
+.footer{
+  background:var(--indigo); color:var(--indigoInk);
+  padding:52px 5vw 60px; border-top:2px solid var(--borderStrong);
+  display:flex; flex-direction:column; gap:26px;
+}
+.footer .fname{font-family:var(--display);font-weight:600;font-size:var(--4xl);line-height:0.95;letter-spacing:-0.01em;}
+.footer .frow{display:flex;flex-wrap:wrap;gap:8px 32px;font-size:var(--sm);color:var(--indigoMid);}
+.footer .frow b{color:var(--indigoInk);font-weight:600;}
+.footer .rot{font-size:var(--sm);color:var(--indigoMid);max-width:60ch;line-height:1.5;}
+.footer .rot b{color:var(--indigoInk);font-weight:600;}
+.footer .flinks{display:flex;gap:24px;flex-wrap:wrap;}
+.footer .flinks a{
+  font-variant:small-caps;text-transform:lowercase;letter-spacing:0.07em;
+  font-size:var(--sm);color:var(--indigoInk);border-bottom:1px solid var(--indigoLink);padding-bottom:2px;
+}
+.footer .flinks a:hover{color:var(--indigoLink);}
+.footer .fend{font-size:var(--2xs);color:var(--indigoMid);letter-spacing:0.06em;}
+
+/* ---------- DESKTOP ---------- */
+@media (min-width:900px){
+  body{padding-right:var(--rail);}
+  .rail{
+    position:fixed; top:0; right:0; width:var(--rail); height:100vh;
+    flex-direction:column; align-items:flex-start; justify-content:flex-start;
+    flex-wrap:nowrap; padding:60px 16px 32px; border-bottom:none; border-left:1px solid var(--border);
+    gap:34px;
+  }
+  .lockup{align-items:center;gap:8px;}
+  .wordmark{font-size:14px;}
+  .navlist{flex-direction:column;align-items:stretch;gap:0;width:100%;}
+  .navlist a{justify-content:flex-start;border-top:1px solid var(--border);padding:11px 0;min-height:44px;}
+  .navlist a:last-child{border-bottom:1px solid var(--border);}
+  .hero{padding:72px 6vw 56px;}
+  .heroInner{gap:48px;}
+  .heroWord{gap:34px;max-width:none;}
+  .word{font-size:var(--hero);letter-spacing:0.015em;}
+  .deck{align-self:flex-end;max-width:30ch;margin-right:4vw;}
+  .arc{align-self:flex-end;align-items:flex-start;max-width:560px;width:auto;flex-flow:column nowrap;gap:12px;margin-top:auto;}
+  .chip{flex:none;}
+  .chip.c1{margin-left:0;}
+  .chip.c2{margin-left:48px;}
+  .chip.c3{margin-left:96px;}
+  .pull{margin-left:144px;}
+  .work{padding:72px 6vw 64px;}
+  .callout{padding:56px 6vw;}
+  .footer{padding:56px 6vw 64px;}
+}
+</style>
+</head>
+<body>
+
+<!-- RAIL / NAV BAND -->
+<header class="rail">
+  <a class="lockup" href="/" aria-label="Doug March home">
+    <svg viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Doug March logo">
+      <title>Doug March logo</title>
+      <path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+      <path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+      <circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+      <circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+      <circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+      <circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+      <circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+      <path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+    </svg>
+    <span class="wordmark">Doug March</span>
+  </a>
+  <nav>
+    <ul class="navlist">
+      <li><a href="#work">Work</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="mailto:doug@dougmar.ch">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO FIELD -->
+  <section class="hero">
+    <div class="heroTexture" aria-hidden="true">
+      <span>buildable · faithful · buildable · faithful · buildable · faithful ·</span>
+      <span>· faithful · buildable · faithful · buildable · faithful · buildable</span>
+      <span>buildable · faithful · buildable · faithful · buildable · faithful ·</span>
+      <span>· faithful · buildable · faithful · buildable · faithful · buildable</span>
+      <span>buildable · faithful · buildable · faithful · buildable · faithful ·</span>
+      <span>· faithful · buildable · faithful · buildable · faithful · buildable</span>
+      <span>buildable · faithful · buildable · faithful · buildable · faithful ·</span>
+      <span>· faithful · buildable · faithful · buildable · faithful · buildable</span>
+      <span>buildable · faithful · buildable · faithful · buildable · faithful ·</span>
+      <span>· faithful · buildable · faithful · buildable · faithful · buildable</span>
+      <span>buildable · faithful · buildable · faithful · buildable · faithful ·</span>
+      <span>· faithful · buildable · faithful · buildable · faithful · buildable</span>
+      <span>buildable · faithful · buildable · faithful · buildable · faithful ·</span>
+      <span>· faithful · buildable · faithful · buildable · faithful · buildable</span>
+      <span>buildable · faithful · buildable · faithful · buildable · faithful ·</span>
+      <span>· faithful · buildable · faithful · buildable · faithful · buildable</span>
+    </div>
+    <div class="heroInner">
+      <div class="heroWord">
+        <h1 class="phrase">
+          <span class="word">Buildable</span>
+          <span class="deck">before the first line of code. <b>Faithful</b> after the last.</span>
+        </h1>
+      </div>
+      <div class="arc" aria-label="Today's signals">
+        <div class="chip win c1">
+          <span class="lab">Pistons · final</span>
+          <span class="fig tnum">112<span style="opacity:.5">–</span>99<span class="rs">W</span></span>
+        </div>
+        <div class="chip c2">
+          <span class="lab">Lions · final</span>
+          <span class="fig tnum">35<span style="opacity:.5">–</span>39<span class="rs">L</span></span>
+        </div>
+        <div class="chip c3">
+          <span class="lab">SPY · close</span>
+          <span class="fig tnum">732.92 <span class="up">▲0.63%</span></span>
+        </div>
+        <div class="pull">
+          <q>There is just work to be done.</q>
+          <span class="attr">Ryan Holiday</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNAL STRIP -->
+  <section class="sigstrip">
+    <span class="mi"><b>Aldie, VA</b> · clear, 37°F</span>
+    <span class="mi faint">9h 24m of light</span>
+    <span class="mi faint">Last quarter moon</span>
+    <span class="mi">Hero World Challenge — <span class="faint">scheduled</span></span>
+  </section>
+
+  <!-- WORK INDEX -->
+  <section class="work" id="work">
+    <p class="standfirst">Design and engineering as one job, not two teams passing files.</p>
+    <h2 class="secthead">Selected work</h2>
+
+    <article class="featured">
+      <div class="fmeta">Featured · Founder · 2018</div>
+      <div class="ft">Spaceman</div>
+      <p class="fprob">The LLC I've operated under for the past decade — partnering with companies and studios across industries on product design, frontend engineering, design systems and brand, sometimes as a solo contributor, sometimes embedded in a larger team.</p>
+      <a class="flink" href="#spaceman">Open case →</a>
+    </article>
+
+    <div class="rows">
+      <a class="row" href="#fishsticks">
+        <span class="rt">FishSticks <span class="num">01</span></span>
+        <span class="rmeta"><span>SaaS</span></span>
+        <span class="ryear tnum">2025 <span class="arr">→</span></span>
+      </a>
+      <a class="row" href="#15th-club">
+        <span class="rt">15th Club <span class="num">02</span></span>
+        <span class="rmeta"><span>AI</span></span>
+        <span class="ryear tnum">2025 <span class="arr">→</span></span>
+      </a>
+      <a class="row" href="#dougmar-ch">
+        <span class="rt">dougmar.ch <span class="num">03</span></span>
+        <span class="rmeta"><span>AI</span></span>
+        <span class="ryear tnum">2026 <span class="arr">→</span></span>
+      </a>
+    </div>
+
+    <h3 class="subhead">Experiments</h3>
+    <div class="rows">
+      <a class="row" href="#teeturn">
+        <span class="rt">TeeTurn <span class="num">04</span></span>
+        <span class="rmeta"><span>Experiment</span></span>
+        <span class="ryear tnum">2020 <span class="arr">→</span></span>
+      </a>
+      <a class="row" href="#politweets">
+        <span class="rt">Politweets <span class="num">05</span></span>
+        <span class="rmeta"><span>Experiment</span></span>
+        <span class="ryear tnum">2008 <span class="arr">→</span></span>
+      </a>
+      <a class="row" href="#twittertale">
+        <span class="rt">Twittertale <span class="num">06</span></span>
+        <span class="rmeta"><span>Experiment</span></span>
+        <span class="ryear tnum">2008 <span class="arr">→</span></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- CALLOUT -->
+  <section class="callout">
+    <p>Each morning a pipeline of Claude agents rebuilds this site, and the new build is scored against the previous seven. <a class="cl" href="/about">How it works →</a></p>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="fname">Doug March</div>
+  <div class="frow">
+    <span><b>Ashburn, VA</b></span>
+    <span>Design &amp; engineering</span>
+    <span>© 2026</span>
+  </div>
+  <p class="rot"><b>On rotation:</b> Guided by Voices · The War on Drugs · Radiohead</p>
+  <div class="flinks">
+    <a href="/about">About</a>
+    <a href="mailto:doug@dougmar.ch">Contact</a>
+  </div>
+  <div class="fend">Aldie · Virginia · MMXXVI</div>
+</footer>
+
+</body>
+</html>

@@ -1,92 +1,98 @@
 import { css } from '../../styled-system/css'
 import { identity } from '../content/about'
+import { BrandLockup } from './BrandLockup'
 
-// shell_posture: none. The shell is the ruled colophon at the foot, links only.
-// Mockup bone-400 separator has no semantic token; nearest is textFaint.
-function Sep() {
-  return (
-    <span aria-hidden="true" className={css({ color: 'textFaint', marginInline: '0.5em' })}>
-      /
-    </span>
-  )
-}
+const links = [
+  { label: 'Work', href: '/#work' },
+  { label: 'About', href: '/about' },
+  { label: 'Contact', href: `mailto:${identity.email}` },
+]
 
-const linkClass = css({
-  fontSize: '15px',
-  color: 'text',
-  fontWeight: 'bold',
-  paddingBlock: '8px',
-  minHeight: '44px',
-  display: 'inline-flex',
-  alignItems: 'center',
-  _hover: {
-    textDecoration: 'underline',
-    textUnderlineOffset: '5px',
-    textDecorationColor: 'accent',
-  },
-})
-
+// Rail width is 288px rather than the mockup's 160px so the horizontal-md
+// lockup, sized by the component, fits inside the column with its padding
+// and the document never runs past the 1440 viewport.
 export function Sidebar() {
   return (
-    <footer
+    <header
       className={css({
         bg: 'bg',
-        borderTopWidth: '2px',
-        borderTopStyle: 'solid',
-        borderTopColor: 'borderStrong',
-        paddingTop: { base: '40px', lg: '64px' },
-        paddingBottom: { base: '48px', lg: '64px' },
-        paddingInline: { base: '28px', lg: '6vw' },
-        fontFamily: 'body',
+        display: 'flex',
+        flexDirection: { base: 'row', lg: 'column' },
+        flexWrap: { base: 'wrap', lg: 'nowrap' },
+        alignItems: { base: 'center', lg: 'flex-start' },
+        justifyContent: { base: 'space-between', lg: 'flex-start' },
+        rowGap: { base: '10px', lg: '34px' },
+        columnGap: '12px',
+        paddingTop: { base: '12px', lg: '60px' },
+        paddingBottom: { base: '12px', lg: '32px' },
+        paddingInline: { base: '5vw', lg: '20px' },
+        borderStyle: 'solid',
+        borderColor: 'border',
+        borderTopWidth: '0',
+        borderRightWidth: '0',
+        borderBottomWidth: { base: '1px', lg: '0' },
+        borderLeftWidth: { base: '0', lg: '1px' },
+        position: { base: 'relative', lg: 'sticky' },
+        top: { lg: '0' },
+        height: { lg: '100vh' },
+        width: { lg: '288px' },
+        flexShrink: '0',
+        zIndex: '5',
+        maxWidth: '100%',
       })}
     >
-      <div
-        className={css({
-          display: 'flex',
-          flexDirection: { base: 'column', lg: 'row' },
-          justifyContent: { base: 'flex-start', lg: 'space-between' },
-          alignItems: { base: 'stretch', lg: 'flex-end' },
-          flexWrap: { base: 'nowrap', lg: 'wrap' },
-          gap: { base: '22px', lg: '32px' },
-        })}
+      <a
+        href="/"
+        className={css({ display: 'flex', alignItems: 'center', color: 'text', maxWidth: '100%' })}
       >
-        <div className={css({ fontSize: '15px', color: 'textMuted', letterSpacing: '0.01em' })}>
-          {identity.name}
-          <Sep />
-          {identity.role}
-          <Sep />
-          Ashburn, VA
-          <Sep />
-          2026
-        </div>
-        <div className={css({ fontSize: '15px', color: 'textMuted', letterSpacing: '0.01em' })}>
-          {/* Mockup bone-500 label: nearest semantic token is textFaint. */}
-          <span
-            className={css({
-              display: 'block',
-              fontSize: '12px',
-              letterSpacing: 'widest',
-              textTransform: 'uppercase',
-              color: 'textFaint',
-              marginBottom: '5px',
-            })}
-          >
-            In rotation
-          </span>
-          Tobin Sprout &amp; Guided by Voices
-        </div>
-        <div className={css({ display: 'flex', columnGap: '28px', rowGap: '0', flexWrap: 'wrap' })}>
-          <a href="/" className={linkClass}>
-            Index
-          </a>
-          <a href="/about" className={linkClass}>
-            About
-          </a>
-          <a href={`mailto:${identity.email}`} className={linkClass}>
-            Contact
-          </a>
-        </div>
-      </div>
-    </footer>
+        <BrandLockup variant="horizontal-md" mode="original" />
+      </a>
+      <nav aria-label="Primary" className={css({ width: { lg: '100%' } })}>
+        <ul
+          className={css({
+            display: 'flex',
+            flexDirection: { base: 'row', lg: 'column' },
+            alignItems: { base: 'center', lg: 'stretch' },
+            gap: { base: '2px', lg: '0' },
+            listStyle: 'none',
+            margin: '0',
+            padding: '0',
+            borderBottomWidth: { base: '0', lg: '1px' },
+            borderBottomStyle: 'solid',
+            borderBottomColor: 'border',
+          })}
+        >
+          {links.map((link) => (
+            <li key={link.label}>
+              <a
+                href={link.href}
+                className={css({
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: { base: 'center', lg: 'flex-start' },
+                  minHeight: '44px',
+                  minWidth: '44px',
+                  paddingInline: { base: '7px', lg: '0' },
+                  paddingBlock: { base: '0', lg: '11px' },
+                  borderTopWidth: { base: '0', lg: '1px' },
+                  borderTopStyle: 'solid',
+                  borderTopColor: 'border',
+                  fontFamily: 'body',
+                  fontVariant: 'small-caps',
+                  textTransform: 'lowercase',
+                  letterSpacing: 'wide',
+                  fontSize: 'sm',
+                  fontWeight: 'bold',
+                  color: 'textMuted',
+                  _hover: { color: 'accent', textDecoration: 'underline' },
+                })}
+              >
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </header>
   )
 }

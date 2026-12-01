@@ -1,0 +1,704 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'each morning a pipeline of claude agents rebuilds this site and the new build is scored against the previous seven how it works →' (38px in the mockup) has no match in the build",
+          "facts": {
+            "text": "each morning a pipeline of claude agents rebuilds this site and the new build is scored against the previous seven how it works →",
+            "mockupPx": 38,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'hero world challenge - scheduled' (14px in the mockup) has no match in the build",
+          "facts": {
+            "text": "hero world challenge - scheduled",
+            "mockupPx": 14,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "The mockup sets 'buildable' at 144px over 'spaceman' at 72px, a 2x lead; the build sets them at 160px and 160px. Restore the mockup's sizes so 'buildable' leads.",
+          "facts": {
+            "shape": "flattened",
+            "leader": {
+              "text": "buildable",
+              "mockupPx": 144,
+              "buildPx": 160
+            },
+            "runnerUp": {
+              "text": "spaceman",
+              "mockupPx": 72,
+              "buildPx": 160
+            },
+            "mockupGap": 2,
+            "buildGap": 1,
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'spaceman' is 72px in the mockup and 160px in the build (2.22x). Set it back to 72px.",
+          "facts": {
+            "text": "spaceman",
+            "mockupPx": 72,
+            "buildPx": 160,
+            "ratio": 2.22,
+            "mockupRank": 1
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'doug march' is 72px in the mockup and 160px in the build (2.22x). Set it back to 72px.",
+          "facts": {
+            "text": "doug march",
+            "mockupPx": 72,
+            "buildPx": 160,
+            "ratio": 2.22,
+            "mockupRank": 2
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'fishsticks' is 52px in the mockup and 122px in the build (2.34x)",
+          "facts": {
+            "text": "fishsticks",
+            "mockupPx": 52,
+            "buildPx": 122,
+            "ratio": 2.34,
+            "mockupRank": 3
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'15th club' is 52px in the mockup and 122px in the build (2.34x)",
+          "facts": {
+            "text": "15th club",
+            "mockupPx": 52,
+            "buildPx": 122,
+            "ratio": 2.34,
+            "mockupRank": 4
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'design and engineering as one job not two teams passing files' moved from (370, 920) in the mockup to (587, 1315) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'before the first line of code faithful after the last' moved from (835, 272) in the mockup to (449, 309) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'there is just work to be done' moved from (1052, 646) in the mockup to (931, 944) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'▲0.63' moved from (1024, 588) in the mockup to (779, 835) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'aldie va clear 37°f' moved from (139, 775) in the mockup to (155, 1099) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'9h 24m of light last quarter moon' moved from (351, 775) in the mockup to (376, 1099) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'doug march' (15px in the mockup) has no match in the build",
+          "facts": {
+            "text": "doug march",
+            "mockupPx": 15,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "mockup's largest ('buildable', 54px) leads its runner-up ('spaceman', 40px) by 1.4x; in the build the same two lead by only 1.0x",
+          "facts": {
+            "shape": "flattened",
+            "leader": {
+              "text": "buildable",
+              "mockupPx": 54,
+              "buildPx": 63
+            },
+            "runnerUp": {
+              "text": "spaceman",
+              "mockupPx": 40,
+              "buildPx": 63
+            },
+            "mockupGap": 1.4,
+            "buildGap": 1,
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'112-99' is 26px in the mockup and 48px in the build (1.83x)",
+          "facts": {
+            "text": "112-99",
+            "mockupPx": 26,
+            "buildPx": 48,
+            "ratio": 1.83,
+            "mockupRank": 3
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'35-39' is 26px in the mockup and 48px in the build (1.83x)",
+          "facts": {
+            "text": "35-39",
+            "mockupPx": 26,
+            "buildPx": 48,
+            "ratio": 1.83,
+            "mockupRank": 4
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'112-99' moved from (78, 345) in the mockup to (89, 573) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'35-39' moved from (236, 345) in the mockup to (240, 573) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'732.92' moved from (77, 422) in the mockup to (118, 694) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'there is just work to be done' moved from (178, 469) in the mockup to (174, 778) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'aldie va clear 37°f' moved from (85, 624) in the mockup to (87, 914) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'9h 24m of light' moved from (225, 624) in the mockup to (232, 914) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 360px: The mockup sets 'buildable' at 54px over 'spaceman' at 40px, a 1.4x lead; the build sets them at 63px and 63px. Restore the mockup's sizes so 'buildable' leads.",
+        "- / at 1440px: The mockup sets 'each morning a pipeline of claude agents rebuilds this si...' at 38px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'hero world challenge - scheduled' at 14px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 360px: The mockup sets 'doug march' at 15px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: 'fishsticks' is 52px in the mockup and 122px in the build (2.34x). Set it back to 52px.",
+        "- / at 1440px: '15th club' is 52px in the mockup and 122px in the build (2.34x). Set it back to 52px.",
+        "- / at 360px: '112-99' is 26px in the mockup and 48px in the build (1.83x). Set it back to 26px.",
+        "- / at 360px: '35-39' is 26px in the mockup and 48px in the build (1.83x). Set it back to 26px."
+      ]
+    },
+    {
+      "round": 2,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'each morning a pipeline of claude agents rebuilds this site and the new build is scored against the previous seven how it works →' (38px in the mockup) has no match in the build",
+          "facts": {
+            "text": "each morning a pipeline of claude agents rebuilds this site and the new build is scored against the previous seven how it works →",
+            "mockupPx": 38,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'hero world challenge - scheduled' (14px in the mockup) has no match in the build",
+          "facts": {
+            "text": "hero world challenge - scheduled",
+            "mockupPx": 14,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "largest text in mockup is 'buildable' (144px); in build it is 'buildable' (144px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "doug march",
+                "mockupPx": 72
+              }
+            ],
+            "leader": {
+              "text": "buildable",
+              "mockupPx": 144
+            },
+            "buildLeader": {
+              "text": "buildable",
+              "buildPx": 144,
+              "mockupPx": 144
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'design and engineering as one job not two teams passing files' moved from (370, 920) in the mockup to (574, 1096) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'before the first line of code faithful after the last' moved from (835, 272) in the mockup to (429, 294) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is 'buildable' (54px); in build it is 'buildable' (54px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "spaceman",
+                "mockupPx": 40
+              },
+              {
+                "text": "doug march",
+                "mockupPx": 40
+              }
+            ],
+            "leader": {
+              "text": "buildable",
+              "mockupPx": 54
+            },
+            "buildLeader": {
+              "text": "buildable",
+              "buildPx": 54,
+              "mockupPx": 54
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'112-99' moved from (78, 345) in the mockup to (78, 530) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'35-39' moved from (236, 345) in the mockup to (236, 530) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'732.92' moved from (77, 422) in the mockup to (78, 607) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'there is just work to be done' moved from (178, 469) in the mockup to (174, 682) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'aldie va clear 37°f' moved from (85, 624) in the mockup to (87, 817) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'9h 24m of light' moved from (225, 624) in the mockup to (232, 817) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: 'buildable' still leads, but the mockup's 'doug march' (72px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+        "- / at 360px: 'buildable' still leads, but the mockup's 'spaceman' (40px), 'doug march' (40px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+        "- / at 1440px: The mockup sets 'each morning a pipeline of claude agents rebuilds this si...' at 38px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'hero world challenge - scheduled' at 14px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+      ]
+    },
+    {
+      "round": 3,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'each morning a pipeline of claude agents rebuilds this site and the new build is scored against the previous seven how it works →' (38px in the mockup) has no match in the build",
+          "facts": {
+            "text": "each morning a pipeline of claude agents rebuilds this site and the new build is scored against the previous seven how it works →",
+            "mockupPx": 38,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'hero world challenge - scheduled' (14px in the mockup) has no match in the build",
+          "facts": {
+            "text": "hero world challenge - scheduled",
+            "mockupPx": 14,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "largest text in mockup is 'buildable' (144px); in build it is 'buildable' (144px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "doug march",
+                "mockupPx": 72
+              }
+            ],
+            "leader": {
+              "text": "buildable",
+              "mockupPx": 144
+            },
+            "buildLeader": {
+              "text": "buildable",
+              "buildPx": 144,
+              "mockupPx": 144
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'design and engineering as one job not two teams passing files' moved from (370, 920) in the mockup to (574, 1096) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'before the first line of code faithful after the last' moved from (835, 272) in the mockup to (429, 294) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is 'buildable' (54px); in build it is 'buildable' (54px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "spaceman",
+                "mockupPx": 40
+              },
+              {
+                "text": "doug march",
+                "mockupPx": 40
+              }
+            ],
+            "leader": {
+              "text": "buildable",
+              "mockupPx": 54
+            },
+            "buildLeader": {
+              "text": "buildable",
+              "buildPx": 54,
+              "mockupPx": 54
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'112-99' moved from (78, 345) in the mockup to (78, 530) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'35-39' moved from (236, 345) in the mockup to (236, 530) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'732.92' moved from (77, 422) in the mockup to (78, 607) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'there is just work to be done' moved from (178, 469) in the mockup to (174, 682) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'aldie va clear 37°f' moved from (85, 624) in the mockup to (87, 817) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'9h 24m of light' moved from (225, 624) in the mockup to (232, 817) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: 'buildable' still leads, but the mockup's 'doug march' (72px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+        "- / at 360px: 'buildable' still leads, but the mockup's 'spaceman' (40px), 'doug march' (40px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+        "- / at 1440px: The mockup sets 'each morning a pipeline of claude agents rebuilds this si...' at 38px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'hero world challenge - scheduled' at 14px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+      ]
+    }
+  ]
+}

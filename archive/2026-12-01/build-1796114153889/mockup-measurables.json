@@ -1,0 +1,61 @@
+{
+  "rounds": [
+    {
+      "round": 0,
+      "measured": {
+        "canvas_utilization": 100,
+        "color_coverage": 80.3,
+        "hero_px": 144
+      },
+      "measuredAt": "2026-12-01T08:11:01.019Z",
+      "precheck": [
+        {
+          "check": 4,
+          "key": "lockup",
+          "gap": 1
+        },
+        {
+          "check": 6,
+          "key": "overflow-360",
+          "gap": 36
+        },
+        {
+          "check": 6,
+          "key": "text-cut-360",
+          "gap": 1
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "measured": {
+        "canvas_utilization": 100,
+        "color_coverage": 81.3,
+        "hero_px": 360
+      },
+      "measuredAt": "2026-12-01T08:15:44.227Z",
+      "precheck": [
+        {
+          "check": 2,
+          "key": "hero",
+          "gap": 216
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "measured": {
+        "canvas_utilization": 100,
+        "color_coverage": 80.3,
+        "hero_px": 144
+      },
+      "measuredAt": "2026-12-01T08:18:53.860Z",
+      "precheck": []
+    }
+  ],
+  "declared": {
+    "canvas_utilization_min": 80,
+    "hero_scale": "clamp(56px, 10vw, 150px)",
+    "color_coverage_min": 50
+  }
+}

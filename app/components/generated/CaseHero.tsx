@@ -1,88 +1,99 @@
 import { css } from '../../../styled-system/css'
 import type { projects } from '../../content/projects'
-import { BrandLockup } from '../BrandLockup'
+import { textField } from './caseFields'
 
-type CaseProject = (typeof projects)[number]
+type Item = (typeof projects)[number]
 
-function field(project: object, key: string): string {
-  const value = (project as Record<string, unknown>)[key]
-  return typeof value === 'string' ? value : ''
-}
-
-export function CaseHero({ project }: { project: CaseProject }) {
+export function CaseHero({ project }: { project: Item }) {
   const meta = [
     { label: 'Year', value: String(project.year) },
     { label: 'Type', value: project.type },
-    { label: 'Role', value: field(project, 'role') },
-    { label: 'Timeline', value: field(project, 'timeline') },
-    { label: 'Status', value: field(project, 'status') },
-  ].filter((item) => item.value !== '')
+    { label: 'Role', value: textField(project, 'role') },
+    { label: 'Timeline', value: textField(project, 'timeline') },
+    { label: 'Status', value: textField(project, 'status') },
+  ].filter((m) => m.value)
   return (
     <section
       className={css({
-        bg: 'bg',
-        color: 'text',
-        paddingTop: { base: '40px', lg: '96px' },
-        paddingBottom: { base: '56px', lg: '96px' },
-        paddingInline: { base: '28px', lg: '6vw' },
+        bg: 'field',
+        color: 'fieldInk',
+        paddingTop: { base: '40px', lg: '72px' },
+        paddingBottom: { base: '40px', lg: '56px' },
+        paddingInline: { base: '5vw', lg: '6vw' },
+        display: 'flex',
+        flexDirection: 'column',
+        gap: { base: '24px', lg: '34px' },
       })}
     >
-      <BrandLockup variant="stacked-md" mode="original" />
       <div
         className={css({
-          marginTop: { base: '48px', lg: '80px' },
-          display: 'grid',
-          gridTemplateColumns: { base: '1fr', lg: '1fr 320px' },
-          columnGap: '5vw',
-          rowGap: '32px',
-          alignItems: 'end',
+          fontSize: 'sm',
+          fontVariant: 'small-caps',
+          textTransform: 'lowercase',
+          letterSpacing: 'wider',
+          color: 'fieldInk',
         })}
       >
-        <h1
-          className={css({
-            fontFamily: 'display',
-            fontWeight: 'light',
-            fontSize: 'clamp(44px, 7.5vw, 108px)',
-            lineHeight: '1',
-            letterSpacing: '-0.012em',
-            color: { base: 'text', _light: 'field' },
-            minWidth: '0',
-          })}
-        >
-          {project.title}
-        </h1>
-        <dl
-          className={css({
-            borderTopWidth: '1px',
-            borderTopStyle: 'solid',
-            borderTopColor: 'borderStrong',
-          })}
-        >
-          {meta.map((item) => (
-            <div
-              key={item.label}
+        Case study
+      </div>
+      <h1
+        className={css({
+          fontFamily: 'display',
+          fontWeight: 'bold',
+          fontVariant: 'small-caps',
+          fontSize: { base: '4xl', lg: '5xl' },
+          lineHeight: '0.95',
+          letterSpacing: '0.01em',
+          color: 'fieldInk',
+          animation: 'settle 500ms cubic-bezier(0.16, 1, 0.3, 1) both',
+          animationDelay: '0ms',
+        })}
+      >
+        {project.title}
+      </h1>
+      <dl
+        className={css({
+          display: 'flex',
+          flexWrap: 'wrap',
+          rowGap: '16px',
+          columnGap: '32px',
+          margin: '0',
+        })}
+      >
+        {meta.map((m) => (
+          <div
+            key={m.label}
+            className={css({
+              borderLeftWidth: '2px',
+              borderLeftStyle: 'solid',
+              borderLeftColor: 'fieldBorder',
+              paddingLeft: '12px',
+            })}
+          >
+            <dt
               className={css({
-                display: 'flex',
-                justifyContent: 'space-between',
-                gap: '16px',
-                paddingBlock: '8px',
-                borderBottomWidth: '1px',
-                borderBottomStyle: 'solid',
-                borderBottomColor: 'border',
+                fontSize: 'xs',
+                fontVariant: 'small-caps',
+                textTransform: 'lowercase',
+                letterSpacing: 'wide',
+                color: 'fieldInk',
               })}
             >
-              <dt
-                className={css({ fontSize: '13px', color: 'textFaint', letterSpacing: '0.04em' })}
-              >
-                {item.label}
-              </dt>
-              <dd className={css({ fontSize: '15px', color: 'text', textAlign: 'right' })}>
-                {item.value}
-              </dd>
-            </div>
-          ))}
-        </dl>
-      </div>
+              {m.label}
+            </dt>
+            <dd
+              className={css({
+                margin: '0',
+                fontFamily: 'display',
+                fontSize: 'lg',
+                color: 'fieldInk',
+              })}
+            >
+              {m.value}
+            </dd>
+          </div>
+        ))}
+      </dl>
     </section>
   )
 }
