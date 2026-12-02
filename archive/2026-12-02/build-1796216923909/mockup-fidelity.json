@@ -1,0 +1,242 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'spaceman' (52px in the mockup) has no match in the build",
+          "facts": {
+            "text": "spaceman",
+            "mockupPx": 52,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'this site redesigns itself every night to the days one honest fact' (34px in the mockup) has no match in the build",
+          "facts": {
+            "text": "this site redesigns itself every night to the days one honest fact",
+            "mockupPx": 34,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "The mockup's largest text is '925' at 160px; the build sets 'spaceman' at 160px. Restore the mockup's hierarchy: 'spaceman' is 96px in the mockup.",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [],
+            "leader": {
+              "text": "925",
+              "mockupPx": 160
+            },
+            "buildLeader": {
+              "text": "spaceman",
+              "buildPx": 160,
+              "mockupPx": 96
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'fishsticks' is 52px in the mockup and 122px in the build (2.34x)",
+          "facts": {
+            "text": "fishsticks",
+            "mockupPx": 52,
+            "buildPx": 122,
+            "ratio": 2.34,
+            "mockupRank": 3
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'15th club' is 52px in the mockup and 122px in the build (2.34x)",
+          "facts": {
+            "text": "15th club",
+            "mockupPx": 52,
+            "buildPx": 122,
+            "ratio": 2.34,
+            "mockupRank": 4
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'nine hours of light i use all of them' is 28px in the mockup and 55px in the build (1.95x)",
+          "facts": {
+            "text": "nine hours of light i use all of them",
+            "mockupPx": 28,
+            "buildPx": 55,
+            "ratio": 1.95,
+            "mockupRank": 2
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'33°f' moved from (319, 566) in the mockup to (314, 693) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'30°f' moved from (319, 626) in the mockup to (314, 776) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'temperature' moved from (75, 568) in the mockup to (77, 698) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'feels like' moved from (62, 628) in the mockup to (63, 781) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: The mockup sets 'spaceman' at 52px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'this site redesigns itself every night to the days one ho...' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: 'fishsticks' is 52px in the mockup and 122px in the build (2.34x). Set it back to 52px.",
+        "- / at 1440px: '15th club' is 52px in the mockup and 122px in the build (2.34x). Set it back to 52px.",
+        "- / at 360px: 'nine hours of light i use all of them' is 28px in the mockup and 55px in the build (1.95x). Set it back to 28px."
+      ]
+    },
+    {
+      "round": 2,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'this site redesigns itself every night to the days one honest fact' (34px in the mockup) has no match in the build",
+          "facts": {
+            "text": "this site redesigns itself every night to the days one honest fact",
+            "mockupPx": 34,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'nine hours of light i use all of them' is 28px in the mockup and 55px in the build (1.95x)",
+          "facts": {
+            "text": "nine hours of light i use all of them",
+            "mockupPx": 28,
+            "buildPx": 55,
+            "ratio": 1.95,
+            "mockupRank": 2
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'33°f' moved from (319, 566) in the mockup to (314, 693) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'30°f' moved from (319, 626) in the mockup to (314, 776) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'temperature' moved from (75, 568) in the mockup to (77, 698) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'feels like' moved from (62, 628) in the mockup to (63, 781) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: The mockup sets 'this site redesigns itself every night to the days one ho...' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 360px: 'nine hours of light i use all of them' is 28px in the mockup and 55px in the build (1.95x). Set it back to 28px."
+      ]
+    }
+  ]
+}

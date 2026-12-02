@@ -10,8 +10,8 @@ function OgCard() {
       className={css({
         position: 'fixed',
         inset: '0',
-        zIndex: '9999',
-        bg: 'field',
+        zIndex: 9999,
+        bg: 'bg',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -19,58 +19,61 @@ function OgCard() {
     >
       <div
         className={css({
+          position: 'relative',
           width: '1200px',
           height: '630px',
           flexShrink: '0',
-          bg: 'field',
-          color: 'fieldInk',
-          padding: '64px',
+          bg: 'bg',
+          paddingBlock: '80px',
+          paddingInline: '80px',
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          alignItems: 'flex-start',
+          color: 'text',
         })}
       >
-        <div className={css({ color: 'fieldInk' })}>
-          <BrandLockup variant="horizontal-md" mode="original" />
+        <div className={css({ lineHeight: '0' })}>
+          <BrandLockup variant="mark-only-md" mode="original" />
         </div>
-        <h1
+        <div
           className={css({
             display: 'flex',
             flexDirection: 'column',
-            alignItems: 'flex-start',
-            gap: '24px',
+            alignItems: 'flex-end',
+            textAlign: 'right',
+            gap: '5',
           })}
         >
-          <span
+          <div
             className={css({
-              display: 'block',
               fontFamily: 'display',
-              fontWeight: 'bold',
-              fontVariant: 'small-caps',
               fontSize: '150px',
-              lineHeight: '0.9',
-              letterSpacing: '0.015em',
-              color: 'fieldInk',
-            })}
-          >
-            Buildable
-          </span>{' '}
-          <span
-            className={css({
-              display: 'block',
-              maxWidth: '900px',
-              fontFamily: 'body',
               fontWeight: 'normal',
-              fontSize: '40px',
-              lineHeight: '1.2',
-              color: 'fieldInk',
+              lineHeight: '0.85',
+              letterSpacing: '0.02em',
+              color: 'transparent',
+              WebkitTextStroke: '2.5px {colors.accentAlt}',
+              filter:
+                'drop-shadow(0 0 10px color-mix(in srgb, {colors.accentAlt} 80%, transparent)) drop-shadow(0 0 30px color-mix(in srgb, {colors.accent} 60%, transparent))',
             })}
           >
-            before the first line of code. <b className={css({ fontWeight: 'bold' })}>Faithful</b>{' '}
-            after the last.
-          </span>
-        </h1>
+            9:25
+          </div>
+          <h1
+            className={css({
+              fontFamily: 'display',
+              fontSize: '84px',
+              fontWeight: 'normal',
+              lineHeight: '0.98',
+              letterSpacing: '0.01em',
+              textTransform: 'lowercase',
+              color: 'text',
+              maxWidth: '1040px',
+            })}
+          >
+            Nine hours of light. I use all of them.
+          </h1>
+        </div>
       </div>
     </div>
   )

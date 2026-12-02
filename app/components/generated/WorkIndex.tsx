@@ -1,51 +1,50 @@
-import { css } from '../../../styled-system/css'
+import { css, cx } from '../../../styled-system/css'
 import { experiments, featuredProject, selectedWork } from '../../content/projects'
-import { FeaturedProject } from './FeaturedProject'
-import { RevealSection } from './RevealSection'
-import { SectionHead } from './SectionHead'
-import { WorkRows } from './WorkRows'
+import { IndexGroup } from './IndexGroup'
+import { reveal } from './reveal'
 
 export function WorkIndex() {
+  const work = featuredProject ? [featuredProject, ...selectedWork] : selectedWork
+  const workRows = work.map((project) => ({ project, href: `/work/${project.slug}` }))
+  const experimentRows = experiments.map((project) => ({
+    project,
+    href: project.externalUrl ?? `/work/${project.slug}`,
+  }))
   return (
-    <RevealSection id="work">
-      <div
+    <section
+      id="work"
+      className={cx(
+        reveal,
+        css({
+          bg: 'bg',
+          paddingBlock: 'clamp(56px, 9vw, 120px)',
+          paddingInline: 'clamp(24px, 6vw, 112px)',
+          borderTopWidth: '1px',
+          borderTopStyle: 'solid',
+          borderTopColor: 'border',
+        })
+      )}
+    >
+      <h2
         className={css({
-          paddingTop: { base: '56px', lg: '72px' },
-          paddingBottom: { base: '48px', lg: '64px' },
-          paddingInline: { base: '5vw', lg: '6vw' },
+          textStyle: 'md',
+          letterSpacing: '0.04em',
+          color: 'textFaint',
+          marginBottom: 'clamp(28px, 4vw, 44px)',
         })}
       >
-        <p
-          className={css({
-            fontFamily: 'display',
-            fontWeight: 'normal',
-            fontSize: '2xl',
-            lineHeight: 'tight',
-            color: 'text',
-            maxWidth: '24ch',
-            marginBottom: '40px',
-          })}
-        >
-          Design and engineering as one job, not two teams passing files.
-        </p>
-        <SectionHead>Selected work</SectionHead>
-        {featuredProject ? <FeaturedProject project={featuredProject} /> : null}
-        <WorkRows items={selectedWork} start={1} external={false} />
-        <h3
-          className={css({
-            fontVariant: 'small-caps',
-            textTransform: 'lowercase',
-            letterSpacing: 'wider',
-            fontSize: 'sm',
-            color: 'textMuted',
-            marginTop: '40px',
-            marginBottom: '6px',
-          })}
-        >
-          Experiments
-        </h3>
-        <WorkRows items={experiments} start={selectedWork.length + 1} external />
+        The index: {work.length} projects, {experiments.length} experiments
+      </h2>
+      <div
+        className={css({
+          display: 'flex',
+          flexDirection: 'column',
+          rowGap: 'clamp(32px, 4vw, 48px)',
+        })}
+      >
+        <IndexGroup label="Selected work" rows={workRows} />
+        <IndexGroup label="Experiments" rows={experimentRows} />
       </div>
-    </RevealSection>
+    </section>
   )
 }

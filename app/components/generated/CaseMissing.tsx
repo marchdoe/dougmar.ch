@@ -1,47 +1,53 @@
 import { css } from '../../../styled-system/css'
+import { PageMark } from './PageMark'
 
 export function CaseMissing() {
   return (
     <section
       className={css({
-        bg: 'field',
-        color: 'fieldInk',
-        paddingTop: { base: '40px', lg: '72px' },
-        paddingBottom: { base: '56px', lg: '72px' },
-        paddingInline: { base: '5vw', lg: '6vw' },
+        position: 'relative',
+        bg: 'bg',
+        minHeight: '70vh',
+        paddingTop: 'clamp(96px, 12vw, 140px)',
+        paddingBottom: 'clamp(40px, 6vw, 72px)',
+        paddingInline: 'clamp(24px, 6vw, 112px)',
         display: 'flex',
         flexDirection: 'column',
-        gap: '24px',
+        justifyContent: 'flex-end',
+        alignItems: 'flex-end',
+        textAlign: 'right',
+        gap: '5',
       })}
     >
+      <PageMark />
       <h1
         className={css({
-          fontFamily: 'display',
-          fontWeight: 'bold',
-          fontVariant: 'small-caps',
-          fontSize: '4xl',
-          lineHeight: '0.95',
-          color: 'fieldInk',
+          fontFamily: 'body',
+          textStyle: '3xl',
+          fontWeight: 'normal',
+          textTransform: 'lowercase',
+          color: 'text',
+          maxWidth: '16ch',
+          animation: 'wipe 500ms cubic-bezier(0.16, 1, 0.3, 1) both',
+          animationDelay: '0ms',
         })}
       >
-        No case study here
+        No project at this address.
       </h1>
       <a
         href="/#work"
         className={css({
-          alignSelf: 'flex-start',
-          display: 'inline-flex',
-          alignItems: 'center',
+          display: 'inline-block',
+          textStyle: 'base',
+          color: 'accent',
+          borderBottomWidth: '2px',
+          borderBottomStyle: 'solid',
+          borderBottomColor: 'accent',
           minHeight: '44px',
-          fontSize: 'sm',
-          fontWeight: 'bold',
-          color: 'fieldInk',
-          textDecoration: 'underline',
-          textUnderlineOffset: '4px',
-          _hover: { color: 'fieldInk' },
+          lineHeight: '40px',
         })}
       >
-        Back to the work index →
+        Back to the index →
       </a>
     </section>
   )

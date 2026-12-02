@@ -1,0 +1,91 @@
+[
+  {
+    "critic": "mockup-precheck",
+    "round": 0,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1796215611325
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 0,
+    "verdict": "REVISE",
+    "feedback": "1. (Judgment 1) This reads as a rerun of 2026-11-27, which also had a dark-void ground with no material and set type lower/regular/right. Its composition tuple was identical: two-asymmetric/diagonal/right-weighted/edge-bound/measured/interrupted/footer-only/type-dominant/hero-only. A returning visitor gets the same silhouette as that night: a right-aligned hero stack over a dark field, a lighter rail at right, the nav folded into the footer. Change at least the silhouette, or move the type register off lower/regular/right, so only one trait carries over.\n2. (Judgment 3) The 9:25 figure sits inside a visible flat indigo rectangle at 1440 (about x 410–610, y 265–365 in the screenshot) and again at 360. The glow reads as a grey box pasted on the field, not light drawn as an outline in the dark. Render the glow as a soft stroke or drop-shadow on the glyphs with no bounding fill.\n3. (Judgment 3) The figure is declared edge-bound, pinned to and cropped by the right edge. Instead it floats mid-page, ending at the left column's inner edge, untouched and uncropped. Let 9:25 run to the edge and crop there, so the lead element carries the composition the brief names.\n4. (Judgment 5) The footer reads \"Doug March — designer & engineer, Detroit.\" The record's role is \"Product Designer & Developer\", and no location appears anywhere in the records. Use identity.role verbatim and drop \"Detroit\".\n5. (Judgment 5) The Spaceman card states \"FIELD: Studio\". No such field or value exists in the records, which give type \"Founder\", role \"Founder\" and timeline \"2018 — Present\". Remove it or replace it with a recorded value such as status \"Active\".",
+    "channel": "sdk-vision",
+    "ts": 1796215633072
+  },
+  {
+    "critic": "mockup-precheck",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "[check 6] At 360px, text runs past the edge of the screen and is cut: \"9:25\" (x 245 to 376). Set display type in clamp() with a vw term so it fits the column, and let lines wrap.",
+    "findings": [
+      {
+        "check": 6,
+        "key": "text-cut-360",
+        "gap": 1
+      }
+    ],
+    "ts": 1796215832503
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "1. (Judgment 3, `texture: outline`) The 9:25 numerals read as solid violet fills with a glow at the edge. The brief asks for \"a luminous stroke, not a fill,\" and the image shows a filled figure instead. Set the glyphs with a transparent fill and an iris stroke (accent glowing to `#BDB0FF`), so the dark ground shows through the counters at both widths.\n2. (Judgment 1) Tonight repeats 2026-11-27 in several ways at once:\n   - The same composition tuple: two-asymmetric, diagonal, right-weighted, edge-bound, measured, interrupted, footer-only, type-dominant, hero-only.\n   - The same dark-void ground.\n   - The same lowercase/regular/right caption register under an object pinned to the right edge.\n\n   Only the hue and the chassis separate the two nights. Make the outlined transit-board figure the thing a returning visitor remembers: let its stroke and glow own the dark field, and stop it reading as a smaller plate in the right half. That gives the page a silhouette 11-27 did not have.",
+    "channel": "sdk-vision",
+    "ts": 1796215859745
+  },
+  {
+    "critic": "mockup-precheck",
+    "round": 2,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1796215955673
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 2,
+    "verdict": "REVISE",
+    "feedback": "1. Freshness: tonight repeats 2026-11-27 (\"a didone product plate pinned to the right edge\") on several traits at once. The composition tuple is the same in every axis except `hero_object`: two-asymmetric, diagonal, right-weighted, edge-bound, measured, interrupted, footer-only, type-dominant, hero-only. Both pages use a dark-void ground with no material, and both set the type lower, regular and right-aligned. A returning visitor would see that night again with a violet stroke in place of a spruce serif. Change at least the layout silhouette: move the figure off the right-edge crop, or rebalance the field so the dark void is not a right-pinned plate beside a side panel.\n\n2. Freshness: the daylight framing echoes 2026-11-18, \"Bright, 42, and dark by five.\" That night also turned a short winter day into the hero. The figure's angle on Doug's working day is new, but nothing else on the page separates it from that night. Lean the caption and surrounding copy harder on the work, not on the light count, so it does not read as the same weather note.\n\n3. Hierarchy: at 1440 the signal rail is a lighter `surface` slab covering the left third of the first fold. That pulls the eye before the outlined `9:25`, which sits small and dim in the right field. The brief places the rail as a quiet narrow column on the right. Drop the rail back to the page ground with hairlines only, or move it to the declared side, so the glowing figure is the only lit mass in the fold.\n\n4. Declarations: `nav_case: lower` is not executed in the footer colophon. The sentence nav opens with a capital \"See the work…\". Set the whole running sentence in lowercase as declared.",
+    "channel": "sdk-vision",
+    "ts": 1796215986296
+  },
+  {
+    "critic": "surface-gate",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"dougmar.ch...\" needs 594px and the box is 384px, so 210px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"Twittertale...\" needs 532px and the box is 384px, so 148px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"Politweets...\" needs 522px and the box is 384px, so 138px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"dougmar.ch...\" needs 594px and the box is 384px, so 210px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"Twittertale...\" needs 532px and the box is 384px, so 148px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"Politweets...\" needs 522px and the box is 384px, so 138px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @1440: 340 characters of running copy set at 54px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase.\n/about @1440: 340 characters of running copy set at 54px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase.\n/about @1440: em dash in rendered copy: \"...intersection of design and engineering — not as a generalist, but as someone wh...\". Use a period or a comma.\n/ @360: <div.bd-b-w_1px.border-bottom-style_solid.bd-b-c_borderStrong > div.d_flex.ai_baseline.jc_space-between.gap_4 > span.textStyle_sm.ls_wide.tt_uppercase.c_textFain> \"Temperature\" (x6) at 14.5px: #928ab4 on #2e2846 is 4.32:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <section.pos_relative.d_grid.grid-tc_1fr.lg:min-h_86vh > aside.bg_surface.d_flex.flex-d_column.lg:min-h_86vh > p.textStyle_sm.ls_0.04em.c_textFaint.font-style_it> \"Haloti Ngata, 1984–2026\" at 14.5px: #928ab4 on #2e2846 is 4.32:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <aside.bg_surface.d_flex.flex-d_column.lg:min-h_86vh > p.textStyle_sm.ls_0.04em.c_textFaint.font-style_italic > span.d_block.font-style_normal.ls_wider.tt_upperc> \"In memoriam\" at 12px: #928ab4 on #2e2846 is 4.32:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @1440: The mockup's largest text is '925' at 160px; the build sets 'spaceman' at 160px. Restore the mockup's hierarchy: 'spaceman' is 96px in the mockup.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796216386240
+  },
+  {
+    "critic": "screenshot-critic",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 1/Mockup fidelity — react-engineer: The \"Spaceman\" project title in the featured-work card renders at 160px, the same scale as the hero figure \"9:25.\" The mockup's measured hierarchy has only the figure at 160px, with \"Spaceman\" at 96px. As shipped, the featured project title competes directly with the hero for dominance and breaks the poster logic the whole page is built on.\n- Section 5 — react-engineer: In the work index at 1440 (both schemes), three project title/slug cells overflow their fixed 384px box and are clipped mid-word: \"dougmar.ch\" (210px cut), \"Twittertale\" (148px cut), \"Politweets\" (138px cut). The box doesn't scroll and nothing reflows, so the ends of these words are simply gone. Scale the type to the column or allow wrapping.\n- Section 10 (/about) — react-engineer: The intro paragraph on /about is set at 54px, display scale, 340 characters long. In the phone filmstrip it spans folds 2 and 3 as a wall of oversized running text rather than reading as a hero statement. Put this prose on the body step and reserve the display step for a short phrase.\n- Section 6/5 (case study) — react-engineer: On /work/spaceman, fold 2 of 3 shows the \"Built with\" heading followed by empty space with no tools/stack content before the page drops to the footer links. Either populate the list or remove the empty header so the section doesn't read as an orphaned, unfinished block.\n- Section 3 — react-engineer: At 360px dark scheme, several faint labels (\"Temperature,\" \"Haloti Ngata, 1984–2026,\" \"In memoriam\") render at 4.32:1 contrast against the surface color, under the 4.5:1 minimum. Move these to a token that clears 4.5:1, or adjust the surface tone.\n===END===",
+    "channel": "sdk-vision",
+    "ts": 1796216523151
+  },
+  {
+    "critic": "surface-gate",
+    "round": 2,
+    "verdict": "SHIP",
+    "feedback": "app/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796216645149
+  },
+  {
+    "critic": "screenshot-critic",
+    "round": "final",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 7 (also Section 2, mockup fidelity) — react-engineer: At 1440 the h1 caption \"nine hours of light. i use all of them.\" renders at roughly double the mockup's size, with a line-height (~96px) approaching the scale of the \"9:25\" figure itself instead of sitting one step down at `3xl`. It overflows past the bottom of the viewport (the word \"them\" is clipped in the static render and in the 1000ms motion frame), and the oversized text forces different, worse line breaks than the mockup (\"nine hours\" / \"of light. i use\" / \"all of them.\" vs. the mockup's \"nine hours of\" / \"light. i use all of\" / \"them.\"). At 820px tablet width the same caption renders correctly proportioned relative to the figure, which points to an uncapped viewport-relative font-size (vw/clamp without a sane ceiling) that only misbehaves at the wider desktop viewport; cap the caption at the specified `3xl` so it stays clearly subordinate to the figure and fully inside the hero band's lower third, matching the approved mockup.\n===END===",
+    "channel": "sdk-vision",
+    "ts": 1796216920577
+  },
+  {
+    "critic": "ship-gate",
+    "verdict": "SHIPPED-WITH-FAULTS",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 7 (also Section 2, mockup fidelity) — react-engineer: At 1440 the h1 caption \"nine hours of light. i use all of them.\" renders at roughly double the mockup's size, with a line-height (~96px) approaching the scale of the \"9:25\" figure itself instead of sitting one step down at `3xl`. It overflows past the bottom of the viewport (the word \"them\" is clipped in the static render and in the 1000ms motion frame), and the oversized text forces different, worse line breaks than the mockup (\"nine hours\" / \"of light. i use\" / \"all of them.\" vs. the mockup's \"nine hours of\" / \"light. i use all of\" / \"them.\"). At 820px tablet width the same caption renders correctly proportioned relative to the figure, which points to an uncapped viewport-relative font-size (vw/clamp without a sane ceiling) that only misbehaves at the wider desktop viewport; cap the caption at the specified `3xl` so it stays clearly subordinate to the figure and fully inside the hero band's lower third, matching the approved mockup.\n===END===",
+    "ts": 1796216920577
+  }
+]

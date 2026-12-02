@@ -1,98 +1,68 @@
 import { css } from '../../styled-system/css'
 import { identity } from '../content/about'
-import { BrandLockup } from './BrandLockup'
 
-const links = [
-  { label: 'Work', href: '/#work' },
-  { label: 'About', href: '/about' },
-  { label: 'Contact', href: `mailto:${identity.email}` },
-]
+const navLink = css({
+  display: 'inline-block',
+  minHeight: '44px',
+  lineHeight: '44px',
+  color: 'accent',
+  textDecorationLine: 'underline',
+  textDecorationThickness: '1px',
+  textUnderlineOffset: '6px',
+  _hover: { color: 'accentAlt' },
+})
 
-// Rail width is 288px rather than the mockup's 160px so the horizontal-md
-// lockup, sized by the component, fits inside the column with its padding
-// and the document never runs past the 1440 viewport.
 export function Sidebar() {
   return (
-    <header
+    <footer
       className={css({
-        bg: 'bg',
-        display: 'flex',
-        flexDirection: { base: 'row', lg: 'column' },
-        flexWrap: { base: 'wrap', lg: 'nowrap' },
-        alignItems: { base: 'center', lg: 'flex-start' },
-        justifyContent: { base: 'space-between', lg: 'flex-start' },
-        rowGap: { base: '10px', lg: '34px' },
-        columnGap: '12px',
-        paddingTop: { base: '12px', lg: '60px' },
-        paddingBottom: { base: '12px', lg: '32px' },
-        paddingInline: { base: '5vw', lg: '20px' },
-        borderStyle: 'solid',
-        borderColor: 'border',
-        borderTopWidth: '0',
-        borderRightWidth: '0',
-        borderBottomWidth: { base: '1px', lg: '0' },
-        borderLeftWidth: { base: '0', lg: '1px' },
-        position: { base: 'relative', lg: 'sticky' },
-        top: { lg: '0' },
-        height: { lg: '100vh' },
-        width: { lg: '288px' },
-        flexShrink: '0',
-        zIndex: '5',
-        maxWidth: '100%',
+        bg: 'bgAlt',
+        borderTopWidth: '2px',
+        borderTopStyle: 'solid',
+        borderTopColor: 'borderStrong',
+        paddingTop: 'clamp(48px, 7vw, 80px)',
+        paddingBottom: 'clamp(56px, 8vw, 96px)',
+        paddingInline: 'clamp(24px, 6vw, 112px)',
+        minHeight: '160px',
+        display: 'grid',
+        gridTemplateColumns: { base: '1fr', lg: '1.3fr 0.9fr' },
+        alignItems: { lg: 'end' },
+        gap: 'clamp(28px, 4vw, 48px)',
       })}
     >
-      <a
-        href="/"
-        className={css({ display: 'flex', alignItems: 'center', color: 'text', maxWidth: '100%' })}
-      >
-        <BrandLockup variant="horizontal-md" mode="original" />
-      </a>
-      <nav aria-label="Primary" className={css({ width: { lg: '100%' } })}>
-        <ul
+      <nav aria-label="Site">
+        <p
           className={css({
-            display: 'flex',
-            flexDirection: { base: 'row', lg: 'column' },
-            alignItems: { base: 'center', lg: 'stretch' },
-            gap: { base: '2px', lg: '0' },
-            listStyle: 'none',
-            margin: '0',
-            padding: '0',
-            borderBottomWidth: { base: '0', lg: '1px' },
-            borderBottomStyle: 'solid',
-            borderBottomColor: 'border',
+            textStyle: 'lg',
+            lineHeight: '1.4',
+            color: 'textMuted',
+            maxWidth: '30ch',
           })}
         >
-          {links.map((link) => (
-            <li key={link.label}>
-              <a
-                href={link.href}
-                className={css({
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: { base: 'center', lg: 'flex-start' },
-                  minHeight: '44px',
-                  minWidth: '44px',
-                  paddingInline: { base: '7px', lg: '0' },
-                  paddingBlock: { base: '0', lg: '11px' },
-                  borderTopWidth: { base: '0', lg: '1px' },
-                  borderTopStyle: 'solid',
-                  borderTopColor: 'border',
-                  fontFamily: 'body',
-                  fontVariant: 'small-caps',
-                  textTransform: 'lowercase',
-                  letterSpacing: 'wide',
-                  fontSize: 'sm',
-                  fontWeight: 'bold',
-                  color: 'textMuted',
-                  _hover: { color: 'accent', textDecoration: 'underline' },
-                })}
-              >
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+          See{' '}
+          <a href="/work" className={navLink}>
+            the work
+          </a>
+          , read{' '}
+          <a href="/about" className={navLink}>
+            about me
+          </a>
+          , or{' '}
+          <a href={`mailto:${identity.email}`} className={navLink}>
+            get in touch
+          </a>
+          .
+        </p>
       </nav>
-    </header>
+      <div className={css({ display: 'flex', flexDirection: 'column', gap: '3' })}>
+        <p className={css({ textStyle: 'base', color: 'text' })}>
+          <strong className={css({ fontWeight: 'bold' })}>{identity.name}</strong>, {identity.role}.
+        </p>
+        <p className={css({ textStyle: 'sm', letterSpacing: '0.03em', color: 'textFaint' })}>
+          On rotation: <span className={css({ color: 'textMuted' })}>Tobin Sprout</span> and{' '}
+          <span className={css({ color: 'textMuted' })}>Radiohead</span>.
+        </p>
+      </div>
+    </footer>
   )
 }

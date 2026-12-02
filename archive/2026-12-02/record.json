@@ -1,0 +1,662 @@
+{
+  "date": "2026-12-02",
+  "era": "header-declared",
+  "generatedAt": "2026-12-02T13:08:52.088Z",
+  "buildId": "1796216923909",
+  "attempts": 1,
+  "brief": "A 9:25 clock readout glowing in iris outline against December indigo dark, Anton condensed, the short day's light drawn as a stroke.",
+  "rationale": "The phrase is \"Nine hours of light. I use all of them.\" On a quiet December Wednesday the one fact worth saying is the daylight count — 07:18 to 16:43, nine hours twenty-five minutes — and read through Doug's register it is about the working day, not the weather. That makes the figure the object: `9:25` leads at poster scale, the phrase is its caption and the page's h1 one step down.\n\nA figure about a brief window of light inside a long dark demands a dark-void field, so the page is a deep near-black indigo — winter twilight at 265°, stepped past the mandate's forbidden band and clear of the recent greens. The single luminous iris is the light itself, and I render the numeral as a glowing outline rather than a fill so the light is literally drawn as a stroke in the dark. That calls for a loud condensed numeral face: Anton sets `9:25` as a clean transit-board figure at 160px, with Inter Tight answering it in the body. The caption runs lowercase, roman, right-aligned against the edge the figure is pinned to — a determined note set small against a big number, counter to the loud face.\n\nLayout follows the figure: two-asymmetric gives the number one dominant field and parks the day's smaller signals (the Red Wings loss honestly muted, the market's one up-tick, the moon, the temperature) in a quiet rail. The mark holds the hero's top-left corner; nav folds into the footer as one running lowercase sentence beside the identity and the Tobin Sprout / Radiohead rotation. The hero wipes in like daylight sweeping across the field, then holds still.",
+  "filesChanged": [
+    "elements/preset.ts",
+    "app/components/generated/fields.tsx",
+    "app/components/generated/reveal.tsx",
+    "app/components/generated/PageMark.tsx",
+    "app/components/generated/GlowFigure.tsx",
+    "app/components/generated/SignalRow.tsx",
+    "app/components/generated/SignalRail.tsx",
+    "app/components/generated/HomeHero.tsx",
+    "app/components/generated/MetaList.tsx",
+    "app/components/generated/FeaturedSection.tsx",
+    "app/components/generated/IndexRow.tsx",
+    "app/components/generated/IndexGroup.tsx",
+    "app/components/generated/WorkIndex.tsx",
+    "app/components/generated/AboutHero.tsx",
+    "app/components/generated/TimelineRow.tsx",
+    "app/components/generated/TimelineSection.tsx",
+    "app/components/generated/CapabilitiesBlock.tsx",
+    "app/components/generated/PersonalRail.tsx",
+    "app/components/generated/AboutDetails.tsx",
+    "app/components/generated/CaseHero.tsx",
+    "app/components/generated/CaseNarrative.tsx",
+    "app/components/generated/CaseStack.tsx",
+    "app/components/generated/CaseMissing.tsx",
+    "app/components/Sidebar.tsx",
+    "app/components/Layout.tsx",
+    "app/routes/index.tsx",
+    "app/routes/about.tsx",
+    "app/routes/work.$slug.tsx",
+    "app/routes/og.tsx"
+  ],
+  "legacyArchetype": null,
+  "signals": {
+    "air_quality": {
+      "aqi_index": 1,
+      "uv_index": 0,
+      "air_quality_label": "Good"
+    },
+    "books": {
+      "currently_reading": []
+    },
+    "day_of_week": {
+      "day": "Wednesday",
+      "is_weekend": false,
+      "day_index": 3
+    },
+    "github": {
+      "repos": [
+        {
+          "name": "sponsors/elementalsouls",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "sponsors/obra",
+          "description": "",
+          "language": "Shell",
+          "stars": null
+        },
+        {
+          "name": "HKUDS/CLI-Anything/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "jingyaogong/minimind/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "cursor/plugins/stargazers",
+          "description": "",
+          "language": "TypeScript",
+          "stars": null
+        }
+      ]
+    },
+    "golf": {
+      "tournament": "Hero World Challenge",
+      "status": "Scheduled",
+      "leaders": []
+    },
+    "hacker_news": {
+      "stories": [
+        {
+          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "url": "https://deepmind.google/models/gemma/cellgemma/",
+          "score": 227,
+          "by": "estebandalelr"
+        },
+        {
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "score": 1556,
+          "by": "mtw14"
+        },
+        {
+          "title": "TinyGo 0.45.0",
+          "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+          "score": 203,
+          "by": "iaaan"
+        },
+        {
+          "title": "OpenMono: The open-source mono font",
+          "url": "https://openmono.com/",
+          "score": 233,
+          "by": "hn-aarvin"
+        },
+        {
+          "title": "Code-driven AI illustrations are more useful than images from image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "score": 284,
+          "by": "gmays"
+        }
+      ]
+    },
+    "holidays": {
+      "today": null,
+      "upcoming": []
+    },
+    "lunar": {
+      "phase": "last quarter",
+      "illumination": 0.371,
+      "days_into_cycle": 23.37
+    },
+    "market": {
+      "symbol": "SPY",
+      "price": "739.0500",
+      "change": "6.1300",
+      "change_percent": "0.8364%",
+      "direction": "up"
+    },
+    "music": {
+      "bands": [
+        "Tobin Sprout",
+        "Radiohead"
+      ],
+      "rotation": true
+    },
+    "news": {
+      "headlines": [
+        {
+          "title": "US judge pauses planned firing squad execution of Fort Hood attacker - BBC",
+          "source": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cw30gv1myq3vo"
+        },
+        {
+          "title": "World markets are mixed after technology stocks led gains on Wall Street - AP News",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+        },
+        {
+          "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon - AP News",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c"
+        },
+        {
+          "title": "Ravens great Haloti Ngata dies at 42 - NBC Sports",
+          "source": "NBCSports.com",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-great-haloti-ngata-dies-at-42"
+        },
+        {
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+        }
+      ]
+    },
+    "season": {
+      "season": "winter",
+      "month": 12,
+      "day": 2,
+      "day_of_year": 336,
+      "month_name": "December"
+    },
+    "sidebar": {
+      "links": [
+        {
+          "title": "Your model is a dependency",
+          "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
+          "source": "cesarsotovalero.net",
+          "description": "An LLM is the strangest dependency we have adopted: no source code, no versioning, and a retirement date."
+        },
+        {
+          "title": "Agenti-quette",
+          "url": "https://www.agentiquette.dev/",
+          "source": "agentiquette.dev",
+          "description": "Learn better etiquette for working with your agents."
+        },
+        {
+          "title": "Bullish on human intelligence",
+          "url": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
+          "source": "jiaxin-wen.github.io",
+          "description": "Many say human intelligence is obsolete. The labs paying billions for a few dozen researchers seem to disagree."
+        },
+        {
+          "title": "Fragments",
+          "url": "https://tcosta.com/fragments/",
+          "source": "tcosta.com",
+          "description": "On building a world out of memories, and finding new ways to look back at the places we leave behind."
+        },
+        {
+          "title": "Real-time first-person UI",
+          "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "source": "lukew.com",
+          "description": "Tesla's upcoming Full Self-Driving release has me excitedly revisiting this old idea."
+        }
+      ]
+    },
+    "sports": {
+      "teams": [
+        {
+          "name": "Detroit Lions",
+          "league": "NFL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Red Wings",
+          "league": "NHL",
+          "last_game": "2026-12-02T00:00Z",
+          "result": "loss",
+          "score": "1-3"
+        },
+        {
+          "name": "Detroit Pistons",
+          "league": "NBA",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Tigers",
+          "league": "MLB",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        }
+      ]
+    },
+    "sun": {
+      "sunrise": "07:18",
+      "sunset": "16:43",
+      "daylight_hours": 9.4
+    },
+    "weather": {
+      "location": "Aldie, Virginia",
+      "conditions": "Partly Cloudy",
+      "temp_f": 32.9,
+      "temp_c": 0.5,
+      "humidity": 89,
+      "wind_mph": 3.4,
+      "wind_dir": "SSW",
+      "feels_like_f": 29.8
+    },
+    "date": "2026-12-02"
+  },
+  "hero": {
+    "copy": "Nine hours of light. I use all of them.",
+    "rationale": "Today the sun is up from 07:18 to 16:43: nine hours and twenty-five minutes, 32.9°F, a last-quarter moon and not much else happening. The daylight count is the one honest fact of a December Wednesday, and it reads as Doug's working day, not weather small talk: the window is short, so it gets used. It beats the Red Wings loss (1–3, a down note) and a flat market tick because it says something about how the man works, not just what the scoreboard did. Owner's voice: Doug says what a thing does in short, concrete sentences, and \"I use all of them\" is him at the desk in winter, not a forecast.",
+    "source": "composed"
+  },
+  "chassis": "anton-inter-tight",
+  "adBrief": {
+    "visualSpecification": "### 1. Color Specification\n- **Primary hue**: 265° indigo-violet. December twilight, the color of the sky in the long dark either side of a short day. Chosen past the forbidden band (132–255) and clear of the recent greens; justified above.\n- **Neutral palette (night indigo, tinted toward 265°)**: 50 `#ECEAF4`, 100 `#D7D3E8`, 200 `#B6AFD2`, 300 `#928AB4`, 400 `#726A96`, 500 `#585078`, 600 `#433C5E`, 700 `#2E2846`, 800 `#1C1733`, 900 `#100C1E`\n- **Accent color (winter iris)**: light `#BDB0FF` (glow), default `#8878FF`, dark `#5846C4`, glow `#BDB0FF`\n- **Secondary accent**: none. One hue carries the page.\n- **Background**: page bg `#100C1E`, card/surface `#2E2846`, footer band bgAlt `#1C1733`\n- **Text colors**: primary `#ECEAF4`, secondary `#B6AFD2`, muted/faint `#928AB4`\n\n### 2. Typography\n- **Hero phrase rendering**: The figure `9:25` is the object. Set it in the `display` face (Anton) at the `hero` step as outlined glowing numerals — a luminous stroke, not a fill, the light drawn as outline against the dark. The hero phrase \"Nine hours of light. I use all of them.\" is the h1 caption one step down at `3xl`, lowercase, set tight beneath the figure.\n- **Type treatment**: figure at `hero`; caption/h1 at `3xl`; a standfirst/signal label register at `lg`; body (Inter Tight) at `base` held to 60–68ch and 1.5 leading; micro labels and metadata at `sm`, never below. Spend the middle: the `lg` register carries the signal rail heads so the page is not \"giant figure, then default text.\"\n\n### 3. Layout Specification\n- **Composition**: two-asymmetric / diagonal / right-weighted / edge-bound / measured / interrupted / footer-only / type-dominant / collapse hero-only / hero_object figure. The figure needs one dominant field to glow in; the narrow second column holds the day's smaller signals so the big number keeps its air.\n- **CSS grid**: `display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(240px, 0.9fr); gap: 0;` for the hero + signal rail band; work index below is its own full-width `grid-template-columns: repeat(auto-fit, minmax(300px, 1fr))` ruled index.\n- **Major dimensions**:\n  - Hero band `min-height: 86vh`, the figure pinned to and cropped by the right edge (edge-bound).\n  - Signal rail column `width: ~34%`, min 240px.\n  - Max content width: `max-width: none`; side padding `clamp(24px, 6vw, 112px)`.\n  - Section padding: `clamp(48px, 7vw, 120px)` vertical between bands; the one interrupted caesura is a `~160px` gap between the work index and the footer.\n- **Nav placement**: deferred to the footer band only. The mark (mark-only-md, ~48px) sits top-left of the hero field.\n- **Hero phrase grid zone**: figure occupies rows 1–2, right column, pinned to the right edge at `clamp(72px, 14vw, 160px)`; caption h1 sits rows 2–3, left column, lower-third of the hero band.\n- **Home callout slot**: `<SiteCallout />` sits below the work index and above the footer colophon, in the interrupted caesura gap, full width. Placed, not designed.\n\n### 4. Component Character\n- **Border radius**: cards/tags `0`, the mark is the only circle. Sharp poster edges throughout.\n- **Border treatment**: hairline `border` on signal rows; `borderStrong` only on the section break above the footer.\n- **Shadow**: none. Depth comes from surface lightness (`surface` lighter than `bg`), never shadow.\n- **Density**: measured, generous vertical air around the figure.\n- **Interactive states**: links shift from `textMuted` to `accent` on `_hover`, no underline motion; the figure's outline brightens to `accentAlt` under the entrance wipe only.\n\n### 5. Signal Integration\n- **Where signals live**: the hero is the daylight figure; the narrow right rail carries temperature, the Red Wings line, market, and the moon as a quiet stacked column.\n- **Sports scores**: Red Wings 1–3 loss set in Anton numerals at `lg`, in `textMuted` not accent, labelled \"Red Wings, home\" — an honest down note, not celebrated.\n- **Quote**: none today; the hero is composed, not quoted.\n- **Holiday**: none.\n- **Music**: Tobin Sprout and Radiohead as a standing \"on rotation\" line in the footer colophon, taste not event, never beside a score.\n- **Other signals**: temperature \"33°F, feels like 30\" at `lg` in the rail; SPY \"+0.84%\" in `accent` as the one up-tick; last-quarter moon \"37% lit\" muted; Hero World Challenge \"tees off, no card yet\" as a one-line rail note; a quiet, dignified single line in memoriam, \"Haloti Ngata, 1984–2026,\" set apart in `textFaint` below the rail, not stacked against the market tick.",
+    "selfCheck": "1. Hero quotability: Yes — \"Nine hours of light. I use all of them.\" stands alone as a line about how the short winter day gets worked.\n2. Because-of chain: Yes — a figure (the daylight count) demanded a dark-void night field, which demanded a loud condensed numeral face (Anton) and a single luminous iris, pinned edge-bound and right-weighted.\n3. Render feasibility: Yes — Anton renders `9:25` at up to 160px; four condensed glyphs clear a 1440 field with room for the caption.\n4. Canvas floor feasible: Yes — a figure band at 86vh plus rail, work index and footer fills 70% honestly without padding.\n5. Phone: Yes — collapse hero-only puts `9:25` at the `hero` step with its two-line caption inside the first 640px at 360; four glyphs never wrap.",
+    "rationale": "The phrase is \"Nine hours of light. I use all of them.\" On a quiet December Wednesday the one fact worth saying is the daylight count — 07:18 to 16:43, nine hours twenty-five minutes — and read through Doug's register it is about the working day, not the weather. That makes the figure the object: `9:25` leads at poster scale, the phrase is its caption and the page's h1 one step down.\n\nA figure about a brief window of light inside a long dark demands a dark-void field, so the page is a deep near-black indigo — winter twilight at 265°, stepped past the mandate's forbidden band and clear of the recent greens. The single luminous iris is the light itself, and I render the numeral as a glowing outline rather than a fill so the light is literally drawn as a stroke in the dark. That calls for a loud condensed numeral face: Anton sets `9:25` as a clean transit-board figure at 160px, with Inter Tight answering it in the body. The caption runs lowercase, roman, right-aligned against the edge the figure is pinned to — a determined note set small against a big number, counter to the loud face.\n\nLayout follows the figure: two-asymmetric gives the number one dominant field and parks the day's smaller signals (the Red Wings loss honestly muted, the market's one up-tick, the moon, the temperature) in a quiet rail. The mark holds the hero's top-left corner; nav folds into the footer as one running lowercase sentence beside the identity and the Tobin Sprout / Radiohead rotation. The hero wipes in like daylight sweeping across the field, then holds still.",
+    "compositionRationale": "I moved columns off the mandate's `three` to `two-asymmetric`: a single poster-scale figure fights newspaper measure, so it takes one dominant field plus a quiet rail for the smaller signals. The rest sits near the starting tuple because it genuinely fits a figure poster: edge-bound crops `9:25` against the right edge like light held at the horizon, right-weighted resolves the mass against the reading direction, and the interrupted rhythm gives the one caesura between the index and the foot — the short window of light inside the long even dark.",
+    "signalIntegration": "- **Where signals live**: the hero is the daylight figure; the narrow right rail carries temperature, the Red Wings line, market, and the moon as a quiet stacked column.\n- **Sports scores**: Red Wings 1–3 loss set in Anton numerals at `lg`, in `textMuted` not accent, labelled \"Red Wings, home\" — an honest down note, not celebrated.\n- **Quote**: none today; the hero is composed, not quoted.\n- **Holiday**: none.\n- **Music**: Tobin Sprout and Radiohead as a standing \"on rotation\" line in the footer colophon, taste not event, never beside a score.\n- **Other signals**: temperature \"33°F, feels like 30\" at `lg` in the rail; SPY \"+0.84%\" in `accent` as the one up-tick; last-quarter moon \"37% lit\" muted; Hero World Challenge \"tees off, no card yet\" as a one-line rail note; a quiet, dignified single line in memoriam, \"Haloti Ngata, 1984–2026,\" set apart in `textFaint` below the rail, not stacked against the market tick."
+  },
+  "tokens": {
+    "colors": {
+      "ramps": {
+        "indigo": {
+          "50": "#ECEAF4",
+          "100": "#D7D3E8",
+          "200": "#B6AFD2",
+          "300": "#928AB4",
+          "400": "#726A96",
+          "500": "#585078",
+          "600": "#433C5E",
+          "700": "#2E2846",
+          "800": "#1C1733",
+          "900": "#100C1E"
+        },
+        "iris": {
+          "50": "#EEEBFF",
+          "100": "#DAD3FF",
+          "200": "#BDB0FF",
+          "300": "#A192FF",
+          "400": "#8878FF",
+          "500": "#6E5CE6",
+          "600": "#5846C4",
+          "700": "#43349B",
+          "800": "#2F246E",
+          "900": "#1C1545"
+        }
+      },
+      "semantic": {
+        "bg": "{colors.indigo.900}",
+        "bgAlt": "{colors.indigo.800}",
+        "surface": "{colors.indigo.700}",
+        "text": "{colors.indigo.50}",
+        "textMuted": "{colors.indigo.200}",
+        "textFaint": "{colors.indigo.300}",
+        "accent": "{colors.iris.400}",
+        "accentText": "{colors.indigo.900}",
+        "accentAlt": "{colors.iris.200}",
+        "border": "{colors.indigo.700}",
+        "borderStrong": "{colors.indigo.500}",
+        "field": "{colors.iris.800}",
+        "fieldInk": "{colors.indigo.50}",
+        "fieldInkMuted": "{colors.iris.100}",
+        "fieldBorder": "{colors.iris.600}"
+      }
+    },
+    "radii": {
+      "none": "0",
+      "sm": "2px",
+      "md": "4px",
+      "lg": "8px",
+      "full": "9999px"
+    }
+  },
+  "colorScheme": {
+    "primary_hue": {
+      "h": 265,
+      "s": 70,
+      "l": 62,
+      "name": "winter iris"
+    },
+    "secondary_accent": null,
+    "neutral_family": {
+      "tinted_toward": "indigo",
+      "name": "night indigo"
+    },
+    "mood_word": "determined",
+    "color_story": "Fifteen hours of winter dark as a deep near-black indigo field, and the nine-hour window of light as one luminous iris figure glowing inside it; the hue sits at 265° because the mandate's own forbidden zone (132–255) rules out the 140–180 target and the recent window is crowded with greens and teals (162°, 187°), so I stepped just past the forbidden edge into the open indigo-violet range where a December twilight actually lives."
+  },
+  "shell": {
+    "nav": null,
+    "footer": "folded-into-nav",
+    "brand_lockup": "mark-only-md",
+    "brand_color_mode": "original",
+    "ground_strategy": "dark-void",
+    "ground_material": "none"
+  },
+  "header": {
+    "placement": "footer-only",
+    "height_px": 160,
+    "mark_px": 48,
+    "wordmark_step": "none",
+    "wordmark_weight": 400,
+    "role_line": "absent",
+    "nav_step": "base",
+    "nav_case": "lower",
+    "nav_form": "sentence",
+    "nav": "Nav deferred to the footer band. Work, about and contact set inline in one running lowercase sentence on the deep-indigo colophon, a borderStrong hairline above, the music rotation and identity beside it. The mark (mark-only-md, ~48px, original colours; the white disc carries 3:1 on the near-black indigo) sits top-left of the hero field, inside the first fold at 1440 and 360."
+  },
+  "verdicts": [
+    {
+      "critic": "mockup-precheck",
+      "round": 0,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1796215611325
+    },
+    {
+      "critic": "mockup-critic",
+      "round": 0,
+      "verdict": "REVISE",
+      "feedback": "1. (Judgment 1) This reads as a rerun of 2026-11-27, which also had a dark-void ground with no material and set type lower/regular/right. Its composition tuple was identical: two-asymmetric/diagonal/right-weighted/edge-bound/measured/interrupted/footer-only/type-dominant/hero-only. A returning visitor gets the same silhouette as that night: a right-aligned hero stack over a dark field, a lighter rail at right, the nav folded into the footer. Change at least the silhouette, or move the type register off lower/regular/right, so only one trait carries over.\n2. (Judgment 3) The 9:25 figure sits inside a visible flat indigo rectangle at 1440 (about x 410–610, y 265–365 in the screenshot) and again at 360. The glow reads as a grey box pasted on the field, not light drawn as an outline in the dark. Render the glow as a soft stroke or drop-shadow on the glyphs with no bounding fill.\n3. (Judgment 3) The figure is declared edge-bound, pinned to and cropped by the right edge. Instead it floats mid-page, ending at the left column's inner edge, untouched and uncropped. Let 9:25 run to the edge and crop there, so the lead element carries the composition the brief names.\n4. (Judgment 5) The footer reads \"Doug March — designer & engineer, Detroit.\" The record's role is \"Product Designer & Developer\", and no location appears anywhere in the records. Use identity.role verbatim and drop \"Detroit\".\n5. (Judgment 5) The Spaceman card states \"FIELD: Studio\". No such field or value exists in the records, which give type \"Founder\", role \"Founder\" and timeline \"2018 — Present\". Remove it or replace it with a recorded value such as status \"Active\".",
+      "channel": "sdk-vision",
+      "ts": 1796215633072
+    },
+    {
+      "critic": "mockup-precheck",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "[check 6] At 360px, text runs past the edge of the screen and is cut: \"9:25\" (x 245 to 376). Set display type in clamp() with a vw term so it fits the column, and let lines wrap.",
+      "findings": [
+        {
+          "check": 6,
+          "key": "text-cut-360",
+          "gap": 1
+        }
+      ],
+      "ts": 1796215832503
+    },
+    {
+      "critic": "mockup-critic",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "1. (Judgment 3, `texture: outline`) The 9:25 numerals read as solid violet fills with a glow at the edge. The brief asks for \"a luminous stroke, not a fill,\" and the image shows a filled figure instead. Set the glyphs with a transparent fill and an iris stroke (accent glowing to `#BDB0FF`), so the dark ground shows through the counters at both widths.\n2. (Judgment 1) Tonight repeats 2026-11-27 in several ways at once:\n   - The same composition tuple: two-asymmetric, diagonal, right-weighted, edge-bound, measured, interrupted, footer-only, type-dominant, hero-only.\n   - The same dark-void ground.\n   - The same lowercase/regular/right caption register under an object pinned to the right edge.\n\n   Only the hue and the chassis separate the two nights. Make the outlined transit-board figure the thing a returning visitor remembers: let its stroke and glow own the dark field, and stop it reading as a smaller plate in the right half. That gives the page a silhouette 11-27 did not have.",
+      "channel": "sdk-vision",
+      "ts": 1796215859745
+    },
+    {
+      "critic": "mockup-precheck",
+      "round": 2,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1796215955673
+    },
+    {
+      "critic": "mockup-critic",
+      "round": 2,
+      "verdict": "REVISE",
+      "feedback": "1. Freshness: tonight repeats 2026-11-27 (\"a didone product plate pinned to the right edge\") on several traits at once. The composition tuple is the same in every axis except `hero_object`: two-asymmetric, diagonal, right-weighted, edge-bound, measured, interrupted, footer-only, type-dominant, hero-only. Both pages use a dark-void ground with no material, and both set the type lower, regular and right-aligned. A returning visitor would see that night again with a violet stroke in place of a spruce serif. Change at least the layout silhouette: move the figure off the right-edge crop, or rebalance the field so the dark void is not a right-pinned plate beside a side panel.\n\n2. Freshness: the daylight framing echoes 2026-11-18, \"Bright, 42, and dark by five.\" That night also turned a short winter day into the hero. The figure's angle on Doug's working day is new, but nothing else on the page separates it from that night. Lean the caption and surrounding copy harder on the work, not on the light count, so it does not read as the same weather note.\n\n3. Hierarchy: at 1440 the signal rail is a lighter `surface` slab covering the left third of the first fold. That pulls the eye before the outlined `9:25`, which sits small and dim in the right field. The brief places the rail as a quiet narrow column on the right. Drop the rail back to the page ground with hairlines only, or move it to the declared side, so the glowing figure is the only lit mass in the fold.\n\n4. Declarations: `nav_case: lower` is not executed in the footer colophon. The sentence nav opens with a capital \"See the work…\". Set the whole running sentence in lowercase as declared.",
+      "channel": "sdk-vision",
+      "ts": 1796215986296
+    },
+    {
+      "critic": "surface-gate",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"dougmar.ch...\" needs 594px and the box is 384px, so 210px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"Twittertale...\" needs 532px and the box is 384px, so 148px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"Politweets...\" needs 522px and the box is 384px, so 138px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"dougmar.ch...\" needs 594px and the box is 384px, so 210px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"Twittertale...\" needs 532px and the box is 384px, so 148px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.grid-tc_1fr.bd-t-w_1px.border-top-style_solid > a.d_grid.grid-template-areas_\"type_year\"_\"title_title\".grid-tc_1fr_auto.ai_baseline > span.grid-area_> holds text wider than its own box: \"Politweets...\" needs 522px and the box is 384px, so 138px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @1440: 340 characters of running copy set at 54px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase.\n/about @1440: 340 characters of running copy set at 54px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase.\n/about @1440: em dash in rendered copy: \"...intersection of design and engineering — not as a generalist, but as someone wh...\". Use a period or a comma.\n/ @360: <div.bd-b-w_1px.border-bottom-style_solid.bd-b-c_borderStrong > div.d_flex.ai_baseline.jc_space-between.gap_4 > span.textStyle_sm.ls_wide.tt_uppercase.c_textFain> \"Temperature\" (x6) at 14.5px: #928ab4 on #2e2846 is 4.32:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <section.pos_relative.d_grid.grid-tc_1fr.lg:min-h_86vh > aside.bg_surface.d_flex.flex-d_column.lg:min-h_86vh > p.textStyle_sm.ls_0.04em.c_textFaint.font-style_it> \"Haloti Ngata, 1984–2026\" at 14.5px: #928ab4 on #2e2846 is 4.32:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <aside.bg_surface.d_flex.flex-d_column.lg:min-h_86vh > p.textStyle_sm.ls_0.04em.c_textFaint.font-style_italic > span.d_block.font-style_normal.ls_wider.tt_upperc> \"In memoriam\" at 12px: #928ab4 on #2e2846 is 4.32:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @1440: The mockup's largest text is '925' at 160px; the build sets 'spaceman' at 160px. Restore the mockup's hierarchy: 'spaceman' is 96px in the mockup.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1796216386240
+    },
+    {
+      "critic": "screenshot-critic",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 1/Mockup fidelity — react-engineer: The \"Spaceman\" project title in the featured-work card renders at 160px, the same scale as the hero figure \"9:25.\" The mockup's measured hierarchy has only the figure at 160px, with \"Spaceman\" at 96px. As shipped, the featured project title competes directly with the hero for dominance and breaks the poster logic the whole page is built on.\n- Section 5 — react-engineer: In the work index at 1440 (both schemes), three project title/slug cells overflow their fixed 384px box and are clipped mid-word: \"dougmar.ch\" (210px cut), \"Twittertale\" (148px cut), \"Politweets\" (138px cut). The box doesn't scroll and nothing reflows, so the ends of these words are simply gone. Scale the type to the column or allow wrapping.\n- Section 10 (/about) — react-engineer: The intro paragraph on /about is set at 54px, display scale, 340 characters long. In the phone filmstrip it spans folds 2 and 3 as a wall of oversized running text rather than reading as a hero statement. Put this prose on the body step and reserve the display step for a short phrase.\n- Section 6/5 (case study) — react-engineer: On /work/spaceman, fold 2 of 3 shows the \"Built with\" heading followed by empty space with no tools/stack content before the page drops to the footer links. Either populate the list or remove the empty header so the section doesn't read as an orphaned, unfinished block.\n- Section 3 — react-engineer: At 360px dark scheme, several faint labels (\"Temperature,\" \"Haloti Ngata, 1984–2026,\" \"In memoriam\") render at 4.32:1 contrast against the surface color, under the 4.5:1 minimum. Move these to a token that clears 4.5:1, or adjust the surface tone.\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1796216523151
+    },
+    {
+      "critic": "surface-gate",
+      "round": 2,
+      "verdict": "SHIP",
+      "feedback": "app/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1796216645149
+    },
+    {
+      "critic": "screenshot-critic",
+      "round": "final",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 7 (also Section 2, mockup fidelity) — react-engineer: At 1440 the h1 caption \"nine hours of light. i use all of them.\" renders at roughly double the mockup's size, with a line-height (~96px) approaching the scale of the \"9:25\" figure itself instead of sitting one step down at `3xl`. It overflows past the bottom of the viewport (the word \"them\" is clipped in the static render and in the 1000ms motion frame), and the oversized text forces different, worse line breaks than the mockup (\"nine hours\" / \"of light. i use\" / \"all of them.\" vs. the mockup's \"nine hours of\" / \"light. i use all of\" / \"them.\"). At 820px tablet width the same caption renders correctly proportioned relative to the figure, which points to an uncapped viewport-relative font-size (vw/clamp without a sane ceiling) that only misbehaves at the wider desktop viewport; cap the caption at the specified `3xl` so it stays clearly subordinate to the figure and fully inside the hero band's lower third, matching the approved mockup.\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1796216920577
+    },
+    {
+      "critic": "ship-gate",
+      "verdict": "SHIPPED-WITH-FAULTS",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 7 (also Section 2, mockup fidelity) — react-engineer: At 1440 the h1 caption \"nine hours of light. i use all of them.\" renders at roughly double the mockup's size, with a line-height (~96px) approaching the scale of the \"9:25\" figure itself instead of sitting one step down at `3xl`. It overflows past the bottom of the viewport (the word \"them\" is clipped in the static render and in the 1000ms motion frame), and the oversized text forces different, worse line breaks than the mockup (\"nine hours\" / \"of light. i use\" / \"all of them.\" vs. the mockup's \"nine hours of\" / \"light. i use all of\" / \"them.\"). At 820px tablet width the same caption renders correctly proportioned relative to the figure, which points to an uncapped viewport-relative font-size (vw/clamp without a sane ceiling) that only misbehaves at the wider desktop viewport; cap the caption at the specified `3xl` so it stays clearly subordinate to the figure and fully inside the hero band's lower third, matching the approved mockup.\n===END===",
+      "ts": 1796216920577
+    }
+  ],
+  "composition": {
+    "columns": "two-asymmetric",
+    "axis": "diagonal",
+    "symmetry": "right-weighted",
+    "hero_zone": "edge-bound",
+    "density": "measured",
+    "rhythm": "interrupted",
+    "shell_posture": "footer-only",
+    "field_ratio": "type-dominant",
+    "collapse": "hero-only",
+    "hero_object": "figure"
+  },
+  "lane": {
+    "laneId": "swiss-poster",
+    "register": "grid-rigor"
+  },
+  "cost": {
+    "total_usd": 4.532181,
+    "estimated": true,
+    "partial": false,
+    "calls": 11,
+    "retries": 3,
+    "byAgent": [
+      {
+        "agent": "art-director",
+        "purpose": "first",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 24333,
+        "cache_read": 0,
+        "cache_write": 45966,
+        "cost_usd": 0.8956225,
+        "estimated": false,
+        "ms": 356791,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-designer",
+        "purpose": "first",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 14747,
+        "cache_read": 0,
+        "cache_write": 39034,
+        "cost_usd": 0.6126475,
+        "estimated": false,
+        "ms": 186096,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-critic",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "sdk",
+        "input": 13985,
+        "output": 2179,
+        "cache_read": 0,
+        "cache_write": 4142,
+        "cost_usd": 0.12023,
+        "estimated": true,
+        "ms": 21742,
+        "num_turns": null
+      },
+      {
+        "agent": "mockup-designer",
+        "purpose": "revision",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 15110,
+        "cache_read": 20776,
+        "cache_write": 27397,
+        "cost_usd": 0.5593792500000001,
+        "estimated": false,
+        "ms": 188577,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-critic",
+        "purpose": "rejudge",
+        "model": "claude-opus-5-5",
+        "source": "sdk",
+        "input": 13985,
+        "output": 2700,
+        "cache_read": 4142,
+        "cache_write": 0,
+        "cost_usd": 0.11159680000000001,
+        "estimated": true,
+        "ms": 27240,
+        "num_turns": null
+      },
+      {
+        "agent": "mockup-designer",
+        "purpose": "revision",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 6148,
+        "cache_read": 20776,
+        "cache_write": 27468,
+        "cost_usd": 0.335773,
+        "estimated": false,
+        "ms": 84501,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-critic",
+        "purpose": "rejudge",
+        "model": "claude-opus-5-5",
+        "source": "sdk",
+        "input": 13985,
+        "output": 2963,
+        "cache_read": 4142,
+        "cache_write": 0,
+        "cost_usd": 0.1168568,
+        "estimated": true,
+        "ms": 30622,
+        "num_turns": null
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 40475,
+        "cache_read": 0,
+        "cache_write": 39815,
+        "cost_usd": 1.0085829999999998,
+        "estimated": false,
+        "ms": 338152,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "first",
+        "model": "claude-sonnet-5",
+        "source": "sdk",
+        "input": 16781,
+        "output": 9021,
+        "cache_read": 0,
+        "cache_write": 10926,
+        "cost_usd": 0.151087,
+        "estimated": true,
+        "ms": 111452,
+        "num_turns": null
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 7800,
+        "cache_read": 0,
+        "cache_write": 45564,
+        "cost_usd": 0.383828,
+        "estimated": false,
+        "ms": 61983,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "rejudge",
+        "model": "claude-sonnet-5",
+        "source": "sdk",
+        "input": 15561,
+        "output": 20327,
+        "cache_read": 10926,
+        "cache_write": 0,
+        "cost_usd": 0.23657720000000002,
+        "estimated": true,
+        "ms": 249953,
+        "num_turns": null
+      }
+    ]
+  },
+  "measurables": {
+    "declared": {
+      "canvas_utilization_min": 70,
+      "hero_scale": "clamp(72px, 14vw, 160px)",
+      "color_coverage_min": 40
+    },
+    "declaredAt": "2026-12-02T13:08:43.908Z",
+    "measured": {
+      "canvas_utilization": 100,
+      "color_coverage": 100,
+      "hero_px": 160
+    },
+    "measuredAt": "2026-12-02T13:08:52.086Z",
+    "method": "Measured at 1440x900 on a 20px grid over the viewport at scroll position zero. canvas_utilization: % of grid cells touched by an element carrying designed content (visible text, an image/SVG/video/canvas, a background colour distinct from the page background and not transparent, or a background image such as a gradient). A background set on html or body counts as painting the page, unless it is opaque white; ::before and ::after boxes count on the same terms. color_coverage: % of grid cells whose sampled background, background-image stops or text colour is chromatic (HSL saturation > 12%, lightness 8-92%). hero_px: the largest computed font-size among first-fold elements that set visible text."
+  },
+  "surfaceGate": {
+    "ran": true,
+    "error": null,
+    "round": null
+  }
+}
