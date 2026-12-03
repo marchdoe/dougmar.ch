@@ -19,60 +19,47 @@ function OgCard() {
     >
       <div
         className={css({
-          position: 'relative',
           width: '1200px',
           height: '630px',
-          flexShrink: '0',
+          flexShrink: 0,
           bg: 'bg',
-          paddingBlock: '80px',
-          paddingInline: '80px',
+          color: 'text',
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          color: 'text',
+          paddingBlock: '64px',
+          paddingInline: '80px',
+          boxSizing: 'border-box',
         })}
       >
-        <div className={css({ lineHeight: '0' })}>
-          <BrandLockup variant="mark-only-md" mode="original" />
-        </div>
-        <div
-          className={css({
-            display: 'flex',
-            flexDirection: 'column',
-            alignItems: 'flex-end',
-            textAlign: 'right',
-            gap: '5',
-          })}
-        >
+        <BrandLockup variant="stacked-lg" mode="original" />
+        <div>
           <div
             className={css({
               fontFamily: 'display',
-              fontSize: '150px',
+              fontStyle: 'italic',
               fontWeight: 'normal',
-              lineHeight: '0.85',
-              letterSpacing: '0.02em',
-              color: 'transparent',
-              WebkitTextStroke: '2.5px {colors.accentAlt}',
-              filter:
-                'drop-shadow(0 0 10px color-mix(in srgb, {colors.accentAlt} 80%, transparent)) drop-shadow(0 0 30px color-mix(in srgb, {colors.accent} 60%, transparent))',
-            })}
-          >
-            9:25
-          </div>
-          <h1
-            className={css({
-              fontFamily: 'display',
-              fontSize: '84px',
-              fontWeight: 'normal',
-              lineHeight: '0.98',
-              letterSpacing: '0.01em',
-              textTransform: 'lowercase',
+              fontSize: '64px',
+              lineHeight: '1.05',
+              letterSpacing: '-0.01em',
               color: 'text',
-              maxWidth: '1040px',
             })}
           >
-            Nine hours of light. I use all of them.
-          </h1>
+            <span className={css({ display: 'block' })}>I love fools' experiments.</span>
+            <span className={css({ display: 'block' })}>I am always making them.</span>
+          </div>
+          <div
+            className={css({
+              marginTop: '4',
+              textStyle: 'xs',
+              fontWeight: 'bold',
+              letterSpacing: 'widest',
+              textTransform: 'uppercase',
+              color: 'accent',
+            })}
+          >
+            Charles Darwin
+          </div>
         </div>
       </div>
     </div>

@@ -1,0 +1,1399 @@
+{
+  "date": "2026-12-03",
+  "startedAt": "2026-12-03T16:47:58.640Z",
+  "completedAt": "2026-12-03T17:15:35.308Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 1.8,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Thursday",
+          "is_weekend": false,
+          "day_index": 4
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "sponsors/elementalsouls",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "sponsors/obra",
+              "description": "",
+              "language": "Shell",
+              "stars": null
+            },
+            {
+              "name": "HKUDS/CLI-Anything/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "jingyaogong/minimind/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "cursor/plugins/stargazers",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "Hero World Challenge",
+          "status": "In Progress",
+          "leaders": [
+            {
+              "name": "Michael Brennan",
+              "position": "1",
+              "score": "-2"
+            },
+            {
+              "name": "Jacob Bridgeman",
+              "position": "2",
+              "score": "-1"
+            },
+            {
+              "name": "Si Woo Kim",
+              "position": "3",
+              "score": "E"
+            },
+            {
+              "name": "Akshay Bhatia",
+              "position": "4",
+              "score": "E"
+            },
+            {
+              "name": "Ryan Gerard",
+              "position": "5",
+              "score": "E"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+              "url": "https://www.grilled.media/feed-a-bee/",
+              "score": 252,
+              "by": "randycupertino"
+            },
+            {
+              "title": "Cloudflare will be fully post-quantum in 2027",
+              "url": "https://blog.cloudflare.com/project-quantum-leap/",
+              "score": 452,
+              "by": "jupenur"
+            },
+            {
+              "title": "I wish we’d stop talking about how we’re going to cure cancer",
+              "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+              "score": 978,
+              "by": "surprisetalk"
+            },
+            {
+              "title": "Transferring Human Thoughts into Qwen",
+              "url": "https://ruxytrace.com/research/thought-transfer/",
+              "score": 103,
+              "by": "pioborgelt"
+            },
+            {
+              "title": "Laravel for COBOL",
+              "url": "https://github.com/pihedy/laravel-cobol",
+              "score": 5,
+              "by": "choult"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": []
+        },
+        "lunar": {
+          "phase": "waning crescent",
+          "illumination": 0.256,
+          "days_into_cycle": 24.54
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "738.8600",
+          "change": "-0.1900",
+          "change_percent": "-0.0257%",
+          "direction": "down"
+        },
+        "music": {
+          "bands": [
+            "Radiohead",
+            "Guided by Voices",
+            "The War on Drugs"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "Capitol agenda: Senators get serious on Iran war curbs - Politico",
+              "source": "Politico",
+              "url": "https://www.politico.com/live-updates/2026/12/02/congress/senators-get-serious-iran-war-curbs-01188259"
+            },
+            {
+              "title": "Warren Buffett dies: Tributes mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others - Yahoo Finance",
+              "source": "Yahoo Entertainment",
+              "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-131051908.html"
+            },
+            {
+              "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music - BBC",
+              "source": "BBC News",
+              "url": "https://www.bbc.com/news/articles/c6jrej28x8xro"
+            },
+            {
+              "title": "The quick guide for protecting yourself against measles now that it's back - Ars Technica",
+              "source": "Ars Technica",
+              "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/"
+            },
+            {
+              "title": "Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\" - CBS News",
+              "source": "CBS News",
+              "url": "https://www.cbsnews.com/news/supreme-court-alaska-pilot-plane-seized-beer-most-dangerous-six-pack-in-history/"
+            }
+          ]
+        },
+        "quote": {
+          "text": "I love fools' experiments. I am always making them.",
+          "author": "Charles Darwin"
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 3,
+          "day_of_year": 337,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "Soil, seeds and weather",
+              "url": "https://infinitegarden.com/articles/soil-seeds-and-weather",
+              "source": "infinitegarden.com",
+              "description": "Adding scoped memory, learned priors, and reflexive sensing to your agent platform."
+            },
+            {
+              "title": "I tracked down all 60 birds in GTA 6",
+              "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+              "source": "audubon.org",
+              "description": "From Roseate Spoonbills in the Grassrivers to gulls over Vice Beach, here’s what it takes to find Leonida’s birds."
+            },
+            {
+              "title": "The discipline of deletion",
+              "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
+              "source": "gabrielvaldivia.com",
+              "description": "AI can make dozens of interfaces in seconds. The craft now lives in knowing which ones to take away."
+            },
+            {
+              "title": "Allo: your friendly neighborhood font",
+              "url": "https://allo.joshpuckett.me/",
+              "source": "allo.joshpuckett.me",
+              "description": "A free, open source font family with variable weights, roundness axis, optical size, real obliques, icons, and more."
+            },
+            {
+              "title": "Declare: a UI language for you and your AI",
+              "url": "https://davidtemkin.github.io/declarelang/",
+              "source": "davidtemkin.github.io",
+              "description": "A domain-specific language for user interfaces—built to take that custom, fluid UX you have in mind past the prototype stage."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:19",
+          "sunset": "16:43",
+          "daylight_hours": 9.4
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Cloudy",
+          "temp_f": 50.4,
+          "temp_c": 10.2,
+          "humidity": 71,
+          "wind_mph": 3.6,
+          "wind_dir": "SSW",
+          "feels_like_f": 48.9
+        },
+        "date": "2026-12-03"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-03T16:47:58.675Z"
+    },
+    {
+      "name": "art-director",
+      "phase": 1,
+      "input": {
+        "compositionMandate": "## Composition Mandate\n\nRecency is tracked per axis, not per whole tuple: a value used on any of the last 3 builds is discouraged for that axis. The starting values below are derived from today's date — they are a specific place to begin, not an instruction.\n\n- **columns** — start from `irregular-twelve` (avoid `two-asymmetric`, `single`, `two-equal`)\n- **axis** — start from `vertical` (avoid `diagonal`, `radial`, `horizontal`)\n- **symmetry** — start from `mirrored` (avoid `right-weighted`, `lef"
+      },
+      "output": {
+        "hero_copy": "I love fools' experiments. I am always making them.",
+        "archetype": "an emerald specimen plate, Darwin's aphorism bracketing the experiments",
+        "composition": {
+          "columns": "irregular-twelve",
+          "axis": "vertical",
+          "symmetry": "symmetric",
+          "hero_zone": "interleaved",
+          "density": "dense",
+          "rhythm": "syncopated",
+          "shell_posture": "folded-into-hero",
+          "field_ratio": "drenched",
+          "collapse": "stack",
+          "hero_object": "statement"
+        },
+        "mobile": {
+          "carrier": "The two quote sentences bracket the full-width experiments index stacked top to bottom, Darwin's line first, Doug's experiments between, the closing line beneath.",
+          "first_fold": "stacked-lg lockup, then \"I love fools' experiments.\" and the experiments deck.",
+          "order": "lockup+nav, hero line 1, deck, experiments index, hero line 2, signal ledger, site callout, footer colophon",
+          "hero_step_360": "4xl",
+          "nav_360": "lockup centred at top; nav collapses to a stacked small-caps list of three links directly beneath it."
+        },
+        "chassisId": "spectral-albert",
+        "specLength": 4814,
+        "specPreview": "## 1. Color Specification\n\n- **Primary hue**: 155° (deep emerald). It sits inside the mandate's 140–180° target. The mandate also lists 132–192° as a forbidden zone, which contradicts its own target band; I honor the explicit target and read 155° as the center of the intended cyan-green, chosen because Darwin's \"fools' experiments\" belong to a naturalist's green world, soil, seeds and weather, not to a neutral void.\n- **Neutral palette** (green-tinted herbarium stone): 50 `#F3F4EC`, 100 `#E0E9E3",
+        "selfCheck": "1. Hero quotability: Yes — a complete Darwin aphorism, screenshot-worthy on its own.\n2. Because-of chain: Yes — quote demands marquee statement (quote lane), emerald drench serves the naturalist tone, Spectral is the literary chassis, interleaved threading brackets the experiments.\n3. Render feasibi"
+      },
+      "durationMs": 433327,
+      "timestamp": "2026-12-03T16:55:12.025Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 5) The experiment descriptions contradict the records. TeeTurn reads \"The scorecard is the first experiment — a golf round captured as data, where the card itself becomes the vehicle for the next idea,\" which is 15th Club's language; the record says TeeTurn is \"a mobile-first cross-platform golf app that lets players track the progress of a round in real-time,\" with Doug \"responsible for product direction and strategy.\" Politweets reads \"an early archive of political speech… built i"
+      },
+      "durationMs": 151822,
+      "timestamp": "2026-12-03T16:57:45.686Z"
+    },
+    {
+      "name": "mockup-patch",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "edits": 6,
+        "bytes": 17828
+      },
+      "durationMs": 126695,
+      "timestamp": "2026-12-03T16:59:52.382Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 5) Fold 5 at 360 shows the visible label \"SITECALLOUT — PLACED, NOT STYLED\". That is placeholder copy and cannot ship. Above it sits invented copy: \"Working at the seam of design and engineering — making things to find out, then shipping the ones that earn it.\" This claim about Doug is not in the work records, and the brief says the slot is placed, not written. Leave the `<SiteCallout />` slot empty of authored text and remove the label.\n\n2. (Judgment 1) The silhouette repeats 2026-"
+      },
+      "durationMs": 164029,
+      "timestamp": "2026-12-03T17:00:29.716Z"
+    },
+    {
+      "name": "mockup-patch",
+      "phase": 2,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "edits": 6,
+        "bytes": 18840
+      },
+      "durationMs": 96286,
+      "timestamp": "2026-12-03T17:02:06.002Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 1, Freshness) This reads as a rerun of 2026-11-28. That night was also irregular-twelve, vertical, dense, syncopated, folded-into-hero, drenched and stack, with a drench ground and a centred italic hero carrying a vertical texture. Tonight's emerald drench with a centred italic plate and vertical side label repeats that silhouette almost cell for cell. The hero also restates 2026-11-17's \"Every project started as an experiment,\" whose lab-notebook index of the same experiments sat i"
+      },
+      "durationMs": 128183,
+      "timestamp": "2026-12-03T17:02:37.899Z"
+    },
+    {
+      "name": "mockup-round-shipped",
+      "phase": 2,
+      "input": {
+        "rounds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "output": {
+        "round": 2,
+        "latest": 2,
+        "shortfalls": [
+          {
+            "round": 0,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 0,
+            "total": 0
+          },
+          {
+            "round": 1,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 0,
+            "total": 0
+          },
+          {
+            "round": 2,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 0,
+            "total": 0
+          }
+        ],
+        "reason": "the critic never approved; the latest round has the smallest shortfall (round 0 0, round 1 0, round 2 0)"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-03T17:02:37.900Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 4144,
+        "briefLength": 8766,
+        "mockupLength": 18840
+      },
+      "output": {
+        "files": [
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/Colophon.tsx",
+          "app/components/generated/Plate.tsx",
+          "app/components/generated/HeroPlate.tsx",
+          "app/components/generated/ClosingPlate.tsx",
+          "app/components/generated/ZoneHead.tsx",
+          "app/components/generated/IndexRow.tsx",
+          "app/components/generated/ExperimentsIndex.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/LedgerRow.tsx",
+          "app/components/generated/SignalLedger.tsx",
+          "app/components/generated/AboutPlate.tsx",
+          "app/components/generated/TimelineLedger.tsx",
+          "app/components/generated/CapabilitiesBand.tsx",
+          "app/components/generated/AboutLedger.tsx",
+          "app/components/generated/CaseHead.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 232424,
+      "timestamp": "2026-12-03T17:06:30.435Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutLedger.tsx",
+          "app/components/generated/AboutPlate.tsx",
+          "app/components/generated/CapabilitiesBand.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseHead.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/ClosingPlate.tsx",
+          "app/components/generated/Colophon.tsx",
+          "app/components/generated/ExperimentsIndex.tsx",
+          "app/components/generated/HeroPlate.tsx",
+          "app/components/generated/IndexRow.tsx",
+          "app/components/generated/LedgerRow.tsx",
+          "app/components/generated/Plate.tsx",
+          "app/components/generated/SignalLedger.tsx",
+          "app/components/generated/TimelineLedger.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/ZoneHead.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutDetails.tsx",
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/CapabilitiesBlock.tsx",
+          "app/components/generated/CaseHero.tsx",
+          "app/components/generated/CaseNarrative.tsx",
+          "app/components/generated/CaseStack.tsx",
+          "app/components/generated/FeaturedSection.tsx",
+          "app/components/generated/GlowFigure.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/IndexGroup.tsx",
+          "app/components/generated/MetaList.tsx",
+          "app/components/generated/PageMark.tsx",
+          "app/components/generated/PersonalRail.tsx",
+          "app/components/generated/SignalRail.tsx",
+          "app/components/generated/SignalRow.tsx",
+          "app/components/generated/TimelineRow.tsx",
+          "app/components/generated/TimelineSection.tsx",
+          "app/components/generated/fields.tsx",
+          "app/components/generated/reveal.tsx"
+        ]
+      },
+      "durationMs": 11,
+      "timestamp": "2026-12-03T17:06:30.446Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-03T17:06:49.082Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 60,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.pos_relative.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 01I love fools' experiments.Below, th...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 02I am always making them.on his own ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.pos_relative.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 01I love fools' experiments.Below, th...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 02I am always making them.on his own ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.pos_relative.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 01I love fools' experiments.Below, th...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 02I am always making them.on his own ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.pos_relative.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 01I love fools' experiments.Below, th...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 02I am always making them.on his own ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.pos_relative.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 01I love fools' experiments.Below, th...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 02I am always making them.on his own ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 03I work at the intersection of desig...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 03I work at the intersection of desig...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.pos_relative.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 01I love fools' experiments.Below, th...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 02I am always making them.on his own ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 03I work at the intersection of desig...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 03I work at the intersection of desig...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 03I work at the intersection of desig...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 03I work at the intersection of desig...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 01SpacemanTypeFounderYear2018RoleFoun...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 01SpacemanTypeFounderYear2018RoleFoun...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 01SpacemanTypeFounderYear2018RoleFoun...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 01SpacemanTypeFounderYear2018RoleFoun...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 01SpacemanTypeFounderYear2018RoleFoun...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 02FishSticksTypeSaaSYear2025RoleFound...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 02FishSticksTypeSaaSYear2025RoleFound...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 01SpacemanTypeFounderYear2018RoleFoun...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 02FishSticksTypeSaaSYear2025RoleFound...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 02FishSticksTypeSaaSYear2025RoleFound...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 02FishSticksTypeSaaSYear2025RoleFound...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 0315th ClubTypeAIYear2025RoleFounder ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 0315th ClubTypeAIYear2025RoleFounder ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 02FishSticksTypeSaaSYear2025RoleFound...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 0315th ClubTypeAIYear2025RoleFounder ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 0315th ClubTypeAIYear2025RoleFounder ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 0315th ClubTypeAIYear2025RoleFounder ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 04dougmar.chTypeAIYear2026RoleDesigne...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 0315th ClubTypeAIYear2025RoleFounder ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 04dougmar.chTypeAIYear2026RoleDesigne...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 04dougmar.chTypeAIYear2026RoleDesigne...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 04dougmar.chTypeAIYear2026RoleDesigne...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 04dougmar.chTypeAIYear2026RoleDesigne...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 05TeeTurnTypeExperimentYear2020Experi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 05TeeTurnTypeExperimentYear2020Experi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 04dougmar.chTypeAIYear2026RoleDesigne...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 05TeeTurnTypeExperimentYear2020Experi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 05TeeTurnTypeExperimentYear2020Experi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 05TeeTurnTypeExperimentYear2020Experi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 06PolitweetsTypeExperimentYear2008Exp...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 06PolitweetsTypeExperimentYear2008Exp...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 05TeeTurnTypeExperimentYear2020Experi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 06PolitweetsTypeExperimentYear2008Exp...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 06PolitweetsTypeExperimentYear2008Exp...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 06PolitweetsTypeExperimentYear2008Exp...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 07TwittertaleTypeExperimentYear2008Ex...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 06PolitweetsTypeExperimentYear2008Exp...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 410px, 50px past the 360px viewport, severing \"Specimen No. 07TwittertaleTypeExperimentYear2008Ex...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 07TwittertaleTypeExperimentYear2008Ex...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 888px, 68px past the 820px viewport, severing \"Specimen No. 07TwittertaleTypeExperimentYear2008Ex...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 07TwittertaleTypeExperimentYear2008Ex...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto> is cut off: its right edge lands at 1460px, 20px past the 1440px viewport, severing \"Specimen No. 07TwittertaleTypeExperimentYear2008Ex...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.2146335512321755,
+            "key": "contrast|section.pos_relative.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto > span.pos_absolute.top_16px.left_18px.textStyle_2xs|#e6a23c|#0d5236",
+            "detail": "<section.pos_relative.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto > span.pos_absolute.top_16px.left_18px.textStyle_2xs> \"Specimen No. 01\" at 12px bold: #e6a23c on #0d5236 is 4.21:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.2146335512321755,
+            "key": "contrast|section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto > span.pos_absolute.top_16px.left_18px.textStyle_2xs|#e6a23c|#0d5236",
+            "detail": "<section.bg_bg > div.pos_relative.w_100%.max-w_1180px.mx_auto > span.pos_absolute.top_16px.left_18px.textStyle_2xs> \"Specimen No. 02\" at 12px bold: #e6a23c on #0d5236 is 4.21:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "largest text in mockup is 'i love fools experiments' (44px); in build it is 'spaceman' (54px)",
+              "facts": {
+                "shape": "replaced",
+                "dropped": [
+                  {
+                    "text": "i love fools experiments",
+                    "mockupPx": 44
+                  },
+                  {
+                    "text": "i am always making them",
+                    "mockupPx": 44
+                  }
+                ],
+                "leader": {
+                  "text": "i love fools experiments",
+                  "mockupPx": 44
+                },
+                "buildLeader": {
+                  "text": "spaceman",
+                  "buildPx": 54,
+                  "mockupPx": 34
+                },
+                "leaderLost": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-scale",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'spaceman' is 34px in the mockup and 54px in the build (1.60x)",
+              "facts": {
+                "text": "spaceman",
+                "mockupPx": 34,
+                "buildPx": 54,
+                "ratio": 1.6,
+                "mockupRank": 2
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'doug march' moved from (180, 133) in the mockup to (117, 4094) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 360px: The mockup's largest text is 'i love fools experiments' at 44px; the build sets 'spaceman' at 54px. Restore the mockup's hierarchy: 'spaceman' is 34px in the mockup.",
+            "- / at 360px: 'spaceman' is 34px in the mockup and 54px in the build (1.6x). Set it back to 34px."
+          ]
+        }
+      },
+      "durationMs": 47707,
+      "timestamp": "2026-12-03T17:07:36.824Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5/10 — react-engineer: The measured layout faults show the specimen container (`section.bg_bg > div.max-w_1180px.mx_auto`) overflows its viewport on every single route — home, /about, and all seven case studies — by 20px at 1440, 68px at 820, and 50px at 360, severing the start of each specimen heading/deck (\"I love fools' experiments. Below, th...\", \"I am always making them...on his own...\", each case study's title block). The page does not scroll to "
+      },
+      "durationMs": 153437,
+      "timestamp": "2026-12-03T17:10:10.262Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutLedger.tsx",
+          "app/components/generated/AboutPlate.tsx",
+          "app/components/generated/CapabilitiesBand.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseHead.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/ClosingPlate.tsx",
+          "app/components/generated/Colophon.tsx",
+          "app/components/generated/ExperimentsIndex.tsx",
+          "app/components/generated/HeroPlate.tsx",
+          "app/components/generated/IndexRow.tsx",
+          "app/components/generated/LedgerRow.tsx",
+          "app/components/generated/Plate.tsx",
+          "app/components/generated/SignalLedger.tsx",
+          "app/components/generated/TimelineLedger.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/ZoneHead.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 4,
+      "timestamp": "2026-12-03T17:10:22.480Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 60,
+        "feedback": "**Issues:**\n- Section 5/10 — react-engineer: The measured layout faults show the specimen container (`section.bg_bg > div.max-w_1180px.mx_auto`) overflows its viewport on every single route — home, /about, and all seven case studies — by 20px at 1440, 68px at 820, and 50px at 360, severing the start of each specimen heading/deck (\"I love fools' experiments. Below, th...\", \"I am always making them...on his own...\", each case study's title block). The page does not scroll to recover this content, "
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 1,
+        "written": 1,
+        "deleted": 0,
+        "merged": 23
+      },
+      "durationMs": 26968,
+      "timestamp": "2026-12-03T17:10:37.232Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "largest text in mockup is 'i love fools experiments' (44px); in build it is 'spaceman' (54px)",
+              "facts": {
+                "shape": "replaced",
+                "dropped": [
+                  {
+                    "text": "i love fools experiments",
+                    "mockupPx": 44
+                  },
+                  {
+                    "text": "i am always making them",
+                    "mockupPx": 44
+                  }
+                ],
+                "leader": {
+                  "text": "i love fools experiments",
+                  "mockupPx": 44
+                },
+                "buildLeader": {
+                  "text": "spaceman",
+                  "buildPx": 54,
+                  "mockupPx": 34
+                },
+                "leaderLost": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-scale",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'spaceman' is 34px in the mockup and 54px in the build (1.60x)",
+              "facts": {
+                "text": "spaceman",
+                "mockupPx": 34,
+                "buildPx": 54,
+                "ratio": 1.6,
+                "mockupRank": 2
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'doug march' moved from (180, 133) in the mockup to (117, 4145) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 360px: The mockup's largest text is 'i love fools experiments' at 44px; the build sets 'spaceman' at 54px. Restore the mockup's hierarchy: 'spaceman' is 34px in the mockup.",
+            "- / at 360px: 'spaceman' is 34px in the mockup and 54px in the build (1.6x). Set it back to 34px."
+          ]
+        }
+      },
+      "durationMs": 47857,
+      "timestamp": "2026-12-03T17:11:25.089Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "SHIP",
+        "feedback": "===VERDICT===\nSHIP\n===END===",
+        "channel": "sdk-vision"
+      },
+      "durationMs": 237614,
+      "timestamp": "2026-12-03T17:15:22.710Z"
+    }
+  ]
+}

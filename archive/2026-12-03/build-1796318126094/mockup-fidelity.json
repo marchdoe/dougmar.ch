@@ -1,0 +1,142 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is 'i love fools experiments' (44px); in build it is 'spaceman' (54px)",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [
+              {
+                "text": "i love fools experiments",
+                "mockupPx": 44
+              },
+              {
+                "text": "i am always making them",
+                "mockupPx": 44
+              }
+            ],
+            "leader": {
+              "text": "i love fools experiments",
+              "mockupPx": 44
+            },
+            "buildLeader": {
+              "text": "spaceman",
+              "buildPx": 54,
+              "mockupPx": 34
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'spaceman' is 34px in the mockup and 54px in the build (1.60x)",
+          "facts": {
+            "text": "spaceman",
+            "mockupPx": 34,
+            "buildPx": 54,
+            "ratio": 1.6,
+            "mockupRank": 2
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'doug march' moved from (180, 133) in the mockup to (117, 4094) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 360px: The mockup's largest text is 'i love fools experiments' at 44px; the build sets 'spaceman' at 54px. Restore the mockup's hierarchy: 'spaceman' is 34px in the mockup.",
+        "- / at 360px: 'spaceman' is 34px in the mockup and 54px in the build (1.6x). Set it back to 34px."
+      ]
+    },
+    {
+      "round": 2,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is 'i love fools experiments' (44px); in build it is 'spaceman' (54px)",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [
+              {
+                "text": "i love fools experiments",
+                "mockupPx": 44
+              },
+              {
+                "text": "i am always making them",
+                "mockupPx": 44
+              }
+            ],
+            "leader": {
+              "text": "i love fools experiments",
+              "mockupPx": 44
+            },
+            "buildLeader": {
+              "text": "spaceman",
+              "buildPx": 54,
+              "mockupPx": 34
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'spaceman' is 34px in the mockup and 54px in the build (1.60x)",
+          "facts": {
+            "text": "spaceman",
+            "mockupPx": 34,
+            "buildPx": 54,
+            "ratio": 1.6,
+            "mockupRank": 2
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'doug march' moved from (180, 133) in the mockup to (117, 4145) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 360px: The mockup's largest text is 'i love fools experiments' at 44px; the build sets 'spaceman' at 54px. Restore the mockup's hierarchy: 'spaceman' is 34px in the mockup.",
+        "- / at 360px: 'spaceman' is 34px in the mockup and 54px in the build (1.6x). Set it back to 34px."
+      ]
+    }
+  ]
+}

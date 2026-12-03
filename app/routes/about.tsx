@@ -1,16 +1,18 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { AboutDetails } from '../components/generated/AboutDetails'
-import { AboutHero } from '../components/generated/AboutHero'
-import { TimelineSection } from '../components/generated/TimelineSection'
+import { AboutLedger } from '../components/generated/AboutLedger'
+import { AboutPlate } from '../components/generated/AboutPlate'
+import { CapabilitiesBand } from '../components/generated/CapabilitiesBand'
+import { TimelineLedger } from '../components/generated/TimelineLedger'
 
 export const Route = createFileRoute('/about')({ component: AboutPage })
 
 function AboutPage() {
   return (
     <>
-      <AboutHero />
-      <TimelineSection />
-      <AboutDetails />
+      <AboutPlate />
+      <TimelineLedger />
+      <CapabilitiesBand />
+      <AboutLedger />
     </>
   )
 }

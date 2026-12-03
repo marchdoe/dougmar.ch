@@ -1,50 +1,35 @@
 import { css } from '../../../styled-system/css'
-import { PageMark } from './PageMark'
 
 export function CaseMissing() {
   return (
     <section
       className={css({
-        position: 'relative',
         bg: 'bg',
-        minHeight: '70vh',
-        paddingTop: 'clamp(96px, 12vw, 140px)',
-        paddingBottom: 'clamp(40px, 6vw, 72px)',
+        paddingBlock: 'clamp(40px, 8vh, 96px)',
         paddingInline: 'clamp(24px, 6vw, 112px)',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'flex-end',
-        alignItems: 'flex-end',
-        textAlign: 'right',
-        gap: '5',
+        textAlign: 'center',
       })}
     >
-      <PageMark />
       <h1
         className={css({
-          fontFamily: 'body',
-          textStyle: '3xl',
+          fontFamily: 'display',
+          fontStyle: 'italic',
           fontWeight: 'normal',
-          textTransform: 'lowercase',
+          textStyle: '3xl',
           color: 'text',
-          maxWidth: '16ch',
-          animation: 'wipe 500ms cubic-bezier(0.16, 1, 0.3, 1) both',
-          animationDelay: '0ms',
         })}
       >
-        No project at this address.
+        No project by that name.
       </h1>
       <a
-        href="/#work"
+        href="/"
         className={css({
-          display: 'inline-block',
-          textStyle: 'base',
-          color: 'accent',
-          borderBottomWidth: '2px',
-          borderBottomStyle: 'solid',
-          borderBottomColor: 'accent',
+          display: 'inline-flex',
+          alignItems: 'center',
           minHeight: '44px',
-          lineHeight: '40px',
+          marginTop: '4',
+          textStyle: 'sm',
+          color: 'accentAlt',
         })}
       >
         Back to the index →

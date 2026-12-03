@@ -1,50 +1,58 @@
-import { css, cx } from '../../../styled-system/css'
-import { experiments, featuredProject, selectedWork } from '../../content/projects'
-import { IndexGroup } from './IndexGroup'
-import { reveal } from './reveal'
+import { css } from '../../../styled-system/css'
+import { featuredProject, selectedWork } from '../../content/projects'
+import { IndexRow } from './IndexRow'
+import { ZoneHead, yearSpan } from './ZoneHead'
+
+type Featured = NonNullable<typeof featuredProject>
+
+function FeaturedBlock({ project }: { project: Featured }) {
+  return (
+    <>
+      <ZoneHead label="Featured" count="the LLC behind the work" />
+      <IndexRow
+        featured
+        title={project.title}
+        href={project.externalUrl ?? project.liveUrl ?? `/work/${project.slug}`}
+        type={project.type}
+        year={project.year}
+        body={project.problem ?? project.description}
+        linkLabel={`Visit ${project.title}`}
+      />
+      <div className={css({ height: 'clamp(40px, 6vh, 72px)' })} />
+    </>
+  )
+}
 
 export function WorkIndex() {
-  const work = featuredProject ? [featuredProject, ...selectedWork] : selectedWork
-  const workRows = work.map((project) => ({ project, href: `/work/${project.slug}` }))
-  const experimentRows = experiments.map((project) => ({
-    project,
-    href: project.externalUrl ?? `/work/${project.slug}`,
-  }))
+  const span = yearSpan(selectedWork.map((p) => p.year))
   return (
     <section
-      id="work"
-      className={cx(
-        reveal,
-        css({
-          bg: 'bg',
-          paddingBlock: 'clamp(56px, 9vw, 120px)',
-          paddingInline: 'clamp(24px, 6vw, 112px)',
-          borderTopWidth: '1px',
-          borderTopStyle: 'solid',
-          borderTopColor: 'border',
-        })
-      )}
+      id="workindex"
+      className={css({
+        bg: 'bgAlt',
+        paddingTop: 'clamp(40px, 8vh, 96px)',
+        paddingBottom: 'clamp(40px, 8vh, 88px)',
+        paddingInline: 'clamp(24px, 6vw, 112px)',
+        '@supports (animation-timeline: view())': {
+          animationName: 'rise',
+          animationTimeline: 'view()',
+          animationRange: 'entry 0% entry 40%',
+          animationFillMode: 'both',
+        },
+      })}
     >
-      <h2
-        className={css({
-          textStyle: 'md',
-          letterSpacing: '0.04em',
-          color: 'textFaint',
-          marginBottom: 'clamp(28px, 4vw, 44px)',
-        })}
-      >
-        The index: {work.length} projects, {experiments.length} experiments
-      </h2>
-      <div
-        className={css({
-          display: 'flex',
-          flexDirection: 'column',
-          rowGap: 'clamp(32px, 4vw, 48px)',
-        })}
-      >
-        <IndexGroup label="Selected work" rows={workRows} />
-        <IndexGroup label="Experiments" rows={experimentRows} />
-      </div>
+      {featuredProject ? <FeaturedBlock project={featuredProject} /> : null}
+      <ZoneHead label="Selected work" count={span ? `shipped, ${span}` : 'shipped'} />
+      {selectedWork.map((p) => (
+        <IndexRow
+          key={p.slug}
+          title={p.title}
+          href={`/work/${p.slug}`}
+          type={p.type}
+          year={p.year}
+          linkLabel={`View ${p.title}`}
+        />
+      ))}
     </section>
   )
 }

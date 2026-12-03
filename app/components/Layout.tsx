@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { css } from '../../styled-system/css'
 import { Sidebar } from './Sidebar'
+import { Colophon } from './generated/Colophon'
 
 export function Layout({ children }: { children: ReactNode }) {
   return (
@@ -10,13 +11,12 @@ export function Layout({ children }: { children: ReactNode }) {
         color: 'text',
         fontFamily: 'body',
         minHeight: '100vh',
-        display: 'flex',
-        flexDirection: 'column',
-        overflowX: 'clip',
+        overflowX: 'hidden',
       })}
     >
-      <main className={css({ flex: '1', position: 'relative' })}>{children}</main>
       <Sidebar />
+      <div>{children}</div>
+      <Colophon />
     </div>
   )
 }
