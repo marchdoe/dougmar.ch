@@ -1,0 +1,739 @@
+{
+  "date": "2026-12-05",
+  "era": "header-declared",
+  "generatedAt": "2026-12-05T21:54:20.673Z",
+  "buildId": "1796507655288",
+  "attempts": 1,
+  "brief": "Fuchsia scoreboard broadsheet, three bays on bone, one flooded leader and a stroke between first and third.",
+  "rationale": "The phrase is a fact off a live leaderboard: Scheffler at −15, two men one back at −14, \"One shot covers the top three.\" It is Doug reading a board, concrete and numbered, not a design slogan the last two weeks already wore out. Because the idea is three near-level competitors separated by a stroke, the composition is three equal bays on a horizontal axis, with the leader's bay left-weighted and flooded so \"one clear\" is visible in color and position before you read a word. The object is the figure, not a statement line, because the score is the news; the phrase drops to a nameplate over the top.\n\nThose blocky scores need a face built like a jersey numeral, so the chassis is Unbounded with Figtree, a wide geometric display that reads as a modern scoreboard and has not shipped recently. The nameplate sets justified across the full board width, the one alignment the type mandate left open and the right one for a two-line broadsheet nameplate flush to both margins. The entrance is none and the ground is static because a scoreboard poster should arrive fully formed; sections below the fold rise in to keep the page from feeling frozen.\n\nThe palette is one committed fuchsia on a warm bone field. Green was the expected golf color and the forbidden-overused one, so 322° lands 150° off the recent greens and reads as the heat of a close finish. Light-ground avoids all three explicitly-flagged formulas (drench, dark-void, duotone), keeps the fuchsia from going garish at full drench, and lets the single flooded leader column do the work of \"one clear\" against a quiet field. The corner header carries a stacked-md lockup, the one lockup not in the recent avoid list, with a numbered nav that rhymes with a board full of numbers.",
+  "filesChanged": [
+    "elements/preset.ts",
+    "app/components/Layout.tsx",
+    "app/components/Sidebar.tsx",
+    "app/components/generated/Colophon.tsx",
+    "app/components/generated/Reveal.tsx",
+    "app/components/generated/SectionLabel.tsx",
+    "app/components/generated/ScoreHero.tsx",
+    "app/components/generated/InTheHunt.tsx",
+    "app/components/generated/SignalStrip.tsx",
+    "app/components/generated/FeaturedCard.tsx",
+    "app/components/generated/WorkList.tsx",
+    "app/components/generated/WorkIndex.tsx",
+    "app/components/generated/AboutBand.tsx",
+    "app/components/generated/TimelineList.tsx",
+    "app/components/generated/CapabilityList.tsx",
+    "app/components/generated/EducationIndex.tsx",
+    "app/components/generated/PersonalStrip.tsx",
+    "app/components/generated/CaseHero.tsx",
+    "app/components/generated/CaseLinks.tsx",
+    "app/components/generated/CaseBody.tsx",
+    "app/components/generated/CaseMissing.tsx",
+    "app/routes/index.tsx",
+    "app/routes/about.tsx",
+    "app/routes/work.$slug.tsx",
+    "app/routes/og.tsx"
+  ],
+  "legacyArchetype": null,
+  "signals": {
+    "air_quality": {
+      "aqi_index": 1,
+      "uv_index": 0.2,
+      "air_quality_label": "Good"
+    },
+    "books": {
+      "currently_reading": []
+    },
+    "day_of_week": {
+      "day": "Saturday",
+      "is_weekend": true,
+      "day_index": 6
+    },
+    "github": {
+      "repos": [
+        {
+          "name": "sponsors/Infisical",
+          "description": "",
+          "language": "TypeScript",
+          "stars": null
+        },
+        {
+          "name": "jundot/omlx/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "sponsors/unslothai",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "sponsors/mattpocock",
+          "description": "",
+          "language": "Shell",
+          "stars": null
+        },
+        {
+          "name": "bitcoin/bitcoin/stargazers",
+          "description": "",
+          "language": "C++",
+          "stars": null
+        }
+      ]
+    },
+    "golf": {
+      "tournament": "Hero World Challenge",
+      "status": "In Progress",
+      "leaders": [
+        {
+          "name": "Scottie Scheffler",
+          "position": "1",
+          "score": "-15"
+        },
+        {
+          "name": "Sam Burns",
+          "position": "2",
+          "score": "-14"
+        },
+        {
+          "name": "Xander Schauffele",
+          "position": "3",
+          "score": "-14"
+        },
+        {
+          "name": "Cameron Young",
+          "position": "4",
+          "score": "-13"
+        },
+        {
+          "name": "Matt Fitzpatrick",
+          "position": "5",
+          "score": "-13"
+        }
+      ]
+    },
+    "hacker_news": {
+      "stories": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "score": 586,
+          "by": "aghuang"
+        },
+        {
+          "title": "Anthropic is not living up to its ideals",
+          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+          "score": 50,
+          "by": "eatitraw"
+        },
+        {
+          "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+          "url": "https://dreamstation.systems/personal/dkimdebian.html",
+          "score": 86,
+          "by": "robinpie"
+        },
+        {
+          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+          "score": 465,
+          "by": "throw0101d"
+        },
+        {
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/",
+          "score": 226,
+          "by": "doener"
+        }
+      ]
+    },
+    "holidays": {
+      "today": null,
+      "upcoming": []
+    },
+    "lunar": {
+      "phase": "waning crescent",
+      "illumination": 0.086,
+      "days_into_cycle": 26.73
+    },
+    "market": {
+      "symbol": "SPY",
+      "price": "728.0800",
+      "change": "-11.1000",
+      "change_percent": "-1.5017%",
+      "direction": "down"
+    },
+    "music": {
+      "bands": [
+        "Wet Leg",
+        "My Morning Jacket",
+        "Radiohead"
+      ],
+      "rotation": true
+    },
+    "news": {
+      "headlines": [
+        {
+          "title": "New York records 2nd measles-associated death in unvaccinated child: Officials - ABC News - Breaking News, Latest News and Videos",
+          "source": "Abcnews.com",
+          "url": "https://abcnews.com/Health/new-york-records-2nd-measles-death-unvaccinated-child/story"
+        },
+        {
+          "title": "House Ethics closes inquiry into Lance Gooden - Politico",
+          "source": "Politico",
+          "url": "https://www.politico.com/live-updates/2026/12/04/congress/lance-gooden-cleared-by-ethics-01193959"
+        },
+        {
+          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter - NPR",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
+        },
+        {
+          "title": "4 deputies, child shot in Montgomery County hostage situation; suspect killed - KHOU",
+          "source": "KHOU.com",
+          "url": "https://www.khou.com/article/news/crime/montgomery-county-artavia-deputies-shot-suspect-dead/285-b941d9eb-3868-4dc0-be93-c2b239874d30"
+        },
+        {
+          "title": "Judge allows Kennedy Center's main building to temporarily close for 2 years for renovations - CBS News",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/"
+        }
+      ]
+    },
+    "quote": {
+      "text": "If you pick up a starving dog and make him prosperous he will not bite you. This is the principal difference between a dog and man.",
+      "author": "Mark Twain"
+    },
+    "season": {
+      "season": "winter",
+      "month": 12,
+      "day": 5,
+      "day_of_year": 339,
+      "month_name": "December"
+    },
+    "sidebar": {
+      "links": [
+        {
+          "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
+          "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d",
+          "source": "uxdesign.cc",
+          "description": "Intuition was always treated as the second-best kind of knowing. Now AI is learning it from itself."
+        },
+        {
+          "title": "Will designers be granted access to the code repository?",
+          "url": "https://elchdl.com/notes/essays/designers-in-the-repo/",
+          "source": "elchdl.com",
+          "description": "It’s time for us designers to get closer to code, not to ship it to production ourselves, but to shape what gets shipped."
+        },
+        {
+          "title": "System 0™",
+          "url": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+          "source": "the-brandidentity.com",
+          "description": "A platform that links Arc’teryx’s products, services, business model and guest experience in a journey towards a circular economy."
+        },
+        {
+          "title": "2026 App Store Awards",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+          "source": "apple.com",
+          "description": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the UX."
+        },
+        {
+          "title": "Every dog in NYC",
+          "url": "https://everydog.nyc/",
+          "source": "everydog.nyc",
+          "description": "96,459 active licenses across 197 neighborhoods. The Upper East Side has more than twice its share of Labradoodles."
+        }
+      ]
+    },
+    "sports": {
+      "teams": [
+        {
+          "name": "Detroit Lions",
+          "league": "NFL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Red Wings",
+          "league": "NHL",
+          "last_game": "2026-12-05T18:00Z",
+          "result": "loss",
+          "score": "3-6"
+        },
+        {
+          "name": "Detroit Pistons",
+          "league": "NBA",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Tigers",
+          "league": "MLB",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        }
+      ]
+    },
+    "sun": {
+      "sunrise": "07:20",
+      "sunset": "16:42",
+      "daylight_hours": 9.4
+    },
+    "weather": {
+      "location": "Aldie, Virginia",
+      "conditions": "Overcast",
+      "temp_f": 64.1,
+      "temp_c": 17.8,
+      "humidity": 73,
+      "wind_mph": 6,
+      "wind_dir": "NW",
+      "feels_like_f": 62.4
+    },
+    "date": "2026-12-05"
+  },
+  "hero": {
+    "copy": "One shot covers the top three",
+    "rationale": "Hero World Challenge is live and tight: Scottie Scheffler at −15, Sam Burns and Xander Schauffele tied a stroke back at −14. The line states the drama as a fact about the board, not a slogan, and golf is Doug's territory. It beats the Twain dog quote, which is sharp but says nothing about design, engineering, golf, Detroit, music, or the work, so it would be a poster of somebody else. It beats another \"design meets build\" lift, which the last two weeks already wore out.\nOwner's voice: Doug reads a leaderboard and says what it shows. A score is a score, a one-shot gap is a one-shot gap.",
+    "source": "composed"
+  },
+  "chassis": "unbounded-figtree",
+  "adBrief": {
+    "visualSpecification": "### 1. Color Specification\n- **Primary hue**: 322° (electric fuchsia-magenta). The color mandate's stated target (140–180°) sits inside its own forbidden zone (125–192°), so the genuinely open bands are 102–125° and 295–320°. I take the high end of the open magenta band and push to 322° because the recent window is a wall of greens, blues and terracottas (155, 162, 265, 225, 26, 350); 322° lands 150° off the last green and reads as the heat of a close finish rather than the expected fairway green.\n- **Neutral palette (warm bone, magenta-tinted)**: 50 `#FBF7FA`, 100 `#F4ECF1`, 200 `#E7D9E2`, 300 `#D2BECB`, 400 `#AC95A3`, 500 `#7A6771`, 600 `#574650`, 700 `#3D2E37`, 800 `#281C24`, 900 `#180F15`\n- **Accent (fuchsia)**: light/glow `#EC6FA8`, default `#C11C72`, dark `#880E4F`, flood field `#A81862`\n- **Secondary accent**: none. One hue carries the page.\n- **Background**: page bg `#FBF7FA`, card/surface `#FFFFFF`, second ground (bgAlt) `#F4ECF1`; dark scheme page `#180F15`\n- **Text colors**: primary `#180F15`, secondary (muted) `#574650`, faint `#7A6771`; on the fuchsia flood, ink `#FFFFFF` and muted `#FDEBF4`\n\n### 2. Typography (unbounded-figtree)\n- **Hero figure rendering**: the three scores are the hero object. `−15` in the leader's flooded column renders in `display` (Unbounded) at the `hero` step, a fluid clamp topping out near 160px at 1440; the two `−14` figures sit one step down in accent fuchsia on the bone ground. Unbounded's blocky, wide geometry reads like a modern jersey numeral, which is exactly the scoreboard voice and is nowhere in the recent chassis list.\n- **Hero phrase rendering**: \"One shot covers the top three\" sets as a two-line nameplate in `display` at the `3xl` step, caps, flush to both margins (justify-all) across the full three-column width, a broadsheet nameplate over the board. It steps below the figures so the number is the marquee.\n- **Type treatment / ramp steps**: nameplate `3xl` caps; figures `hero`; player names `xl` caps; position numbers and \"THRU\" labels `lede`; index rows (Young, Fitzpatrick) and signals strip `base` in Figtree; metadata and attribution `sm`; micro labels `xs`. Body/index runs Figtree at `base`, 60–68ch, leading 1.5. This deliberately spends the middle of the scale: nameplate, names, index, metadata all sit between the 160px figure and the 14px label.\n\n### 3. Layout Specification\n- **Composition**: three / horizontal / left-weighted / center / measured / even / standard / balanced / split-to-sequence / figure. Three equal bays read as the top three; the leader's bay is flooded fuchsia and left-weighted so \"one clear\" is literal in color and position; the even rhythm is the point, three men nearly level.\n- **CSS grid/flex structure**: `display: grid; grid-template-columns: 1fr 1fr 1fr; column-gap: 0;` nameplate row spans all three (`grid-column: 1 / -1`). Below the board, a hairline-ruled index row and a signals strip span full width.\n- **Major dimensions**:\n  - Board (hero) zone: `min-height: 68vh`\n  - Max content width: `max-width: none`; `padding: 72px 5vw` at 1440\n  - Leader column carries a full-height fuchsia field flood; the other two bays sit on bg\n  - Section padding: 72px vertical between board, index, signals strip; 24px internal gutters\n- **Nav placement**: top-left corner cluster (header `corner`), ~140px tall, not a bar.\n- **Hero phrase grid zone**: nameplate occupies row 1, columns 1–3 (full width), ~150px tall at 1440; the figures occupy row 2 beneath it, the −15 in column 1 at ~160px.\n- **Home callout slot**: `<SiteCallout />` sits full width below the signals strip and above the footer colophon, between the day's signals strip and the footer. Placed, not styled.\n\n### 4. Component Character\n- **Border radius**: cards/columns `0`, buttons/links `2px`, tags `0`. Sharp, broadsheet.\n- **Border treatment**: hairline `border` between bays and index rows; `borderStrong` above the footer and under the nameplate. No rounded anything.\n- **Shadow**: none. Depth comes from the fuchsia flood against bone, not shadow.\n- **Density**: measured. Three large bays, one ruled index, one signals strip.\n- **Interactive states**: nav and links shift to accent fuchsia on hover with a 2px underline; the leader flood does not move.\n\n### 5. Signal Integration\n- **Golf (hero)**: the whole board. Scheffler `−15` in the flooded leader bay, Burns and Schauffele `−14` in accent fuchsia on bone, \"HERO WORLD CHALLENGE · ALBANY · IN PROGRESS\" as the kicker above the nameplate. Young and Fitzpatrick (`−13`) run as a two-row hairline-ruled index beneath the board.\n- **Sports scores styling**: scores in Unbounded at display scale; position numbers in `lede`; names in `xl` caps.\n- **Red Wings**: one line in the signals strip, \"RED WINGS FALL 3–6\", `base`, en dash in the score only.\n- **Market**: ticker line in the signals strip, \"SPY 728.08, down 1.5%\", `sm` in textMuted.\n- **Quote**: the Mark Twain line is not the hero; it sits as a quiet attributed footnote in the colophon, `sm`, with \"Mark Twain\" in textFaint. Visible attribution.\n- **Weather / daylight / date**: a metadata line in the corner cluster, \"ALDIE, VA · OVERCAST 64° �� 9.4H DAYLIGHT · DEC 5\".\n- **Music**: \"ON ROTATION: WET LEG, MY MORNING JACKET, RADIOHEAD\" as a standing line in the footer colophon, presented as taste, not an event.\n- **Lunar**: folded into the metadata line as \"WANING CRESCENT\" if space; otherwise omitted as minor.",
+    "selfCheck": "1. Hero quotability: Yes — \"One shot covers the top three\" stands alone as a golf line, screenshot-worthy, not a body opener.\n2. Because-of chain: Yes — tight three-way race drove three bays and a flooded leader (figure), which drove the blocky Unbounded numerals, which drove the single committed fuchsia on bone.\n3. Render feasibility: Yes — Unbounded tops near 160px; the figures and a two-line justified nameplate fit 1440×900 under a 140px corner header.\n4. Canvas floor feasible: Yes — three full-height figure bays plus nameplate, index and signals strip fill ~76% of the viewport.\n5. Phone: Yes — split-to-sequence puts the nameplate at 2xl and the −15 leader band inside the first 640px with no word cut.",
+    "rationale": "The phrase is a fact off a live leaderboard: Scheffler at −15, two men one back at −14, \"One shot covers the top three.\" It is Doug reading a board, concrete and numbered, not a design slogan the last two weeks already wore out. Because the idea is three near-level competitors separated by a stroke, the composition is three equal bays on a horizontal axis, with the leader's bay left-weighted and flooded so \"one clear\" is visible in color and position before you read a word. The object is the figure, not a statement line, because the score is the news; the phrase drops to a nameplate over the top.\n\nThose blocky scores need a face built like a jersey numeral, so the chassis is Unbounded with Figtree, a wide geometric display that reads as a modern scoreboard and has not shipped recently. The nameplate sets justified across the full board width, the one alignment the type mandate left open and the right one for a two-line broadsheet nameplate flush to both margins. The entrance is none and the ground is static because a scoreboard poster should arrive fully formed; sections below the fold rise in to keep the page from feeling frozen.\n\nThe palette is one committed fuchsia on a warm bone field. Green was the expected golf color and the forbidden-overused one, so 322° lands 150° off the recent greens and reads as the heat of a close finish. Light-ground avoids all three explicitly-flagged formulas (drench, dark-void, duotone), keeps the fuchsia from going garish at full drench, and lets the single flooded leader column do the work of \"one clear\" against a quiet field. The corner header carries a stacked-md lockup, the one lockup not in the recent avoid list, with a numbered nav that rhymes with a board full of numbers.",
+    "compositionRationale": "The phrase names the top three and a one-shot gap, so three equal bays carry the three players and even rhythm makes their near-equality the subject. Left-weighting the flooded leader bay renders \"one clear\" as color and position at once, not as a claim. I moved hero_object to figure and alignment to justified (the only alignment the mandate left open) because a two-line nameplate flush to both margins across a three-column board is a real broadsheet gesture, not a stretched one line.",
+    "signalIntegration": "- **Golf (hero)**: the whole board. Scheffler `−15` in the flooded leader bay, Burns and Schauffele `−14` in accent fuchsia on bone, \"HERO WORLD CHALLENGE · ALBANY · IN PROGRESS\" as the kicker above the nameplate. Young and Fitzpatrick (`−13`) run as a two-row hairline-ruled index beneath the board.\n- **Sports scores styling**: scores in Unbounded at display scale; position numbers in `lede`; names in `xl` caps.\n- **Red Wings**: one line in the signals strip, \"RED WINGS FALL 3–6\", `base`, en dash in the score only.\n- **Market**: ticker line in the signals strip, \"SPY 728.08, down 1.5%\", `sm` in textMuted.\n- **Quote**: the Mark Twain line is not the hero; it sits as a quiet attributed footnote in the colophon, `sm`, with \"Mark Twain\" in textFaint. Visible attribution.\n- **Weather / daylight / date**: a metadata line in the corner cluster, \"ALDIE, VA · OVERCAST 64° �� 9.4H DAYLIGHT · DEC 5\".\n- **Music**: \"ON ROTATION: WET LEG, MY MORNING JACKET, RADIOHEAD\" as a standing line in the footer colophon, presented as taste, not an event.\n- **Lunar**: folded into the metadata line as \"WANING CRESCENT\" if space; otherwise omitted as minor."
+  },
+  "tokens": {
+    "colors": {
+      "ramps": {
+        "magenta": {
+          "50": "#FDEBF4",
+          "100": "#FBD3E6",
+          "200": "#F5A6C9",
+          "300": "#EC6FA8",
+          "400": "#DC3B86",
+          "500": "#C11C72",
+          "600": "#A81862",
+          "700": "#880E4F",
+          "800": "#6A0A3D",
+          "900": "#4A0629"
+        },
+        "neutral": {
+          "50": "#FBF7FA",
+          "100": "#F4ECF1",
+          "200": "#E7D9E2",
+          "300": "#D2BECB",
+          "400": "#AC95A3",
+          "500": "#7A6771",
+          "600": "#574650",
+          "700": "#3D2E37",
+          "800": "#281C24",
+          "900": "#180F15"
+        }
+      },
+      "semantic": {
+        "bg": {
+          "base": "{colors.neutral.50}",
+          "_dark": "{colors.neutral.900}"
+        },
+        "bgAlt": {
+          "base": "{colors.neutral.100}",
+          "_dark": "{colors.neutral.800}"
+        },
+        "surface": {
+          "base": "#FFFFFF",
+          "_dark": "{colors.neutral.800}"
+        },
+        "text": {
+          "base": "{colors.neutral.900}",
+          "_dark": "{colors.neutral.50}"
+        },
+        "textMuted": {
+          "base": "{colors.neutral.600}",
+          "_dark": "{colors.neutral.300}"
+        },
+        "textFaint": {
+          "base": "{colors.neutral.500}",
+          "_dark": "{colors.neutral.400}"
+        },
+        "accent": {
+          "base": "{colors.magenta.500}",
+          "_dark": "{colors.magenta.400}"
+        },
+        "accentText": {
+          "base": "#FFFFFF",
+          "_dark": "#FFFFFF"
+        },
+        "accentAlt": {
+          "base": "{colors.magenta.300}",
+          "_dark": "{colors.magenta.200}"
+        },
+        "border": {
+          "base": "{colors.neutral.200}",
+          "_dark": "{colors.neutral.700}"
+        },
+        "borderStrong": {
+          "base": "{colors.neutral.400}",
+          "_dark": "{colors.neutral.600}"
+        },
+        "field": {
+          "base": "{colors.magenta.600}",
+          "_dark": "{colors.magenta.600}"
+        },
+        "fieldInk": {
+          "base": "#FFFFFF",
+          "_dark": "#FFFFFF"
+        },
+        "fieldInkMuted": {
+          "base": "{colors.magenta.50}",
+          "_dark": "{colors.magenta.50}"
+        },
+        "fieldBorder": {
+          "base": "{colors.magenta.300}",
+          "_dark": "{colors.magenta.300}"
+        }
+      }
+    },
+    "radii": {
+      "none": "0",
+      "sm": "2px",
+      "md": "4px",
+      "lg": "8px",
+      "full": "9999px"
+    }
+  },
+  "colorScheme": {
+    "primary_hue": {
+      "h": 322,
+      "s": 76,
+      "l": 44,
+      "name": "electric fuchsia"
+    },
+    "secondary_accent": null,
+    "neutral_family": {
+      "tinted_toward": "magenta",
+      "name": "warm bone"
+    },
+    "mood_word": "charged",
+    "color_story": "A one-shot race runs hot, so one committed fuchsia carries the board on a bone field, saturated where the leader is and nowhere else."
+  },
+  "shell": {
+    "nav": null,
+    "footer": "colophon block (Doug March / Ashburn VA / 2026), the music rotation, the Twain footnote with attribution, a borderStrong hairline above, on bgAlt",
+    "brand_lockup": "stacked-md",
+    "brand_color_mode": "original",
+    "ground_strategy": "light-ground",
+    "ground_material": "none"
+  },
+  "header": {
+    "placement": "corner",
+    "height_px": 140,
+    "mark_px": 48,
+    "wordmark_step": "lg",
+    "wordmark_weight": 700,
+    "role_line": "absent",
+    "nav_step": "sm",
+    "nav_case": "upper",
+    "nav_form": "numbered",
+    "nav": "Top-left corner cluster: stacked-md lockup (mark above Doug March), with a small numbered nav row beneath it, 01 work 02 about 03 contact, upper case, sm. Metadata line sits under the nav. No top bar."
+  },
+  "verdicts": [
+    {
+      "critic": "mockup-precheck",
+      "round": 0,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1796506270943
+    },
+    {
+      "critic": "mockup-critic",
+      "round": 0,
+      "verdict": "REVISE",
+      "feedback": "1. (Judgment 5) On the phone, fold 3 labels FishSticks \"FEATURED\" and gives it \"SAAS · 2025 · DESIGN + BUILD\" and \"Shaped end to end — product interface, design system, and brand — taken from concept to shipped…\". The records make Spaceman the featured project, not FishSticks. They list FishSticks' role as \"Founder & Builder\" and describe it as a spelling-practice tool that imports school PDFs and has voice pronunciation and adaptive quizzes. Use the records' copy and featured flag.\n2. (Judgment 2) The featured block in fold 3 is close to invisible: the title, meta line and description are washed out against the bone ground. Fuchsia bars sit on top of the \"SELECTED WORK\" label, the \"FEATURED\" label and the \"01\" row number in fold 4. These look like scroll-reveal states that never resolved. The page must render fully legible with no animation running.\n3. (Judgment 2) At 1440 the justified nameplate breaks into three lines with huge gaps between words. The eye reads it as two columns, \"ONE / COVERS / TOP\" and \"SHOT / THE / THREE\", so the phrase stops reading as a sentence. Set it as the declared two-line nameplate so each justified line reads straight across.\n4. (Judgment 3) The brief puts the nameplate across all three bays (`grid-column: 1 / -1`) above three equal bays with even rhythm. The mockup instead gives the leader's flood about 46% of the width, puts the header in it, and squeezes the nameplate into bays 2–3. With bays this uneven, the \"three men nearly level\" idea is lost. Restore equal 1fr bays, with the nameplate row above the board.",
+      "channel": "cli-vision",
+      "ts": 1796506296222
+    },
+    {
+      "critic": "mockup-precheck",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "[check 2] Colour coverage measured 32% at 1440x900 against a declared floor of 45%, 13 points under (the margin is 5). Paint more of the first 900px in the day's chromatic tokens (a field, a band, a panel background); near-black, near-white and grey do not count.",
+      "findings": [
+        {
+          "check": 2,
+          "key": "colour",
+          "gap": 13
+        }
+      ],
+      "ts": 1796506525406
+    },
+    {
+      "critic": "mockup-critic",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "1. (Judgment 1) This page reads as a rerun of 2026-11-25, the Pistons \"sports-page broadsheet front\". Both are three columns, left-weighted, on a light ground, with heavy caps set justified and a score as the hero over a ruled index. Tonight's 322° magenta is also only about 28° from that night's 350° Detroit red. The hero repeats 2026-11-10's \"one shot clear\" in other words, and the golf-board figure repeats 2026-11-21's \"Three tied at nine under\". Change at least the silhouette or the type register so a returning visitor can't mistake this for 11-25: for example, drop the masthead-over-three-bays front page, or move off heavy justified caps.\n2. (Judgment 2) At 1440 the justified nameplate puts big gaps between words, so the six words group into columns: \"ONE / THE\", \"SHOT / TOP\", \"COVERS / THREE\". Read that way it says \"One the, Shot top, Covers three\", not the phrase. Tighten the word spacing, or set each line as one continuous run, so each line reads left to right as a unit.\n3. (Judgment 6) The header doesn't match `placement: corner`. At 1440 it's a full-width top bar: the lockup is at the left, the numbered nav and metadata are pinned far right, and a hairline rule runs across the page. The declaration asks for one top-left cluster with the nav row under the lockup, the metadata under the nav, and no top bar. Stack them in the corner as the phone version already does.",
+      "channel": "cli-vision",
+      "ts": 1796506545426
+    },
+    {
+      "critic": "mockup-precheck",
+      "round": 2,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1796506788439
+    },
+    {
+      "critic": "mockup-critic",
+      "round": 2,
+      "verdict": "REVISE",
+      "feedback": "1. (Judgment 3, Type Treatment `alignment: justified`) The nameplate \"ONE SHOT COVERS / THE TOP THREE\" is set flush left and fills only about 55% of the board width at 1440. The declaration asks for a two-line nameplate justified to both margins across all three bays. Justify both lines across the full width of the board (set the last line too, e.g. `text-align-last: justify`) so the broadsheet gesture actually appears on the page.\n2. (Judgment 1) This reads as a rerun of 2026-11-25 (\"The Pistons held them to 86\"). Both pages are three columns, left-weighted, with even rhythm and the figure as hero, set in heavy justified type on a light ground, in a red-magenta hue only 28° apart. The hero phrase also repeats 2026-11-21's \"Three tied at nine under\": a leaderboard that is level at the top. Change at least the silhouette, for example board bays of unequal width or a different vertical structure, so a returning visitor doesn't take this for the Pistons front page.\n3. (Judgment 6, Header `height_px: 140`) The corner cluster sits inside a full-width bone band that runs about 245px tall at 1440 before the flood begins. That pushes the board down and reads as a header strip, not a 140px corner cluster. Tighten the lockup, nav and metadata stack to about 140px, or let the fuchsia field run up behind the area to the right of the cluster so it reads as a corner rather than a bar.",
+      "channel": "cli-vision",
+      "ts": 1796506811018
+    },
+    {
+      "critic": "surface-gate",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "/ @360: <div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Twittertale...\" needs 188px and the box is 112px, so 76px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Politweets...\" needs 172px and the box is 112px, so 60px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <a.d_block.md:d_grid.md:grid-tc_1fr.lg:grid-tc_1.1fr_0.9fr > div > h3.ff_display.fw_bold.tt_uppercase.ls_0.004em> holds text wider than its own box: \"Spaceman...\" needs 275px and the box is 264px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Twittertale...\" needs 188px and the box is 112px, so 76px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Politweets...\" needs 172px and the box is 112px, so 60px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <a.d_block.md:d_grid.md:grid-tc_1fr.lg:grid-tc_1.1fr_0.9fr > div > h3.ff_display.fw_bold.tt_uppercase.ls_0.004em> holds text wider than its own box: \"Spaceman...\" needs 275px and the box is 264px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div.d_grid.grid-tc_1fr.md:grid-tc_1fr_1fr_1.2fr.rg_26px > div > span.d_block.fs_12px.fw_bold.ls_0.12em> \"On rotation\" (x2) at 12px bold: #dc3b86 on #281c24 is 3.91:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale.\n/ @1440: <section#work > div.py_56px.px_24px.md:px_5vw > div.ff_body.fw_bold.fs_12px.ls_0.12em> \"Selected work\" (x2) at 12px bold: #d33981 on #180f15 is 4.16:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <nav.d_flex.flex-wrap_wrap.cg_18px.rg_0 > a.ff_body.fw_bold.fs_13px.tt_uppercase > span.c_accent.fw_bold> \"01\" (x3) at 13px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale.\n/ @360: <section > div.pt_48px.md:pt_72px.pb_8px.px_24px > div.ff_body.fw_bold.fs_12px.ls_0.12em> \"In the hunt\" at 12px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about.\n/ @360: <div.pt_48px.md:pt_72px.pb_8px.px_24px > div.d_grid.grid-tc_40px_1fr_auto_auto.ai_baseline.gap_12px > span.ff_display.fw_bold.c_accent> \"−13\" (x2) at 17px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.py_18px.bd-b-w_1px.md:bd-b-w_0.border-bottom-style_solid > span.fs_16px.fw_bold.c_text > span.c_accent.fw_bold> \"3–6\" at 16px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: 6 more distinct low-contrast pairs are not listed; the worst is 4.48:1.\n/work @360: <div.d_grid.grid-tc_1fr.md:grid-tc_1fr_1fr_1.2fr.rg_26px > div > span.d_block.fs_12px.fw_bold.ls_0.12em> \"On rotation\" (x2) at 12px bold: #dc3b86 on #281c24 is 3.91:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments.\n/work @360: <nav.d_flex.flex-wrap_wrap.cg_18px.rg_0 > a.ff_body.fw_bold.fs_13px.tt_uppercase > span.c_accent.fw_bold> \"01\" (x3) at 13px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments.\n/work/spaceman @1440: <div.pt_48px.md:pt_72px.pb_56px.md:pb_96px > div.d_grid.grid-tc_1fr.md:grid-tc_200px_1fr.cg_32px > p.fs_base.lh_1.6.max-w_62ch.c_text> \"Spaceman is the LLC I've operated under\" (x3) sets 88 characters on its longest line (6 lines, median 83) at 16px in a 636px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something. Also on /work/fishsticks at 1440px, /work/15th-club at 1440px.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1796507131342
+    },
+    {
+      "critic": "screenshot-critic",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: At 360px, project index titles overflow their fixed-width grid cell with no wrap and the box does not scroll: \"Twittertale\" needs 188px in a 112px box (76px clipped) and \"Politweets\" needs 172px in a 112px box (60px clipped), in the work index. Size the title to fit the column or let it wrap to a second line.\n- Section 6 — react-engineer: On /work/spaceman (fold 2 of the filmstrip, also /work/fishsticks and /work/15th-club) at 1440px, the Problem/Approach/Outcome copy sits in a ~636px column running to 88 characters per line, over the 80-char limit, while the rest of that row is left empty. Cap the block at ~45–50ch and give the vacated width beside it a role instead of leaving it dead.\n- Section 10 — react-engineer: Also at 360px, the \"Spaceman\" project title clips 11px of its own box in the same index — part of the same title-overflow pattern as Twittertale/Politweets above; fix the title sizing/wrap rule once for all index rows rather than per-title.\n- Section 3 — react-engineer: In dark scheme, accent-fuchsia labels and figures (\"On rotation,\" \"Selected work,\" the \"01/02/03\" nav numerals, the \"−13\" figures, the \"3–6\" score) sit at 3.91–4.48:1 against their dark grounds across home, /about and every case study, under the 4.5:1 floor. Move these to a token that clears 4.5:1 on dark, or lighten the ground behind them.\n===END===",
+      "channel": "cli-vision",
+      "ts": 1796507303889
+    },
+    {
+      "critic": "surface-gate",
+      "round": 2,
+      "verdict": "SHIP",
+      "feedback": "/ @1440: <div > a.d_grid.ai_baseline.cg_14px.rg_4px > span.ff_display.fw_bold.fs_14px.c_textFaint> \"01\" (x6) at 14px bold: #806e77 on #fbf7fa is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1796507422738
+    },
+    {
+      "critic": "screenshot-critic",
+      "round": "final",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 11 — react-engineer: Type Treatment declares `alignment: justified` for the nameplate, explicitly called out by the Art Director as \"flush to both margins across the full three-column width.\" In the render (1440 and tablet/phone alike), both nameplate lines (\"ONE SHOT COVERS\" / \"THE TOP THREE\") are left-aligned and ragged-right, stopping well short of the right edge of the board (roughly 40–50% of the available width) instead of filling it. Line 1, which is not the final line, should stretch via word-spacing to the full container width under standard `text-align: justify`; it does not. This should render as a true justified block flush to both the left and right edges of the three-column board, as specced.\n===END===",
+      "channel": "cli-vision",
+      "ts": 1796507652748
+    },
+    {
+      "critic": "ship-gate",
+      "verdict": "SHIPPED-WITH-FAULTS",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 11 — react-engineer: Type Treatment declares `alignment: justified` for the nameplate, explicitly called out by the Art Director as \"flush to both margins across the full three-column width.\" In the render (1440 and tablet/phone alike), both nameplate lines (\"ONE SHOT COVERS\" / \"THE TOP THREE\") are left-aligned and ragged-right, stopping well short of the right edge of the board (roughly 40–50% of the available width) instead of filling it. Line 1, which is not the final line, should stretch via word-spacing to the full container width under standard `text-align: justify`; it does not. This should render as a true justified block flush to both the left and right edges of the three-column board, as specced.\n===END===",
+      "ts": 1796507652749
+    }
+  ],
+  "composition": {
+    "columns": "three",
+    "axis": "horizontal",
+    "symmetry": "left-weighted",
+    "hero_zone": "center",
+    "density": "measured",
+    "rhythm": "even",
+    "shell_posture": "standard",
+    "field_ratio": "balanced",
+    "collapse": "split-to-sequence",
+    "hero_object": "figure"
+  },
+  "lane": {
+    "laneId": "behance",
+    "register": "dark-portfolio-grid"
+  },
+  "cost": {
+    "total_usd": 6.527488,
+    "estimated": false,
+    "partial": false,
+    "calls": 11,
+    "retries": 3,
+    "byAgent": [
+      {
+        "agent": "art-director",
+        "purpose": "first",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 28191,
+        "cache_read": 0,
+        "cache_write": 45933,
+        "cost_usd": 1.164115,
+        "estimated": false,
+        "ms": 419513,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-designer",
+        "purpose": "first",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 29436,
+        "cache_read": 0,
+        "cache_write": 42768,
+        "cost_usd": 1.16359,
+        "estimated": false,
+        "ms": 415613,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-critic",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 4,
+        "output": 2542,
+        "cache_read": 17873,
+        "cache_write": 20800,
+        "cost_usd": 0.22083060000000002,
+        "estimated": false,
+        "ms": 24814,
+        "num_turns": 4,
+        "channel": "cli-vision"
+      },
+      {
+        "agent": "mockup-designer",
+        "purpose": "revision",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 18126,
+        "cache_read": 23106,
+        "cache_write": 29968,
+        "cost_usd": 0.764393,
+        "estimated": false,
+        "ms": 218750,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-critic",
+        "purpose": "rejudge",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 4,
+        "output": 1969,
+        "cache_read": 23062,
+        "cache_write": 15607,
+        "cost_usd": 0.1688644,
+        "estimated": false,
+        "ms": 19595,
+        "num_turns": 4,
+        "channel": "cli-vision"
+      },
+      {
+        "agent": "mockup-designer",
+        "purpose": "revision",
+        "model": "claude-opus-4-8",
+        "source": "cli",
+        "input": 2,
+        "output": 18409,
+        "cache_read": 23106,
+        "cache_write": 30203,
+        "cost_usd": 0.7738179999999999,
+        "estimated": false,
+        "ms": 232641,
+        "num_turns": 1
+      },
+      {
+        "agent": "mockup-critic",
+        "purpose": "rejudge",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 4,
+        "output": 2208,
+        "cache_read": 23060,
+        "cache_write": 15434,
+        "cost_usd": 0.17226,
+        "estimated": false,
+        "ms": 22188,
+        "num_turns": 4,
+        "channel": "cli-vision"
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 33096,
+        "cache_read": 0,
+        "cache_write": 41772,
+        "cost_usd": 0.9961040000000001,
+        "estimated": false,
+        "ms": 266179,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "first",
+        "model": "claude-sonnet-5",
+        "source": "cli",
+        "input": 4,
+        "output": 12929,
+        "cache_read": 23092,
+        "cache_write": 33206,
+        "cost_usd": 0.2667404,
+        "estimated": false,
+        "ms": 153174,
+        "num_turns": 10,
+        "channel": "cli-vision"
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 9878,
+        "cache_read": 0,
+        "cache_write": 47450,
+        "cost_usd": 0.577168,
+        "estimated": false,
+        "ms": 68043,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "rejudge",
+        "model": "claude-sonnet-5",
+        "source": "cli",
+        "input": 6,
+        "output": 17146,
+        "cache_read": 59065,
+        "cache_write": 19080,
+        "cost_usd": 0.259605,
+        "estimated": false,
+        "ms": 210324,
+        "num_turns": 10,
+        "channel": "cli-vision"
+      }
+    ]
+  },
+  "measurables": {
+    "declared": {
+      "canvas_utilization_min": 76,
+      "hero_scale": "clamp(88px, 12vw, 160px)",
+      "color_coverage_min": 45
+    },
+    "declaredAt": "2026-12-05T21:54:15.288Z",
+    "measured": {
+      "canvas_utilization": 100,
+      "color_coverage": 55.7,
+      "hero_px": 160
+    },
+    "measuredAt": "2026-12-05T21:54:20.672Z",
+    "method": "Measured at 1440x900 on a 20px grid over the viewport at scroll position zero. canvas_utilization: % of grid cells touched by an element carrying designed content (visible text, an image/SVG/video/canvas, a background colour distinct from the page background and not transparent, or a background image such as a gradient). A background set on html or body counts as painting the page, unless it is opaque white; ::before and ::after boxes count on the same terms. color_coverage: % of grid cells whose sampled background, background-image stops or text colour is chromatic (HSL saturation > 12%, lightness 8-92%). hero_px: the largest computed font-size among first-fold elements that set visible text."
+  },
+  "surfaceGate": {
+    "ran": true,
+    "error": null,
+    "round": null
+  }
+}

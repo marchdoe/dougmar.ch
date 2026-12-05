@@ -10,8 +10,8 @@ function OgCard() {
       className={css({
         position: 'fixed',
         inset: '0',
-        zIndex: 9999,
-        bg: 'bg',
+        zIndex: '9999',
+        bg: 'field',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -21,44 +21,48 @@ function OgCard() {
         className={css({
           width: '1200px',
           height: '630px',
-          flexShrink: 0,
-          bg: 'bg',
-          color: 'text',
+          bg: 'field',
+          color: 'fieldInk',
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          paddingBlock: '64px',
-          paddingInline: '80px',
-          boxSizing: 'border-box',
+          paddingTop: '64px',
+          paddingBottom: '72px',
+          paddingInline: '72px',
         })}
       >
-        <BrandLockup variant="stacked-lg" mode="original" />
+        <BrandLockup
+          variant="stacked-md"
+          mode="original"
+          className={css({ alignSelf: 'flex-start', color: 'fieldInk' })}
+        />
         <div>
           <div
             className={css({
-              fontFamily: 'display',
-              fontStyle: 'italic',
-              fontWeight: 'normal',
-              fontSize: '64px',
-              lineHeight: '1.05',
-              letterSpacing: '-0.01em',
-              color: 'text',
+              fontFamily: 'body',
+              fontWeight: 'bold',
+              fontSize: '20px',
+              letterSpacing: '0.12em',
+              textTransform: 'uppercase',
+              color: 'fieldInkMuted',
+              marginBottom: '20px',
             })}
           >
-            <span className={css({ display: 'block' })}>I love fools' experiments.</span>
-            <span className={css({ display: 'block' })}>I am always making them.</span>
+            Hero World Challenge · Albany
           </div>
           <div
             className={css({
-              marginTop: '4',
-              textStyle: 'xs',
+              fontFamily: 'display',
               fontWeight: 'bold',
-              letterSpacing: 'widest',
+              fontSize: '76px',
+              lineHeight: '1.04',
+              letterSpacing: '0.005em',
               textTransform: 'uppercase',
-              color: 'accent',
+              color: 'fieldInk',
             })}
           >
-            Charles Darwin
+            <span className={css({ display: 'block' })}>One shot covers</span>
+            <span className={css({ display: 'block' })}>the top three</span>
           </div>
         </div>
       </div>

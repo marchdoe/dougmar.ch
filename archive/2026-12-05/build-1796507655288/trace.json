@@ -1,0 +1,906 @@
+{
+  "date": "2026-12-05",
+  "startedAt": "2026-12-05T21:17:02.158Z",
+  "completedAt": "2026-12-05T21:54:21.292Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 0.2,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Saturday",
+          "is_weekend": true,
+          "day_index": 6
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "sponsors/Infisical",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            },
+            {
+              "name": "jundot/omlx/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "sponsors/unslothai",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "sponsors/mattpocock",
+              "description": "",
+              "language": "Shell",
+              "stars": null
+            },
+            {
+              "name": "bitcoin/bitcoin/stargazers",
+              "description": "",
+              "language": "C++",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "Hero World Challenge",
+          "status": "In Progress",
+          "leaders": [
+            {
+              "name": "Scottie Scheffler",
+              "position": "1",
+              "score": "-15"
+            },
+            {
+              "name": "Sam Burns",
+              "position": "2",
+              "score": "-14"
+            },
+            {
+              "name": "Xander Schauffele",
+              "position": "3",
+              "score": "-14"
+            },
+            {
+              "name": "Cameron Young",
+              "position": "4",
+              "score": "-13"
+            },
+            {
+              "name": "Matt Fitzpatrick",
+              "position": "5",
+              "score": "-13"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "score": 586,
+              "by": "aghuang"
+            },
+            {
+              "title": "Anthropic is not living up to its ideals",
+              "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+              "score": 50,
+              "by": "eatitraw"
+            },
+            {
+              "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+              "url": "https://dreamstation.systems/personal/dkimdebian.html",
+              "score": 86,
+              "by": "robinpie"
+            },
+            {
+              "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+              "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+              "score": 465,
+              "by": "throw0101d"
+            },
+            {
+              "title": "Mistral Vibe: The coding agent for chonky codebases",
+              "url": "https://mistral.ai/products/vibe/",
+              "score": 226,
+              "by": "doener"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": []
+        },
+        "lunar": {
+          "phase": "waning crescent",
+          "illumination": 0.086,
+          "days_into_cycle": 26.73
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "728.0800",
+          "change": "-11.1000",
+          "change_percent": "-1.5017%",
+          "direction": "down"
+        },
+        "music": {
+          "bands": [
+            "Wet Leg",
+            "My Morning Jacket",
+            "Radiohead"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "New York records 2nd measles-associated death in unvaccinated child: Officials - ABC News - Breaking News, Latest News and Videos",
+              "source": "Abcnews.com",
+              "url": "https://abcnews.com/Health/new-york-records-2nd-measles-death-unvaccinated-child/story"
+            },
+            {
+              "title": "House Ethics closes inquiry into Lance Gooden - Politico",
+              "source": "Politico",
+              "url": "https://www.politico.com/live-updates/2026/12/04/congress/lance-gooden-cleared-by-ethics-01193959"
+            },
+            {
+              "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter - NPR",
+              "source": "NPR",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
+            },
+            {
+              "title": "4 deputies, child shot in Montgomery County hostage situation; suspect killed - KHOU",
+              "source": "KHOU.com",
+              "url": "https://www.khou.com/article/news/crime/montgomery-county-artavia-deputies-shot-suspect-dead/285-b941d9eb-3868-4dc0-be93-c2b239874d30"
+            },
+            {
+              "title": "Judge allows Kennedy Center's main building to temporarily close for 2 years for renovations - CBS News",
+              "source": "CBS News",
+              "url": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/"
+            }
+          ]
+        },
+        "quote": {
+          "text": "If you pick up a starving dog and make him prosperous he will not bite you. This is the principal difference between a dog and man.",
+          "author": "Mark Twain"
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 5,
+          "day_of_year": 339,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
+              "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d",
+              "source": "uxdesign.cc",
+              "description": "Intuition was always treated as the second-best kind of knowing. Now AI is learning it from itself."
+            },
+            {
+              "title": "Will designers be granted access to the code repository?",
+              "url": "https://elchdl.com/notes/essays/designers-in-the-repo/",
+              "source": "elchdl.com",
+              "description": "It’s time for us designers to get closer to code, not to ship it to production ourselves, but to shape what gets shipped."
+            },
+            {
+              "title": "System 0™",
+              "url": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+              "source": "the-brandidentity.com",
+              "description": "A platform that links Arc’teryx’s products, services, business model and guest experience in a journey towards a circular economy."
+            },
+            {
+              "title": "2026 App Store Awards",
+              "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+              "source": "apple.com",
+              "description": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the UX."
+            },
+            {
+              "title": "Every dog in NYC",
+              "url": "https://everydog.nyc/",
+              "source": "everydog.nyc",
+              "description": "96,459 active licenses across 197 neighborhoods. The Upper East Side has more than twice its share of Labradoodles."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": "2026-12-05T18:00Z",
+              "result": "loss",
+              "score": "3-6"
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:20",
+          "sunset": "16:42",
+          "daylight_hours": 9.4
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Overcast",
+          "temp_f": 64.1,
+          "temp_c": 17.8,
+          "humidity": 73,
+          "wind_mph": 6,
+          "wind_dir": "NW",
+          "feels_like_f": 62.4
+        },
+        "date": "2026-12-05"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-05T21:17:02.210Z"
+    },
+    {
+      "name": "art-director",
+      "phase": 1,
+      "input": {
+        "compositionMandate": ""
+      },
+      "output": {
+        "hero_copy": "One shot covers the top three",
+        "archetype": "a scoreboard broadsheet, three bays and one flooded leader",
+        "composition": {
+          "columns": "three",
+          "axis": "horizontal",
+          "symmetry": "left-weighted",
+          "hero_zone": "center",
+          "density": "measured",
+          "rhythm": "even",
+          "shell_posture": "standard",
+          "field_ratio": "balanced",
+          "collapse": "split-to-sequence",
+          "hero_object": "figure"
+        },
+        "mobile": {
+          "carrier": "The leader's fuchsia band on top, then the two level bands below it, carry \"one clear\" by stacking order where the side-by-side bays are gone.",
+          "first_fold": "The nameplate \"One shot covers the top three\" and the flooded Scheffler −15 band.",
+          "order": "corner lockup, kicker, nameplate, Scheffler −15 band, Burns −14, Schauffele −14, index, signals strip, callout, footer",
+          "hero_step_360": "2xl",
+          "nav_360": "Corner lockup shrinks to mark plus Doug March; numbered nav wraps to one small row beneath the mark."
+        },
+        "chassisId": "unbounded-figtree",
+        "specLength": 5424,
+        "specPreview": "### 1. Color Specification\n- **Primary hue**: 322° (electric fuchsia-magenta). The color mandate's stated target (140–180°) sits inside its own forbidden zone (125–192°), so the genuinely open bands are 102–125° and 295–320°. I take the high end of the open magenta band and push to 322° because the recent window is a wall of greens, blues and terracottas (155, 162, 265, 225, 26, 350); 322° lands 150° off the last green and reads as the heat of a close finish rather than the expected fairway gree",
+        "selfCheck": "1. Hero quotability: Yes — \"One shot covers the top three\" stands alone as a golf line, screenshot-worthy, not a body opener.\n2. Because-of chain: Yes — tight three-way race drove three bays and a flooded leader (figure), which drove the blocky Unbounded numerals, which drove the single committed fu"
+      },
+      "durationMs": 420137,
+      "timestamp": "2026-12-05T21:24:02.365Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 5) On the phone, fold 3 labels FishSticks \"FEATURED\" and gives it \"SAAS · 2025 · DESIGN + BUILD\" and \"Shaped end to end — product interface, design system, and brand — taken from concept to shipped…\". The records make Spaceman the featured project, not FishSticks. They list FishSticks' role as \"Founder & Builder\" and describe it as a spelling-practice tool that imports school PDFs and has voice pronunciation and adaptive quizzes. Use the records' copy and featured flag.\n2. (Judgment"
+      },
+      "durationMs": 451669,
+      "timestamp": "2026-12-05T21:31:36.222Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 1) This page reads as a rerun of 2026-11-25, the Pistons \"sports-page broadsheet front\". Both are three columns, left-weighted, on a light ground, with heavy caps set justified and a score as the hero over a ruled index. Tonight's 322° magenta is also only about 28° from that night's 350° Detroit red. The hero repeats 2026-11-10's \"one shot clear\" in other words, and the golf-board figure repeats 2026-11-21's \"Three tied at nine under\". Change at least the silhouette or the type reg"
+      },
+      "durationMs": 249203,
+      "timestamp": "2026-12-05T21:35:45.426Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 3, Type Treatment `alignment: justified`) The nameplate \"ONE SHOT COVERS / THE TOP THREE\" is set flush left and fills only about 55% of the board width at 1440. The declaration asks for a two-line nameplate justified to both margins across all three bays. Justify both lines across the full width of the board (set the last line too, e.g. `text-align-last: justify`) so the broadsheet gesture actually appears on the page.\n2. (Judgment 1) This reads as a rerun of 2026-11-25 (\"The Piston"
+      },
+      "durationMs": 265591,
+      "timestamp": "2026-12-05T21:40:11.018Z"
+    },
+    {
+      "name": "mockup-round-shipped",
+      "phase": 2,
+      "input": {
+        "rounds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "output": {
+        "round": 2,
+        "latest": 2,
+        "shortfalls": [
+          {
+            "round": 0,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 5,
+            "total": 5
+          },
+          {
+            "round": 1,
+            "canvas": 0,
+            "colour": 13,
+            "hero": 0,
+            "total": 13
+          },
+          {
+            "round": 2,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 0,
+            "total": 0
+          }
+        ],
+        "reason": "the critic never approved; the latest round has the smallest shortfall (round 0 5, round 1 13, round 2 0)"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-05T21:40:11.019Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 3849,
+        "briefLength": 8699,
+        "mockupLength": 19760
+      },
+      "output": {
+        "files": [
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/Colophon.tsx",
+          "app/components/generated/Reveal.tsx",
+          "app/components/generated/SectionLabel.tsx",
+          "app/components/generated/ScoreHero.tsx",
+          "app/components/generated/InTheHunt.tsx",
+          "app/components/generated/SignalStrip.tsx",
+          "app/components/generated/FeaturedCard.tsx",
+          "app/components/generated/WorkList.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/AboutBand.tsx",
+          "app/components/generated/TimelineList.tsx",
+          "app/components/generated/CapabilityList.tsx",
+          "app/components/generated/EducationIndex.tsx",
+          "app/components/generated/PersonalStrip.tsx",
+          "app/components/generated/CaseHero.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 266733,
+      "timestamp": "2026-12-05T21:44:37.812Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutBand.tsx",
+          "app/components/generated/CapabilityList.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseHero.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/Colophon.tsx",
+          "app/components/generated/EducationIndex.tsx",
+          "app/components/generated/FeaturedCard.tsx",
+          "app/components/generated/InTheHunt.tsx",
+          "app/components/generated/PersonalStrip.tsx",
+          "app/components/generated/Reveal.tsx",
+          "app/components/generated/ScoreHero.tsx",
+          "app/components/generated/SectionLabel.tsx",
+          "app/components/generated/SignalStrip.tsx",
+          "app/components/generated/TimelineList.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WorkList.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutLedger.tsx",
+          "app/components/generated/AboutPlate.tsx",
+          "app/components/generated/CapabilitiesBand.tsx",
+          "app/components/generated/CaseHead.tsx",
+          "app/components/generated/ClosingPlate.tsx",
+          "app/components/generated/ExperimentsIndex.tsx",
+          "app/components/generated/HeroPlate.tsx",
+          "app/components/generated/IndexRow.tsx",
+          "app/components/generated/LedgerRow.tsx",
+          "app/components/generated/Plate.tsx",
+          "app/components/generated/SignalLedger.tsx",
+          "app/components/generated/TimelineLedger.tsx",
+          "app/components/generated/ZoneHead.tsx"
+        ]
+      },
+      "durationMs": 12,
+      "timestamp": "2026-12-05T21:44:37.824Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-05T21:44:48.863Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 7,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Twittertale...\" needs 188px and the box is 112px, so 76px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Politweets...\" needs 172px and the box is 112px, so 60px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<a.d_block.md:d_grid.md:grid-tc_1fr.lg:grid-tc_1.1fr_0.9fr > div > h3.ff_display.fw_bold.tt_uppercase.ls_0.004em> holds text wider than its own box: \"Spaceman...\" needs 275px and the box is 264px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Twittertale...\" needs 188px and the box is 112px, so 76px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Politweets...\" needs 172px and the box is 112px, so 60px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<a.d_block.md:d_grid.md:grid-tc_1fr.lg:grid-tc_1.1fr_0.9fr > div > h3.ff_display.fw_bold.tt_uppercase.ls_0.004em> holds text wider than its own box: \"Spaceman...\" needs 275px and the box is 264px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 3.9108765960982335,
+            "key": "contrast|div.d_grid.grid-tc_1fr.md:grid-tc_1fr_1fr_1.2fr.rg_26px > div > span.d_block.fs_12px.fw_bold.ls_0.12em|#dc3b86|#281c24",
+            "detail": "<div.d_grid.grid-tc_1fr.md:grid-tc_1fr_1fr_1.2fr.rg_26px > div > span.d_block.fs_12px.fw_bold.ls_0.12em> \"On rotation\" (x2) at 12px bold: #dc3b86 on #281c24 is 3.91:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.168956377811154,
+            "key": "contrast|section#work > div.py_56px.px_24px.md:px_5vw > div.ff_body.fw_bold.fs_12px.ls_0.12em|#d33981|#180f15",
+            "detail": "<section#work > div.py_56px.px_24px.md:px_5vw > div.ff_body.fw_bold.fs_12px.ls_0.12em> \"Selected work\" (x2) at 12px bold: #d33981 on #180f15 is 4.16:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.4838800771904355,
+            "key": "contrast|nav.d_flex.flex-wrap_wrap.cg_18px.rg_0 > a.ff_body.fw_bold.fs_13px.tt_uppercase > span.c_accent.fw_bold|#dc3b86|#180f15",
+            "detail": "<nav.d_flex.flex-wrap_wrap.cg_18px.rg_0 > a.ff_body.fw_bold.fs_13px.tt_uppercase > span.c_accent.fw_bold> \"01\" (x3) at 13px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.4838800771904355,
+            "key": "contrast|section > div.pt_48px.md:pt_72px.pb_8px.px_24px > div.ff_body.fw_bold.fs_12px.ls_0.12em|#dc3b86|#180f15",
+            "detail": "<section > div.pt_48px.md:pt_72px.pb_8px.px_24px > div.ff_body.fw_bold.fs_12px.ls_0.12em> \"In the hunt\" at 12px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.4838800771904355,
+            "key": "contrast|div.pt_48px.md:pt_72px.pb_8px.px_24px > div.d_grid.grid-tc_40px_1fr_auto_auto.ai_baseline.gap_12px > span.ff_display.fw_bold.c_accent|#dc3b86|#180f15",
+            "detail": "<div.pt_48px.md:pt_72px.pb_8px.px_24px > div.d_grid.grid-tc_40px_1fr_auto_auto.ai_baseline.gap_12px > span.ff_display.fw_bold.c_accent> \"−13\" (x2) at 17px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.4838800771904355,
+            "key": "contrast|div.py_18px.bd-b-w_1px.md:bd-b-w_0.border-bottom-style_solid > span.fs_16px.fw_bold.c_text > span.c_accent.fw_bold|#dc3b86|#180f15",
+            "detail": "<div.py_18px.bd-b-w_1px.md:bd-b-w_0.border-bottom-style_solid > span.fs_16px.fw_bold.c_text > span.c_accent.fw_bold> \"3–6\" at 16px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.4838800771904355,
+            "key": "contrast|summary|react-engineer",
+            "detail": "6 more distinct low-contrast pairs are not listed; the worst is 4.48:1."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "human",
+            "ratio": 3.9108765960982335,
+            "key": "contrast|div.d_grid.grid-tc_1fr.md:grid-tc_1fr_1fr_1.2fr.rg_26px > div > span.d_block.fs_12px.fw_bold.ls_0.12em|#dc3b86|#281c24",
+            "detail": "<div.d_grid.grid-tc_1fr.md:grid-tc_1fr_1fr_1.2fr.rg_26px > div > span.d_block.fs_12px.fw_bold.ls_0.12em> \"On rotation\" (x2) at 12px bold: #dc3b86 on #281c24 is 3.91:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "human",
+            "ratio": 4.4838800771904355,
+            "key": "contrast|nav.d_flex.flex-wrap_wrap.cg_18px.rg_0 > a.ff_body.fw_bold.fs_13px.tt_uppercase > span.c_accent.fw_bold|#dc3b86|#180f15",
+            "detail": "<nav.d_flex.flex-wrap_wrap.cg_18px.rg_0 > a.ff_body.fw_bold.fs_13px.tt_uppercase > span.c_accent.fw_bold> \"01\" (x3) at 13px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "line-length",
+            "severity": "error",
+            "owner": "react-engineer",
+            "rank": 88,
+            "key": "line-length|div.pt_48px.md:pt_72px.pb_56px.md:pb_96px > div.d_grid.grid-tc_1fr.md:grid-tc_200px_1fr.cg_32px > p.fs_base.lh_1.6.max-w_62ch.c_text",
+            "detail": "<div.pt_48px.md:pt_72px.pb_56px.md:pb_96px > div.d_grid.grid-tc_1fr.md:grid-tc_200px_1fr.cg_32px > p.fs_base.lh_1.6.max-w_62ch.c_text> \"Spaceman is the LLC I've operated under\" (x3) sets 88 characters on its longest line (6 lines, median 83) at 16px in a 636px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something. Also on /work/fishsticks at 1440px, /work/15th-club at 1440px."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'doug march' moved from (162, 104) in the mockup to (158, 2812) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'doug march' moved from (114, 94) in the mockup to (110, 3060) in the build; crossed the fold"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 42471,
+      "timestamp": "2026-12-05T21:45:31.342Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: At 360px, project index titles overflow their fixed-width grid cell with no wrap and the box does not scroll: \"Twittertale\" needs 188px in a 112px box (76px clipped) and \"Politweets\" needs 172px in a 112px box (60px clipped), in the work index. Size the title to fit the column or let it wrap to a second line.\n- Section 6 — react-engineer: On /work/spaceman (fold 2 of the filmstrip, also /work/fishsticks and /work/15th-club) at 1440"
+      },
+      "durationMs": 172547,
+      "timestamp": "2026-12-05T21:48:23.889Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutBand.tsx",
+          "app/components/generated/CapabilityList.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseHero.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/Colophon.tsx",
+          "app/components/generated/EducationIndex.tsx",
+          "app/components/generated/FeaturedCard.tsx",
+          "app/components/generated/InTheHunt.tsx",
+          "app/components/generated/PersonalStrip.tsx",
+          "app/components/generated/Reveal.tsx",
+          "app/components/generated/ScoreHero.tsx",
+          "app/components/generated/SectionLabel.tsx",
+          "app/components/generated/SignalStrip.tsx",
+          "app/components/generated/TimelineList.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WorkList.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 6,
+      "timestamp": "2026-12-05T21:49:32.490Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 7,
+        "feedback": "**Issues:**\n- Section 10 — react-engineer: At 360px, project index titles overflow their fixed-width grid cell with no wrap and the box does not scroll: \"Twittertale\" needs 188px in a 112px box (76px clipped) and \"Politweets\" needs 172px in a 112px box (60px clipped), in the work index. Size the title to fit the column or let it wrap to a second line.\n- Section 6 — react-engineer: On /work/spaceman (fold 2 of the filmstrip, also /work/fishsticks and /work/15th-club) at 1440px, the Problem/Approa"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 9,
+        "written": 9,
+        "deleted": 0,
+        "merged": 24
+      },
+      "durationMs": 75745,
+      "timestamp": "2026-12-05T21:49:39.635Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.486753656518652,
+            "key": "contrast|div > a.d_grid.ai_baseline.cg_14px.rg_4px > span.ff_display.fw_bold.fs_14px.c_textFaint|#806e77|#fbf7fa",
+            "detail": "<div > a.d_grid.ai_baseline.cg_14px.rg_4px > span.ff_display.fw_bold.fs_14px.c_textFaint> \"01\" (x6) at 14px bold: #806e77 on #fbf7fa is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'doug march' moved from (162, 104) in the mockup to (158, 2812) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'doug march' moved from (114, 94) in the mockup to (110, 3187) in the build; crossed the fold"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 43103,
+      "timestamp": "2026-12-05T21:50:22.738Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 11 — react-engineer: Type Treatment declares `alignment: justified` for the nameplate, explicitly called out by the Art Director as \"flush to both margins across the full three-column width.\" In the render (1440 and tablet/phone alike), both nameplate lines (\"ONE SHOT COVERS\" / \"THE TOP THREE\") are left-aligned and ragged-right, stopping well short of the right edge of the board (roughly 40–50% of the available width) instead of filling it. Line 1, whi",
+        "channel": "cli-vision"
+      },
+      "durationMs": 230009,
+      "timestamp": "2026-12-05T21:54:12.749Z"
+    }
+  ]
+}

@@ -4,35 +4,44 @@ export function CaseMissing() {
   return (
     <section
       className={css({
-        bg: 'bg',
-        paddingBlock: 'clamp(40px, 8vh, 96px)',
-        paddingInline: 'clamp(24px, 6vw, 112px)',
-        textAlign: 'center',
+        bg: 'field',
+        color: 'fieldInk',
+        paddingTop: { base: '34px', md: '48px' },
+        paddingBottom: { base: '40px', md: '64px' },
+        paddingInline: { base: '24px', md: '5vw' },
       })}
     >
       <h1
         className={css({
           fontFamily: 'display',
-          fontStyle: 'italic',
-          fontWeight: 'normal',
-          textStyle: '3xl',
-          color: 'text',
+          fontWeight: 'bold',
+          fontSize: 'clamp(28px, 6vw, 96px)',
+          textTransform: 'uppercase',
+          lineHeight: '1',
+          color: 'fieldInk',
         })}
       >
-        No project by that name.
+        Not on the board
       </h1>
       <a
-        href="/"
+        href="/#work"
         className={css({
           display: 'inline-flex',
           alignItems: 'center',
           minHeight: '44px',
-          marginTop: '4',
-          textStyle: 'sm',
-          color: 'accentAlt',
+          marginTop: '24px',
+          fontWeight: 'bold',
+          fontSize: '13px',
+          letterSpacing: '0.09em',
+          textTransform: 'uppercase',
+          color: 'fieldInk',
+          borderBottomWidth: '2px',
+          borderBottomStyle: 'solid',
+          borderBottomColor: 'accentAlt',
+          _hover: { color: 'fieldInkMuted' },
         })}
       >
-        Back to the index →
+        Back to the work
       </a>
     </section>
   )
