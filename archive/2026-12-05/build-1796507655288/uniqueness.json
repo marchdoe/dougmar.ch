@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-05",
+  "window": 7,
+  "metrics": {
+    "composition": {
+      "raw": 5,
+      "score": 0.5,
+      "nearest": "2026-11-25",
+      "compared": 7
+    },
+    "hue": {
+      "raw": 28,
+      "score": 0.15555555555555556,
+      "nearest": "2026-11-25",
+      "compared": 7
+    },
+    "lane": {
+      "raw": 7,
+      "score": 1,
+      "lastSeen": null,
+      "compared": 7
+    },
+    "shell": {
+      "raw": 4,
+      "score": 0.5714285714285714,
+      "nearest": "2026-11-29",
+      "compared": 7
+    },
+    "geometry": {
+      "raw": 0.5841613792009946,
+      "score": 0.5841613792009946,
+      "nearest": "2026-11-28",
+      "compared": 7
+    },
+    "fidelity": {
+      "raw": 2,
+      "score": 1,
+      "checks": [
+        {
+          "name": "canvas_utilization",
+          "floor": 76,
+          "actual": 100,
+          "met": true
+        },
+        {
+          "name": "color_coverage",
+          "floor": 45,
+          "actual": 55.7,
+          "met": true
+        }
+      ]
+    }
+  },
+  "composite": 0.5819758208845363,
+  "version": 2
+}

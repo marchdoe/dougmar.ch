@@ -1,0 +1,91 @@
+[
+  {
+    "critic": "mockup-precheck",
+    "round": 0,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1796506270943
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 0,
+    "verdict": "REVISE",
+    "feedback": "1. (Judgment 5) On the phone, fold 3 labels FishSticks \"FEATURED\" and gives it \"SAAS · 2025 · DESIGN + BUILD\" and \"Shaped end to end — product interface, design system, and brand — taken from concept to shipped…\". The records make Spaceman the featured project, not FishSticks. They list FishSticks' role as \"Founder & Builder\" and describe it as a spelling-practice tool that imports school PDFs and has voice pronunciation and adaptive quizzes. Use the records' copy and featured flag.\n2. (Judgment 2) The featured block in fold 3 is close to invisible: the title, meta line and description are washed out against the bone ground. Fuchsia bars sit on top of the \"SELECTED WORK\" label, the \"FEATURED\" label and the \"01\" row number in fold 4. These look like scroll-reveal states that never resolved. The page must render fully legible with no animation running.\n3. (Judgment 2) At 1440 the justified nameplate breaks into three lines with huge gaps between words. The eye reads it as two columns, \"ONE / COVERS / TOP\" and \"SHOT / THE / THREE\", so the phrase stops reading as a sentence. Set it as the declared two-line nameplate so each justified line reads straight across.\n4. (Judgment 3) The brief puts the nameplate across all three bays (`grid-column: 1 / -1`) above three equal bays with even rhythm. The mockup instead gives the leader's flood about 46% of the width, puts the header in it, and squeezes the nameplate into bays 2–3. With bays this uneven, the \"three men nearly level\" idea is lost. Restore equal 1fr bays, with the nameplate row above the board.",
+    "channel": "cli-vision",
+    "ts": 1796506296222
+  },
+  {
+    "critic": "mockup-precheck",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "[check 2] Colour coverage measured 32% at 1440x900 against a declared floor of 45%, 13 points under (the margin is 5). Paint more of the first 900px in the day's chromatic tokens (a field, a band, a panel background); near-black, near-white and grey do not count.",
+    "findings": [
+      {
+        "check": 2,
+        "key": "colour",
+        "gap": 13
+      }
+    ],
+    "ts": 1796506525406
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "1. (Judgment 1) This page reads as a rerun of 2026-11-25, the Pistons \"sports-page broadsheet front\". Both are three columns, left-weighted, on a light ground, with heavy caps set justified and a score as the hero over a ruled index. Tonight's 322° magenta is also only about 28° from that night's 350° Detroit red. The hero repeats 2026-11-10's \"one shot clear\" in other words, and the golf-board figure repeats 2026-11-21's \"Three tied at nine under\". Change at least the silhouette or the type register so a returning visitor can't mistake this for 11-25: for example, drop the masthead-over-three-bays front page, or move off heavy justified caps.\n2. (Judgment 2) At 1440 the justified nameplate puts big gaps between words, so the six words group into columns: \"ONE / THE\", \"SHOT / TOP\", \"COVERS / THREE\". Read that way it says \"One the, Shot top, Covers three\", not the phrase. Tighten the word spacing, or set each line as one continuous run, so each line reads left to right as a unit.\n3. (Judgment 6) The header doesn't match `placement: corner`. At 1440 it's a full-width top bar: the lockup is at the left, the numbered nav and metadata are pinned far right, and a hairline rule runs across the page. The declaration asks for one top-left cluster with the nav row under the lockup, the metadata under the nav, and no top bar. Stack them in the corner as the phone version already does.",
+    "channel": "cli-vision",
+    "ts": 1796506545426
+  },
+  {
+    "critic": "mockup-precheck",
+    "round": 2,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1796506788439
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 2,
+    "verdict": "REVISE",
+    "feedback": "1. (Judgment 3, Type Treatment `alignment: justified`) The nameplate \"ONE SHOT COVERS / THE TOP THREE\" is set flush left and fills only about 55% of the board width at 1440. The declaration asks for a two-line nameplate justified to both margins across all three bays. Justify both lines across the full width of the board (set the last line too, e.g. `text-align-last: justify`) so the broadsheet gesture actually appears on the page.\n2. (Judgment 1) This reads as a rerun of 2026-11-25 (\"The Pistons held them to 86\"). Both pages are three columns, left-weighted, with even rhythm and the figure as hero, set in heavy justified type on a light ground, in a red-magenta hue only 28° apart. The hero phrase also repeats 2026-11-21's \"Three tied at nine under\": a leaderboard that is level at the top. Change at least the silhouette, for example board bays of unequal width or a different vertical structure, so a returning visitor doesn't take this for the Pistons front page.\n3. (Judgment 6, Header `height_px: 140`) The corner cluster sits inside a full-width bone band that runs about 245px tall at 1440 before the flood begins. That pushes the board down and reads as a header strip, not a 140px corner cluster. Tighten the lockup, nav and metadata stack to about 140px, or let the fuchsia field run up behind the area to the right of the cluster so it reads as a corner rather than a bar.",
+    "channel": "cli-vision",
+    "ts": 1796506811018
+  },
+  {
+    "critic": "surface-gate",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "/ @360: <div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Twittertale...\" needs 188px and the box is 112px, so 76px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Politweets...\" needs 172px and the box is 112px, so 60px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <a.d_block.md:d_grid.md:grid-tc_1fr.lg:grid-tc_1.1fr_0.9fr > div > h3.ff_display.fw_bold.tt_uppercase.ls_0.004em> holds text wider than its own box: \"Spaceman...\" needs 275px and the box is 264px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Twittertale...\" needs 188px and the box is 112px, so 76px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div > a.d_grid.grid-tc_40px_1fr_auto.ai_baseline.gap_14px > span.ff_display.fw_bold.tt_uppercase.ls_0.01em> holds text wider than its own box: \"Politweets...\" needs 172px and the box is 112px, so 60px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <a.d_block.md:d_grid.md:grid-tc_1fr.lg:grid-tc_1.1fr_0.9fr > div > h3.ff_display.fw_bold.tt_uppercase.ls_0.004em> holds text wider than its own box: \"Spaceman...\" needs 275px and the box is 264px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div.d_grid.grid-tc_1fr.md:grid-tc_1fr_1fr_1.2fr.rg_26px > div > span.d_block.fs_12px.fw_bold.ls_0.12em> \"On rotation\" (x2) at 12px bold: #dc3b86 on #281c24 is 3.91:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale.\n/ @1440: <section#work > div.py_56px.px_24px.md:px_5vw > div.ff_body.fw_bold.fs_12px.ls_0.12em> \"Selected work\" (x2) at 12px bold: #d33981 on #180f15 is 4.16:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <nav.d_flex.flex-wrap_wrap.cg_18px.rg_0 > a.ff_body.fw_bold.fs_13px.tt_uppercase > span.c_accent.fw_bold> \"01\" (x3) at 13px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale.\n/ @360: <section > div.pt_48px.md:pt_72px.pb_8px.px_24px > div.ff_body.fw_bold.fs_12px.ls_0.12em> \"In the hunt\" at 12px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about.\n/ @360: <div.pt_48px.md:pt_72px.pb_8px.px_24px > div.d_grid.grid-tc_40px_1fr_auto_auto.ai_baseline.gap_12px > span.ff_display.fw_bold.c_accent> \"−13\" (x2) at 17px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.py_18px.bd-b-w_1px.md:bd-b-w_0.border-bottom-style_solid > span.fs_16px.fw_bold.c_text > span.c_accent.fw_bold> \"3–6\" at 16px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: 6 more distinct low-contrast pairs are not listed; the worst is 4.48:1.\n/work @360: <div.d_grid.grid-tc_1fr.md:grid-tc_1fr_1fr_1.2fr.rg_26px > div > span.d_block.fs_12px.fw_bold.ls_0.12em> \"On rotation\" (x2) at 12px bold: #dc3b86 on #281c24 is 3.91:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments.\n/work @360: <nav.d_flex.flex-wrap_wrap.cg_18px.rg_0 > a.ff_body.fw_bold.fs_13px.tt_uppercase > span.c_accent.fw_bold> \"01\" (x3) at 13px bold: #dc3b86 on #180f15 is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments.\n/work/spaceman @1440: <div.pt_48px.md:pt_72px.pb_56px.md:pb_96px > div.d_grid.grid-tc_1fr.md:grid-tc_200px_1fr.cg_32px > p.fs_base.lh_1.6.max-w_62ch.c_text> \"Spaceman is the LLC I've operated under\" (x3) sets 88 characters on its longest line (6 lines, median 83) at 16px in a 636px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something. Also on /work/fishsticks at 1440px, /work/15th-club at 1440px.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796507131342
+  },
+  {
+    "critic": "screenshot-critic",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: At 360px, project index titles overflow their fixed-width grid cell with no wrap and the box does not scroll: \"Twittertale\" needs 188px in a 112px box (76px clipped) and \"Politweets\" needs 172px in a 112px box (60px clipped), in the work index. Size the title to fit the column or let it wrap to a second line.\n- Section 6 — react-engineer: On /work/spaceman (fold 2 of the filmstrip, also /work/fishsticks and /work/15th-club) at 1440px, the Problem/Approach/Outcome copy sits in a ~636px column running to 88 characters per line, over the 80-char limit, while the rest of that row is left empty. Cap the block at ~45–50ch and give the vacated width beside it a role instead of leaving it dead.\n- Section 10 — react-engineer: Also at 360px, the \"Spaceman\" project title clips 11px of its own box in the same index — part of the same title-overflow pattern as Twittertale/Politweets above; fix the title sizing/wrap rule once for all index rows rather than per-title.\n- Section 3 — react-engineer: In dark scheme, accent-fuchsia labels and figures (\"On rotation,\" \"Selected work,\" the \"01/02/03\" nav numerals, the \"−13\" figures, the \"3–6\" score) sit at 3.91–4.48:1 against their dark grounds across home, /about and every case study, under the 4.5:1 floor. Move these to a token that clears 4.5:1 on dark, or lighten the ground behind them.\n===END===",
+    "channel": "cli-vision",
+    "ts": 1796507303889
+  },
+  {
+    "critic": "surface-gate",
+    "round": 2,
+    "verdict": "SHIP",
+    "feedback": "/ @1440: <div > a.d_grid.ai_baseline.cg_14px.rg_4px > span.ff_display.fw_bold.fs_14px.c_textFaint> \"01\" (x6) at 14px bold: #806e77 on #fbf7fa is 4.48:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796507422738
+  },
+  {
+    "critic": "screenshot-critic",
+    "round": "final",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 11 — react-engineer: Type Treatment declares `alignment: justified` for the nameplate, explicitly called out by the Art Director as \"flush to both margins across the full three-column width.\" In the render (1440 and tablet/phone alike), both nameplate lines (\"ONE SHOT COVERS\" / \"THE TOP THREE\") are left-aligned and ragged-right, stopping well short of the right edge of the board (roughly 40–50% of the available width) instead of filling it. Line 1, which is not the final line, should stretch via word-spacing to the full container width under standard `text-align: justify`; it does not. This should render as a true justified block flush to both the left and right edges of the three-column board, as specced.\n===END===",
+    "channel": "cli-vision",
+    "ts": 1796507652748
+  },
+  {
+    "critic": "ship-gate",
+    "verdict": "SHIPPED-WITH-FAULTS",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 11 — react-engineer: Type Treatment declares `alignment: justified` for the nameplate, explicitly called out by the Art Director as \"flush to both margins across the full three-column width.\" In the render (1440 and tablet/phone alike), both nameplate lines (\"ONE SHOT COVERS\" / \"THE TOP THREE\") are left-aligned and ragged-right, stopping well short of the right edge of the board (roughly 40–50% of the available width) instead of filling it. Line 1, which is not the final line, should stretch via word-spacing to the full container width under standard `text-align: justify`; it does not. This should render as a true justified block flush to both the left and right edges of the three-column board, as specced.\n===END===",
+    "ts": 1796507652749
+  }
+]

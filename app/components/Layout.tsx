@@ -10,12 +10,12 @@ export function Layout({ children }: { children: ReactNode }) {
         bg: 'bg',
         color: 'text',
         fontFamily: 'body',
+        lineHeight: '1.5',
         minHeight: '100vh',
-        overflowX: 'hidden',
       })}
     >
       <Sidebar />
-      <div>{children}</div>
+      <main>{children}</main>
       <Colophon />
     </div>
   )

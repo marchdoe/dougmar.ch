@@ -1,150 +1,98 @@
 import { css } from '../../../styled-system/css'
 import type { projects } from '../../content/projects'
-import { ZoneHead } from './ZoneHead'
+import { CaseLinks } from './CaseLinks'
+import { Reveal } from './Reveal'
 
 type Project = (typeof projects)[number]
-type Link = { label: string; href: string }
-
-function CaseAside({ project }: { project: Project }) {
-  const links = [
-    { label: 'Visit live', href: project.liveUrl },
-    { label: 'Source', href: project.githubUrl },
-  ].filter((l): l is Link => typeof l.href === 'string' && l.href.length > 0)
-  return (
-    <aside className={css({ display: 'flex', flexDirection: 'column', gap: '4', paddingTop: '4' })}>
-      <span
-        className={css({
-          textStyle: '2xs',
-          fontWeight: 'bold',
-          letterSpacing: 'wider',
-          textTransform: 'uppercase',
-          color: 'textFaint',
-        })}
-      >
-        Stack
-      </span>
-      <ul
-        className={css({
-          listStyle: 'none',
-          margin: '0',
-          padding: '0',
-          display: 'flex',
-          flexWrap: 'wrap',
-          gap: '2',
-        })}
-      >
-        {(project.stack ?? []).map((s) => (
-          <li
-            key={s}
-            className={css({
-              textStyle: 'sm',
-              color: 'text',
-              borderWidth: '1px',
-              borderStyle: 'solid',
-              borderColor: 'border',
-              paddingInline: '2',
-              paddingBlock: '1',
-            })}
-          >
-            {s}
-          </li>
-        ))}
-      </ul>
-      {links.map((l) => (
-        <a
-          key={l.href}
-          href={l.href}
-          className={css({
-            display: 'inline-flex',
-            alignItems: 'center',
-            minHeight: '44px',
-            textStyle: '2xs',
-            fontWeight: 'bold',
-            letterSpacing: 'wide',
-            textTransform: 'uppercase',
-            color: 'accentAlt',
-          })}
-        >
-          {l.label} →
-        </a>
-      ))}
-    </aside>
-  )
-}
 
 export function CaseBody({ project }: { project: Project }) {
-  const rows = [
-    { k: 'Problem', v: project.problem },
-    { k: 'Approach', v: project.approach },
-    { k: 'Outcome', v: project.outcome },
-    { k: 'Overview', v: project.description },
-  ].filter((r) => Boolean(r.v))
+  const lede = project.description ?? project.problem ?? ''
+  const blocks = [
+    { label: 'Problem', text: project.problem ?? '' },
+    { label: 'Approach', text: project.approach ?? '' },
+    { label: 'Outcome', text: project.outcome ?? '' },
+  ].filter((block) => block.text !== '')
+  const stack = project.stack ?? []
   return (
-    <section
-      className={css({
-        bg: 'bgAlt',
-        paddingBlock: 'clamp(40px, 8vh, 96px)',
-        paddingInline: 'clamp(24px, 6vw, 112px)',
-        '@supports (animation-timeline: view())': {
-          animationName: 'rise',
-          animationTimeline: 'view()',
-          animationRange: 'entry 0% entry 40%',
-          animationFillMode: 'both',
-        },
-      })}
-    >
-      <ZoneHead label="The work" count={`${project.type}, ${project.year}`} />
+    <Reveal label="Case study">
       <div
         className={css({
-          display: 'grid',
-          gridTemplateColumns: { base: 'minmax(0, 1fr)', lg: 'minmax(0, 3fr) minmax(0, 1fr)' },
-          columnGap: '7',
-          rowGap: '5',
+          paddingTop: { base: '48px', md: '72px' },
+          paddingBottom: { base: '56px', md: '96px' },
+          paddingInline: { base: '24px', md: '5vw' },
         })}
       >
-        <div>
-          {rows.map((r) => (
-            <div
-              key={r.k}
+        <p className={css({ textStyle: 'lede', maxWidth: '48ch', color: 'text' })}>{lede}</p>
+        {blocks.map((block) => (
+          <div
+            key={block.label}
+            className={css({
+              display: 'grid',
+              gridTemplateColumns: { base: '1fr', md: '200px minmax(0, 1fr)', lg: '1fr 2fr' },
+              columnGap: '32px',
+              rowGap: '8px',
+              marginTop: '64px',
+              paddingTop: '20px',
+              borderTopWidth: '1px',
+              borderTopStyle: 'solid',
+              borderTopColor: 'borderStrong',
+            })}
+          >
+            <span
               className={css({
-                display: 'grid',
-                gridTemplateColumns: { base: 'minmax(0, 1fr)', md: '150px minmax(0, 1fr)' },
-                columnGap: '5',
-                rowGap: '2',
-                paddingBlock: '5',
-                borderBottomWidth: '1px',
-                borderBottomStyle: 'solid',
-                borderBottomColor: 'border',
+                fontFamily: { base: 'body', lg: 'display' },
+                fontSize: { base: '12px', lg: 'xl' },
+                fontWeight: 'bold',
+                letterSpacing: { base: '0.12em', lg: '0.01em' },
+                textTransform: 'uppercase',
+                lineHeight: 'tight',
+                color: { base: 'accent', _dark: 'accentAlt' },
               })}
             >
-              <h2
-                className={css({
-                  fontFamily: 'body',
-                  textStyle: '2xs',
-                  fontWeight: 'bold',
-                  letterSpacing: 'wider',
-                  textTransform: 'uppercase',
-                  color: 'accent',
-                })}
-              >
-                {r.k}
-              </h2>
-              <p
-                className={css({
-                  fontFamily: 'display',
-                  textStyle: 'lede',
-                  lineHeight: 'normal',
-                  color: 'text',
-                  maxWidth: '52ch',
-                })}
-              >
-                {r.v}
-              </p>
-            </div>
+              {block.label}
+            </span>
+            <p
+              className={css({
+                fontSize: 'base',
+                lineHeight: '1.6',
+                maxWidth: '48ch',
+                color: 'text',
+              })}
+            >
+              {block.text}
+            </p>
+          </div>
+        ))}
+        <div
+          className={css({
+            display: 'flex',
+            flexWrap: 'wrap',
+            rowGap: '2',
+            columnGap: '2',
+            marginTop: '48px',
+          })}
+        >
+          {stack.map((item) => (
+            <span
+              key={item}
+              className={css({
+                fontSize: 'sm',
+                fontWeight: 'bold',
+                letterSpacing: '0.06em',
+                textTransform: 'uppercase',
+                paddingBlock: '1',
+                paddingInline: '3',
+                borderWidth: '1px',
+                borderStyle: 'solid',
+                borderColor: 'border',
+              })}
+            >
+              {item}
+            </span>
           ))}
         </div>
-        <CaseAside project={project} />
+        <CaseLinks project={project} />
       </div>
-    </section>
+    </Reveal>
   )
 }
