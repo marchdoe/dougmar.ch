@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { css } from '../../styled-system/css'
 import { Sidebar } from './Sidebar'
-import { Colophon } from './generated/Colophon'
+import { SiteFooter } from './generated/SiteFooter'
 
 export function Layout({ children }: { children: ReactNode }) {
   return (
@@ -10,13 +10,12 @@ export function Layout({ children }: { children: ReactNode }) {
         bg: 'bg',
         color: 'text',
         fontFamily: 'body',
-        lineHeight: '1.5',
         minHeight: '100vh',
       })}
     >
       <Sidebar />
       <main>{children}</main>
-      <Colophon />
+      <SiteFooter />
     </div>
   )
 }
