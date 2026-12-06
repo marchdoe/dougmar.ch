@@ -16,7 +16,7 @@ export function AboutPersonal() {
         })}
       >
         <Tile lab="Holes in one" fig={String(personal.holesInOne)} isTall>
-          <p className={tileSub}>Aces on the card, every one witnessed.</p>
+          <p className={tileSub}>Aces on the card.</p>
         </Tile>
         <Tile lab="Sport" fig={personal.sport}>
           <p className={tileSub}>The game behind the scoreboard on the home page.</p>

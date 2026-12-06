@@ -18,7 +18,7 @@ const TILES = [
     text: '3.8% lit. The field overhead held nearly empty.',
   },
   {
-    lab: 'Round',
+    lab: 'Leader',
     fig: '−19',
     tall: false,
     caret: false,
