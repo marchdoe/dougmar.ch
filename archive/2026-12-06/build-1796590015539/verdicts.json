@@ -1,0 +1,53 @@
+[
+  {
+    "critic": "mockup-precheck",
+    "round": 0,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1796589068423
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 0,
+    "verdict": "APPROVE",
+    "feedback": "The design works because of its two colour planes: the leaderboard climbs away from Scheffler's −19 across the empty dark-teal field, then CLEAR lands flush left on the chartreuse plane in the lower third. That makes the three-shot gap something you see on the page. On the phone, CLEAR, the deck and the −19 line all fit in the first fold, and the zones run in the declared order. All the work-index entries match the records.",
+    "channel": "cli-vision",
+    "ts": 1796589090810
+  },
+  {
+    "critic": "surface-gate",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "/about @1440: 340 characters of running copy set at 54px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase.\n/about @1440: 340 characters of running copy set at 54px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase.\n/ @360: <div.d_grid.gap_4px.mb_64px > div.bg_surface.bd-w_1px.border-style_solid.bd-c_borderStrong > span.ff_display.fs_2xs.ls_0.12em.tt_uppercase> \"Market · SPY\" (x3) at 12px: #6c7f20 on #eef4f3 is 4.01:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/about @360: <div.d_grid.gap_4px > div.bg_surface.bd-w_1px.border-style_solid.bd-c_borderStrong > span.ff_display.fs_2xs.ls_0.12em.tt_uppercase> \"Holes in one\" (x4) at 12px: #6c7f20 on #eef4f3 is 4.01:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <div.pos_relative.d_flex.lg:d_block.flex-d_column > section.pt_40px.lg:pt_0.pb_56px.lg:pb_48px > div.ff_display.fs_2xs.ls_0.14em.tt_uppercase> \"Hero World Challenge · in progress\" at 12px: #6c7f20 on #f7fae8 is 4.21:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <section.pt_40px.lg:pt_0.pb_56px.lg:pb_48px > div.d_grid.grid-tc_34px_1fr_auto.lg:grid-tc_auto_auto_auto.ai_baseline > span.ff_display.fs_2xs.ls_0.04em.fv-num_ta> \"01\" at 12px: #6c7f20 on #f7fae8 is 4.21:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <main > section.pt_56px.px_7vw.lg:px_6vw > div.ff_display.fs_2xs.ls_0.14em.tt_uppercase> \"Work · index\" at 12px: #6c7f20 on #f7fae8 is 4.21:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about.\n/ @360: <div.d_flex.flex-wrap_wrap.rg_8px.cg_28px > span > span.c_accent.ff_display.fs_2xs.ls_0.08em> \"On rotation\" (x5) at 12px: #6c7f20 on #f7fae8 is 4.21:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale.\n/ @360: 6 more distinct low-contrast pairs are not listed; the worst is 4.21:1.\n/work @360: <div.d_flex.flex-wrap_wrap.rg_8px.cg_28px > span > span.c_accent.ff_display.fs_2xs.ls_0.08em> \"On rotation\" (x5) at 12px: #6c7f20 on #f7fae8 is 4.21:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments.\n/work @360: <div.d_flex.flex-wrap_wrap.rg_8px.cg_28px > span > a.d_inline-flex.ai_center.jc_center.min-h_44px> \"hello@dougmar.ch\" (x3) at 14.5px: #6c7f20 on #f7fae8 is 4.21:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796589398377
+  },
+  {
+    "critic": "screenshot-critic",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5 — react-engineer: On `/about` at 1440px (both schemes), a 340-character running paragraph (\"I work at the intersection of design and engineering...\") is set at 54px, above the 48px display-step ceiling. A paragraph at display size reads as a wall, not a hero; set this copy at the body step and reserve the display step for an actual phrase/headline.\n- Section 3 — react-engineer: Multiple micro-labels in light scheme at 360px (\"Market · SPY\", \"Holes in one\", \"Hero World Challenge · in progress\", position numbers, \"Work · index\", \"On rotation\", the email link) render `#6c7f20` on `#eef4f3`/`#f7fae8`, landing at 4.01–4.21:1, under the 4.5:1 minimum for 12–14.5px text. This repeats across home, about, work, and every case study — it's a token problem, not an isolated miss; deepen the muted-accent token or lighten its ground so it clears 4.5:1 site-wide.\n===END===",
+    "channel": "cli-vision",
+    "ts": 1796589629701
+  },
+  {
+    "critic": "surface-gate",
+    "round": 2,
+    "verdict": "SHIP",
+    "feedback": "app/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796589732315
+  },
+  {
+    "critic": "screenshot-critic",
+    "round": "final",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 6 — react-engineer: On `/work/spaceman`, the Problem and Approach paragraphs (fold 1 of 2) and the Outcome paragraph (fold 2 of 2) each sit in a column of roughly 35-40% of the 1440 viewport width, with the right 60%+ of every row left as plain, inactive cream background, repeated fold after fold. The masthead (SPACEMAN title + metadata table) commits the full canvas, but the body sections don't: this is the \"dead canvas\" pattern the spec calls out by name — body copy at left, the rest of the row empty, fold after fold. The column should run wider or share the row with a second active zone (pull quote, stack list, large metadata) rather than leaving the right half of the page empty under a committed masthead.\n===END===",
+    "channel": "cli-vision",
+    "ts": 1796590012186
+  },
+  {
+    "critic": "ship-gate",
+    "verdict": "SHIPPED-WITH-FAULTS",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 6 — react-engineer: On `/work/spaceman`, the Problem and Approach paragraphs (fold 1 of 2) and the Outcome paragraph (fold 2 of 2) each sit in a column of roughly 35-40% of the 1440 viewport width, with the right 60%+ of every row left as plain, inactive cream background, repeated fold after fold. The masthead (SPACEMAN title + metadata table) commits the full canvas, but the body sections don't: this is the \"dead canvas\" pattern the spec calls out by name — body copy at left, the rest of the row empty, fold after fold. The column should run wider or share the row with a second active zone (pull quote, stack list, large metadata) rather than leaving the right half of the page empty under a committed masthead.\n===END===",
+    "ts": 1796590012186
+  }
+]

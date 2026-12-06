@@ -4,6 +4,8 @@ import { BrandLockup } from '../components/BrandLockup'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
 
+const line = css({ display: 'block' })
+
 function OgCard() {
   return (
     <div
@@ -11,7 +13,7 @@ function OgCard() {
         position: 'fixed',
         inset: '0',
         zIndex: '9999',
-        bg: 'field',
+        bg: 'bg',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -21,49 +23,48 @@ function OgCard() {
         className={css({
           width: '1200px',
           height: '630px',
-          bg: 'field',
-          color: 'fieldInk',
+          flexShrink: '0',
+          bg: 'bg',
           display: 'flex',
           flexDirection: 'column',
-          justifyContent: 'space-between',
-          paddingTop: '64px',
-          paddingBottom: '72px',
-          paddingInline: '72px',
         })}
       >
-        <BrandLockup
-          variant="stacked-md"
-          mode="original"
-          className={css({ alignSelf: 'flex-start', color: 'fieldInk' })}
-        />
-        <div>
-          <div
-            className={css({
-              fontFamily: 'body',
-              fontWeight: 'bold',
-              fontSize: '20px',
-              letterSpacing: '0.12em',
-              textTransform: 'uppercase',
-              color: 'fieldInkMuted',
-              marginBottom: '20px',
-            })}
-          >
-            Hero World Challenge · Albany
-          </div>
-          <div
+        <div
+          className={css({
+            height: '190px',
+            paddingTop: '56px',
+            paddingInline: '64px',
+            color: 'text',
+          })}
+        >
+          <BrandLockup variant="horizontal-md" mode="original" />
+        </div>
+        <div
+          className={css({
+            flex: '1',
+            bg: 'field',
+            color: 'fieldInk',
+            paddingInline: '64px',
+            paddingBlock: '56px',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'flex-end',
+          })}
+        >
+          <h1
             className={css({
               fontFamily: 'display',
               fontWeight: 'bold',
-              fontSize: '76px',
-              lineHeight: '1.04',
-              letterSpacing: '0.005em',
+              fontSize: '92px',
+              lineHeight: '0.94',
+              letterSpacing: '-0.01em',
               textTransform: 'uppercase',
               color: 'fieldInk',
             })}
           >
-            <span className={css({ display: 'block' })}>One shot covers</span>
-            <span className={css({ display: 'block' })}>the top three</span>
-          </div>
+            <span className={line}>Nineteen under.</span>
+            <span className={line}>Three clear.</span>
+          </h1>
         </div>
       </div>
     </div>

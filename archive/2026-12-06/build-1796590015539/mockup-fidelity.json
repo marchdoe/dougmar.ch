@@ -1,0 +1,158 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is 'clear' (81px); in build it is 'clear' (81px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "nineteen under three clear",
+                "mockupPx": 28
+              }
+            ],
+            "leader": {
+              "text": "clear",
+              "mockupPx": 81
+            },
+            "buildLeader": {
+              "text": "clear",
+              "buildPx": 81,
+              "mockupPx": 81
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'-16' moved from (315, 590) in the mockup to (315, 651) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'-15' moved from (315, 643) in the mockup to (315, 704) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'young' moved from (98, 593) in the mockup to (98, 654) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'si woo' moved from (104, 646) in the mockup to (104, 707) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 360px: 'clear' still leads, but the mockup's 'nineteen under three clear' (28px) fell out of the build's three largest texts. Restore the mockup's sizes."
+      ]
+    },
+    {
+      "round": 2,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is 'clear' (81px); in build it is 'clear' (81px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "nineteen under three clear",
+                "mockupPx": 28
+              }
+            ],
+            "leader": {
+              "text": "clear",
+              "mockupPx": 81
+            },
+            "buildLeader": {
+              "text": "clear",
+              "buildPx": 81,
+              "mockupPx": 81
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'-16' moved from (315, 590) in the mockup to (315, 651) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'-15' moved from (315, 643) in the mockup to (315, 704) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'young' moved from (98, 593) in the mockup to (98, 654) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'si woo' moved from (104, 646) in the mockup to (104, 707) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 360px: 'clear' still leads, but the mockup's 'nineteen under three clear' (28px) fell out of the build's three largest texts. Restore the mockup's sizes."
+      ]
+    }
+  ]
+}
