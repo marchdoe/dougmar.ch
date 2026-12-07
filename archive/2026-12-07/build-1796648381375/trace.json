@@ -1,0 +1,1707 @@
+{
+  "date": "2026-12-07",
+  "startedAt": "2026-12-07T12:19:11.480Z",
+  "completedAt": "2026-12-07T12:59:47.547Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 0,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Monday",
+          "is_weekend": false,
+          "day_index": 1
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "RinDig/icm-architect/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "sponsors/Niko1221",
+              "description": "",
+              "language": "C++",
+              "stars": null
+            },
+            {
+              "name": "bitcoin/bitcoin/stargazers",
+              "description": "",
+              "language": "C++",
+              "stars": null
+            },
+            {
+              "name": "thesysdev/openui/stargazers",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            },
+            {
+              "name": "sponsors/Infisical",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "Hero World Challenge",
+          "status": "Final",
+          "leaders": [
+            {
+              "name": "Scottie Scheffler",
+              "position": "1",
+              "score": "-22"
+            },
+            {
+              "name": "Cameron Young",
+              "position": "2",
+              "score": "-20"
+            },
+            {
+              "name": "Si Woo Kim",
+              "position": "3",
+              "score": "-14"
+            },
+            {
+              "name": "Xander Schauffele",
+              "position": "4",
+              "score": "-14"
+            },
+            {
+              "name": "Sam Burns",
+              "position": "5",
+              "score": "-14"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "RCE Exploit in TeamViewer",
+              "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+              "score": 74,
+              "by": "gaybees"
+            },
+            {
+              "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+              "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+              "score": 66,
+              "by": "quintussss"
+            },
+            {
+              "title": "The smooth 4D Poincaré conjecture is apparently false",
+              "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+              "score": 15,
+              "by": "goatley"
+            },
+            {
+              "title": "Hardware design rules you should never break",
+              "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+              "score": 332,
+              "by": "teleforce"
+            },
+            {
+              "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+              "url": "https://wasmdroid.dev/",
+              "score": 32,
+              "by": "lucamark"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": []
+        },
+        "lunar": {
+          "phase": "new moon",
+          "illumination": 0.015,
+          "days_into_cycle": 28.36
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "728.0800",
+          "change": "-11.1000",
+          "change_percent": "-1.5017%",
+          "direction": "down"
+        },
+        "music": {
+          "bands": [
+            "My Morning Jacket",
+            "The War on Drugs",
+            "Guided by Voices"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks - CNBC",
+              "source": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+            },
+            {
+              "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy - NPR",
+              "source": "NPR",
+              "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
+            },
+            {
+              "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages - AP News",
+              "source": "Associated Press",
+              "url": "https://apnews.com/article/pakistan-canadian-mining-suspended-operations-hostages-balochistan-393310f09bc2832fe97034adbdd437a1"
+            },
+            {
+              "title": "Fort Hood shooting survivors describe finding closure, justice after execution - The Washington Post",
+              "source": "The Washington Post",
+              "url": "https://www.washingtonpost.com/nation/2026/12/05/fort-hood-shooting-survivors-describe-finding-closure-justice-after-execution/"
+            },
+            {
+              "title": "Nvidia, look away. Intel just launched a Super GPU before you did - Digital Trends",
+              "source": "Digital Trends",
+              "url": "https://www.digitaltrends.com/computing/nvidia-look-away-intel-just-launched-a-super-gpu-before-you-did/"
+            }
+          ]
+        },
+        "quote": {
+          "text": "I can live without money, but I cannot live without love.",
+          "author": "Judy Garland"
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 7,
+          "day_of_year": 341,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "Product design in an AI world",
+              "url": "https://hcokim.com/ai-design",
+              "source": "hcokim.com",
+              "description": "Mass production still leaves room for taste, why I won’t miss the busywork, and how AI moves designers up a level."
+            },
+            {
+              "title": "Polykatamari",
+              "url": "https://polykatamari.bisks.net/",
+              "source": "polykatamari.bisks.net",
+              "description": "Roll up the world. Every pickup adds a vertex to your polyhedron until you’re a perfect sphere."
+            },
+            {
+              "title": "Designing Google for the AI era",
+              "url": "https://design.google/library/google-ai-era-visual-identity",
+              "source": "design.google",
+              "description": "How Google crafted a unified visual language for the AI era, blending hue-shifted colors, dynamic icons, and refined typography."
+            },
+            {
+              "title": "Every AI word of 2026",
+              "url": "https://armanckeser.com/writing/ai-words-2026",
+              "source": "armanckeser.com",
+              "description": "Words on Hacker News, GitHub and AI Engineer talks since 2023, and which ones are still growing"
+            },
+            {
+              "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
+              "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d",
+              "source": "uxdesign.cc",
+              "description": "Intuition was always treated as the second-best kind of knowing. Now AI is learning it from itself."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": "2026-12-06T18:00Z",
+              "result": "win",
+              "score": "20-12"
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:22",
+          "sunset": "16:43",
+          "daylight_hours": 9.3
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Patchy rain nearby",
+          "temp_f": 58.9,
+          "temp_c": 15,
+          "humidity": 92,
+          "wind_mph": 11,
+          "wind_dir": "WSW",
+          "feels_like_f": 54.9
+        },
+        "date": "2026-12-07"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-07T12:19:11.523Z"
+    },
+    {
+      "name": "art-director",
+      "phase": 1,
+      "input": {
+        "compositionMandate": "## Composition Mandate\n\nRecency is tracked per axis, not per whole tuple: a value used on any of the last 3 builds is discouraged for that axis. The starting values below are derived from today's date — they are a specific place to begin, not an instruction.\n\n- **columns** — start from `single` (avoid `masonry`, `three`, `irregular-twelve`)\n- **axis** — start from `diagonal` (avoid `radial`, `horizontal`, `vertical`)\n- **symmetry** — start from `right-weighted` (avoid `broken`, `left-weighted`, "
+      },
+      "output": {
+        "hero_copy": "Deep in both. Not a generalist.",
+        "archetype": "an artifact nameplate on a winter void, client roster as the evidence",
+        "composition": {
+          "columns": "single",
+          "axis": "diagonal",
+          "symmetry": "right-weighted",
+          "hero_zone": "edge-bound",
+          "density": "crowded",
+          "rhythm": "interrupted",
+          "shell_posture": "footer-only",
+          "field_ratio": "type-dominant",
+          "collapse": "reorder",
+          "hero_object": "artifact"
+        },
+        "mobile": {
+          "carrier": "At 360 the diagonal and the left stratum are gone; the client roster stacks directly under the name as a flush vertical index, and that roster is what proves the claim.",
+          "first_fold": "\"Spaceman\" at 4xl, the hero phrase \"Deep in both. Not a generalist.\" as its caption, and the first two client rows.",
+          "order": "brand mark, Spaceman title, caption (hero phrase), client roster, signal stratum, site callout, footer index",
+          "hero_step_360": "4xl",
+          "nav_360": "mark stays top-left of the hero; the footer index band stacks full-width at the foot, same vertical list."
+        },
+        "chassisId": "big-shoulders-atkinson",
+        "specLength": 4520,
+        "specPreview": "### 1. Color Specification\n- **Primary hue**: 206° steel cobalt. Inside the mandate's 195–240° cool-blue target. Winter, new moon at 1.5% illumination, nine hours of daylight: a deep-dark field with one cold saturated blue is the honest palette, and cobalt reads as engineering-precise rather than decorative.\n- **Neutral palette** (blue-tinted): 50 `#EEF2F7`, 100 `#DCE4EE`, 200 `#BDC9D9`, 300 `#9DADC2`, 400 `#8495AB`, 500 `#5E7089`, 600 `#47576E`, 700 `#313F53`, 800 `#1B2434`, 900 `#0B101A`\n- **A",
+        "selfCheck": "1. Hero quotability: Yes — \"Deep in both. Not a generalist.\" stands alone as a claim, screenshot-worthy, not a descriptive label.\n2. Because-of chain: Yes — artifact object because the line is a claim needing evidence; big-shoulders because a nameplate needs athletic condensed scale; dark-void cobal"
+      },
+      "durationMs": 373157,
+      "timestamp": "2026-12-07T12:25:24.696Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 4) At 360 the reorder did not happen. Fold 1 of 5 is the whole cobalt signal stratum: dateline, golf, Lions, SPY, weather, moon and the rotation line. \"Spaceman\" only appears at the top of fold 2, with the caption and the roster below it. Apply the declared `order` (brand mark, Spaceman, caption, client roster, then signal stratum) so fold 1 holds \"Spaceman\" at 4xl, \"Deep in both. Not a generalist.\" and the first two client rows, as `first_fold` requires.\n2. (Judgment 2) At 360 the "
+      },
+      "durationMs": 551338,
+      "timestamp": "2026-12-07T12:34:38.383Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. Judgment 2: The Nature Conservancy logo tile is broken at both widths. In the second roster row of the 1440 first fold, and in fold 1 of 5 at 360, the green disc sits on top of the wordmark, so it reads \"The N ture Conserv ncy\". This logo is part of the evidence for the claim, and right now it looks like a broken asset. Show the logo at its own aspect ratio inside the tile, with no crop or squeeze, so the full name reads. If it won't fit, widen the tile or swap in the mono version of the logo"
+      },
+      "durationMs": 562002,
+      "timestamp": "2026-12-07T12:44:00.386Z"
+    },
+    {
+      "name": "mockup-patch",
+      "phase": 2,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "edits": 2,
+        "bytes": 48079
+      },
+      "durationMs": 99597,
+      "timestamp": "2026-12-07T12:45:39.983Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 2) The Nature Conservancy logo tile in the client roster looks broken at both widths. It reads \"TheN ture Conserv ncy\": the \"a\" glyphs are missing and a green disc sits over the wordmark. It is in the first fold at 1440 and at 360, right under the claim it is meant to prove. Replace it with the correct asset, or set the name in type without a logo tile, as the Zeldman and WorkAround rows would need anyway.\n2. (Judgments 2 and 5) The small metadata face draws a slashed zero, and at `"
+      },
+      "durationMs": 137196,
+      "timestamp": "2026-12-07T12:46:17.582Z"
+    },
+    {
+      "name": "mockup-round-shipped",
+      "phase": 2,
+      "input": {
+        "rounds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "output": {
+        "round": 2,
+        "latest": 2,
+        "shortfalls": [
+          {
+            "round": 0,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 0,
+            "total": 0
+          },
+          {
+            "round": 1,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 0,
+            "total": 0
+          },
+          {
+            "round": 2,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 0,
+            "total": 0
+          }
+        ],
+        "reason": "the critic never approved; the latest round has the smallest shortfall (round 0 0, round 1 0, round 2 0)"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-07T12:46:17.583Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 3152,
+        "briefLength": 8132,
+        "mockupLength": 48079
+      },
+      "output": {
+        "files": [
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/Label.tsx",
+          "app/components/generated/HeroGrid.tsx",
+          "app/components/generated/SignalRow.tsx",
+          "app/components/generated/SignalStratum.tsx",
+          "app/components/generated/ClientRoster.tsx",
+          "app/components/generated/HeroPlate.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/AboutPlate.tsx",
+          "app/components/generated/AboutStratum.tsx",
+          "app/components/generated/caseFields.tsx",
+          "app/components/generated/CaseHeader.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 268591,
+      "timestamp": "2026-12-07T12:50:46.238Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutPlate.tsx",
+          "app/components/generated/AboutStratum.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseHeader.tsx",
+          "app/components/generated/ClientRoster.tsx",
+          "app/components/generated/HeroGrid.tsx",
+          "app/components/generated/HeroPlate.tsx",
+          "app/components/generated/Label.tsx",
+          "app/components/generated/SignalRow.tsx",
+          "app/components/generated/SignalStratum.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/caseFields.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutCapabilities.tsx",
+          "app/components/generated/AboutHeader.tsx",
+          "app/components/generated/AboutPersonal.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/HeroBoard.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/Reveal.tsx",
+          "app/components/generated/SectionLabel.tsx",
+          "app/components/generated/SignalTiles.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/Tile.tsx",
+          "app/components/generated/WorkHeader.tsx",
+          "app/components/generated/WorkMissing.tsx",
+          "app/components/generated/projectFields.ts"
+        ]
+      },
+      "durationMs": 16,
+      "timestamp": "2026-12-07T12:50:46.254Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-07T12:50:57.893Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 17,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"WorkAround...\" needs 230px and the box is 157px, so 73px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"The Nature Conservancy...\" needs 222px and the box is 157px, so 65px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"Framebridge...\" needs 213px and the box is 157px, so 56px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman →' is a 138x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Read the Spaceman case →' is a 210x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"WorkAround...\" needs 230px and the box is 157px, so 73px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"The Nature Conservancy...\" needs 222px and the box is 157px, so 65px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"Framebridge...\" needs 213px and the box is 157px, so 56px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman →' is a 138x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Read the Spaceman case →' is a 210x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "running-copy",
+            "severity": "error",
+            "detail": "340 characters of running copy set at 52px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "running-copy",
+            "severity": "error",
+            "detail": "340 characters of running copy set at 52px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "running-copy",
+            "severity": "error",
+            "detail": "340 characters of running copy set at 110px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "running-copy",
+            "severity": "error",
+            "detail": "340 characters of running copy set at 110px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"WorkAround...\" needs 230px and the box is 157px, so 73px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"The Nature Conservancy...\" needs 222px and the box is 157px, so 65px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"Framebridge...\" needs 213px and the box is 157px, so 56px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman →' is a 138x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"WorkAround...\" needs 230px and the box is 157px, so 73px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"The Nature Conservancy...\" needs 222px and the box is 157px, so 65px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.w_100%.mt_34px.bd-t-w_1px.border-top-style_solid > a.d_flex.ai_center.jc_flex-end.gap_20px > span.ff_display.fw_bold.fv_small-caps.ls_wide> holds text wider than its own box: \"Framebridge...\" needs 213px and the box is 157px, so 56px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman →' is a 138x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit FishSticks →' is a 139x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit FishSticks →' is a 139x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit 15th Club →' is a 132x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit 15th Club →' is a 132x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit dougmar.ch →' is a 148x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit dougmar.ch →' is a 148x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "line-length",
+            "severity": "error",
+            "owner": "react-engineer",
+            "rank": 89,
+            "key": "line-length|section.bg_bgAlt.bd-t-w_1px.border-top-style_solid.bd-t-c_borderStrong > div.d_grid.grid-tc_1fr.cg_7.rg_3 > p.textStyle_base.c_text.max-w_60ch",
+            "detail": "<section.bg_bgAlt.bd-t-w_1px.border-top-style_solid.bd-t-c_borderStrong > div.d_grid.grid-tc_1fr.cg_7.rg_3 > p.textStyle_base.c_text.max-w_60ch> \"A mobile-first cross-platform golf app t\" sets 89 characters on its longest line (2 lines, median 89) at 16px in a 622px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something. Also on /work/spaceman at 820px, /work/spaceman at 1440px, /work/fishsticks at 820px and 8 more."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'deep in both not a generalist' (44px in the mockup) has no match in the build",
+              "facts": {
+                "text": "deep in both not a generalist",
+                "mockupPx": 44,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'rolex' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "rolex",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'the nature conservancy' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "the nature conservancy",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'intuit' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "intuit",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'lastpass' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "lastpass",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'sapient razorfish' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "sapient razorfish",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'bswift' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "bswift",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'rtic coolers' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "rtic coolers",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'framebridge' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "framebridge",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'fishsticks' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "fishsticks",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'15th club' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "15th club",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'dougmarch' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "dougmarch",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'teeturn' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "teeturn",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'politweets' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "politweets",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'twittertale' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "twittertale",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'the studio where the work got made - design and engineering on one desk the roster below is the proof not the boast' (14px in the mockup) has no match in the build",
+              "facts": {
+                "text": "the studio where the work got made - design and engineering on one desk the roster below is the proof not the boast",
+                "mockupPx": 14,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'scheffler -22. young -20.' (14px in the mockup) has no match in the build",
+              "facts": {
+                "text": "scheffler -22. young -20.",
+                "mockupPx": 14,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "largest text in mockup is 'spaceman' (144px); in build it is 'spaceman' (160px)",
+              "facts": {
+                "shape": "reordered",
+                "dropped": [
+                  {
+                    "text": "deep in both not a generalist",
+                    "mockupPx": 44
+                  },
+                  {
+                    "text": "rolex",
+                    "mockupPx": 33
+                  }
+                ],
+                "leader": {
+                  "text": "spaceman",
+                  "mockupPx": 144
+                },
+                "buildLeader": {
+                  "text": "spaceman",
+                  "buildPx": 160,
+                  "mockupPx": 144
+                },
+                "leaderLost": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'read the spaceman case' moved from (1250, 450) in the mockup to (1163, 865) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'lions 20-12. win' moved from (141, 609) in the mockup to (147, 1227) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'spy 728.08 down 1.50' moved from (167, 674) in the mockup to (176, 1288) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'59°f patchy rain' moved from (141, 740) in the mockup to (147, 1349) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'new moon 1.5 lit' moved from (148, 805) in the mockup to (155, 1411) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'deep in both not a generalist' (26px in the mockup) has no match in the build",
+              "facts": {
+                "text": "deep in both not a generalist",
+                "mockupPx": 26,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'the studio where the work got made - design and engineering on one desk the roster below is the proof not the boast' (14px in the mockup) has no match in the build",
+              "facts": {
+                "text": "the studio where the work got made - design and engineering on one desk the roster below is the proof not the boast",
+                "mockupPx": 14,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "largest text in mockup is 'spaceman' (48px); in build it is 'spaceman' (65px)",
+              "facts": {
+                "shape": "reordered",
+                "dropped": [
+                  {
+                    "text": "deep in both not a generalist",
+                    "mockupPx": 26
+                  },
+                  {
+                    "text": "rolex",
+                    "mockupPx": 21
+                  }
+                ],
+                "leader": {
+                  "text": "spaceman",
+                  "mockupPx": 48
+                },
+                "buildLeader": {
+                  "text": "spaceman",
+                  "buildPx": 65,
+                  "mockupPx": 48
+                },
+                "leaderLost": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-scale",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'rolex' is 21px in the mockup and 52px in the build (2.48x)",
+              "facts": {
+                "text": "rolex",
+                "mockupPx": 21,
+                "buildPx": 52,
+                "ratio": 2.48,
+                "mockupRank": 2
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-scale",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'the nature conservancy' is 21px in the mockup and 52px in the build (2.48x)",
+              "facts": {
+                "text": "the nature conservancy",
+                "mockupPx": 21,
+                "buildPx": 52,
+                "ratio": 2.48,
+                "mockupRank": 3
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'rolex' moved from (162, 530) in the mockup to (129, 882) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'the nature conservancy' moved from (107, 609) in the mockup to (132, 1005) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'read the spaceman case' moved from (238, 405) in the mockup to (233, 606) in the build"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: 'spaceman' still leads, but the mockup's 'deep in both not a generalist' (44px), 'rolex' (33px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+            "- / at 360px: 'spaceman' still leads, but the mockup's 'deep in both not a generalist' (26px), 'rolex' (21px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+            "- / at 1440px: The mockup sets 'deep in both not a generalist' at 44px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'rolex' at 33px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'the nature conservancy' at 33px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'intuit' at 33px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'lastpass' at 33px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'sapient razorfish' at 33px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+          ]
+        }
+      },
+      "durationMs": 43465,
+      "timestamp": "2026-12-07T12:51:41.367Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 (mobile declaration)/11 — react-engineer: On `/about`, the intro paragraph (\"I work at the intersection of design and engineering — not as a generalist...\") is set at display scale — 110px at 1440, 52px at 360 — not body scale. At 360 this fills folds 1–3 of the filmstrip as a wall of oversized text before any other content appears; a 340-character paragraph should be on the body step, not the display step.\n- Section 10 — react-engineer: The mobile "
+      },
+      "durationMs": 128935,
+      "timestamp": "2026-12-07T12:53:50.302Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutPlate.tsx",
+          "app/components/generated/AboutStratum.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseHeader.tsx",
+          "app/components/generated/ClientRoster.tsx",
+          "app/components/generated/HeroGrid.tsx",
+          "app/components/generated/HeroPlate.tsx",
+          "app/components/generated/Label.tsx",
+          "app/components/generated/SignalRow.tsx",
+          "app/components/generated/SignalStratum.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/caseFields.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 8,
+      "timestamp": "2026-12-07T12:55:16.002Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 17,
+        "feedback": "**Issues:**\n- Section 10 (mobile declaration)/11 — react-engineer: On `/about`, the intro paragraph (\"I work at the intersection of design and engineering — not as a generalist...\") is set at display scale — 110px at 1440, 52px at 360 — not body scale. At 360 this fills folds 1–3 of the filmstrip as a wall of oversized text before any other content appears; a 340-character paragraph should be on the body step, not the display step.\n- Section 10 — react-engineer: The mobile declaration's `first_f"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 5,
+        "written": 5,
+        "deleted": 0,
+        "merged": 18
+      },
+      "durationMs": 93181,
+      "timestamp": "2026-12-07T12:55:23.484Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.4345006829070135,
+            "key": "contrast|div > a.d_grid.ai_baseline.cg_4.rg_1 > span.c_accent.fw_bold.textStyle_xs.ls_wide|#2b85c8|#111929",
+            "detail": "<div > a.d_grid.ai_baseline.cg_4.rg_1 > span.c_accent.fw_bold.textStyle_xs.ls_wide> \"01\" (x6) at 13.2px bold: #2b85c8 on #111929 is 4.43:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'deep in both not a generalist' (44px in the mockup) has no match in the build",
+              "facts": {
+                "text": "deep in both not a generalist",
+                "mockupPx": 44,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'fishsticks' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "fishsticks",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'15th club' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "15th club",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'dougmarch' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "dougmarch",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'teeturn' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "teeturn",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'politweets' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "politweets",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'twittertale' (33px in the mockup) has no match in the build",
+              "facts": {
+                "text": "twittertale",
+                "mockupPx": 33,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'the studio where the work got made - design and engineering on one desk the roster below is the proof not the boast' (14px in the mockup) has no match in the build",
+              "facts": {
+                "text": "the studio where the work got made - design and engineering on one desk the roster below is the proof not the boast",
+                "mockupPx": 14,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'scheffler -22. young -20.' (14px in the mockup) has no match in the build",
+              "facts": {
+                "text": "scheffler -22. young -20.",
+                "mockupPx": 14,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "largest text in mockup is 'spaceman' (144px); in build it is 'spaceman' (160px)",
+              "facts": {
+                "shape": "reordered",
+                "dropped": [
+                  {
+                    "text": "deep in both not a generalist",
+                    "mockupPx": 44
+                  },
+                  {
+                    "text": "rolex",
+                    "mockupPx": 33
+                  }
+                ],
+                "leader": {
+                  "text": "spaceman",
+                  "mockupPx": 144
+                },
+                "buildLeader": {
+                  "text": "spaceman",
+                  "buildPx": 160,
+                  "mockupPx": 144
+                },
+                "leaderLost": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'intuit' moved from (1133, 759) in the mockup to (1126, 1280) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'lastpass' moved from (1116, 848) in the mockup to (1106, 1369) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'new moon 1.5 lit' moved from (148, 805) in the mockup to (155, 920) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'deep in both not a generalist' (26px in the mockup) has no match in the build",
+              "facts": {
+                "text": "deep in both not a generalist",
+                "mockupPx": 26,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'the studio where the work got made - design and engineering on one desk the roster below is the proof not the boast' (14px in the mockup) has no match in the build",
+              "facts": {
+                "text": "the studio where the work got made - design and engineering on one desk the roster below is the proof not the boast",
+                "mockupPx": 14,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "largest text in mockup is 'spaceman' (48px); in build it is 'spaceman' (65px)",
+              "facts": {
+                "shape": "reordered",
+                "dropped": [
+                  {
+                    "text": "deep in both not a generalist",
+                    "mockupPx": 26
+                  },
+                  {
+                    "text": "rolex",
+                    "mockupPx": 21
+                  }
+                ],
+                "leader": {
+                  "text": "spaceman",
+                  "mockupPx": 48
+                },
+                "buildLeader": {
+                  "text": "spaceman",
+                  "buildPx": 65,
+                  "mockupPx": 48
+                },
+                "leaderLost": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'read the spaceman case' moved from (238, 405) in the mockup to (233, 1315) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: 'spaceman' still leads, but the mockup's 'deep in both not a generalist' (44px), 'rolex' (33px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+            "- / at 360px: 'spaceman' still leads, but the mockup's 'deep in both not a generalist' (26px), 'rolex' (21px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+            "- / at 1440px: The mockup sets 'deep in both not a generalist' at 44px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'fishsticks' at 33px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets '15th club' at 33px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'dougmarch' at 33px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'teeturn' at 33px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'politweets' at 33px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+          ]
+        }
+      },
+      "durationMs": 46706,
+      "timestamp": "2026-12-07T12:56:10.190Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "SHIP",
+        "feedback": "===VERDICT===\nSHIP\n===END===",
+        "channel": "cli-vision"
+      },
+      "durationMs": 208719,
+      "timestamp": "2026-12-07T12:59:38.911Z"
+    }
+  ]
+}

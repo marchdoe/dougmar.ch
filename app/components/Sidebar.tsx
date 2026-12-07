@@ -1,43 +1,106 @@
 import { css } from '../../styled-system/css'
-import { BrandLockup } from './BrandLockup'
+import { identity } from '../content/about'
+
+const navLink = css({
+  display: 'flex',
+  alignItems: 'center',
+  minHeight: '44px',
+  color: 'text',
+  fontFamily: 'display',
+  fontWeight: 'bold',
+  textTransform: 'lowercase',
+  textStyle: 'lg',
+  letterSpacing: 'wide',
+  borderBottomWidth: '1px',
+  borderBottomStyle: 'solid',
+  borderBottomColor: 'border',
+  '&:first-child': {
+    borderTopWidth: '1px',
+    borderTopStyle: 'solid',
+    borderTopColor: 'border',
+  },
+  _hover: { color: 'accentAlt' },
+})
+
+const smallCapsLine = css({
+  textStyle: 'xs',
+  letterSpacing: 'wider',
+  fontVariantCaps: 'all-small-caps',
+  textTransform: 'lowercase',
+  color: 'textFaint',
+})
 
 export function Sidebar() {
   return (
-    <header
+    <footer
       className={css({
-        display: 'flex',
-        flexDirection: { base: 'column', lg: 'row' },
-        alignItems: { base: 'flex-start', lg: 'center' },
-        flexWrap: { lg: 'wrap' },
-        gap: { base: '12px', lg: '28px' },
-        paddingTop: { base: '56px', lg: '60px' },
-        paddingInline: { base: '7vw', lg: '6vw' },
-        color: 'text',
+        bg: 'bg',
+        borderTopWidth: '2px',
+        borderTopStyle: 'solid',
+        borderTopColor: 'borderStrong',
+        display: 'grid',
+        gridTemplateColumns: { base: '1fr', md: '1fr 1.4fr' },
+        alignItems: { md: 'start' },
+        gap: '28px',
+        minHeight: { md: '160px', lg: '200px' },
+        paddingTop: { base: '34px', lg: '44px' },
+        paddingBottom: { base: '40px', lg: '44px' },
+        paddingInline: 'clamp(20px, 6vw, 112px)',
       })}
     >
-      <a
-        href="/"
-        aria-label="Doug March, home"
-        className={css({
-          display: 'inline-flex',
-          alignItems: 'center',
-          color: 'text',
-          _hover: { color: 'text' },
-        })}
+      <nav
+        aria-label="Primary"
+        className={css({ display: 'flex', flexDirection: 'column', maxWidth: { md: '360px' } })}
       >
-        <BrandLockup variant="horizontal-md" mode="original" />
-      </a>
+        <a href="/work" className={navLink}>
+          work
+        </a>
+        <a href="/about" className={navLink}>
+          about
+        </a>
+        <a href={`mailto:${identity.email}`} className={navLink}>
+          contact
+        </a>
+      </nav>
       <div
         className={css({
-          fontFamily: 'display',
-          fontSize: '2xs',
-          lineHeight: '1.5',
-          letterSpacing: '0.02em',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '5px',
           color: 'textMuted',
+          textAlign: { md: 'right' },
+          alignItems: { md: 'flex-end' },
         })}
       >
-        Aldie, VA · overcast · 54°F · 9.4 hrs light
+        <span
+          className={css({
+            fontFamily: 'display',
+            fontWeight: 'bold',
+            fontVariant: 'small-caps',
+            letterSpacing: 'wide',
+            textStyle: '2xl',
+            lineHeight: 'tight',
+            color: 'text',
+          })}
+        >
+          {identity.name}
+        </span>
+        <span className={css({ marginTop: '4px' })}>
+          <span className={smallCapsLine}>{identity.role}</span>
+        </span>
+        <span className={css({ textStyle: 'base' })}>Aldie, Virginia</span>
+        <span className={css({ textStyle: 'base' })}>© 2026</span>
+        <span
+          className={css({
+            textStyle: 'xs',
+            color: 'textFaint',
+            marginTop: '10px',
+            maxWidth: '50ch',
+          })}
+        >
+          On rotation: My Morning Jacket, The War on Drugs, Guided by Voices.
+        </span>
       </div>
-    </header>
+    </footer>
   )
 }
