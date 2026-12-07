@@ -1,64 +1,117 @@
 import { css } from '../../../styled-system/css'
-import { projects } from '../../content/projects'
-import { Reveal } from './Reveal'
-import { SectionLabel } from './SectionLabel'
+import type { projects } from '../../content/projects'
+import { Label } from './Label'
 
-const rowLink = css({
-  display: 'grid',
-  gridTemplateColumns: '1fr auto',
-  alignItems: 'baseline',
-  gap: '16px',
-  paddingBlock: '18px',
-  color: 'text',
-  borderBottomWidth: '1px',
-  borderBottomStyle: 'solid',
-  borderBottomColor: 'border',
-  _hover: { color: 'text' },
-})
+type Project = (typeof projects)[number]
 
-const title = css({
-  fontFamily: 'display',
-  fontWeight: 'bold',
-  fontSize: 'clamp(18px, 2vw, 24px)',
-  letterSpacing: '0.01em',
-  textTransform: 'uppercase',
-  minWidth: '0',
-  'a:hover > &': {
-    color: 'accent',
-    textDecoration: 'underline',
-    textUnderlineOffset: '4px',
-  },
-})
-
-const meta = css({
-  fontFamily: 'display',
-  fontSize: '2xs',
-  letterSpacing: '0.06em',
-  textTransform: 'uppercase',
-  color: 'textMuted',
-  whiteSpace: 'nowrap',
-})
-
-export function WorkIndex() {
+function WorkRow({ project, n }: { project: Project; n: string }) {
   return (
-    <Reveal label="Work index">
-      <SectionLabel>Work · index</SectionLabel>
-      <div
+    <a
+      href={`/work/${project.slug}`}
+      className={css({
+        display: 'grid',
+        gridTemplateColumns: { base: 'auto minmax(0, 1fr)', sm: 'auto minmax(0, 1fr) auto' },
+        alignItems: 'baseline',
+        columnGap: '4',
+        rowGap: '1',
+        paddingBlock: '4',
+        borderBottomWidth: '1px',
+        borderBottomStyle: 'solid',
+        borderBottomColor: 'border',
+        color: 'text',
+        '&:hover [data-wt]': { color: 'accentAlt' },
+      })}
+    >
+      <span
         className={css({
-          borderTopWidth: '1px',
-          borderTopStyle: 'solid',
-          borderTopColor: 'borderStrong',
+          color: 'accent',
+          fontWeight: 'bold',
+          textStyle: 'xs',
+          letterSpacing: 'wide',
+          fontVariantNumeric: 'tabular-nums',
         })}
       >
-        {projects.map((p) => (
-          <a key={p.slug} href={`/work/${p.slug}`} className={rowLink}>
-            <span className={title}>{p.title}</span>
-            <span className={meta}>
-              {p.type} · {p.year}
-            </span>
-          </a>
-        ))}
-      </div>
-    </Reveal>
+        {n}
+      </span>
+      <span
+        data-wt=""
+        className={css({
+          fontFamily: 'display',
+          fontWeight: 'bold',
+          fontVariant: 'small-caps',
+          letterSpacing: 'wide',
+          textStyle: '2xl',
+          lineHeight: 'tight',
+          color: 'text',
+          minWidth: '0',
+        })}
+      >
+        {project.title}
+      </span>
+      <span
+        className={css({
+          gridColumn: { base: '2', sm: '3' },
+          color: 'textMuted',
+          textStyle: 'xs',
+          letterSpacing: 'wide',
+          fontVariantCaps: 'all-small-caps',
+          textTransform: 'lowercase',
+          whiteSpace: 'nowrap',
+        })}
+      >
+        {project.type} · {project.year}
+      </span>
+    </a>
+  )
+}
+
+function WorkGroup({ label, items, offset }: { label: string; items: Project[]; offset: number }) {
+  return (
+    <div>
+      <Label
+        className={css({
+          color: 'textFaint',
+          marginTop: offset === 0 ? '0' : '30px',
+          marginBottom: '8px',
+        })}
+      >
+        {label}
+      </Label>
+      {items.map((p, i) => (
+        <WorkRow key={p.slug} project={p} n={String(offset + i + 1).padStart(2, '0')} />
+      ))}
+    </div>
+  )
+}
+
+export function WorkIndex({
+  selected,
+  experiments,
+}: {
+  selected: Project[]
+  experiments: Project[]
+}) {
+  return (
+    <section
+      aria-label="Selected work and experiments"
+      className={css({
+        bg: 'bgAlt',
+        borderTopWidth: '1px',
+        borderTopStyle: 'solid',
+        borderTopColor: 'borderStrong',
+        paddingTop: '52px',
+        paddingBottom: '56px',
+        paddingInline: 'clamp(20px, 6vw, 112px)',
+        '@supports (animation-timeline: view())': {
+          animationName: 'rise',
+          animationTimeline: 'view()',
+          animationRange: 'entry 0% entry 40%',
+          animationFillMode: 'both',
+        },
+      })}
+    >
+      <WorkGroup label="Index, selected work" items={selected} offset={0} />
+      <WorkGroup label="Index, experiments" items={experiments} offset={selected.length} />
+    </section>
   )
 }
