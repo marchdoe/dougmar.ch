@@ -1,106 +1,68 @@
 import { css } from '../../styled-system/css'
 import { identity } from '../content/about'
+import { BrandLockup } from './BrandLockup'
 
-const navLink = css({
-  display: 'flex',
-  alignItems: 'center',
-  minHeight: '44px',
-  color: 'text',
-  fontFamily: 'display',
+const linkCls = css({
+  fontFamily: 'body',
   fontWeight: 'bold',
+  fontVariant: 'small-caps',
   textTransform: 'lowercase',
-  textStyle: 'lg',
+  textStyle: 'sm',
   letterSpacing: 'wide',
-  borderBottomWidth: '1px',
-  borderBottomStyle: 'solid',
-  borderBottomColor: 'border',
-  '&:first-child': {
-    borderTopWidth: '1px',
-    borderTopStyle: 'solid',
-    borderTopColor: 'border',
-  },
-  _hover: { color: 'accentAlt' },
+  color: 'textMuted',
+  paddingBlock: '2',
+  paddingInline: '1',
+  minHeight: '44px',
+  display: 'inline-flex',
+  alignItems: 'center',
+  gap: '2',
+  _hover: { color: 'accent', boxShadow: 'inset 0 -1px 0 currentColor' },
 })
 
-const smallCapsLine = css({
-  textStyle: 'xs',
-  letterSpacing: 'wider',
-  fontVariantCaps: 'all-small-caps',
-  textTransform: 'lowercase',
-  color: 'textFaint',
-})
+const idxCls = css({ color: 'accent', fontWeight: 'bold', fontVariantNumeric: 'tabular-nums' })
 
 export function Sidebar() {
   return (
-    <footer
+    <header
       className={css({
         bg: 'bg',
-        borderTopWidth: '2px',
-        borderTopStyle: 'solid',
-        borderTopColor: 'borderStrong',
-        display: 'grid',
-        gridTemplateColumns: { base: '1fr', md: '1fr 1.4fr' },
-        alignItems: { md: 'start' },
-        gap: '28px',
-        minHeight: { md: '160px', lg: '200px' },
-        paddingTop: { base: '34px', lg: '44px' },
-        paddingBottom: { base: '40px', lg: '44px' },
-        paddingInline: 'clamp(20px, 6vw, 112px)',
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        textAlign: 'center',
+        gap: { base: '2', md: '3' },
+        paddingTop: { base: '3', md: '6' },
+        paddingBottom: { base: '2', md: '6' },
+        paddingInline: { base: '4', md: '6', xl: '8' },
       })}
     >
+      <a
+        href="/"
+        aria-label="Doug March, home"
+        className={css({ color: 'text', _hover: { color: 'text' } })}
+      >
+        <BrandLockup variant="stacked-lg" mode="single-color" color="text" />
+      </a>
       <nav
         aria-label="Primary"
-        className={css({ display: 'flex', flexDirection: 'column', maxWidth: { md: '360px' } })}
-      >
-        <a href="/work" className={navLink}>
-          work
-        </a>
-        <a href="/about" className={navLink}>
-          about
-        </a>
-        <a href={`mailto:${identity.email}`} className={navLink}>
-          contact
-        </a>
-      </nav>
-      <div
         className={css({
           display: 'flex',
-          flexDirection: 'column',
-          gap: '5px',
-          color: 'textMuted',
-          textAlign: { md: 'right' },
-          alignItems: { md: 'flex-end' },
+          flexWrap: 'wrap',
+          justifyContent: 'center',
+          columnGap: '5',
+          rowGap: '1',
         })}
       >
-        <span
-          className={css({
-            fontFamily: 'display',
-            fontWeight: 'bold',
-            fontVariant: 'small-caps',
-            letterSpacing: 'wide',
-            textStyle: '2xl',
-            lineHeight: 'tight',
-            color: 'text',
-          })}
-        >
-          {identity.name}
-        </span>
-        <span className={css({ marginTop: '4px' })}>
-          <span className={smallCapsLine}>{identity.role}</span>
-        </span>
-        <span className={css({ textStyle: 'base' })}>Aldie, Virginia</span>
-        <span className={css({ textStyle: 'base' })}>© 2026</span>
-        <span
-          className={css({
-            textStyle: 'xs',
-            color: 'textFaint',
-            marginTop: '10px',
-            maxWidth: '50ch',
-          })}
-        >
-          On rotation: My Morning Jacket, The War on Drugs, Guided by Voices.
-        </span>
-      </div>
-    </footer>
+        <a href="/#work" className={linkCls}>
+          <span className={idxCls}>01</span> work
+        </a>
+        <a href="/about" className={linkCls}>
+          <span className={idxCls}>02</span> about
+        </a>
+        <a href={`mailto:${identity.email}`} className={linkCls}>
+          <span className={idxCls}>03</span> contact
+        </a>
+      </nav>
+    </header>
   )
 }

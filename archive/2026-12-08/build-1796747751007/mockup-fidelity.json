@@ -1,0 +1,631 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'spaceman' (34px in the mockup) has no match in the build",
+          "facts": {
+            "text": "spaceman",
+            "mockupPx": 34,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'15th club' (34px in the mockup) has no match in the build",
+          "facts": {
+            "text": "15th club",
+            "mockupPx": 34,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "largest text in mockup is 'normality is a paved road its comfortable to walk but no flowers grow on it' (94px); in build it is 'normality is a paved road its comfortable to walk but no flowers grow on it' (160px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "15th club",
+                "mockupPx": 84
+              },
+              {
+                "text": "doug march",
+                "mockupPx": 42
+              }
+            ],
+            "leader": {
+              "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+              "mockupPx": 94
+            },
+            "buildLeader": {
+              "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+              "buildPx": 160,
+              "mockupPx": 94
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'normality is a paved road its comfortable to walk but no flowers grow on it' is 94px in the mockup and 160px in the build (1.71x)",
+          "facts": {
+            "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+            "mockupPx": 94,
+            "buildPx": 160,
+            "ratio": 1.71,
+            "mockupRank": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'fishsticks' is 34px in the mockup and 64px in the build (1.88x)",
+          "facts": {
+            "text": "fishsticks",
+            "mockupPx": 34,
+            "buildPx": 64,
+            "ratio": 1.88,
+            "mockupRank": 4
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'normality is a paved road its comfortable to walk but no flowers grow on it' moved from (720, 539) in the mockup to (745, 893) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'vincent van gogh' moved from (720, 858) in the mockup to (720, 1522) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'sunny 44°f' moved from (117, 530) in the mockup to (140, 797) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'9h 20m of light' moved from (126, 723) in the mockup to (149, 1193) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'new moon 0' moved from (1312, 530) in the mockup to (1289, 797) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'spy 721.14 ▾0.95' moved from (1299, 723) in the mockup to (1276, 1193) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is '15th club' (40px); in build it is 'spaceman' (48px)",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [
+              {
+                "text": "15th club",
+                "mockupPx": 40
+              }
+            ],
+            "leader": {
+              "text": "15th club",
+              "mockupPx": 40
+            },
+            "buildLeader": {
+              "text": "spaceman",
+              "buildPx": 48,
+              "mockupPx": 22
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'scheffler -22' moved from (71, 540) in the mockup to (71, 722) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'young -20' moved from (62, 561) in the mockup to (61, 743) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'lions win 20-12' moved from (82, 634) in the mockup to (81, 818) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: 'normality is a paved road its comfortable to walk but no ...' still leads, but the mockup's '15th club' (84px), 'doug march' (42px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+        "- / at 360px: The mockup's largest text is '15th club' at 40px; the build sets 'spaceman' at 48px. Restore the mockup's hierarchy: 'spaceman' is 22px in the mockup.",
+        "- / at 1440px: The mockup sets 'spaceman' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets '15th club' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: 'fishsticks' is 34px in the mockup and 64px in the build (1.88x). Set it back to 34px.",
+        "- / at 1440px: 'normality is a paved road its comfortable to walk but no ...' is 94px in the mockup and 160px in the build (1.71x). Set it back to 94px."
+      ]
+    },
+    {
+      "round": 2,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'spaceman' (34px in the mockup) has no match in the build",
+          "facts": {
+            "text": "spaceman",
+            "mockupPx": 34,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'15th club' (34px in the mockup) has no match in the build",
+          "facts": {
+            "text": "15th club",
+            "mockupPx": 34,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "The mockup's largest text is 'normality is a paved road its comfortable to walk but no ...' at 94px; the build sets 'spaceman' at 128px. Restore the mockup's hierarchy: 'spaceman' is 34px in the mockup.",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [
+              {
+                "text": "15th club",
+                "mockupPx": 84
+              },
+              {
+                "text": "doug march",
+                "mockupPx": 42
+              }
+            ],
+            "leader": {
+              "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+              "mockupPx": 94
+            },
+            "buildLeader": {
+              "text": "spaceman",
+              "buildPx": 128,
+              "mockupPx": 34
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'fishsticks' is 34px in the mockup and 64px in the build (1.88x)",
+          "facts": {
+            "text": "fishsticks",
+            "mockupPx": 34,
+            "buildPx": 64,
+            "ratio": 1.88,
+            "mockupRank": 4
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'vincent van gogh' moved from (720, 858) in the mockup to (720, 904) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is '15th club' (40px); in build it is 'spaceman' (48px)",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [
+              {
+                "text": "15th club",
+                "mockupPx": 40
+              }
+            ],
+            "leader": {
+              "text": "15th club",
+              "mockupPx": 40
+            },
+            "buildLeader": {
+              "text": "spaceman",
+              "buildPx": 48,
+              "mockupPx": 22
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'lions win 20-12' moved from (82, 634) in the mockup to (81, 706) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 360px: The mockup's largest text is '15th club' at 40px; the build sets 'spaceman' at 48px. Restore the mockup's hierarchy: 'spaceman' is 22px in the mockup.",
+        "- / at 1440px: The mockup sets 'spaceman' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets '15th club' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: 'fishsticks' is 34px in the mockup and 64px in the build (1.88x). Set it back to 34px."
+      ]
+    },
+    {
+      "round": 3,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'15th club' (34px in the mockup) has no match in the build",
+          "facts": {
+            "text": "15th club",
+            "mockupPx": 34,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "largest text in mockup is 'normality is a paved road its comfortable to walk but no flowers grow on it' (94px); in build it is 'normality is a paved road its comfortable to walk but no flowers grow on it' (94px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "15th club",
+                "mockupPx": 84
+              }
+            ],
+            "leader": {
+              "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+              "mockupPx": 94
+            },
+            "buildLeader": {
+              "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+              "buildPx": 94,
+              "mockupPx": 94
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'15th club' is 84px in the mockup and 34px in the build (0.4x). Set it back to 84px.",
+          "facts": {
+            "text": "15th club",
+            "mockupPx": 84,
+            "buildPx": 34,
+            "ratio": 0.4,
+            "mockupRank": 1
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'vincent van gogh' moved from (720, 858) in the mockup to (720, 904) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is '15th club' (40px); in build it is 'doug march' (42px)",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [
+              {
+                "text": "15th club",
+                "mockupPx": 40
+              }
+            ],
+            "leader": {
+              "text": "15th club",
+              "mockupPx": 40
+            },
+            "buildLeader": {
+              "text": "doug march",
+              "buildPx": 42,
+              "mockupPx": 30
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'lions win 20-12' moved from (82, 634) in the mockup to (81, 706) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: 'normality is a paved road its comfortable to walk but no ...' still leads, but the mockup's '15th club' (84px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+        "- / at 360px: The mockup's largest text is '15th club' at 40px; the build sets 'doug march' at 42px. Restore the mockup's hierarchy: 'doug march' is 30px in the mockup.",
+        "- / at 1440px: The mockup sets '15th club' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+      ]
+    },
+    {
+      "round": 4,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'15th club' (34px in the mockup) has no match in the build",
+          "facts": {
+            "text": "15th club",
+            "mockupPx": 34,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "largest text in mockup is 'normality is a paved road its comfortable to walk but no flowers grow on it' (94px); in build it is 'normality is a paved road its comfortable to walk but no flowers grow on it' (94px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "15th club",
+                "mockupPx": 84
+              }
+            ],
+            "leader": {
+              "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+              "mockupPx": 94
+            },
+            "buildLeader": {
+              "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+              "buildPx": 94,
+              "mockupPx": 94
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'15th club' is 84px in the mockup and 34px in the build (0.4x). Set it back to 84px.",
+          "facts": {
+            "text": "15th club",
+            "mockupPx": 84,
+            "buildPx": 34,
+            "ratio": 0.4,
+            "mockupRank": 1
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'spaceman' is 34px in the mockup and 84px in the build (2.47x)",
+          "facts": {
+            "text": "spaceman",
+            "mockupPx": 34,
+            "buildPx": 84,
+            "ratio": 2.47,
+            "mockupRank": 3
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'vincent van gogh' moved from (720, 858) in the mockup to (720, 904) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "largest text in mockup is '15th club' (40px); in build it is 'doug march' (42px)",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [
+              {
+                "text": "15th club",
+                "mockupPx": 40
+              }
+            ],
+            "leader": {
+              "text": "15th club",
+              "mockupPx": 40
+            },
+            "buildLeader": {
+              "text": "doug march",
+              "buildPx": 42,
+              "mockupPx": 30
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'lions win 20-12' moved from (82, 634) in the mockup to (81, 706) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: 'normality is a paved road its comfortable to walk but no ...' still leads, but the mockup's '15th club' (84px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+        "- / at 360px: The mockup's largest text is '15th club' at 40px; the build sets 'doug march' at 42px. Restore the mockup's hierarchy: 'doug march' is 30px in the mockup.",
+        "- / at 1440px: The mockup sets '15th club' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: 'spaceman' is 34px in the mockup and 84px in the build (2.47x). Set it back to 34px."
+      ]
+    }
+  ]
+}

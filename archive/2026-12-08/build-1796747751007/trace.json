@@ -1,0 +1,1532 @@
+{
+  "date": "2026-12-08",
+  "startedAt": "2026-12-08T16:05:30.121Z",
+  "completedAt": "2026-12-08T16:35:57.215Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 1.7,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Tuesday",
+          "is_weekend": false,
+          "day_index": 2
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "ChromeDevTools/chrome-devtools-mcp/stargazers",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            },
+            {
+              "name": "helm/helm/stargazers",
+              "description": "",
+              "language": "Go",
+              "stars": null
+            },
+            {
+              "name": "RinDig/icm-architect/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "ruvnet/ruflo/stargazers",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            },
+            {
+              "name": "sponsors/prettier",
+              "description": "",
+              "language": "JavaScript",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "Hero World Challenge",
+          "status": "Final",
+          "leaders": [
+            {
+              "name": "Scottie Scheffler",
+              "position": "1",
+              "score": "-22"
+            },
+            {
+              "name": "Cameron Young",
+              "position": "2",
+              "score": "-20"
+            },
+            {
+              "name": "Si Woo Kim",
+              "position": "3",
+              "score": "-14"
+            },
+            {
+              "name": "Xander Schauffele",
+              "position": "4",
+              "score": "-14"
+            },
+            {
+              "name": "Sam Burns",
+              "position": "5",
+              "score": "-14"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "HashiCorp Has Been Breached",
+              "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+              "score": 557,
+              "by": "Arqu"
+            },
+            {
+              "title": "Donald Knuth, Near the End",
+              "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+              "score": 114,
+              "by": "encyclopedism"
+            },
+            {
+              "title": "Updates to R2 Pricing in 2027",
+              "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+              "score": 42,
+              "by": "esnard"
+            },
+            {
+              "title": "Australia Post Hacked",
+              "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+              "score": 38,
+              "by": "armcat"
+            },
+            {
+              "title": "Ten years ago I asked HN for help",
+              "score": 1008,
+              "by": "throwAwayXYZ69"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": []
+        },
+        "lunar": {
+          "phase": "new moon",
+          "illumination": 0,
+          "days_into_cycle": 29.51
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "721.1400",
+          "change": "-6.9400",
+          "change_percent": "-0.9532%",
+          "direction": "down"
+        },
+        "music": {
+          "bands": [
+            "My Morning Jacket",
+            "Tobin Sprout"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "Tesla and SpaceX call off merger talks after failing to agree to terms - AP News",
+              "source": "Associated Press",
+              "url": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428"
+            },
+            {
+              "title": "Android Auto redesign nears release: supports up to six widgets, quick settings, more [Gallery] - 9to5Google",
+              "source": "9to5google.com",
+              "url": "http://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/"
+            },
+            {
+              "title": "Mindy Kaling Reveals She’s Taking a GLP-1 Medication for Weight Loss - TODAY.com",
+              "source": "TODAY",
+              "url": "https://www.today.com/health/news/mindy-kaling-glp-1-medication-weight-loss-exclusive-rcna612804"
+            },
+            {
+              "title": "French billionaire Vincent Bolloré slapped inside courthouse - Financial Times",
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45"
+            },
+            {
+              "title": "A love letter to arcades: How I helped make Arcade Dreams - Ars Technica",
+              "source": "Ars Technica",
+              "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/"
+            }
+          ]
+        },
+        "quote": {
+          "text": "Normality is a paved road: It's comfortable to walk, but no flowers grow on it.",
+          "author": "Vincent van Gogh"
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 8,
+          "day_of_year": 342,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "Design systems as infrastructure",
+              "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+              "source": "writing.mariusz.cc",
+              "description": "As output increases, design systems become the infrastructure that controls the quality and flow."
+            },
+            {
+              "title": "GTA.js",
+              "url": "https://gtajs.wtf/",
+              "source": "gtajs.wtf",
+              "description": "A reimplementation of the original 1997 Grand Theft Auto engine in JavaScript and WebGL."
+            },
+            {
+              "title": "AI and the future of journalism",
+              "url": "https://www.lse.ac.uk/research/research-for-the-world/society/journalism-in-the-age-of-ai",
+              "source": "lse.ac.uk",
+              "description": "Charlie Beckett explores the risks and opportunities of artificial intelligence and what its rise means for trust, accountability and society."
+            },
+            {
+              "title": "Mantras",
+              "url": "https://devouringdetails.com/mantras",
+              "source": "devouringdetails.com",
+              "description": "Some things you perhaps needed to hear."
+            },
+            {
+              "title": "CSS migration using AI",
+              "url": "https://garden.bradwoods.io/notes/ai/css-migration-using-ai",
+              "source": "garden.bradwoods.io",
+              "description": "An investigation into using AI to migrate CSS from CSS Modules to StyleX."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": "2026-12-06T18:00Z",
+              "result": "win",
+              "score": "20-12"
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:23",
+          "sunset": "16:43",
+          "daylight_hours": 9.3
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Sunny",
+          "temp_f": 44.3,
+          "temp_c": 6.8,
+          "humidity": 55,
+          "wind_mph": 4,
+          "wind_dir": "WSW",
+          "feels_like_f": 42.3
+        },
+        "date": "2026-12-08"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-08T16:05:30.169Z"
+    },
+    {
+      "name": "art-director",
+      "phase": 1,
+      "input": {
+        "compositionMandate": "## Composition Mandate\n\nRecency is tracked per axis, not per whole tuple: a value used on any of the last 3 builds is discouraged for that axis. The starting values below are derived from today's date — they are a specific place to begin, not an instruction.\n\n- **columns** — start from `two-asymmetric` (avoid `single`, `masonry`, `three`)\n- **axis** — start from `vertical` (avoid `diagonal`, `radial`, `horizontal`)\n- **symmetry** — start from `mirrored` (avoid `right-weighted`, `broken`, `left-w"
+      },
+      "output": {
+        "hero_copy": "Normality is a paved road: It's comfortable to walk, but no flowers grow on it.",
+        "archetype": "a drenched specimen poster, the quote as the field's one bloom",
+        "composition": {
+          "columns": "irregular-twelve",
+          "axis": "vertical",
+          "symmetry": "mirrored",
+          "hero_zone": "full-bleed",
+          "density": "dense",
+          "rhythm": "syncopated",
+          "shell_posture": "folded-into-hero",
+          "field_ratio": "drenched",
+          "collapse": "stack",
+          "hero_object": "statement"
+        },
+        "mobile": {
+          "carrier": "The gold flood and the full quote carry it at 360; the mirrored stamps collapse to a single stacked run below the line.",
+          "first_fold": "the stacked-lg mark, the numbered nav, and the hero phrase itself at 2xl — \"Normality is a paved road: It's comfortable to walk, but no flowers grow on it.\" — with the cobalt attribution beneath it.",
+          "order": "mark + nav, quote, attribution, golf stamp, lions stamp, weather + moon stamps, callout, footer colophon",
+          "hero_step_360": "2xl",
+          "nav_360": "Mark stays centred at top in its own band; the numbered nav becomes one centred small-caps row beneath it, then the quote."
+        },
+        "chassisId": "bitter-mulish",
+        "specLength": 5161,
+        "specPreview": "**1. Color Specification**\n\n- **Primary hue**: 56° (chrome yellow / lemon-gold). This is van Gogh's chrome-yellow sunflower, the color he laid down in sheets. It sits just inside the mandate's 40–80 target and just outside the 0–56 forbidden edge; chosen over the warmer amber (which 11-24's low-sun gold already wore) precisely because the chrome-yellow cast reads as the painted sunflower, not another sunset.\n- **Neutral palette (sand, warm olive)**: 50 `#FAF8F0`, 100 `#F0EDE0`, 200 `#DED9C4`, 30",
+        "selfCheck": "1. Hero quotability: Yes — a complete, attributed van Gogh aphorism that stands alone on a wall.\n2. Because-of chain: Yes — flowers-and-paved-road → sunflower chrome-gold drench → warm slab Bitter → mirrored central-bloom poster with one cobalt flower.\n3. Render feasibility: Yes — 94px Bitter wraps "
+      },
+      "durationMs": 537900,
+      "timestamp": "2026-12-08T16:14:28.084Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 5) The featured project's description makes up a product the records don't contain. The page says \"A strokes-gained engine that turns raw shot data into the next decision — reading lies, wind and course into a recommendation a player can actually use mid-round. Golf-plus-AI, built because it should exist.\" The record describes 15th Club as \"A platform for AI experiments through the lens of golf. The scorecard is the first experiment — shareable, real-time, no app install required. M"
+      },
+      "durationMs": 195147,
+      "timestamp": "2026-12-08T16:17:45.497Z"
+    },
+    {
+      "name": "mockup-patch",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "edits": 1,
+        "bytes": 14653
+      },
+      "durationMs": 19854,
+      "timestamp": "2026-12-08T16:18:05.351Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "verdict": "APPROVE",
+        "feedback": "The design works because of its shape: one lowercase Bitter line sits on the centre axis of a chrome-yellow field, with the day's stamps mirrored down both edges and a single cobalt dot and attribution below it, so the layout reads as one flower in flat ground, which is what the line says. It shares its grid and centred-aphorism setup with 12-03, but the hue, the type and the full-bleed hero separate it clearly; the line sits fully in the first fold at both 1440 and 360, and the numbered small-c"
+      },
+      "durationMs": 42383,
+      "timestamp": "2026-12-08T16:18:27.880Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 3191,
+        "briefLength": 9130,
+        "mockupLength": 14653
+      },
+      "output": {
+        "files": [
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/ShellFooter.tsx",
+          "app/components/generated/SignalStamp.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/FeaturedProject.tsx",
+          "app/components/generated/WorkList.tsx",
+          "app/components/generated/WorkDirectory.tsx",
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/AboutAside.tsx",
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/projectText.tsx",
+          "app/components/generated/CaseMasthead.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 224684,
+      "timestamp": "2026-12-08T16:22:12.629Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutAside.tsx",
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseMasthead.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/FeaturedProject.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/ShellFooter.tsx",
+          "app/components/generated/SignalStamp.tsx",
+          "app/components/generated/WorkDirectory.tsx",
+          "app/components/generated/WorkList.tsx",
+          "app/components/generated/projectText.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutPlate.tsx",
+          "app/components/generated/AboutStratum.tsx",
+          "app/components/generated/CaseHeader.tsx",
+          "app/components/generated/ClientRoster.tsx",
+          "app/components/generated/HeroGrid.tsx",
+          "app/components/generated/HeroPlate.tsx",
+          "app/components/generated/Label.tsx",
+          "app/components/generated/SignalRow.tsx",
+          "app/components/generated/SignalStratum.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/caseFields.tsx"
+        ]
+      },
+      "durationMs": 9,
+      "timestamp": "2026-12-08T16:22:12.638Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-08T16:22:23.623Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "ratio": 4.387032495799862,
+            "key": "contrast|footer#contact.bg_bgAlt.bd-t-w_2px.border-top-style_solid.bd-t-c_borderStrong > div.d_flex.flex-d_column.gap_1.ai_center > a.textStyle_sm.fw_bold.min-h_44px.d_i|#1b4c8c|#c9bd24",
+            "detail": "<footer#contact.bg_bgAlt.bd-t-w_2px.border-top-style_solid.bd-t-c_borderStrong > div.d_flex.flex-d_column.gap_1.ai_center > a.textStyle_sm.fw_bold.min-h_44px.d_i> \"hello@dougmar.ch\" at 14.5px bold: #1b4c8c on #c9bd24 is 4.38:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "warning",
+            "owner": "human",
+            "ratio": 4.387032495799862,
+            "key": "contrast|footer#contact.bg_bgAlt.bd-t-w_2px.border-top-style_solid.bd-t-c_borderStrong > div.d_flex.flex-d_column.gap_1.ai_center > a.textStyle_sm.fw_bold.min-h_44px.d_i|#1b4c8c|#c9bd24",
+            "detail": "<footer#contact.bg_bgAlt.bd-t-w_2px.border-top-style_solid.bd-t-c_borderStrong > div.d_flex.flex-d_column.gap_1.ai_center > a.textStyle_sm.fw_bold.min-h_44px.d_i> \"hello@dougmar.ch\" at 14.5px bold: #1b4c8c on #c9bd24 is 4.38:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'spaceman' (34px in the mockup) has no match in the build",
+              "facts": {
+                "text": "spaceman",
+                "mockupPx": 34,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'15th club' (34px in the mockup) has no match in the build",
+              "facts": {
+                "text": "15th club",
+                "mockupPx": 34,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "largest text in mockup is 'normality is a paved road its comfortable to walk but no flowers grow on it' (94px); in build it is 'normality is a paved road its comfortable to walk but no flowers grow on it' (160px)",
+              "facts": {
+                "shape": "reordered",
+                "dropped": [
+                  {
+                    "text": "15th club",
+                    "mockupPx": 84
+                  },
+                  {
+                    "text": "doug march",
+                    "mockupPx": 42
+                  }
+                ],
+                "leader": {
+                  "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+                  "mockupPx": 94
+                },
+                "buildLeader": {
+                  "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+                  "buildPx": 160,
+                  "mockupPx": 94
+                },
+                "leaderLost": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-scale",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'normality is a paved road its comfortable to walk but no flowers grow on it' is 94px in the mockup and 160px in the build (1.71x)",
+              "facts": {
+                "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+                "mockupPx": 94,
+                "buildPx": 160,
+                "ratio": 1.71,
+                "mockupRank": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-scale",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'fishsticks' is 34px in the mockup and 64px in the build (1.88x)",
+              "facts": {
+                "text": "fishsticks",
+                "mockupPx": 34,
+                "buildPx": 64,
+                "ratio": 1.88,
+                "mockupRank": 4
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'normality is a paved road its comfortable to walk but no flowers grow on it' moved from (720, 539) in the mockup to (745, 893) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'vincent van gogh' moved from (720, 858) in the mockup to (720, 1522) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'sunny 44°f' moved from (117, 530) in the mockup to (140, 797) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'9h 20m of light' moved from (126, 723) in the mockup to (149, 1193) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'new moon 0' moved from (1312, 530) in the mockup to (1289, 797) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'spy 721.14 ▾0.95' moved from (1299, 723) in the mockup to (1276, 1193) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "largest text in mockup is '15th club' (40px); in build it is 'spaceman' (48px)",
+              "facts": {
+                "shape": "replaced",
+                "dropped": [
+                  {
+                    "text": "15th club",
+                    "mockupPx": 40
+                  }
+                ],
+                "leader": {
+                  "text": "15th club",
+                  "mockupPx": 40
+                },
+                "buildLeader": {
+                  "text": "spaceman",
+                  "buildPx": 48,
+                  "mockupPx": 22
+                },
+                "leaderLost": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'scheffler -22' moved from (71, 540) in the mockup to (71, 722) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'young -20' moved from (62, 561) in the mockup to (61, 743) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'lions win 20-12' moved from (82, 634) in the mockup to (81, 818) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: 'normality is a paved road its comfortable to walk but no ...' still leads, but the mockup's '15th club' (84px), 'doug march' (42px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+            "- / at 360px: The mockup's largest text is '15th club' at 40px; the build sets 'spaceman' at 48px. Restore the mockup's hierarchy: 'spaceman' is 22px in the mockup.",
+            "- / at 1440px: The mockup sets 'spaceman' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets '15th club' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: 'fishsticks' is 34px in the mockup and 64px in the build (1.88x). Set it back to 34px.",
+            "- / at 1440px: 'normality is a paved road its comfortable to walk but no ...' is 94px in the mockup and 160px in the build (1.71x). Set it back to 94px."
+          ]
+        }
+      },
+      "durationMs": 43146,
+      "timestamp": "2026-12-08T16:23:06.778Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5/6 — react-engineer: On `/work/spaceman`, fold 2 of 2, the \"STACK\" section renders only its label (paired with the \"Visit the live site\" link on the same row) with no stack items beneath it, leaving a large dead gap (~150–200px) before the footer band begins. Either populate the stack list or suppress the heading when the data is empty.\n- Section 10 — react-engineer: The mobile declaration's `first_fold` requires the cobalt attribution beneath the quo"
+      },
+      "durationMs": 287348,
+      "timestamp": "2026-12-08T16:27:54.126Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutAside.tsx",
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseExtras.tsx",
+          "app/components/generated/CaseMasthead.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/FeaturedProject.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/ShellFooter.tsx",
+          "app/components/generated/SignalStamp.tsx",
+          "app/components/generated/WorkDirectory.tsx",
+          "app/components/generated/WorkList.tsx",
+          "app/components/generated/projectText.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 13,
+      "timestamp": "2026-12-08T16:28:56.873Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": false,
+        "engineerFaults": 0,
+        "feedback": "**Issues:**\n- Section 5/6 — react-engineer: On `/work/spaceman`, fold 2 of 2, the \"STACK\" section renders only its label (paired with the \"Visit the live site\" link on the same row) with no stack items beneath it, leaving a large dead gap (~150–200px) before the footer band begins. Either populate the stack list or suppress the heading when the data is empty.\n- Section 10 — react-engineer: The mobile declaration's `first_fold` requires the cobalt attribution beneath the quote within the first sc"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 5,
+        "written": 5,
+        "deleted": 0,
+        "merged": 21
+      },
+      "durationMs": 70494,
+      "timestamp": "2026-12-08T16:29:04.622Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 1,
+        "findings": [
+          {
+            "surface": "/",
+            "scheme": "light",
+            "kind": "mockup-hierarchy",
+            "severity": "error",
+            "route": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "detail": "The mockup's largest text is 'normality is a paved road its comfortable to walk but no ...' at 94px; the build sets 'spaceman' at 128px. Restore the mockup's hierarchy: 'spaceman' is 34px in the mockup.",
+            "facts": {
+              "shape": "replaced",
+              "dropped": [
+                {
+                  "text": "15th club",
+                  "mockupPx": 84
+                },
+                {
+                  "text": "doug march",
+                  "mockupPx": 42
+                }
+              ],
+              "leader": {
+                "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+                "mockupPx": 94
+              },
+              "buildLeader": {
+                "text": "spaceman",
+                "buildPx": 128,
+                "mockupPx": 34
+              },
+              "leaderLost": true
+            }
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'spaceman' (34px in the mockup) has no match in the build",
+              "facts": {
+                "text": "spaceman",
+                "mockupPx": 34,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'15th club' (34px in the mockup) has no match in the build",
+              "facts": {
+                "text": "15th club",
+                "mockupPx": 34,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "error",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "The mockup's largest text is 'normality is a paved road its comfortable to walk but no ...' at 94px; the build sets 'spaceman' at 128px. Restore the mockup's hierarchy: 'spaceman' is 34px in the mockup.",
+              "facts": {
+                "shape": "replaced",
+                "dropped": [
+                  {
+                    "text": "15th club",
+                    "mockupPx": 84
+                  },
+                  {
+                    "text": "doug march",
+                    "mockupPx": 42
+                  }
+                ],
+                "leader": {
+                  "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+                  "mockupPx": 94
+                },
+                "buildLeader": {
+                  "text": "spaceman",
+                  "buildPx": 128,
+                  "mockupPx": 34
+                },
+                "leaderLost": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-scale",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'fishsticks' is 34px in the mockup and 64px in the build (1.88x)",
+              "facts": {
+                "text": "fishsticks",
+                "mockupPx": 34,
+                "buildPx": 64,
+                "ratio": 1.88,
+                "mockupRank": 4
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'vincent van gogh' moved from (720, 858) in the mockup to (720, 904) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "largest text in mockup is '15th club' (40px); in build it is 'spaceman' (48px)",
+              "facts": {
+                "shape": "replaced",
+                "dropped": [
+                  {
+                    "text": "15th club",
+                    "mockupPx": 40
+                  }
+                ],
+                "leader": {
+                  "text": "15th club",
+                  "mockupPx": 40
+                },
+                "buildLeader": {
+                  "text": "spaceman",
+                  "buildPx": 48,
+                  "mockupPx": 22
+                },
+                "leaderLost": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'lions win 20-12' moved from (82, 634) in the mockup to (81, 706) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 360px: The mockup's largest text is '15th club' at 40px; the build sets 'spaceman' at 48px. Restore the mockup's hierarchy: 'spaceman' is 22px in the mockup.",
+            "- / at 1440px: The mockup sets 'spaceman' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets '15th club' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: 'fishsticks' is 34px in the mockup and 64px in the build (1.88x). Set it back to 34px."
+          ]
+        }
+      },
+      "durationMs": 43688,
+      "timestamp": "2026-12-08T16:29:48.310Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutAside.tsx",
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseExtras.tsx",
+          "app/components/generated/CaseMasthead.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/FeaturedProject.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/ShellFooter.tsx",
+          "app/components/generated/SignalStamp.tsx",
+          "app/components/generated/WorkDirectory.tsx",
+          "app/components/generated/WorkList.tsx",
+          "app/components/generated/projectText.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 11,
+      "timestamp": "2026-12-08T16:30:07.290Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 2,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": false,
+        "engineerFaults": 0,
+        "feedback": "## Measured layout faults\n\nThese are measurements taken from the live render, not observations from the images below.\nThey are exact. Do not re-litigate them against the screenshots, and do not count one fault\ntwice because it appears at more than one viewport.\n\n- [error] / at 1440px (light): The mockup's largest text is 'normality is a paved road its comfortable to walk but no ...' at 94px; the build sets 'spaceman' at 128px. Restore the mockup's hierarchy: 'spaceman' is 34px in the mockup.\n\n##"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 2,
+        "written": 2,
+        "deleted": 0,
+        "merged": 21
+      },
+      "durationMs": 27070,
+      "timestamp": "2026-12-08T16:30:15.383Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 3
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 1,
+        "findings": [
+          {
+            "surface": "/",
+            "scheme": "light",
+            "kind": "mockup-scale",
+            "severity": "error",
+            "route": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "detail": "'15th club' is 84px in the mockup and 34px in the build (0.4x). Set it back to 84px.",
+            "facts": {
+              "text": "15th club",
+              "mockupPx": 84,
+              "buildPx": 34,
+              "ratio": 0.4,
+              "mockupRank": 1
+            }
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 3,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'15th club' (34px in the mockup) has no match in the build",
+              "facts": {
+                "text": "15th club",
+                "mockupPx": 34,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "largest text in mockup is 'normality is a paved road its comfortable to walk but no flowers grow on it' (94px); in build it is 'normality is a paved road its comfortable to walk but no flowers grow on it' (94px)",
+              "facts": {
+                "shape": "reordered",
+                "dropped": [
+                  {
+                    "text": "15th club",
+                    "mockupPx": 84
+                  }
+                ],
+                "leader": {
+                  "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+                  "mockupPx": 94
+                },
+                "buildLeader": {
+                  "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+                  "buildPx": 94,
+                  "mockupPx": 94
+                },
+                "leaderLost": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-scale",
+              "severity": "error",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'15th club' is 84px in the mockup and 34px in the build (0.4x). Set it back to 84px.",
+              "facts": {
+                "text": "15th club",
+                "mockupPx": 84,
+                "buildPx": 34,
+                "ratio": 0.4,
+                "mockupRank": 1
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'vincent van gogh' moved from (720, 858) in the mockup to (720, 904) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "largest text in mockup is '15th club' (40px); in build it is 'doug march' (42px)",
+              "facts": {
+                "shape": "replaced",
+                "dropped": [
+                  {
+                    "text": "15th club",
+                    "mockupPx": 40
+                  }
+                ],
+                "leader": {
+                  "text": "15th club",
+                  "mockupPx": 40
+                },
+                "buildLeader": {
+                  "text": "doug march",
+                  "buildPx": 42,
+                  "mockupPx": 30
+                },
+                "leaderLost": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'lions win 20-12' moved from (82, 634) in the mockup to (81, 706) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: 'normality is a paved road its comfortable to walk but no ...' still leads, but the mockup's '15th club' (84px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+            "- / at 360px: The mockup's largest text is '15th club' at 40px; the build sets 'doug march' at 42px. Restore the mockup's hierarchy: 'doug march' is 30px in the mockup.",
+            "- / at 1440px: The mockup sets '15th club' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+          ]
+        }
+      },
+      "durationMs": 44809,
+      "timestamp": "2026-12-08T16:31:00.192Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutAside.tsx",
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseExtras.tsx",
+          "app/components/generated/CaseMasthead.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/FeaturedProject.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/ShellFooter.tsx",
+          "app/components/generated/SignalStamp.tsx",
+          "app/components/generated/WorkDirectory.tsx",
+          "app/components/generated/WorkList.tsx",
+          "app/components/generated/projectText.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 8,
+      "timestamp": "2026-12-08T16:31:12.433Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 3,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": false,
+        "engineerFaults": 0,
+        "feedback": "## Measured layout faults\n\nThese are measurements taken from the live render, not observations from the images below.\nThey are exact. Do not re-litigate them against the screenshots, and do not count one fault\ntwice because it appears at more than one viewport.\n\n- [error] / at 1440px (light): '15th club' is 84px in the mockup and 34px in the build (0.4x). Set it back to 84px.\n\n## Advisory: where the build drifts from the approved mockup\n\nMeasured on the rendered page against the mockup the criti"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 1,
+        "written": 1,
+        "deleted": 0,
+        "merged": 21
+      },
+      "durationMs": 20290,
+      "timestamp": "2026-12-08T16:31:20.485Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 4
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 1,
+        "findings": [
+          {
+            "surface": "/",
+            "scheme": "light",
+            "kind": "mockup-scale",
+            "severity": "error",
+            "route": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "detail": "'15th club' is 84px in the mockup and 34px in the build (0.4x). Set it back to 84px.",
+            "facts": {
+              "text": "15th club",
+              "mockupPx": 84,
+              "buildPx": 34,
+              "ratio": 0.4,
+              "mockupRank": 1
+            }
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 4,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'15th club' (34px in the mockup) has no match in the build",
+              "facts": {
+                "text": "15th club",
+                "mockupPx": 34,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "largest text in mockup is 'normality is a paved road its comfortable to walk but no flowers grow on it' (94px); in build it is 'normality is a paved road its comfortable to walk but no flowers grow on it' (94px)",
+              "facts": {
+                "shape": "reordered",
+                "dropped": [
+                  {
+                    "text": "15th club",
+                    "mockupPx": 84
+                  }
+                ],
+                "leader": {
+                  "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+                  "mockupPx": 94
+                },
+                "buildLeader": {
+                  "text": "normality is a paved road its comfortable to walk but no flowers grow on it",
+                  "buildPx": 94,
+                  "mockupPx": 94
+                },
+                "leaderLost": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-scale",
+              "severity": "error",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'15th club' is 84px in the mockup and 34px in the build (0.4x). Set it back to 84px.",
+              "facts": {
+                "text": "15th club",
+                "mockupPx": 84,
+                "buildPx": 34,
+                "ratio": 0.4,
+                "mockupRank": 1
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-scale",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'spaceman' is 34px in the mockup and 84px in the build (2.47x)",
+              "facts": {
+                "text": "spaceman",
+                "mockupPx": 34,
+                "buildPx": 84,
+                "ratio": 2.47,
+                "mockupRank": 3
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'vincent van gogh' moved from (720, 858) in the mockup to (720, 904) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "largest text in mockup is '15th club' (40px); in build it is 'doug march' (42px)",
+              "facts": {
+                "shape": "replaced",
+                "dropped": [
+                  {
+                    "text": "15th club",
+                    "mockupPx": 40
+                  }
+                ],
+                "leader": {
+                  "text": "15th club",
+                  "mockupPx": 40
+                },
+                "buildLeader": {
+                  "text": "doug march",
+                  "buildPx": 42,
+                  "mockupPx": 30
+                },
+                "leaderLost": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'lions win 20-12' moved from (82, 634) in the mockup to (81, 706) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: 'normality is a paved road its comfortable to walk but no ...' still leads, but the mockup's '15th club' (84px) fell out of the build's three largest texts. Restore the mockup's sizes.",
+            "- / at 360px: The mockup's largest text is '15th club' at 40px; the build sets 'doug march' at 42px. Restore the mockup's hierarchy: 'doug march' is 30px in the mockup.",
+            "- / at 1440px: The mockup sets '15th club' at 34px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: 'spaceman' is 34px in the mockup and 84px in the build (2.47x). Set it back to 34px."
+          ]
+        }
+      },
+      "durationMs": 45267,
+      "timestamp": "2026-12-08T16:32:05.752Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 1
+      },
+      "output": {
+        "verdict": "SHIP",
+        "feedback": "===VERDICT===\nSHIP\n===END===",
+        "channel": "cli-vision"
+      },
+      "durationMs": 222672,
+      "timestamp": "2026-12-08T16:35:48.427Z"
+    }
+  ]
+}
