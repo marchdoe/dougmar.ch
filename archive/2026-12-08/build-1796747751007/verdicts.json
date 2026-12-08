@@ -1,0 +1,83 @@
+[
+  {
+    "critic": "mockup-precheck",
+    "round": 0,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1796746655126
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 0,
+    "verdict": "REVISE",
+    "feedback": "1. (Judgment 5) The featured project's description makes up a product the records don't contain. The page says \"A strokes-gained engine that turns raw shot data into the next decision — reading lies, wind and course into a recommendation a player can actually use mid-round. Golf-plus-AI, built because it should exist.\" The record describes 15th Club as \"A platform for AI experiments through the lens of golf. The scorecard is the first experiment — shareable, real-time, no app install required. More experiments to follow,\" with status \"In Development.\" Replace the copy with the recorded approach and status.\n2. (Judgment 5) The work section labels 15th Club \"FEATURED,\" but the records mark Spaceman (Founder, 2018–Present) as the one featured project. Either feature Spaceman with its recorded copy, or drop the \"featured\" label from 15th Club.",
+    "channel": "cli-vision",
+    "ts": 1796746665497
+  },
+  {
+    "critic": "mockup-precheck",
+    "round": 1,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1796746695421
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 1,
+    "verdict": "APPROVE",
+    "feedback": "The design works because of its shape: one lowercase Bitter line sits on the centre axis of a chrome-yellow field, with the day's stamps mirrored down both edges and a single cobalt dot and attribution below it, so the layout reads as one flower in flat ground, which is what the line says. It shares its grid and centred-aphorism setup with 12-03, but the hue, the type and the full-bleed hero separate it clearly; the line sits fully in the first fold at both 1440 and 360, and the numbered small-caps nav and the project facts match the declarations and records.",
+    "channel": "cli-vision",
+    "ts": 1796746707880
+  },
+  {
+    "critic": "surface-gate",
+    "round": 1,
+    "verdict": "SHIP",
+    "feedback": "/ @360: <footer#contact.bg_bgAlt.bd-t-w_2px.border-top-style_solid.bd-t-c_borderStrong > div.d_flex.flex-d_column.gap_1.ai_center > a.textStyle_sm.fw_bold.min-h_44px.d_i> \"hello@dougmar.ch\" at 14.5px bold: #1b4c8c on #c9bd24 is 4.38:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale.\n/work @360: <footer#contact.bg_bgAlt.bd-t-w_2px.border-top-style_solid.bd-t-c_borderStrong > div.d_flex.flex-d_column.gap_1.ai_center > a.textStyle_sm.fw_bold.min-h_44px.d_i> \"hello@dougmar.ch\" at 14.5px bold: #1b4c8c on #c9bd24 is 4.38:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796746986778
+  },
+  {
+    "critic": "screenshot-critic",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5/6 — react-engineer: On `/work/spaceman`, fold 2 of 2, the \"STACK\" section renders only its label (paired with the \"Visit the live site\" link on the same row) with no stack items beneath it, leaving a large dead gap (~150–200px) before the footer band begins. Either populate the stack list or suppress the heading when the data is empty.\n- Section 10 — react-engineer: The mobile declaration's `first_fold` requires the cobalt attribution beneath the quote within the first screen, but on the home filmstrip \"VINCENT VAN GOGH\" does not appear until the top of fold 2 — fold 1 ends with just the quote and the bloom dot. Tighten the spacing so the attribution lands inside fold 1 as declared.\n- Section 3 — react-engineer: Measured contrast on the footer email link (\"hello@dougmar.ch\", cobalt on bgAlt) is 4.38:1, under the 4.5:1 minimum, repeated across `/`, `/about`, `/work`, `/experiments` and multiple case studies. Darken the link token or shift the footer ground so it clears 4.5:1.\n===END===",
+    "channel": "cli-vision",
+    "ts": 1796747274126
+  },
+  {
+    "critic": "surface-gate",
+    "round": 2,
+    "verdict": "REVISE",
+    "feedback": "/ @1440: The mockup's largest text is 'normality is a paved road its comfortable to walk but no ...' at 94px; the build sets 'spaceman' at 128px. Restore the mockup's hierarchy: 'spaceman' is 34px in the mockup.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796747388310
+  },
+  {
+    "critic": "surface-gate",
+    "round": 3,
+    "verdict": "REVISE",
+    "feedback": "/ @1440: '15th club' is 84px in the mockup and 34px in the build (0.4x). Set it back to 84px.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796747460192
+  },
+  {
+    "critic": "surface-gate",
+    "round": 4,
+    "verdict": "REVISE",
+    "feedback": "/ @1440: '15th club' is 84px in the mockup and 34px in the build (0.4x). Set it back to 84px.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796747525752
+  },
+  {
+    "critic": "screenshot-critic",
+    "round": "final",
+    "verdict": "SHIP",
+    "feedback": "===VERDICT===\nSHIP\n===END===",
+    "channel": "cli-vision",
+    "ts": 1796747748427
+  },
+  {
+    "critic": "mockup-fidelity",
+    "verdict": "DRIFTED",
+    "feedback": "- / at 1440px: '15th club' is 84px in the mockup and 34px in the build (0.4x). Set it back to 84px.",
+    "ts": 1796747748427
+  }
+]

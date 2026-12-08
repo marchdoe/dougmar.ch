@@ -1,7 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { css } from '../../styled-system/css'
 import { BrandLockup } from '../components/BrandLockup'
-import { identity } from '../content/about'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
 
@@ -23,68 +22,54 @@ function OgCard() {
           width: '1200px',
           height: '630px',
           flexShrink: 0,
-          display: 'grid',
-          gridTemplateColumns: '320px 1fr',
           bg: 'bg',
           color: 'text',
-          fontFamily: 'body',
+          padding: '64px',
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          justifyContent: 'center',
+          gap: '5',
+          textAlign: 'center',
         })}
       >
-        <div
+        <BrandLockup variant="stacked-lg" mode="single-color" color="text" />
+        <h1
           className={css({
-            bg: 'field',
-            color: 'fieldInk',
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'space-between',
-            padding: '56px',
-            borderRightWidth: '1px',
-            borderRightStyle: 'solid',
-            borderRightColor: 'fieldBorder',
+            fontFamily: 'display',
+            fontWeight: 'normal',
+            fontSize: '54px',
+            lineHeight: 'tight',
+            textTransform: 'lowercase',
+            color: 'text',
+            maxWidth: '1000px',
           })}
         >
-          <BrandLockup variant="mark-only-md" mode="original" />
-          <span
-            className={css({
-              fontFamily: 'display',
-              fontWeight: 'bold',
-              fontVariant: 'small-caps',
-              letterSpacing: 'wide',
-              fontSize: '30px',
-              lineHeight: 'tight',
-              color: 'fieldInk',
-            })}
-          >
-            {identity.name}
-          </span>
-        </div>
-        <div
+          Normality is a paved road: It's comfortable to walk, but no flowers grow on it.
+        </h1>
+        <span
+          aria-hidden="true"
           className={css({
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'center',
-            alignItems: 'flex-end',
-            paddingBlock: '64px',
-            paddingInline: '64px',
+            display: 'block',
+            width: '14px',
+            height: '14px',
+            borderRadius: 'full',
+            bg: 'accent',
+          })}
+        />
+        <span
+          className={css({
+            fontFamily: 'display',
+            fontWeight: 'bold',
+            fontVariant: 'small-caps',
+            textTransform: 'lowercase',
+            letterSpacing: 'wide',
+            fontSize: '26px',
+            color: 'accent',
           })}
         >
-          <h1
-            className={css({
-              fontFamily: 'display',
-              fontWeight: 'bold',
-              fontVariant: 'small-caps',
-              letterSpacing: 'wide',
-              fontSize: '104px',
-              lineHeight: '0.92',
-              color: 'accent',
-              textAlign: 'right',
-            })}
-          >
-            <span className={css({ display: 'block' })}>Deep in both.</span>{' '}
-            <span className={css({ display: 'block' })}>Not a</span>{' '}
-            <span className={css({ display: 'block' })}>generalist.</span>
-          </h1>
-        </div>
+          Vincent van Gogh
+        </span>
       </div>
     </div>
   )
