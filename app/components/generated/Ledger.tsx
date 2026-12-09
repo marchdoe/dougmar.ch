@@ -47,7 +47,7 @@ export function Ledger() {
           lg: { textAlign: 'right' },
         })}
       >
-        SPY 724.36 <span className={css({ color: 'accent', fontWeight: 'bold' })}>+0.44%</span>
+        SPY 724.36 <span className={css({ color: 'accent', fontWeight: 'bold' })}>+0.45%</span>
       </div>
     </footer>
   )
