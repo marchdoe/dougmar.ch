@@ -1,0 +1,254 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'the studio that keeps the lights on an llc doing product design frontend engineering design systems and brand - sometimes as a solo contributor sometimes embedded in a larger team' (15px in the mockup) has no match in the build",
+          "facts": {
+            "text": "the studio that keeps the lights on an llc doing product design frontend engineering design systems and brand - sometimes as a solo contributor sometimes embedded in a larger team",
+            "mockupPx": 15,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'founder 2018 →' (14px in the mockup) has no match in the build",
+          "facts": {
+            "text": "founder 2018 →",
+            "mockupPx": 14,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'work' moved from (65, 346) in the mockup to (65, 770) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'about' moved from (68, 395) in the mockup to (68, 823) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'contact' moved from (76, 445) in the mockup to (76, 876) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'2026' moved from (1348, 847) in the mockup to (1348, 908) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'ai' moved from (1303, 848) in the mockup to (1303, 909) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'client work pays the bills the experiments are why im here' shows 0% of itself in the build",
+          "facts": {
+            "text": "client work pays the bills the experiments are why im here",
+            "buildPx": 32,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'contact' moved from (52, 379) in the mockup to (52, 548) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'client work pays the bills the experiments are why im here' shows 0% of itself in the build",
+          "facts": {
+            "text": "client work pays the bills the experiments are why im here",
+            "buildPx": 32,
+            "visiblePct": 0
+          }
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: The mockup sets 'the studio that keeps the lights on an llc doing product ...' at 15px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'founder 2018 →' at 14px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: 'client work pays the bills the experiments are why im here' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+        "- / at 360px: 'client work pays the bills the experiments are why im here' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room."
+      ]
+    },
+    {
+      "round": 2,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'the studio that keeps the lights on an llc doing product design frontend engineering design systems and brand - sometimes as a solo contributor sometimes embedded in a larger team' (15px in the mockup) has no match in the build",
+          "facts": {
+            "text": "the studio that keeps the lights on an llc doing product design frontend engineering design systems and brand - sometimes as a solo contributor sometimes embedded in a larger team",
+            "mockupPx": 15,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'founder 2018 →' (14px in the mockup) has no match in the build",
+          "facts": {
+            "text": "founder 2018 →",
+            "mockupPx": 14,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'client work pays the bills the experiments are why im here' moved from (234, 256) in the mockup to (926, 24) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'work' moved from (65, 346) in the mockup to (65, 770) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'about' moved from (68, 395) in the mockup to (68, 823) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'contact' moved from (76, 445) in the mockup to (76, 876) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'2026' moved from (1348, 847) in the mockup to (1348, 908) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'ai' moved from (1303, 848) in the mockup to (1303, 909) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'client work pays the bills the experiments are why im here' moved from (163, 214) in the mockup to (158, 816) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'contact' moved from (52, 379) in the mockup to (52, 548) in the build"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: The mockup sets 'the studio that keeps the lights on an llc doing product ...' at 15px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'founder 2018 →' at 14px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+      ]
+    }
+  ]
+}

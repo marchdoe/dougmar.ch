@@ -1,0 +1,946 @@
+{
+  "date": "2026-12-09",
+  "startedAt": "2026-12-09T19:34:06.385Z",
+  "completedAt": "2026-12-09T19:58:52.637Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 17
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 0.9,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Wednesday",
+          "is_weekend": false,
+          "day_index": 3
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "magnitudedev/magnitude/stargazers",
+              "description": "",
+              "language": "Rust",
+              "stars": null
+            },
+            {
+              "name": "BitterSecurity/Decepticon/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "sponsors/unslothai",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "hindsightai/hindsight/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "ruvnet/ruflo/stargazers",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "PGA Tour Q-School presented by Korn Ferry",
+          "status": "Scheduled",
+          "leaders": []
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "The internet needs new locks. Don't let NSA pick them",
+              "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+              "score": 122,
+              "by": "charlieok"
+            },
+            {
+              "title": "Theta – A foundation model trained on neural network weights directly",
+              "url": "https://weightspacelabs.ai/theta/",
+              "score": 358,
+              "by": "goatley"
+            },
+            {
+              "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+              "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+              "score": 128,
+              "by": "jbrunclik"
+            },
+            {
+              "title": "Proofs for Free",
+              "url": "https://elm-lang.org/news/proofs-for-free",
+              "score": 38,
+              "by": "benrutter"
+            },
+            {
+              "title": "SwiftCrossUI",
+              "url": "https://swiftcrossui.dev",
+              "score": 87,
+              "by": "frizlab"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": []
+        },
+        "lunar": {
+          "phase": "new moon",
+          "illumination": 0.014,
+          "days_into_cycle": 1.13
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "724.3600",
+          "change": "3.2200",
+          "change_percent": "0.4465%",
+          "direction": "up"
+        },
+        "music": {
+          "bands": [
+            "The War on Drugs",
+            "Wet Leg",
+            "Radiohead"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "4 ways to make life on a GLP-1 easier - The Washington Post",
+              "source": "The Washington Post",
+              "url": "https://www.washingtonpost.com/health/2026/12/08/4-ways-make-life-glp-1-easier/"
+            },
+            {
+              "title": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69 - NBC News",
+              "source": "NBC News",
+              "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522"
+            },
+            {
+              "title": "Google unveils Nano Banana 3 image model supporting transparency and layers - Ars Technica",
+              "source": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+            },
+            {
+              "title": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting - ESPN",
+              "source": "ESPN",
+              "url": "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25"
+            },
+            {
+              "title": "Pink Files for Divorce From Carey Hart After 20 Years of Marriage - TODAY.com",
+              "source": "TODAY",
+              "url": "https://www.today.com/popculture/pink-carey-hart-divorce-rcna612459"
+            }
+          ]
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 9,
+          "day_of_year": 343,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "How I use AI as a solo designer",
+              "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
+              "source": "uxdesign.cc",
+              "description": "Things that work well, and things that kind of failed."
+            },
+            {
+              "title": "Medium's 2026 in Stories",
+              "url": "https://medium.com/go/2026-in-stories/",
+              "source": "medium.com",
+              "description": "A year looks different depending on who’s telling the story. Explore a collection of the writing that stayed with us long after we read it."
+            },
+            {
+              "title": "Book of Shapes",
+              "url": "https://bookofshapes.com/",
+              "source": "bookofshapes.com",
+              "description": "Generative SVG patterns for designers. Tune every pattern live, download it as SVG or paste it into Figma. Free to use, commercial work included."
+            },
+            {
+              "title": "Software is dead, personalized software is not",
+              "url": "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
+              "source": "staycaffeinated.com",
+              "description": "In a world where my $20 codex subscription can re-build any app on the app store, why would I ever pay anything for apps on the app store?"
+            },
+            {
+              "title": "Playgrnd",
+              "url": "https://www.playgrnd.tools/",
+              "source": "playgrnd.tools",
+              "description": "52 free, single-purpose generative design tools. No accounts, no uploads, everything runs in your browser."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:24",
+          "sunset": "16:43",
+          "daylight_hours": 9.3
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Overcast",
+          "temp_f": 50.2,
+          "temp_c": 10.1,
+          "humidity": 48,
+          "wind_mph": 2.2,
+          "wind_dir": "NNE",
+          "feels_like_f": 45.7
+        },
+        "date": "2026-12-09"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-09T19:34:06.413Z"
+    },
+    {
+      "name": "art-director",
+      "phase": 1,
+      "input": {
+        "compositionMandate": "## Composition Mandate\n\nRecency is tracked per axis, not per whole tuple: a value used on any of the last 3 builds is discouraged for that axis. The starting values below are derived from today's date — they are a specific place to begin, not an instruction.\n\n- **columns** — start from `two-equal` (avoid `irregular-twelve`, `single`, `masonry`)\n- **axis** — start from `horizontal` (avoid `vertical`, `diagonal`, `radial`)\n- **symmetry** — start from `left-weighted` (avoid `mirrored`, `right-weigh"
+      },
+      "output": {
+        "hero_copy": "Client work pays the bills. The experiments are why I'm here.",
+        "archetype": "a type-foundry work catalog with a green spine",
+        "composition": {
+          "columns": "two-asymmetric",
+          "axis": "horizontal",
+          "symmetry": "left-weighted",
+          "hero_zone": "upper-left",
+          "density": "dense",
+          "rhythm": "even",
+          "shell_posture": "standard",
+          "field_ratio": "balanced",
+          "collapse": "rail-to-band",
+          "hero_object": "list"
+        },
+        "mobile": {
+          "carrier": "the pine spine collapses to a full-width pine band at the top carrying the lockup, the standfirst phrase and the nav; the work index stacks full-width beneath it on paper.",
+          "first_fold": "the standfirst phrase \"Client work pays the bills. The experiments are why I'm here.\" in reversed caps, with the stacked-md lockup above it, inside the pine band.",
+          "order": "brand band (lockup + phrase + nav + day-meta), work index, site callout, footer ledger",
+          "hero_step_360": "2xl",
+          "nav_360": "lockup stays stacked-md at the top of the pine band; the vertical nav index becomes a small-caps list row set under the phrase, still 44px tap rows."
+        },
+        "chassisId": "bebas-plex",
+        "specLength": 4984,
+        "specPreview": "### 1. Color Specification\n- **Primary hue**: 166° (pine teal). Sits inside the 140–180° mandate. December, overcast, new moon: a cold month that still has a living green in it. Evergreen, not grey, honoring the saturation-by-default rule for an overcast-but-not-dreary day.\n- **Neutral palette** (green-tinted, hues ~165°, tiny chroma):\n  - 0: `#FFFFFF`\n  - 25: `#FBFDFC`\n  - 50: `#F5F8F6`\n  - 100: `#EBF0ED`\n  - 200: `#DBE4E0`\n  - 300: `#C2CECA`\n  - 400: `#94A39D`\n  - 500: `#697771`\n  - 600: `#4D5",
+        "selfCheck": "1. Hero quotability: Yes — it's a standalone opinion about why the body of work exists, not a description of it.\n2. Because-of chain: Yes — the phrase is the reason over a work index, so the object is a list, the field splits into opinion-spine and work-paper, the chassis is a catalog face, the hue "
+      },
+      "durationMs": 363910,
+      "timestamp": "2026-12-09T19:40:10.336Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 5) The Spaceman link reads \"SPACEMAN.STUDIO ↗\", but the record's liveUrl is spaceman.llc. Change both the link text and the href to spaceman.llc.\n2. (Judgment 5) The Spaceman description says \"A one-person design-and-engineering practice run for clients who need both halves done by the same hand — identity, interface, and the code underneath it.\" The record says Spaceman is an LLC doing \"product design, frontend engineering, design systems, and brand — sometimes as a solo contributo"
+      },
+      "durationMs": 187854,
+      "timestamp": "2026-12-09T19:43:20.180Z"
+    },
+    {
+      "name": "mockup-patch",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "edits": 6,
+        "bytes": 15735
+      },
+      "durationMs": 32520,
+      "timestamp": "2026-12-09T19:43:52.701Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "verdict": "APPROVE",
+        "feedback": "The page is built as two fields: a narrow pine spine holds the reversed Bebas caps standfirst, the lockup, the role line and the ruled small-caps nav, and it faces a dense paper catalog whose marquee titles (FISHSTICKS, 15TH CLUB, DOUGMAR.CH) lead the eye. The idea survives the collapse into a rail-to-band at 360, the project facts match the work records, and the page reads like none of the recent nights."
+      },
+      "durationMs": 61255,
+      "timestamp": "2026-12-09T19:44:21.436Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 3918,
+        "briefLength": 8332,
+        "mockupLength": 15735
+      },
+      "output": {
+        "files": [
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/HeroPhrase.tsx",
+          "app/components/generated/RailNav.tsx",
+          "app/components/generated/DayMeta.tsx",
+          "app/components/generated/Ledger.tsx",
+          "app/components/generated/PaperField.tsx",
+          "app/components/generated/Reveal.tsx",
+          "app/components/generated/SectionLabel.tsx",
+          "app/components/generated/FeaturedPanel.tsx",
+          "app/components/generated/FeaturedClients.tsx",
+          "app/components/generated/CatalogSection.tsx",
+          "app/routes/index.tsx",
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/TimelineSection.tsx",
+          "app/components/generated/CapabilitiesPanel.tsx",
+          "app/components/generated/EducationBlock.tsx",
+          "app/components/generated/PersonalMeta.tsx",
+          "app/routes/about.tsx",
+          "app/components/generated/ClientMarks.tsx",
+          "app/components/generated/CaseMasthead.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 252278,
+      "timestamp": "2026-12-09T19:48:33.779Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/CapabilitiesPanel.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/CaseMasthead.tsx",
+          "app/components/generated/CatalogSection.tsx",
+          "app/components/generated/ClientMarks.tsx",
+          "app/components/generated/DayMeta.tsx",
+          "app/components/generated/EducationBlock.tsx",
+          "app/components/generated/FeaturedClients.tsx",
+          "app/components/generated/FeaturedPanel.tsx",
+          "app/components/generated/HeroPhrase.tsx",
+          "app/components/generated/Ledger.tsx",
+          "app/components/generated/PaperField.tsx",
+          "app/components/generated/PersonalMeta.tsx",
+          "app/components/generated/RailNav.tsx",
+          "app/components/generated/Reveal.tsx",
+          "app/components/generated/SectionLabel.tsx",
+          "app/components/generated/TimelineSection.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutAside.tsx",
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/CaseExtras.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/FeaturedProject.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/ShellFooter.tsx",
+          "app/components/generated/SignalStamp.tsx",
+          "app/components/generated/WorkDirectory.tsx",
+          "app/components/generated/WorkList.tsx",
+          "app/components/generated/projectText.tsx"
+        ]
+      },
+      "durationMs": 12,
+      "timestamp": "2026-12-09T19:48:33.792Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-09T19:48:46.022Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 9,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/elements",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "shell-overlap",
+            "severity": "error",
+            "detail": "the night's shell draws \"Aldie, VA · overcast · 50°F\" (<div.mt_30px.d_flex.flex-d_column.gap_14px > div.c_fieldInkMuted.fs_13px.lh_1.5 > strong.d_block.c_fieldInk.fw_bold.ls_0.01em>) over the route's own text: \"Home\". The route is hand-written and the shell is the night's Layout or Sidebar; move the shell's text off the page's content, or give the route the room the shell takes."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "error",
+            "owner": "react-engineer",
+            "ratio": 2.8874388900580867,
+            "key": "contrast|header.pos_relative.bg_field.c_fieldInk.pt_40px > div.d_none.xl:d_block.xl:pos_absolute.xl:right_10px > span.pos_absolute.top_50%.left_50%.trf-o_center|#569482|#0c4a3c",
+            "detail": "<header.pos_relative.bg_field.c_fieldInk.pt_40px > div.d_none.xl:d_block.xl:pos_absolute.xl:right_10px > span.pos_absolute.top_50%.left_50%.trf-o_center> \"Work Index · MMXXVI\" at 20px: #569482 on #0c4a3c is 2.88:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale."
+          },
+          {
+            "surface": "/work",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "error",
+            "owner": "human",
+            "ratio": 2.8874388900580867,
+            "key": "contrast|header.pos_relative.bg_field.c_fieldInk.pt_40px > div.d_none.xl:d_block.xl:pos_absolute.xl:right_10px > span.pos_absolute.top_50%.left_50%.trf-o_center|#569482|#0c4a3c",
+            "detail": "<header.pos_relative.bg_field.c_fieldInk.pt_40px > div.d_none.xl:d_block.xl:pos_absolute.xl:right_10px > span.pos_absolute.top_50%.left_50%.trf-o_center> \"Work Index · MMXXVI\" at 20px: #569482 on #0c4a3c is 2.88:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'the studio that keeps the lights on an llc doing product design frontend engineering design systems and brand - sometimes as a solo contributor sometimes embedded in a larger team' (15px in the mockup) has no match in the build",
+              "facts": {
+                "text": "the studio that keeps the lights on an llc doing product design frontend engineering design systems and brand - sometimes as a solo contributor sometimes embedded in a larger team",
+                "mockupPx": 15,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'founder 2018 →' (14px in the mockup) has no match in the build",
+              "facts": {
+                "text": "founder 2018 →",
+                "mockupPx": 14,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'work' moved from (65, 346) in the mockup to (65, 770) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'about' moved from (68, 395) in the mockup to (68, 823) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'contact' moved from (76, 445) in the mockup to (76, 876) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'2026' moved from (1348, 847) in the mockup to (1348, 908) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'ai' moved from (1303, 848) in the mockup to (1303, 909) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'client work pays the bills the experiments are why im here' shows 0% of itself in the build",
+              "facts": {
+                "text": "client work pays the bills the experiments are why im here",
+                "buildPx": 32,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'contact' moved from (52, 379) in the mockup to (52, 548) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'client work pays the bills the experiments are why im here' shows 0% of itself in the build",
+              "facts": {
+                "text": "client work pays the bills the experiments are why im here",
+                "buildPx": 32,
+                "visiblePct": 0
+              }
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: The mockup sets 'the studio that keeps the lights on an llc doing product ...' at 15px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'founder 2018 →' at 14px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: 'client work pays the bills the experiments are why im here' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+            "- / at 360px: 'client work pays the bills the experiments are why im here' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room."
+          ]
+        }
+      },
+      "durationMs": 44438,
+      "timestamp": "2026-12-09T19:49:30.469Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5 — react-engineer: A hidden `h1.sr_true` element carries the hero phrase but is boxed at 1px wide while the text needs 872px, so 871px of it is clipped with no scroll, at 1440px, 820px and 360px, in both schemes. This breaks the accessible heading screen-reader users rely on for the hero phrase; size it to its column or let it wrap.\n- Section 3 — react-engineer: In dark mode at 1440px, the rotated rail label \"Work Index · MMXXVI\" renders at 2.88:1 con"
+      },
+      "durationMs": 194913,
+      "timestamp": "2026-12-09T19:52:45.382Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/CapabilitiesPanel.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/CaseMasthead.tsx",
+          "app/components/generated/CatalogSection.tsx",
+          "app/components/generated/ClientMarks.tsx",
+          "app/components/generated/DayMeta.tsx",
+          "app/components/generated/EducationBlock.tsx",
+          "app/components/generated/FeaturedClients.tsx",
+          "app/components/generated/FeaturedPanel.tsx",
+          "app/components/generated/HeroPhrase.tsx",
+          "app/components/generated/Ledger.tsx",
+          "app/components/generated/MoreWork.tsx",
+          "app/components/generated/PaperField.tsx",
+          "app/components/generated/PersonalMeta.tsx",
+          "app/components/generated/RailNav.tsx",
+          "app/components/generated/Reveal.tsx",
+          "app/components/generated/SectionLabel.tsx",
+          "app/components/generated/TimelineSection.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 13,
+      "timestamp": "2026-12-09T19:53:48.247Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 7,
+        "feedback": "**Issues:**\n- Section 5 — react-engineer: A hidden `h1.sr_true` element carries the hero phrase but is boxed at 1px wide while the text needs 872px, so 871px of it is clipped with no scroll, at 1440px, 820px and 360px, in both schemes. This breaks the accessible heading screen-reader users rely on for the hero phrase; size it to its column or let it wrap.\n- Section 3 — react-engineer: In dark mode at 1440px, the rotated rail label \"Work Index · MMXXVI\" renders at 2.88:1 contrast (`#569482` on `#"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 5,
+        "written": 5,
+        "deleted": 0,
+        "merged": 26
+      },
+      "durationMs": 70494,
+      "timestamp": "2026-12-09T19:53:55.878Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 1,
+        "findings": [
+          {
+            "surface": "/elements",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "shell-overlap",
+            "severity": "error",
+            "detail": "the night's shell draws \"Aldie, VA · overcast · 50°F\" (<div.mt_30px.d_flex.flex-d_column.gap_14px > div.c_fieldInkMuted.fs_13px.lh_1.5 > strong.d_block.c_fieldInk.fw_bold.ls_0.01em>) over the route's own text: \"Home\". The route is hand-written and the shell is the night's Layout or Sidebar; move the shell's text off the page's content, or give the route the room the shell takes."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'the studio that keeps the lights on an llc doing product design frontend engineering design systems and brand - sometimes as a solo contributor sometimes embedded in a larger team' (15px in the mockup) has no match in the build",
+              "facts": {
+                "text": "the studio that keeps the lights on an llc doing product design frontend engineering design systems and brand - sometimes as a solo contributor sometimes embedded in a larger team",
+                "mockupPx": 15,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'founder 2018 →' (14px in the mockup) has no match in the build",
+              "facts": {
+                "text": "founder 2018 →",
+                "mockupPx": 14,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'client work pays the bills the experiments are why im here' moved from (234, 256) in the mockup to (926, 24) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'work' moved from (65, 346) in the mockup to (65, 770) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'about' moved from (68, 395) in the mockup to (68, 823) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'contact' moved from (76, 445) in the mockup to (76, 876) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'2026' moved from (1348, 847) in the mockup to (1348, 908) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'ai' moved from (1303, 848) in the mockup to (1303, 909) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'client work pays the bills the experiments are why im here' moved from (163, 214) in the mockup to (158, 816) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'contact' moved from (52, 379) in the mockup to (52, 548) in the build"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: The mockup sets 'the studio that keeps the lights on an llc doing product ...' at 15px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'founder 2018 →' at 14px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+          ]
+        }
+      },
+      "durationMs": 43458,
+      "timestamp": "2026-12-09T19:54:39.336Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "SHIP",
+        "feedback": "===VERDICT===\nSHIP\n===END===",
+        "channel": "cli-vision"
+      },
+      "durationMs": 244360,
+      "timestamp": "2026-12-09T19:58:43.699Z"
+    }
+  ]
+}

@@ -38,7 +38,7 @@ import { applyTheme, resolveTheme } from '../lib/theme'
 const archiveLink = css({
   display: 'block',
   background: 'bg',
-  color: 'textMuted',
+  color: 'textFaint',
   fontSize: 'xs',
   letterSpacing: '0.08em',
   textAlign: 'center',
@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-12-08'
-const PREV_DATE: string | null = '2026-12-07'
-const ARCHIVE_COUNT = 213
+const DESIGN_DATE = '2026-12-09'
+const PREV_DATE: string | null = '2026-12-08'
+const ARCHIVE_COUNT = 214
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -74,17 +74,17 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { title: "Normality is a paved road: It's comfortable to walk, but no flowers grow on it." },
+      { title: "Client work pays the bills. The experiments are why I'm here." },
       {
         property: 'og:title',
-        content: "Normality is a paved road: It's comfortable to walk, but no flowers grow on it.",
+        content: "Client work pays the bills. The experiments are why I'm here.",
       },
       {
         property: 'og:description',
         content:
-          'Chrome-yellow sunflower drench, a van Gogh line flooded lowercase in warm slab, mirrored signal stamps flanking one cobalt bloom.',
+          'Pine spine against a paper work-ledger, Bebas caps catalogued over hairline rows, one evergreen opinion standing the whole page up.',
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-08.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-09.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
@@ -92,16 +92,16 @@ export const Route = createRootRoute({
       { name: 'twitter:card', content: 'summary_large_image' },
       {
         name: 'twitter:title',
-        content: "Normality is a paved road: It's comfortable to walk, but no flowers grow on it.",
+        content: "Client work pays the bills. The experiments are why I'm here.",
       },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-08.png' },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-09.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;900&family=Mulish:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
       },
     ],
     scripts: [{ children: THEME_INIT_SCRIPT }],
@@ -321,7 +321,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 213 designs
+            Archive · 214 designs
           </a>
         )}
         <ScrollRestoration />

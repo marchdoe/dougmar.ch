@@ -1,0 +1,75 @@
+[
+  {
+    "critic": "mockup-precheck",
+    "round": 0,
+    "verdict": "REVISE",
+    "feedback": "[check 2] The largest first-fold text measures 110px at 1440; the declared hero_scale clamp(48px, 6vw, 96px) resolves to 86.4px there (127%, over the 75-125% band). Set the hero element's font-size to exactly clamp(48px, 6vw, 96px).",
+    "findings": [
+      {
+        "check": 2,
+        "key": "hero",
+        "gap": 23.6
+      }
+    ],
+    "ts": 1796845384560
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 0,
+    "verdict": "REVISE",
+    "feedback": "1. (Judgment 5) The Spaceman link reads \"SPACEMAN.STUDIO ↗\", but the record's liveUrl is spaceman.llc. Change both the link text and the href to spaceman.llc.\n2. (Judgment 5) The Spaceman description says \"A one-person design-and-engineering practice run for clients who need both halves done by the same hand — identity, interface, and the code underneath it.\" The record says Spaceman is an LLC doing \"product design, frontend engineering, design systems, and brand — sometimes as a solo contributor, sometimes embedded in a larger team\". Remove \"one-person\" and write the description from the record's approach and outcome text.\n3. (Judgment 5) The role line under the lockup reads \"DESIGNER & ENGINEER\" at 1440, at 360 and in the footer (\"Doug March — Designer & Engineer\"). The identity record says the role is \"Product Designer & Developer\". Use that exact string everywhere it appears.",
+    "channel": "cli-vision",
+    "ts": 1796845400180
+  },
+  {
+    "critic": "mockup-precheck",
+    "round": 1,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1796845442742
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 1,
+    "verdict": "APPROVE",
+    "feedback": "The page is built as two fields: a narrow pine spine holds the reversed Bebas caps standfirst, the lockup, the role line and the ruled small-caps nav, and it faces a dense paper catalog whose marquee titles (FISHSTICKS, 15TH CLUB, DOUGMAR.CH) lead the eye. The idea survives the collapse into a rail-to-band at 360, the project facts match the work records, and the page reads like none of the recent nights.",
+    "channel": "cli-vision",
+    "ts": 1796845461436
+  },
+  {
+    "critic": "surface-gate",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "/ @820: <div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @820: <div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_block.bg_bg.c_text.ff_body > main#work.bg_bg.min-w_0.xl:grid-area_index > h1.sr_true> holds text wider than its own box: \"Client work pays the bills. The experiments are wh...\" needs 872px and the box is 1px, so 871px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/elements @360: the night's shell draws \"Aldie, VA · overcast · 50°F\" (<div.mt_30px.d_flex.flex-d_column.gap_14px > div.c_fieldInkMuted.fs_13px.lh_1.5 > strong.d_block.c_fieldInk.fw_bold.ls_0.01em>) over the route's own text: \"Home\". The route is hand-written and the shell is the night's Layout or Sidebar; move the shell's text off the page's content, or give the route the room the shell takes.\n/ @1440: <header.pos_relative.bg_field.c_fieldInk.pt_40px > div.d_none.xl:d_block.xl:pos_absolute.xl:right_10px > span.pos_absolute.top_50%.left_50%.trf-o_center> \"Work Index · MMXXVI\" at 20px: #569482 on #0c4a3c is 2.88:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale.\n/work @1440: <header.pos_relative.bg_field.c_fieldInk.pt_40px > div.d_none.xl:d_block.xl:pos_absolute.xl:right_10px > span.pos_absolute.top_50%.left_50%.trf-o_center> \"Work Index · MMXXVI\" at 20px: #569482 on #0c4a3c is 2.88:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796845770469
+  },
+  {
+    "critic": "surface-gate",
+    "verdict": "NEEDS-HUMAN",
+    "feedback": "Authored routes outside MUTABLE_FILES failed the gate: /elements, /work\n\n## Measured layout faults\n\nThese are measurements taken from the live render, not observations from the images below.\nThey are exact. Do not re-litigate them against the screenshots, and do not count one fault\ntwice because it appears at more than one viewport.\n\n- [error] /elements at 360px (light): the night's shell draws \"Aldie, VA · overcast · 50°F\" (<div.mt_30px.d_flex.flex-d_column.gap_14px > div.c_fieldInkMuted.fs_13px.lh_1.5 > strong.d_block.c_fieldInk.fw_bold.ls_0.01em>) over the route's own text: \"Home\". The route is hand-written and the shell is the night's Layout or Sidebar; move the shell's text off the page's content, or give the route the room the shell takes.\n- [error] /work at 1440px (dark): <header.pos_relative.bg_field.c_fieldInk.pt_40px > div.d_none.xl:d_block.xl:pos_absolute.xl:right_10px > span.pos_absolute.top_50%.left_50%.trf-o_center> \"Work Index · MMXXVI\" at 20px: #569482 on #0c4a3c is 2.88:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments.",
+    "ts": 1796845770469
+  },
+  {
+    "critic": "screenshot-critic",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5 — react-engineer: A hidden `h1.sr_true` element carries the hero phrase but is boxed at 1px wide while the text needs 872px, so 871px of it is clipped with no scroll, at 1440px, 820px and 360px, in both schemes. This breaks the accessible heading screen-reader users rely on for the hero phrase; size it to its column or let it wrap.\n- Section 3 — react-engineer: In dark mode at 1440px, the rotated rail label \"Work Index · MMXXVI\" renders at 2.88:1 contrast (`#569482` on `#0c4a3c`), under the 3:1 floor, on `/`, `/about`, and every `/work/*` and `/experiments` route. Put it in a token that clears at least 4.5:1 against the pine field.\n- Section 10 — react-engineer: On the `/elements` route at 360px, the rail's day-meta block (\"Aldie, VA · overcast · 50°F…\") draws directly over the route's own \"Home\" heading text. Move the shell's text off the page's content region or reserve room for it.\n- Section 6 — react-engineer: On the `/work/spaceman` desktop filmstrip, fold 2 of 2 opens a large blank gap in the paper column between the \"Visit the live project\" link and the footer ledger band, with no color, image, or copy filling it. Close the gap or give that space a role.\n===END===",
+    "channel": "cli-vision",
+    "ts": 1796845965382
+  },
+  {
+    "critic": "surface-gate",
+    "round": 2,
+    "verdict": "REVISE",
+    "feedback": "/elements @360: the night's shell draws \"Aldie, VA · overcast · 50°F\" (<div.mt_30px.d_flex.flex-d_column.gap_14px > div.c_fieldInkMuted.fs_13px.lh_1.5 > strong.d_block.c_fieldInk.fw_bold.ls_0.01em>) over the route's own text: \"Home\". The route is hand-written and the shell is the night's Layout or Sidebar; move the shell's text off the page's content, or give the route the room the shell takes.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796846079336
+  },
+  {
+    "critic": "screenshot-critic",
+    "round": "final",
+    "verdict": "SHIP",
+    "feedback": "===VERDICT===\nSHIP\n===END===",
+    "channel": "cli-vision",
+    "ts": 1796846323699
+  }
+]

@@ -1,66 +1,90 @@
 import { css } from '../../../styled-system/css'
-import type { Project } from '../../content/projects'
-import { projectText } from './projectText'
-import { SignalStamp } from './SignalStamp'
+import type { projects } from '../../content/projects'
+import { ClientMarks } from './ClientMarks'
 
-function mastheadStamps(p: Project) {
+type Project = (typeof projects)[number] & { timeline?: string; status?: string }
+
+function metaRows(p: Project) {
   return [
+    { label: 'Type', value: p.type },
     { label: 'Year', value: String(p.year) },
     { label: 'Role', value: p.role ?? '' },
-    { label: 'Timeline', value: projectText(p, 'timeline') },
-    { label: 'Status', value: projectText(p, 'status') },
-    { label: 'Clients', value: (p.clients ?? []).map((c) => c.name).join(', ') },
-  ].filter((s) => s.value !== '')
+    { label: 'Timeline', value: p.timeline ?? '' },
+    { label: 'Status', value: p.status ?? '' },
+  ].filter((row) => row.value !== '')
 }
 
-export function CaseMasthead({ project }: { project: Project }) {
+export function CaseMasthead({ project }: { project: (typeof projects)[number] }) {
+  const rows = metaRows(project)
   return (
-    <section
-      className={css({
-        bg: 'bg',
-        paddingInline: { base: '4', md: '6', xl: '8' },
-        paddingTop: { base: '4', md: '5' },
-        paddingBottom: { base: '6', md: '7' },
-      })}
-    >
-      <span
-        className={css({
-          display: 'block',
-          fontWeight: 'bold',
-          textTransform: 'uppercase',
-          textStyle: 'xs',
-          letterSpacing: 'widest',
-          color: 'textMuted',
-          marginBottom: '3',
-        })}
-      >
-        {project.type}
-      </span>
-      <h1
-        className={css({
-          fontFamily: 'display',
-          fontWeight: 'bold',
-          textStyle: { base: '3xl', lg: 'hero' },
-          lineHeight: 'tight',
-          color: 'text',
-          animation: 'rise 500ms cubic-bezier(0.16, 1, 0.3, 1) both',
-          animationDelay: '0ms',
-        })}
-      >
-        {project.title}
-      </h1>
+    <section>
       <div
         className={css({
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))',
-          gap: '5',
-          marginTop: '6',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '24px',
+          lg: {
+            display: 'grid',
+            gridTemplateColumns: '1fr minmax(220px, 300px)',
+            columnGap: '40px',
+            alignItems: 'end',
+          },
         })}
       >
-        {mastheadStamps(project).map((s) => (
-          <SignalStamp key={s.label} label={s.label} values={[s.value]} />
-        ))}
+        <h1
+          className={css({
+            fontFamily: 'display',
+            fontWeight: 'normal',
+            textTransform: 'uppercase',
+            textAlign: 'left',
+            fontSize: 'clamp(48px, 6vw, 96px)',
+            lineHeight: '0.84',
+            letterSpacing: '0.005em',
+            color: 'text',
+          })}
+        >
+          {project.title}
+        </h1>
+        <div>
+          {rows.map((row) => (
+            <div
+              key={row.label}
+              className={css({
+                display: 'flex',
+                justifyContent: 'space-between',
+                gap: '16px',
+                borderTopWidth: '1px',
+                borderTopStyle: 'solid',
+                borderTopColor: 'border',
+                paddingBlock: '8px',
+              })}
+            >
+              <span
+                className={css({
+                  fontSize: '12px',
+                  fontWeight: 'bold',
+                  textTransform: 'uppercase',
+                  letterSpacing: '0.14em',
+                  color: 'accent',
+                })}
+              >
+                {row.label}
+              </span>
+              <span
+                className={css({
+                  fontSize: '15px',
+                  color: 'text',
+                  textAlign: 'right',
+                  fontVariantNumeric: 'tabular-nums',
+                })}
+              >
+                {row.value}
+              </span>
+            </div>
+          ))}
+        </div>
       </div>
+      <ClientMarks clients={project.clients ?? []} />
     </section>
   )
 }
