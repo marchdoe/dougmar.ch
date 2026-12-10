@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March — Four holes in one</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Libre+Franklin:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F4F8F7; --bgAlt:#E6FAF7; --surface:#FFFFFF;
+    --text:#122524; --textMuted:#35504E; --textFaint:#47605E;
+    --accent:#0B6D67; --accentAlt:#14A79B; --accentLight:#5FDACD;
+    --border:#CFDDDB; --borderStrong:#5E7876;
+    --field:#0A3E3B; --fieldInk:#E6FAF7; --fieldInkMuted:#96E9DF; --fieldBorder:#14A79B;
+    --pad:clamp(24px,6vw,112px);
+    --disp:'Anybody',system-ui,sans-serif;
+    --body:'Libre Franklin',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;background:var(--bg);color:var(--text);
+    font-family:var(--body);font-weight:400;line-height:1.5;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    font-feature-settings:"kern" 1;
+  }
+  h1,h2,h3{margin:0;font-weight:inherit;text-wrap:balance;}
+  p{margin:0;text-wrap:pretty;}
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{color:var(--accentAlt);text-decoration:underline;text-underline-offset:0.18em;}
+  .tnum{font-variant-numeric:tabular-nums;}
+
+  /* ---------- HEADER / corner cluster ---------- */
+  .masthead{
+    min-height:120px;padding:24px var(--pad) 18px;
+    display:flex;flex-direction:column;align-items:flex-start;gap:14px;
+    background:var(--bg);
+  }
+  .lockup{display:flex;align-items:center;gap:14px;text-decoration:none;}
+  .lockup svg{height:42px;width:auto;display:block;}
+  .wordmark{
+    font-family:var(--disp);font-weight:600;font-size:clamp(22px,2.4vw,30px);
+    letter-spacing:-0.015em;line-height:1;color:var(--text);
+  }
+  .nav--corner{display:none;}
+  @media(min-width:900px){
+    .nav--corner{display:flex;flex-direction:column;width:168px;margin-top:4px;}
+    .nav--corner a{
+      font-family:var(--body);font-weight:500;font-size:14px;text-transform:lowercase;
+      letter-spacing:0.01em;color:var(--textMuted);
+      padding:11px 0;border-top:1px solid var(--border);
+      display:flex;align-items:center;min-height:44px;
+    }
+    .nav--corner a:last-child{border-bottom:1px solid var(--border);}
+    .nav--corner a:hover{color:var(--accent);text-decoration:none;}
+  }
+
+  /* ---------- HERO (radial, three columns) ---------- */
+  .hero{
+    display:grid;grid-template-columns:1fr;align-items:stretch;
+    background:var(--bg);
+  }
+  .hero__center{
+    padding:40px var(--pad) 48px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;
+  }
+  .figure{
+    font-family:var(--disp);font-style:italic;font-weight:400;
+    font-size:clamp(84px,15vw,160px);line-height:0.86;letter-spacing:-0.02em;
+    color:transparent;-webkit-text-fill-color:transparent;
+    -webkit-text-stroke:3px var(--accent);
+    margin:0 0 20px;
+  }
+  @media(min-width:900px){ .figure{-webkit-text-stroke:4px var(--accent);} }
+  .caption{
+    font-family:var(--disp);font-style:italic;font-weight:400;
+    font-size:clamp(22px,2.7vw,33px);line-height:1.12;letter-spacing:-0.01em;
+    color:var(--text);max-width:21ch;
+    text-align:justify;text-align-last:justify;
+    margin:0 auto;
+  }
+  .meta{
+    margin-top:22px;font-size:13px;line-height:1.5;color:var(--textFaint);
+    letter-spacing:0.01em;max-width:34ch;
+  }
+  .nav--mobile{
+    display:flex;gap:22px;margin-top:26px;
+  }
+  .nav--mobile a{
+    font-size:15px;text-transform:lowercase;color:var(--textMuted);
+    padding:10px 0;min-height:44px;display:flex;align-items:center;font-weight:500;
+  }
+  @media(min-width:900px){ .nav--mobile{display:none;} }
+
+  /* left flank — quote */
+  .hero__left{
+    padding:36px var(--pad) 40px;
+    border-top:1px solid var(--border);
+    display:flex;flex-direction:column;justify-content:center;gap:18px;
+  }
+  .pull{
+    font-family:var(--disp);font-style:italic;font-weight:400;
+    font-size:clamp(18px,2.1vw,23px);line-height:1.28;color:var(--textMuted);
+    max-width:28ch;
+  }
+  .pull-attr{
+    font-size:12px;letter-spacing:0.14em;text-transform:uppercase;
+    color:var(--textFaint);
+  }
+
+  /* right flank — deep teal leaderboard plane */
+  .hero__right{
+    background:var(--field);color:var(--fieldInk);
+    padding:40px var(--pad) 44px;
+    display:flex;flex-direction:column;justify-content:center;gap:4px;
+  }
+  .lb-kicker{
+    font-size:11px;letter-spacing:0.16em;text-transform:uppercase;
+    color:var(--fieldBorder);font-weight:600;margin-bottom:6px;
+  }
+  .lb-head{
+    font-family:var(--disp);font-weight:700;font-size:clamp(20px,2vw,26px);
+    line-height:1.08;color:var(--fieldInk);letter-spacing:-0.01em;
+    padding-bottom:14px;border-bottom:1px solid var(--fieldBorder);margin-bottom:6px;
+  }
+  .lb-row{
+    display:grid;grid-template-columns:28px 1fr auto auto;gap:12px;align-items:baseline;
+    padding:11px 0;border-bottom:1px solid rgba(20,167,155,0.28);
+    font-size:15px;
+  }
+  .lb-pos{color:var(--fieldInkMuted);font-size:12px;letter-spacing:0.06em;}
+  .lb-name{color:var(--fieldInk);}
+  .lb-thru{color:var(--fieldInkMuted);font-size:12px;letter-spacing:0.08em;}
+  .lb-score{color:var(--accentLight);font-weight:700;font-size:16px;}
+
+  @media(min-width:900px){
+    .hero{grid-template-columns:0.85fr 1fr 1.28fr;min-height:88vh;}
+    .hero__left{grid-column:1;border-top:none;}
+    .hero__center{grid-column:2;}
+    .hero__right{grid-column:3;}
+  }
+
+  /* ---------- SIGNAL BAND ---------- */
+  .band{
+    padding:48px var(--pad) 56px;background:var(--surface);
+    border-top:1px solid var(--border);
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px 48px;
+  }
+  .sig-kicker{
+    font-size:11px;letter-spacing:0.16em;text-transform:uppercase;
+    color:var(--accent);font-weight:600;margin-bottom:10px;
+  }
+  .sig-line{font-size:16px;color:var(--textMuted);line-height:1.5;}
+  .sig-sub{font-size:13px;color:var(--textFaint);margin-top:4px;}
+  .chart{margin-top:14px;}
+  .chart-track{height:12px;background:var(--bgAlt);border:1px solid var(--border);border-radius:2px;overflow:hidden;}
+  .chart-fill{height:100%;width:38.8%;background:var(--accent);}
+  .chart-axis{display:flex;justify-content:space-between;margin-top:6px;font-size:11px;letter-spacing:0.06em;color:var(--textFaint);}
+
+  /* ---------- WORK INDEX ---------- */
+  .work{padding:64px var(--pad) 40px;background:var(--bgAlt);}
+  .work-head{
+    font-family:var(--disp);font-weight:700;font-size:clamp(20px,2.4vw,30px);
+    letter-spacing:-0.01em;margin-bottom:8px;
+  }
+  .work-deck{font-size:15px;color:var(--textMuted);max-width:60ch;margin-bottom:36px;}
+  .feature{
+    display:grid;gap:16px;padding:28px;background:var(--surface);
+    border:1px solid var(--border);border-radius:6px;margin-bottom:40px;
+  }
+  .feature-kick{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .feature-title{font-family:var(--disp);font-weight:900;font-style:italic;font-size:clamp(34px,6vw,64px);line-height:0.95;letter-spacing:-0.02em;color:var(--text);}
+  .feature-prob{font-size:16px;color:var(--textMuted);max-width:58ch;line-height:1.55;}
+  .feature-link{font-size:14px;font-weight:600;color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:2px;align-self:start;}
+  .feature-link:hover{text-decoration:none;color:var(--accentAlt);border-color:var(--accentAlt);}
+  .feature-meta{font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:var(--textFaint);}
+
+  .idx-head{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);font-weight:600;padding-bottom:12px;border-bottom:1px solid var(--borderStrong);}
+  .idx-row{
+    display:grid;grid-template-columns:1fr auto;gap:8px 20px;align-items:baseline;
+    padding:16px 0;border-bottom:1px solid var(--border);min-height:44px;
+    text-decoration:none;
+  }
+  .idx-row:hover{text-decoration:none;}
+  .idx-row:hover .idx-title{color:var(--accent);}
+  .idx-title{font-family:var(--disp);font-weight:700;font-size:clamp(20px,2.6vw,30px);letter-spacing:-0.01em;line-height:1.05;color:var(--text);}
+  .idx-type{font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--textFaint);margin-top:4px;}
+  .idx-year{font-family:var(--disp);font-weight:400;font-style:italic;font-size:18px;color:var(--textMuted);justify-self:end;}
+  @media(min-width:720px){
+    .idx-row{grid-template-columns:minmax(0,1fr) 180px 80px;}
+    .idx-meta-cell{justify-self:start;}
+    .idx-type{margin-top:0;}
+  }
+  .idx-section-label{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--textMuted);font-weight:600;margin:40px 0 4px;}
+
+  /* ---------- CALLOUT SLOT ---------- */
+  .callout-slot{
+    padding:40px var(--pad);background:var(--bgAlt);
+    border-top:1px solid var(--border);
+    display:flex;justify-content:center;
+  }
+  .callout-inner{
+    width:100%;max-width:1100px;border:1px dashed var(--border);border-radius:6px;
+    padding:28px;text-align:center;color:var(--textFaint);font-size:13px;letter-spacing:0.1em;text-transform:uppercase;
+  }
+
+  /* ---------- FOOTER ---------- */
+  .foot{
+    background:var(--bgAlt);border-top:1px solid var(--borderStrong);
+    padding:40px var(--pad) 56px;text-align:center;
+  }
+  .foot-id{font-family:var(--disp);font-weight:700;font-size:clamp(18px,2vw,24px);letter-spacing:-0.01em;color:var(--text);}
+  .foot-sub{font-size:13px;color:var(--textMuted);margin-top:14px;line-height:1.6;}
+  .foot-sig{font-size:13px;color:var(--textFaint);margin-top:6px;}
+
+  @media(prefers-reduced-motion:no-preference){
+    .figure,.caption,.meta{animation:settle .7s cubic-bezier(0.2,0.7,0.2,1) both;}
+    .caption{animation-delay:.08s;}
+    .meta{animation-delay:.16s;}
+    @keyframes settle{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+  }
+</style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="lockup" href="/" aria-label="Doug March, home">
+      <svg width="71" height="59" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="" aria-hidden="true">
+        <title>Doug March logo</title>
+        <path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+        <path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+        <circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+        <circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+        <circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+        <circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+        <circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+        <path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+      </svg>
+      <span class="wordmark">Doug March</span>
+    </a>
+    <nav class="nav--corner" aria-label="Primary">
+      <a href="#work">work</a>
+      <a href="#about">about</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <aside class="hero__left">
+      <blockquote class="pull">“The road to success and the road to failure are almost exactly the same.”</blockquote>
+      <div class="pull-attr">Colin R. Davis</div>
+    </aside>
+
+    <div class="hero__center">
+      <div class="figure" aria-hidden="true">4</div>
+      <h1 class="caption">Four holes in one. The scorecard is the first experiment.</h1>
+      <p class="meta">Aldie, Virginia. 43&deg;F, partly cloudy. 9h 19m of daylight.</p>
+      <nav class="nav--mobile" aria-label="Primary">
+        <a href="#work">work</a>
+        <a href="#about">about</a>
+        <a href="#contact">contact</a>
+      </nav>
+    </div>
+
+    <aside class="hero__right">
+      <div class="lb-kicker">Q-School · Live</div>
+      <h2 class="lb-head">Five tied at two under.</h2>
+      <div class="lb-row"><span class="lb-pos">T1</span><span class="lb-name">Hadwin</span><span class="lb-thru tnum">F</span><span class="lb-score tnum">&minus;2</span></div>
+      <div class="lb-row"><span class="lb-pos">T1</span><span class="lb-name">Lipsky</span><span class="lb-thru tnum">F</span><span class="lb-score tnum">&minus;2</span></div>
+      <div class="lb-row"><span class="lb-pos">T1</span><span class="lb-name">Streb</span><span class="lb-thru tnum">F</span><span class="lb-score tnum">&minus;2</span></div>
+      <div class="lb-row"><span class="lb-pos">T1</span><span class="lb-name">NeSmith</span><span class="lb-thru tnum">F</span><span class="lb-score tnum">&minus;2</span></div>
+      <div class="lb-row"><span class="lb-pos">T1</span><span class="lb-name">Dahmen</span><span class="lb-thru tnum">F</span><span class="lb-score tnum">&minus;2</span></div>
+    </aside>
+  </section>
+
+  <section class="band" aria-label="Today's signals">
+    <div>
+      <div class="sig-kicker">Daylight</div>
+      <div class="sig-line">9h 19m of 24h in Aldie</div>
+      <div class="sig-sub">43&deg;F, partly cloudy</div>
+      <div class="chart" aria-hidden="true">
+        <div class="chart-track"><div class="chart-fill"></div></div>
+        <div class="chart-axis"><span>00:00</span><span>38.8%</span><span>24:00</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="sig-kicker">Red Wings</div>
+      <div class="sig-line">Red Wings 1, Toronto 7.</div>
+      <div class="sig-sub">A loss stays quiet.</div>
+    </div>
+    <div>
+      <div class="sig-kicker">Market</div>
+      <div class="sig-line tnum">SPY 724.75, up 0.05%</div>
+      <div class="sig-sub">Close</div>
+    </div>
+  </section>
+
+  <main class="work" id="work">
+    <h2 class="work-head">Client work pays the bills.</h2>
+    <p class="work-deck">The experiments are where everything starts. Four aces, three startups, and a pile of weekend builds — each one shipped or it didn't.</p>
+
+    <article class="feature">
+      <div class="feature-kick">Featured</div>
+      <div class="feature-title">Spaceman</div>
+      <p class="feature-prob">The experiment that became a company — built, founded, and run as a bet that design and engineering belong in the same pair of hands.</p>
+      <div class="feature-meta">Founder · 2018</div>
+      <a class="feature-link" href="#spaceman">Read the case &rarr;</a>
+    </article>
+
+    <div class="idx-head">Selected work</div>
+    <a class="idx-row" href="#fishsticks">
+      <div><div class="idx-title">FishSticks</div></div>
+      <div class="idx-meta-cell idx-type">SaaS</div>
+      <div class="idx-year">2025</div>
+    </a>
+    <a class="idx-row" href="#15th-club">
+      <div><div class="idx-title">15th Club</div></div>
+      <div class="idx-meta-cell idx-type">AI</div>
+      <div class="idx-year">2025</div>
+    </a>
+    <a class="idx-row" href="https://dougmar.ch">
+      <div><div class="idx-title">dougmar.ch</div></div>
+      <div class="idx-meta-cell idx-type">AI</div>
+      <div class="idx-year">2026</div>
+    </a>
+
+    <div class="idx-section-label">Experiments</div>
+    <a class="idx-row" href="#teeturn">
+      <div><div class="idx-title">TeeTurn</div></div>
+      <div class="idx-meta-cell idx-type">Experiment</div>
+      <div class="idx-year">2020</div>
+    </a>
+    <a class="idx-row" href="#politweets">
+      <div><div class="idx-title">Politweets</div></div>
+      <div class="idx-meta-cell idx-type">Experiment</div>
+      <div class="idx-year">2008</div>
+    </a>
+    <a class="idx-row" href="#twittertale">
+      <div><div class="idx-title">Twittertale</div></div>
+      <div class="idx-meta-cell idx-type">Experiment</div>
+      <div class="idx-year">2008</div>
+    </a>
+  </main>
+
+  <div class="callout-slot" aria-label="Site callout">
+    <div class="callout-inner">Site callout</div>
+  </div>
+
+  <footer class="foot">
+    <div class="foot-id">Doug March &middot; Aldie, Virginia</div>
+    <div class="foot-sub">In rotation: Radiohead, Tobin Sprout, Wet Leg.</div>
+    <div class="foot-sig tnum">SPY 724.75 &#9650;0.05% &middot; Red Wings 1, Toronto 7</div>
+  </footer>
+
+</body>
+</html>

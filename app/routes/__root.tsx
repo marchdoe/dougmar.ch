@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-12-09'
-const PREV_DATE: string | null = '2026-12-08'
-const ARCHIVE_COUNT = 214
+const DESIGN_DATE = '2026-12-10'
+const PREV_DATE: string | null = '2026-12-09'
+const ARCHIVE_COUNT = 215
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -74,17 +74,17 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { title: "Client work pays the bills. The experiments are why I'm here." },
+      { title: 'Four holes in one. The scorecard is the first experiment.' },
       {
         property: 'og:title',
-        content: "Client work pays the bills. The experiments are why I'm here.",
+        content: 'Four holes in one. The scorecard is the first experiment.',
       },
       {
         property: 'og:description',
         content:
-          'Pine spine against a paper work-ledger, Bebas caps catalogued over hairline rows, one evergreen opinion standing the whole page up.',
+          "Frost-teal figure poster: a hollow light italic 4 at center, holes-in-one read as the scorecard's first experiment.",
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-09.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-10.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
@@ -92,16 +92,16 @@ export const Route = createRootRoute({
       { name: 'twitter:card', content: 'summary_large_image' },
       {
         name: 'twitter:title',
-        content: "Client work pays the bills. The experiments are why I'm here.",
+        content: 'Four holes in one. The scorecard is the first experiment.',
       },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-09.png' },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-10.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Libre+Franklin:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
       },
     ],
     scripts: [{ children: THEME_INIT_SCRIPT }],
@@ -321,7 +321,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 214 designs
+            Archive · 215 designs
           </a>
         )}
         <ScrollRestoration />
