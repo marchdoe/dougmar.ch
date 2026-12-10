@@ -41,7 +41,7 @@ const root = css({
   bg: 'bgAlt',
   color: 'text',
   borderTop: '1px solid',
-  borderColor: 'borderStrong',
+  borderTopColor: 'borderStrong',
   paddingTop: { base: '5', md: '6' },
   paddingBottom: { base: '5', md: '6' },
   paddingLeft: { base: '3', md: '6' },
