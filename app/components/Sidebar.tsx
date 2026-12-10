@@ -1,96 +1,71 @@
 import { css } from '../../styled-system/css'
+import { identity } from '../content/about'
 import { BrandLockup } from './BrandLockup'
-import { DayMeta } from './generated/DayMeta'
-import { HeroPhrase } from './generated/HeroPhrase'
-import { RailNav } from './generated/RailNav'
+
+const linkClass = css({
+  fontFamily: 'body',
+  fontWeight: 'medium',
+  textStyle: 'sm',
+  textTransform: 'lowercase',
+  letterSpacing: '0.01em',
+  color: 'textMuted',
+  paddingBlock: '11px',
+  borderTopWidth: '1px',
+  borderTopStyle: 'solid',
+  borderTopColor: 'border',
+  display: 'flex',
+  alignItems: 'center',
+  minHeight: '44px',
+  _last: { borderBottomWidth: '1px', borderBottomStyle: 'solid', borderBottomColor: 'border' },
+  _hover: { color: 'accent', textDecoration: 'none' },
+})
 
 export function Sidebar() {
   return (
     <header
       className={css({
-        position: 'relative',
-        bg: 'field',
-        color: 'fieldInk',
-        paddingTop: '40px',
-        paddingInline: '26px',
-        paddingBottom: '34px',
+        minHeight: '120px',
+        paddingTop: '24px',
+        paddingBottom: '18px',
+        paddingInline: 'clamp(24px, 6vw, 112px)',
         display: 'flex',
         flexDirection: 'column',
-        overflow: 'hidden',
-        xl: {
-          gridArea: 'rail',
-          minHeight: '100vh',
-          paddingTop: '56px',
-          paddingInline: '44px',
-          paddingBottom: '44px',
-        },
+        alignItems: 'flex-start',
+        gap: '14px',
+        bg: 'bg',
       })}
     >
-      <div
-        aria-hidden="true"
+      <a
+        href="/"
+        aria-label="Doug March, home"
         className={css({
-          display: 'none',
-          xl: {
-            display: 'block',
-            position: 'absolute',
-            right: '10px',
-            top: '0',
-            bottom: '0',
-            width: '28px',
-            pointerEvents: 'none',
-          },
-        })}
-      >
-        <span
-          className={css({
-            position: 'absolute',
-            top: '50%',
-            left: '50%',
-            transform: 'translate(-50%, -50%) rotate(90deg)',
-            transformOrigin: 'center',
-            whiteSpace: 'nowrap',
-            fontFamily: 'display',
-            textTransform: 'uppercase',
-            fontSize: '20px',
-            letterSpacing: '0.5em',
-            color: 'fieldInkMuted',
-          })}
-        >
-          Work Index · MMXXVI
-        </span>
-      </div>
-
-      <div
-        className={css({
-          display: 'flex',
-          flexDirection: 'column',
+          display: 'inline-flex',
           alignItems: 'center',
-          textAlign: 'center',
-          color: 'fieldInk',
+          color: 'text',
+          _hover: { color: 'text', textDecoration: 'none' },
         })}
       >
-        <BrandLockup variant="stacked-md" mode="original" roleLine />
-      </div>
-
-      <p
+        <BrandLockup variant="horizontal-md" mode="original" />
+      </a>
+      <nav
+        aria-label="Primary"
         className={css({
-          fontFamily: 'display',
-          fontWeight: 'normal',
-          textTransform: 'uppercase',
-          textAlign: 'left',
-          textStyle: '2xl',
-          letterSpacing: '0.01em',
-          lineHeight: '1.02',
-          color: 'fieldInk',
-          marginTop: '30px',
-          xl: { marginTop: '40px' },
+          display: { base: 'none', lg: 'flex' },
+          flexDirection: 'column',
+          width: '168px',
+          marginTop: '4px',
         })}
       >
-        <HeroPhrase />
-      </p>
-
-      <RailNav />
-      <DayMeta />
+        <a href="/work" className={linkClass}>
+          work
+        </a>
+        <a href="/about" className={linkClass}>
+          about
+        </a>
+        <a href={`mailto:${identity.email}`} className={linkClass}>
+          contact
+        </a>
+      </nav>
     </header>
   )
 }

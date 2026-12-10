@@ -1,0 +1,1770 @@
+{
+  "date": "2026-12-10",
+  "startedAt": "2026-12-10T14:39:27.952Z",
+  "completedAt": "2026-12-10T15:12:31.624Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 2,
+          "uv_index": 0.4,
+          "air_quality_label": "Moderate"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Thursday",
+          "is_weekend": false,
+          "day_index": 4
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "langbot-app/LangBot/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "magnitudedev/magnitude/stargazers",
+              "description": "",
+              "language": "Rust",
+              "stars": null
+            },
+            {
+              "name": "sponsors/mksglu",
+              "description": "",
+              "language": "JavaScript",
+              "stars": null
+            },
+            {
+              "name": "forcedotcom/sf-skills/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "NousResearch/hermes-agent/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "PGA Tour Q-School presented by Korn Ferry",
+          "status": "In Progress",
+          "leaders": [
+            {
+              "name": "Quade Cummins",
+              "position": "1",
+              "score": "-2"
+            },
+            {
+              "name": "Tommy Cocha",
+              "position": "2",
+              "score": "-2"
+            },
+            {
+              "name": "John VanDerLaan",
+              "position": "3",
+              "score": "-2"
+            },
+            {
+              "name": "Jackson Chandler",
+              "position": "4",
+              "score": "-2"
+            },
+            {
+              "name": "Travis Trace",
+              "position": "5",
+              "score": "-2"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+              "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+              "score": 1110,
+              "by": "hyperknot"
+            },
+            {
+              "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+              "url": "https://maccus.fr/en/theta-danish-social-network/",
+              "score": 382,
+              "by": "qznc"
+            },
+            {
+              "title": "Qwen-SVG",
+              "url": "https://github.com/QwenLM/Qwen-SVG",
+              "score": 155,
+              "by": "theanonymousone"
+            },
+            {
+              "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+              "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+              "score": 569,
+              "by": "janee"
+            },
+            {
+              "title": "Raspberry Pi 5 sees suspend to RAM support",
+              "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+              "score": 72,
+              "by": "ishikawa"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": []
+        },
+        "lunar": {
+          "phase": "waxing crescent",
+          "illumination": 0.041,
+          "days_into_cycle": 1.92
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "724.7500",
+          "change": "0.3900",
+          "change_percent": "0.0538%",
+          "direction": "up"
+        },
+        "music": {
+          "bands": [
+            "Radiohead",
+            "Tobin Sprout",
+            "Wet Leg"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision - WSJ",
+              "source": "The Wall Street Journal",
+              "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026"
+            },
+            {
+              "title": "WINNER! One lucky ticket hits Mega Millions jackpot worth $781 million: See where the winning ticket was sold and check the lucky numbers - WKYC",
+              "source": "WKYC.com",
+              "url": "https://www.wkyc.com/article/news/lottery/mega-millions-winner-781-million-jackpot-tuesday-december-8-wood-river-illinois-caseys-general-store-ohio-lottery-winners/95-5f720bc9-ef64-4272-b5f5-a77b06572d27"
+            },
+            {
+              "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target? - Al Jazeera",
+              "source": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target"
+            },
+            {
+              "title": "Yes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think - CNN",
+              "source": "CNN",
+              "url": "https://www.cnn.com/2026/12/09/health/mystery-virus-testing-illness"
+            },
+            {
+              "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week - AP News",
+              "source": "Associated Press",
+              "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751"
+            }
+          ]
+        },
+        "quote": {
+          "text": "I can't change the direction of the wind, but I can adjust my sails to always reach my destination.",
+          "author": "Colin R. Davis"
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 10,
+          "day_of_year": 344,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "A forklift to pick a daisy",
+              "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204",
+              "source": "uxdesign.cc",
+              "description": "Many AI features are replacing small tools that worked. The software worth building gets out of the way and lets the work get done."
+            },
+            {
+              "title": "A (short) love letter to running",
+              "url": "https://fabs.run/",
+              "source": "fabs.run",
+              "description": "We all run from something. Until running itself becomes the destination."
+            },
+            {
+              "title": "CSS Wrapped 2026",
+              "url": "https://chrome.dev/css-wrapped-2026/",
+              "source": "chrome.dev",
+              "description": "From CSS components and animations to streaming and rendering HTML, give a big hand to these 33 new web UI features that landed in Chrome."
+            },
+            {
+              "title": "What the data center boom looks like from the sky",
+              "url": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html",
+              "source": "nytimes.com",
+              "description": "The data center boom is sweeping across America in many forms. New projects are transforming large areas of unused land."
+            },
+            {
+              "title": "State of AI 2026",
+              "url": "https://openrouter.ai/state-of-ai/2026",
+              "source": "openrouter.ai",
+              "description": "What 3.1 quadrillion tokens say about how the world used AI this year."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": "2026-12-10T00:00Z",
+              "result": "loss",
+              "score": "1-7"
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:24",
+          "sunset": "16:43",
+          "daylight_hours": 9.3
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Partly Cloudy",
+          "temp_f": 43,
+          "temp_c": 6.1,
+          "humidity": 76,
+          "wind_mph": 2.2,
+          "wind_dir": "ESE",
+          "feels_like_f": 39.2
+        },
+        "date": "2026-12-10"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-10T14:39:27.972Z"
+    },
+    {
+      "name": "art-director",
+      "phase": 1,
+      "input": {
+        "compositionMandate": "## Composition Mandate\n\nRecency is tracked per axis, not per whole tuple: a value used on any of the last 3 builds is discouraged for that axis. The starting values below are derived from today's date — they are a specific place to begin, not an instruction.\n\n- **columns** — start from `two-equal` (avoid `two-asymmetric`, `irregular-twelve`, `single`)\n- **axis** — start from `radial` (avoid `horizontal`, `vertical`, `diagonal`)\n- **symmetry** — start from `broken` (avoid `left-weighted`, `mirror"
+      },
+      "output": {
+        "hero_copy": "Four holes in one. The scorecard is the first experiment.",
+        "archetype": "a frost specimen with one hollow numeral for a plate",
+        "composition": {
+          "columns": "three",
+          "axis": "radial",
+          "symmetry": "broken",
+          "hero_zone": "center",
+          "density": "measured",
+          "rhythm": "accelerating",
+          "shell_posture": "marginal",
+          "field_ratio": "field-dominant",
+          "collapse": "hero-only",
+          "hero_object": "figure"
+        },
+        "mobile": {
+          "carrier": "the center figure survives as the whole screen, the hollow `4` stacked over its justified caption with the quote and leaderboard moving below.",
+          "first_fold": "the hollow italic `4` at the hero step with the caption \"Four holes in one. The scorecard is the first experiment.\" justified beneath it, nothing else.",
+          "order": "hero (figure + caption), quote, golf leaderboard, signal band, work index, callout, footer",
+          "hero_step_360": "hero",
+          "nav_360": "the top-left horizontal lockup stays; the three nav links collapse to one lowercase row beneath the caption."
+        },
+        "chassisId": "anybody-franklin",
+        "specLength": 4969,
+        "specPreview": "**1. Color Specification**\n- **Primary hue**: 185° cyan-teal. Winter at 43°F reads cyan, not grey; a saturated frost-teal is cold and alive at once, and it anchors a golf figure without the warm-club clichés.\n- **Neutral palette (iced slate, teal-tinted)**: 50 `#F4F8F7`, 100 `#E7EFEE`, 200 `#CFDDDB`, 300 `#AEC1BF`, 400 `#809996`, 500 `#5E7876`, 600 `#47605E`, 700 `#35504E`, 800 `#223A39`, 900 `#122524`\n- **Accent (teal)**: light `#5FDACD`, default `#0B6D67`, dark `#0A3E3B`, glow `#14A79B`\n- **Se",
+        "selfCheck": "1. Hero quotability: Yes — \"Four holes in one. The scorecard is the first experiment.\" stands alone as a brag and a thesis, screenshot-worthy.\n2. Because-of chain: Yes — a golf figure demands the sporty wide grotesk, the center-radial spine, the frost-teal cold-clear flood, and a hollow numeral plat"
+      },
+      "durationMs": 535267,
+      "timestamp": "2026-12-10T14:48:23.250Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. (Judgment 4) At 360, fold 1 puts the Colin R. Davis quote and its attribution above the hollow `4`, but `first_fold` says the screen holds only the `4` and its justified caption. The quote also breaks the declared `order`, which is hero, then quote, then leaderboard. Move the quote below the caption so the figure and caption are alone on the phone's first screen.\n2. (Judgment 5) The Spaceman card calls it an \"experiment that became a company — built, founded, and run as a bet that design and "
+      },
+      "durationMs": 298437,
+      "timestamp": "2026-12-10T14:53:23.935Z"
+    },
+    {
+      "name": "mockup-patch",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "edits": 6,
+        "bytes": 18844
+      },
+      "durationMs": 88310,
+      "timestamp": "2026-12-10T14:54:52.246Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "verdict": "APPROVE",
+        "feedback": "The design holds together because it commits to the figure: a single hollow italic light `4` sits on the centre spine, inside the first fold at both 1440 and 360, with the justified caption labelling it like a specimen plate, the quote and the Q-School leaderboard set off to either side, and the nav as a lowercase list in the corner."
+      },
+      "durationMs": 117998,
+      "timestamp": "2026-12-10T14:55:21.934Z"
+    },
+    {
+      "name": "mockup-patch",
+      "phase": 2,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "edits": 2,
+        "bytes": 18830
+      },
+      "durationMs": 76323,
+      "timestamp": "2026-12-10T14:56:38.257Z"
+    },
+    {
+      "name": "mockup-critic",
+      "phase": 2,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "1. **Legibility (2).** The justified caption opens huge gaps between words at both widths. At 1440 it reads \"Four    holes    in    one. / The    scorecard    is    the\", and at 360 the same gaps appear in fold 1. The sentence breaks into loose words. Let the phrase flow so each line fills, and stop forcing \"Four holes in one.\" onto its own line. If gaps remain, turn on hyphenation, add slight letter-spacing, or pick a measure where every line holds 4–5 words.\n\n2. **Hierarchy (3).** The `figure`"
+      },
+      "durationMs": 122646,
+      "timestamp": "2026-12-10T14:57:24.580Z"
+    },
+    {
+      "name": "mockup-round-shipped",
+      "phase": 2,
+      "input": {
+        "rounds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "output": {
+        "round": 0,
+        "latest": 2,
+        "shortfalls": [
+          {
+            "round": 0,
+            "canvas": 0,
+            "colour": 0,
+            "hero": 0,
+            "total": 0
+          },
+          {
+            "round": 1,
+            "canvas": 0,
+            "colour": 23.4,
+            "hero": 0,
+            "total": 23.4
+          },
+          {
+            "round": 2,
+            "canvas": 0,
+            "colour": 12.2,
+            "hero": 0,
+            "total": 12.2
+          }
+        ],
+        "reason": "the critic never approved; round 0 misses its floors by 0 points against 12.2 for round 2 (round 0 0, round 1 23.4, round 2 12.2)"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-10T14:57:24.581Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 2917,
+        "briefLength": 8466,
+        "mockupLength": 18766
+      },
+      "output": {
+        "files": [
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/NavRow.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/HeroCenter.tsx",
+          "app/components/generated/Leaderboard.tsx",
+          "app/components/generated/SignalBand.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/FeatureCard.tsx",
+          "app/components/generated/IndexList.tsx",
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/PersonalBand.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/WorkNotFound.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 289621,
+      "timestamp": "2026-12-10T15:02:14.250Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/FeatureCard.tsx",
+          "app/components/generated/HeroCenter.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/IndexList.tsx",
+          "app/components/generated/Leaderboard.tsx",
+          "app/components/generated/NavRow.tsx",
+          "app/components/generated/PersonalBand.tsx",
+          "app/components/generated/SignalBand.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WorkNotFound.tsx"
+        ],
+        "removed": [
+          "app/components/generated/CapabilitiesPanel.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseMasthead.tsx",
+          "app/components/generated/CatalogSection.tsx",
+          "app/components/generated/ClientMarks.tsx",
+          "app/components/generated/DayMeta.tsx",
+          "app/components/generated/EducationBlock.tsx",
+          "app/components/generated/FeaturedClients.tsx",
+          "app/components/generated/FeaturedPanel.tsx",
+          "app/components/generated/HeroPhrase.tsx",
+          "app/components/generated/Ledger.tsx",
+          "app/components/generated/MoreWork.tsx",
+          "app/components/generated/PaperField.tsx",
+          "app/components/generated/PersonalMeta.tsx",
+          "app/components/generated/RailNav.tsx",
+          "app/components/generated/Reveal.tsx",
+          "app/components/generated/SectionLabel.tsx",
+          "app/components/generated/TimelineSection.tsx"
+        ]
+      },
+      "durationMs": 21,
+      "timestamp": "2026-12-10T15:02:14.271Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-10T15:02:25.976Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 3,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Read the case →' is a 116x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman ↗' is a 126x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Read the case →' is a 116x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman ↗' is a 126x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman ↗' is a 126x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman ↗' is a 126x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit FishSticks ↗' is a 125x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit FishSticks ↗' is a 125x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit 15th Club ↗' is a 119x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit 15th Club ↗' is a 119x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "error",
+            "detail": "em dash in rendered copy: \"...l of data, ritual, and decision-making — and almost none of it has been meaning...\". Use a period or a comma."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "error",
+            "detail": "em dash in rendered copy: \"...ekend with the Character140 collective — a group of DC-area developers and desi...\". Use a period or a comma."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "error",
+            "detail": "em dash in rendered copy: \"...ck keywords across the public timeline — built with Jason Garber and the Charac...\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'4' moved from (180, 414) in the mockup to (180, 196) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'four holes in one the scorecard is the first experiment' moved from (180, 507) in the mockup to (180, 289) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'the road to success and the road to failure are almost exactly the same' moved from (176, 209) in the mockup to (152, 577) in the build"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 47570,
+      "timestamp": "2026-12-10T15:03:13.554Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "SHIP",
+        "feedback": "===VERDICT===\nSHIP\n===END==="
+      },
+      "durationMs": 268804,
+      "timestamp": "2026-12-10T15:07:42.358Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/FeatureCard.tsx",
+          "app/components/generated/HeroCenter.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/IndexList.tsx",
+          "app/components/generated/Leaderboard.tsx",
+          "app/components/generated/NavRow.tsx",
+          "app/components/generated/PersonalBand.tsx",
+          "app/components/generated/SignalBand.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WorkNotFound.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 16,
+      "timestamp": "2026-12-10T15:07:56.861Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "SHIP",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 3,
+        "feedback": "## Measured layout faults\n\nThese are measurements taken from the live render, not observations from the images below.\nThey are exact. Do not re-litigate them against the screenshots, and do not count one fault\ntwice because it appears at more than one viewport.\n\n- [error] /work/15th-club at 1440px (light): em dash in rendered copy: \"...l of data, ritual, and decision-making — and almost none of it has been meaning...\". Use a period or a comma.\n- [error] /work/politweets at 1440px (light): em das"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 1,
+        "written": 1,
+        "deleted": 0,
+        "merged": 23
+      },
+      "durationMs": 22475,
+      "timestamp": "2026-12-10T15:08:04.835Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Read the case →' is a 116x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman ↗' is a 126x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Read the case →' is a 116x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman ↗' is a 126x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman ↗' is a 126x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit Spaceman ↗' is a 126x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit FishSticks ↗' is a 125x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit FishSticks ↗' is a 125x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit 15th Club ↗' is a 119x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Visit 15th Club ↗' is a 119x24px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'work' (×2) is a 33x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'about' (×2) is a 38x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'4' moved from (180, 414) in the mockup to (180, 196) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'four holes in one the scorecard is the first experiment' moved from (180, 507) in the mockup to (180, 289) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'the road to success and the road to failure are almost exactly the same' moved from (176, 209) in the mockup to (152, 577) in the build"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 43882,
+      "timestamp": "2026-12-10T15:08:48.717Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "SHIP",
+        "feedback": "===VERDICT===\nSHIP\n===END===",
+        "channel": "cli-vision"
+      },
+      "durationMs": 213321,
+      "timestamp": "2026-12-10T15:12:22.040Z"
+    }
+  ]
+}

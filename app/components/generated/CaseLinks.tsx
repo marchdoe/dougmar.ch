@@ -1,59 +1,74 @@
 import { css } from '../../../styled-system/css'
+import type { projects } from '../../content/projects'
 
-export function CaseLinks({ stack, liveUrl }: { stack: string[]; liveUrl?: string }) {
+type Project = (typeof projects)[number]
+
+export function CaseLinks({ project }: { project: Project }) {
+  const stack = project.stack ?? []
   return (
-    <div
-      className={css({ marginTop: '44px', display: 'flex', flexDirection: 'column', gap: '18px' })}
+    <section
+      className={css({
+        paddingTop: '48px',
+        borderTopWidth: '1px',
+        borderTopStyle: 'solid',
+        borderTopColor: 'borderStrong',
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '24px',
+      })}
     >
-      {stack.length > 0 && (
-        <ul
-          className={css({ display: 'flex', flexWrap: 'wrap', rowGap: '8px', columnGap: '10px' })}
-        >
-          {stack.map((item) => (
-            <li
-              key={item}
-              className={css({
-                fontSize: '14px',
-                fontVariant: 'small-caps',
-                textTransform: 'lowercase',
-                letterSpacing: 'wide',
-                color: 'textMuted',
-                borderWidth: '1px',
-                borderStyle: 'solid',
-                borderColor: 'border',
-                borderRadius: 'sm',
-                paddingBlock: '5px',
-                paddingInline: '10px',
-              })}
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-      )}
-      {liveUrl && (
+      {stack.length > 0 ? (
+        <div>
+          <div
+            className={css({
+              textStyle: '2xs',
+              letterSpacing: '0.16em',
+              textTransform: 'uppercase',
+              color: 'accent',
+              fontWeight: 'semibold',
+              marginBottom: '12px',
+            })}
+          >
+            Stack
+          </div>
+          <div
+            className={css({ display: 'flex', flexWrap: 'wrap', columnGap: '18px', rowGap: '6px' })}
+          >
+            {stack.map((item) => (
+              <span
+                key={item}
+                className={css({
+                  textStyle: 'sm',
+                  color: 'text',
+                  fontVariant: 'small-caps',
+                  letterSpacing: 'wide',
+                })}
+              >
+                {item}
+              </span>
+            ))}
+          </div>
+        </div>
+      ) : null}
+      {project.liveUrl ? (
         <a
-          href={liveUrl}
-          target="_blank"
+          href={project.liveUrl}
           rel="noopener noreferrer"
+          target="_blank"
           className={css({
-            display: 'inline-flex',
-            alignItems: 'center',
-            alignSelf: 'flex-start',
-            minHeight: '44px',
-            fontSize: '13px',
-            fontWeight: 'bold',
-            letterSpacing: '0.05em',
-            textTransform: 'uppercase',
+            textStyle: 'sm',
+            fontWeight: 'semibold',
             color: 'accent',
+            alignSelf: 'start',
             borderBottomWidth: '1px',
             borderBottomStyle: 'solid',
             borderBottomColor: 'accent',
+            paddingBottom: '2px',
           })}
         >
-          Visit the live project ↗
+          Visit {project.title} ↗
         </a>
-      )}
-    </div>
+      ) : null}
+    </section>
   )
 }
