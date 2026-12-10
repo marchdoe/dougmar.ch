@@ -80,7 +80,7 @@ const page = css({
 
 const masthead = css({
   borderBottom: '1px solid',
-  borderColor: 'archive.line',
+  borderBottomColor: 'archive.line',
   padding: { base: '40px 20px 28px', md: '64px 48px 36px' },
 })
 

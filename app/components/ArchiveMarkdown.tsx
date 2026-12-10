@@ -108,7 +108,7 @@ const th = css({
   fontWeight: 'normal',
   padding: '6px 12px 6px 0',
   borderBottom: '1px solid',
-  borderColor: 'archive.line',
+  borderBottomColor: 'archive.line',
   whiteSpace: 'nowrap',
 })
 
@@ -116,13 +116,13 @@ const td = css({
   color: 'archive.text',
   padding: '6px 12px 6px 0',
   borderBottom: '1px solid',
-  borderColor: 'archive.lineSoft',
+  borderBottomColor: 'archive.lineSoft',
   verticalAlign: 'top',
 })
 
 const quote = css({
   borderLeft: '2px solid',
-  borderColor: 'archive.line',
+  borderLeftColor: 'archive.line',
   paddingLeft: '14px',
   color: 'archive.dim',
   marginBottom: '12px',

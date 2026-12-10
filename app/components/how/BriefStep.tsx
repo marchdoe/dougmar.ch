@@ -16,7 +16,7 @@ const ArchiveMarkdown = lazy(() =>
 const specDetails = css({
   marginTop: '26px',
   borderTop: '1px solid',
-  borderColor: 'archive.line',
+  borderTopColor: 'archive.line',
   paddingTop: '14px',
   maxWidth: '52ch',
 })

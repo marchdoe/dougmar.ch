@@ -241,6 +241,13 @@ Those paths are from `app/routes/` and `app/components/`. A component under
 - A literal ternary is fine: `justifyContent: spread ? 'space-between' : 'flex-start'`
   extracts, because both branches are literals the extractor can read.
   `fontSize: size` does not, whatever `size` holds.
+- **Colour a one-sided border with that side's own colour prop.** Panda sorts
+  the border shorthands by class name, not by the order you wrote them, so
+  `borderTop: '1px solid'` beside `borderColor: 'border'` paints the line in
+  the text colour: `borderTop` lands after `borderColor` and resets it. Write
+  `borderTop: '1px solid', borderTopColor: 'border'`. The same goes for
+  `borderBottom`, `borderLeft` and `borderRight`. `borderColor` is only for a
+  box with `border` on all four sides.
 - **When a value genuinely depends on render-time data, pass it as a CSS custom
   property and let a static class read it.** Set the property in `style`, name
   it in `css()`:

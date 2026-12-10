@@ -147,7 +147,7 @@ const mastheadClass = css({
   bg: 'field',
   color: 'fieldInk',
   borderBottom: '3px solid',
-  borderColor: 'fieldBorder',
+  borderBottomColor: 'fieldBorder',
   paddingTop: { base: '1.25rem', md: '2.5rem' },
   paddingBottom: { base: '2rem', md: '3.5rem' },
   paddingLeft: { base: '1.25rem', md: '2.5rem', lg: '4rem' },
@@ -261,7 +261,7 @@ const sectionClass = css({
   alignItems: { md: 'baseline' },
   paddingTop: { base: '1.25rem', lg: '1.5rem' },
   borderTop: '1px solid',
-  borderColor: 'borderStrong',
+  borderTopColor: 'borderStrong',
 })
 
 const sideHeadClass = css({
@@ -340,7 +340,7 @@ const itemClass = css({
   margin: '0',
   padding: '0',
   borderBottom: '1px solid',
-  borderColor: 'border',
+  borderBottomColor: 'border',
 })
 
 // The whole row is the target. Title over metadata on a phone, so neither

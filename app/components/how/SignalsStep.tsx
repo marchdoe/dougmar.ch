@@ -17,7 +17,7 @@ const signalRow = css({
   alignItems: 'baseline',
   paddingBottom: '9px',
   borderBottom: '1px solid',
-  borderColor: 'archive.lineSoft',
+  borderBottomColor: 'archive.lineSoft',
 })
 
 const signalName = css({

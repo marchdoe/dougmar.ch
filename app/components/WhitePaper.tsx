@@ -279,7 +279,7 @@ const sectionClass = css({
   marginTop: { base: '3rem', lg: '4.5rem' },
   paddingTop: { base: '1.25rem', lg: '1.5rem' },
   borderTop: '1px solid',
-  borderColor: 'border',
+  borderTopColor: 'border',
 })
 
 const labelClass = css({
@@ -315,7 +315,7 @@ const factsClass = css({
   margin: '0',
   paddingBottom: '1.5rem',
   borderBottom: '2px solid',
-  borderColor: 'borderStrong',
+  borderBottomColor: 'borderStrong',
 })
 
 const factValueClass = css({
@@ -369,7 +369,7 @@ const phaseClass = css({
   paddingTop: '1.5rem',
   paddingBottom: '1.5rem',
   borderTop: '1px solid',
-  borderColor: 'border',
+  borderTopColor: 'border',
   _first: { paddingTop: '0', borderTop: 'none' },
   _last: { paddingBottom: '0' },
 })
@@ -419,7 +419,7 @@ const processMapClass = css({
   marginTop: '1.5rem',
   paddingTop: '1.25rem',
   borderTop: '1px solid',
-  borderColor: 'border',
+  borderTopColor: 'border',
 })
 
 const processMapTextClass = css({
@@ -435,7 +435,7 @@ const decisionsClass = css({
 const decisionClass = css({
   bg: 'surface',
   borderLeft: '3px solid',
-  borderColor: 'accent',
+  borderLeftColor: 'accent',
   paddingTop: { base: '1.25rem', md: '1.75rem' },
   paddingBottom: { base: '1.25rem', md: '1.75rem' },
   paddingLeft: { base: '1.25rem', md: '2rem' },
@@ -465,7 +465,7 @@ const referenceClass = css({
   paddingTop: '1.25rem',
   paddingBottom: '1.25rem',
   borderTop: '1px solid',
-  borderColor: 'border',
+  borderTopColor: 'border',
   _first: { paddingTop: '0', borderTop: 'none' },
   _last: { paddingBottom: '0' },
 })
