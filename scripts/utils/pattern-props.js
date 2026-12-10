@@ -49,8 +49,8 @@ function toComponentName(baseName) {
 
 /**
  * `styled-system/jsx/index.d.ts` re-exports one file per JSX component
- * (`export * from './hstack';`) plus three non-pattern modules (`factory`,
- * `is-valid-prop`, `create-style-context`) that share the directory but
+ * (`export * from './hstack';`) plus non-pattern modules (`factory`,
+ * `is-valid-prop`, `create-recipe-context`, …) that share the directory but
  * aren't patterns. Returns the pattern base names, in file order, filtered
  * to the ones that also have a `.d.ts` in `patterns/` — that's what makes
  * them layout components rather than plumbing.
@@ -85,7 +85,7 @@ const SYSTEM_PROPERTY_RE = /^SystemProperties\["(\w+)"\]$/
  *   union, `ConditionalValue<number>`, and so on)
  */
 export function parsePatternInterface(source) {
-  const interfaceMatch = /export interface \w+Properties\s*\{([\s\S]*?)\n\}/.exec(source)
+  const interfaceMatch = /export interface \w+Properties\s*\{([^}]*)\}/.exec(source)
   if (!interfaceMatch) return []
   const props = []
   for (const line of interfaceMatch[1].split('\n')) {

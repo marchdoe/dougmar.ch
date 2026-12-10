@@ -34,7 +34,7 @@ export function MobileFooter() {
       right="0"
       background="bgHeader"
       borderTop="1px solid"
-      borderColor="border"
+      borderTopColor="border"
       zIndex={50}
     >
       <Flex align="stretch" width="100%">

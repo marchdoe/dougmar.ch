@@ -315,7 +315,7 @@ export const ratingNotes = css({ fontSize: '12px', color: 'panel.subtle', margin
 export const archiveRow = css({
   padding: '10px 0',
   borderBottom: '1px solid',
-  borderColor: 'panel.bgMuted',
+  borderBottomColor: 'panel.bgMuted',
 })
 
 export const runStatusLine = css({

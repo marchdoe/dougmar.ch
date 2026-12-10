@@ -96,7 +96,7 @@ function looksRaw(value) {
  * @returns {Set<string>}
  */
 export function readGeneratedTokens(root) {
-  const file = path.join(root, 'styled-system', 'tokens', 'index.mjs')
+  const file = path.join(root, 'styled-system', 'tokens', 'index.js')
   if (!existsSync(file)) return new Set()
   const src = readFileSync(file, 'utf8')
   const names = new Set()

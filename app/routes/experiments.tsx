@@ -23,7 +23,7 @@ const rowClass = css({
   boxSizing: 'border-box',
   minHeight: '44px',
   borderBottom: '1px solid',
-  borderColor: 'border',
+  borderBottomColor: 'border',
   fontSize: 'base',
   color: 'text',
   _hover: { color: 'accent' },

@@ -241,6 +241,13 @@ Those paths are from `app/routes/` and `app/components/`. A component under
 - A literal ternary is fine: `justifyContent: spread ? 'space-between' : 'flex-start'`
   extracts, because both branches are literals the extractor can read.
   `fontSize: size` does not, whatever `size` holds.
+- **Colour a one-sided border with that side's own colour prop.** Panda sorts
+  the border shorthands by class name, not by the order you wrote them, so
+  `borderTop: '1px solid'` beside `borderColor: 'border'` paints the line in
+  the text colour: `borderTop` lands after `borderColor` and resets it. Write
+  `borderTop: '1px solid', borderTopColor: 'border'`. The same goes for
+  `borderBottom`, `borderLeft` and `borderRight`. `borderColor` is only for a
+  box with `border` on all four sides.
 - **When a value genuinely depends on render-time data, pass it as a CSS custom
   property and let a static class read it.** Set the property in `style`, name
   it in `css()`:
@@ -729,26 +736,26 @@ const Card = styled('div', {
 
 This is the exact prop surface Panda compiled tonight, read straight from `styled-system/patterns/*.d.ts`. A component takes only what's listed here.
 
+- `AspectRatio` — `ratio`
+- `Bleed` — `block` (→ `marginBlock`), `inline` (→ `marginInline`)
 - `Box` — no pattern props; use style props directly.
-- `Flex` — `align` (→ `alignItems`), `justify` (→ `justifyContent`), `direction` (→ `flexDirection`), `wrap` (→ `flexWrap`), `basis` (→ `flexBasis`), `grow` (→ `flexGrow`), `shrink` (→ `flexShrink`)
-- `Stack` — `align` (→ `alignItems`), `justify` (→ `justifyContent`), `direction` (→ `flexDirection`), `gap`
-- `VStack` — `justify` (→ `justifyContent`), `gap`
-- `HStack` — `justify` (→ `justifyContent`), `gap`
+- `Center` — `inline`
+- `Circle` — `size` (→ `width`)
+- `Container` — no pattern props; use style props directly.
+- `Cq` — `name`, `type` (→ `containerType`)
+- `Divider` — `color`, `orientation`, `thickness`
+- `Flex` — `align` (→ `alignItems`), `basis` (→ `flexBasis`), `direction` (→ `flexDirection`), `grow` (→ `flexGrow`), `justify` (→ `justifyContent`), `shrink` (→ `flexShrink`), `wrap` (→ `flexWrap`)
+- `Float` — `offset`, `offsetX`, `offsetY`, `placement`
+- `Grid` — `columnGap` (→ `gap`), `columns`, `gap`, `minChildWidth`, `rowGap` (→ `gap`)
+- `GridItem` — `colEnd`, `colSpan`, `colStart`, `rowEnd`, `rowSpan`, `rowStart`
+- `HStack` — `gap`, `justify` (→ `justifyContent`)
+- `LinkOverlay` — no pattern props; use style props directly.
 - `Spacer` — `size`
 - `Square` — `size` (→ `width`)
-- `Circle` — `size` (→ `width`)
-- `Center` — `inline`
-- `LinkOverlay` — no pattern props; use style props directly.
-- `AspectRatio` — `ratio`
-- `Grid` — `gap`, `columnGap` (→ `gap`), `rowGap` (→ `gap`), `columns`, `minChildWidth`
-- `GridItem` — `colSpan`, `rowSpan`, `colStart`, `rowStart`, `colEnd`, `rowEnd`
-- `Wrap` — `gap`, `rowGap` (→ `gap`), `columnGap` (→ `gap`), `align` (→ `alignItems`), `justify` (→ `justifyContent`)
-- `Container` — no pattern props; use style props directly.
-- `Divider` — `orientation`, `thickness`, `color`
-- `Float` — `offsetX`, `offsetY`, `offset`, `placement`
-- `Bleed` — `inline` (→ `marginInline`), `block` (→ `marginBlock`)
+- `Stack` — `align` (→ `alignItems`), `direction` (→ `flexDirection`), `gap`, `justify` (→ `justifyContent`)
 - `VisuallyHidden` — no pattern props; use style props directly.
-- `Cq` — `name`, `type` (→ `containerType`)
+- `VStack` — `gap`, `justify` (→ `justifyContent`)
+- `Wrap` — `align` (→ `alignItems`), `columnGap` (→ `gap`), `gap`, `justify` (→ `justifyContent`), `rowGap` (→ `gap`)
 
 Any prop not listed above for that component is not a pattern prop — set it as a style prop on the element (`css()` or a direct style prop), not by guessing it exists.
 The `as` prop changes which element renders. It does not change which props that element accepts — `<Box as="a">` still only takes Box's props, not `href`.

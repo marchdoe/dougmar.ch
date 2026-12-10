@@ -62,7 +62,7 @@ export const defRow = css({
   alignItems: 'baseline',
   paddingBottom: '10px',
   borderBottom: '1px solid',
-  borderColor: 'archive.lineSoft',
+  borderBottomColor: 'archive.lineSoft',
 })
 
 export const defKey = css({

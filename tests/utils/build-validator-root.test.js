@@ -38,11 +38,8 @@ function seedBuild() {
   // No numeric spacing or sizes key, matching the real preset's shape — a
   // bare number on either scale is a miss.
   writeFileSync(
-    path.join(root, 'styled-system', 'tokens', 'index.mjs'),
-    'export const tokens = {\n' +
-      '  "spacing.1": { "value": "4px" },\n' +
-      '  "sizes.full": { "value": "100%" }\n' +
-      '}\n'
+    path.join(root, 'styled-system', 'tokens', 'index.js'),
+    'const tokens = {"spacing.1":"4px","sizes.full":"100%"}\n'
   )
 
   writeFileSync(

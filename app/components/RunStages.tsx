@@ -43,7 +43,7 @@ const row = css({
   alignItems: 'baseline',
   paddingY: '10px',
   borderBottom: '1px solid',
-  borderColor: 'archive.lineSoft',
+  borderBottomColor: 'archive.lineSoft',
   fontSize: 'archive.small',
   color: 'archive.text',
   '&[data-kind="gate"]': { color: 'archive.dim' },
@@ -56,7 +56,7 @@ const closing = css({
   alignItems: 'baseline',
   paddingTop: '12px',
   borderTop: '1px solid',
-  borderColor: 'archive.line',
+  borderTopColor: 'archive.line',
   fontSize: 'archive.small',
   color: 'archive.text',
 })
