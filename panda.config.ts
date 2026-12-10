@@ -6,7 +6,9 @@ export default defineConfig({
   preflight: false,
   // chassisPreset listed LAST so its fonts + fontSizes win even if the
   // Token Designer accidentally emits its own. See elements/chassis-preset.ts.
-  presets: [elementsPreset, chassisPreset],
+  // Panda 2 no longer adds preset-base for you; without it there are no
+  // utilities, conditions or patterns. It goes first so ours override it.
+  presets: ['@pandacss/preset-base', elementsPreset, chassisPreset],
   include: ['./app/**/*.{ts,tsx}'],
   exclude: [],
   // /elements prints whatever tokens tonight's preset defines and paints each

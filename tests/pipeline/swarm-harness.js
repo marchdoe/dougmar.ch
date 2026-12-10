@@ -534,7 +534,7 @@ export const mockFactories = {
  * Also carries the `.d.ts` files `readPatternProps` reads to render the
  * `{{PATTERN_PROPS}}` block: every `styled-system/patterns/*.d.ts` and
  * `styled-system/jsx/index.d.ts`, copied file-by-file rather than as a
- * recursive directory copy — `styled-system/` also holds the compiled `.mjs`
+ * recursive directory copy — `styled-system/` also holds the compiled `.js`
  * runtime the swarm never reads, and this keeps the seed small (#432). Copied
  * from `REPO`'s own generated `styled-system/`, so it must exist there first
  * (`pnpm panda codegen` — gitignored, not committed).

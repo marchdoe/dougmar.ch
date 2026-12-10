@@ -92,6 +92,20 @@ describe('parsePatternInterface', () => {
   it('returns an empty array for a source with no Properties interface', () => {
     expect(parsePatternInterface('export declare const box: unknown;')).toEqual([])
   })
+
+  it('reads an empty one-line interface as no props, not the PatternFn members after it', () => {
+    // Panda 2 writes `{}` on one line, and the next `}` closes `BoxPatternFn`.
+    const source = [
+      'export interface BoxProperties {}',
+      '',
+      'interface BoxPatternFn {',
+      '  (styles?: BoxStyles): string',
+      '  raw: (styles?: BoxStyles) => SystemStyleObject',
+      '  propKeys: Array<keyof BoxProperties>',
+      '}',
+    ].join('\n')
+    expect(parsePatternInterface(source)).toEqual([])
+  })
 })
 
 describe('readPatternProps', () => {

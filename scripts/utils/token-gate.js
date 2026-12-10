@@ -453,15 +453,15 @@ export const NUMERIC_SCALE_PROPS = new Map([
  * writes its preset, so by the time this gate runs the file is present and
  * current.
  */
-const GENERATED_TOKENS = ['styled-system', 'tokens', 'index.mjs']
+const GENERATED_TOKENS = ['styled-system', 'tokens', 'index.js']
 
 /**
  * The keys of one token scale, read out of Panda's generated token map.
  *
- * The map is flat and fully merged — `"spacing.4": { value, variable }` — so a
+ * The map is flat and fully merged — `"spacing.4": "24px"` — so a
  * key is whatever follows the category and a dot.
  *
- * @param {string} source contents of styled-system/tokens/index.mjs
+ * @param {string} source contents of styled-system/tokens/index.js
  * @param {string} category e.g. `spacing`
  * @returns {Set<string>} every key the compiled theme defines in that scale
  */

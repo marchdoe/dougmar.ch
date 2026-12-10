@@ -80,14 +80,8 @@
   // Each of these overrides a transitive package, so no workspace package
   // declares it and fallow calls it unused. pnpm-workspace.yaml gives the
   // advisory and when to drop it. Only overrides that still exist are listed;
-  // delete a line here when its override goes. fast-uri is not listed because
-  // #555 drops that override.
-  "ignoreDependencyOverrides": [
-    { "package": "postcss" },
-    { "package": "browserslist" },
-    { "package": "postcss-selector-parser" },
-    { "package": "js-yaml" }
-  ],
+  // delete a line here when its override goes.
+  "ignoreDependencyOverrides": [{ "package": "postcss" }, { "package": "js-yaml" }],
 
   "health": {
     // A vitest file is one `describe` arrow wrapping every case in it, so the
