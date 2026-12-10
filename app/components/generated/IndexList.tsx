@@ -81,6 +81,8 @@ export function IndexList({
               color: 'textFaint',
               marginTop: { base: '4px', md: '0' },
               justifySelf: 'start',
+              gridColumn: { base: '1', md: 'auto' },
+              gridRow: { base: '2', md: 'auto' },
             })}
           >
             {project.type}
@@ -93,6 +95,8 @@ export function IndexList({
               fontSize: '18px',
               color: 'textMuted',
               justifySelf: 'end',
+              gridColumn: { base: '2', md: 'auto' },
+              gridRow: { base: '1', md: 'auto' },
             })}
           >
             {project.year}

@@ -57,7 +57,7 @@ export function SiteFooter() {
           fontVariantNumeric: 'tabular-nums',
         })}
       >
-        SPY 724.75 ▲0.05% · Red Wings 1, Toronto 7
+        SPY 724.75 ▲0.05% · Red Wings lost 7–1
       </div>
       <div
         className={css({

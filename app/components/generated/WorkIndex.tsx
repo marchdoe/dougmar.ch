@@ -40,7 +40,7 @@ export function WorkIndex() {
           marginBottom: '36px',
         })}
       >
-        The experiments are where everything starts. Four aces, three startups, and a pile of
+        The experiments are where everything starts. Four aces, three experiments, and a pile of
         weekend builds, each one shipped or it didn't.
       </p>
       {featuredProject ? <FeatureCard project={featuredProject} /> : null}

@@ -45,7 +45,7 @@ export function FeatureCard({ project }: { project: Project }) {
       <div
         className={css({
           fontFamily: 'display',
-          fontWeight: 'black',
+          fontWeight: 'bold',
           fontStyle: 'italic',
           fontSize: 'clamp(34px, 6vw, 64px)',
           lineHeight: '0.95',

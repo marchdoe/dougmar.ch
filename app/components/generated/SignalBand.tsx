@@ -97,8 +97,8 @@ export function SignalBand() {
           </div>
         </div>
       </SignalCell>
-      <SignalCell kicker="Red Wings" line="Red Wings 1, Toronto 7." sub="A loss stays quiet." />
-      <SignalCell kicker="Market" line="SPY 724.75, up 0.05%" sub="Close" />
+      <SignalCell kicker="Red Wings" line="Red Wings lost 7–1." sub="Last game" />
+      <SignalCell kicker="Market" line="SPY 724.75, up 0.05%" sub="S&P 500 ETF" />
     </section>
   )
 }
