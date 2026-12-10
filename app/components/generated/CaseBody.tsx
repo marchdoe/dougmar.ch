@@ -1,72 +1,43 @@
 import { css } from '../../../styled-system/css'
-import type { Project } from '../../content/projects'
-import { CaseExtras } from './CaseExtras'
+import type { projects } from '../../content/projects'
+import { CaseLinks } from './CaseLinks'
+import { SectionLabel } from './SectionLabel'
 
-function narrative(p: Project) {
-  return [
-    { label: 'Problem', text: p.problem ?? '' },
-    { label: 'Approach', text: p.approach ?? '' },
-    { label: 'Outcome', text: p.outcome ?? '' },
-    { label: 'Overview', text: p.description ?? '' },
-  ].filter((n) => n.text !== '')
-}
+type Part = { label: string; text: string }
 
-const labelCls = css({
-  display: 'block',
-  fontWeight: 'bold',
-  textTransform: 'uppercase',
-  textStyle: 'sm',
-  letterSpacing: 'wider',
-  color: 'textMuted',
-  paddingTop: '3',
-  marginBottom: '3',
-  borderTopWidth: '1px',
-  borderTopStyle: 'solid',
-  borderTopColor: 'borderStrong',
-})
-
-export function CaseBody({ project }: { project: Project }) {
+export function CaseBody({ project }: { project: (typeof projects)[number] }) {
+  const parts = [
+    { label: 'Problem', text: project.problem },
+    { label: 'Approach', text: project.approach },
+    { label: 'Outcome', text: project.outcome },
+  ].filter((part): part is Part => Boolean(part.text))
   return (
-    <section
-      className={css({
-        bg: 'surface',
-        borderTopWidth: '2px',
-        borderTopStyle: 'solid',
-        borderTopColor: 'borderStrong',
-        paddingBlock: { base: '6', md: '8' },
-        paddingInline: { base: '4', md: '6', xl: '8' },
-        '@supports (animation-timeline: view())': {
-          animationName: 'rise',
-          animationTimeline: 'view()',
-          animationRange: 'entry 0% entry 40%',
-          animationFillMode: 'both',
-        },
-      })}
-    >
+    <section>
       <div
         className={css({
           display: 'grid',
-          gridTemplateColumns: { base: '1fr', lg: 'repeat(auto-fit, minmax(280px, 1fr))' },
-          gap: { base: '6', lg: '7' },
+          gridTemplateColumns: '1fr',
+          columnGap: '40px',
+          lg: { gridTemplateColumns: 'repeat(3, minmax(0, 1fr))' },
         })}
       >
-        {narrative(project).map((n) => (
-          <div key={n.label} className={css({ minWidth: '0' })}>
-            <span className={labelCls}>{n.label}</span>
+        {parts.map((part) => (
+          <div key={part.label}>
+            <SectionLabel>{part.label}</SectionLabel>
             <p
               className={css({
-                textStyle: 'base',
-                lineHeight: 'loose',
+                fontSize: '15px',
+                lineHeight: '1.6',
                 color: 'text',
-                maxWidth: '48ch',
+                maxWidth: '50ch',
               })}
             >
-              {n.text}
+              {part.text}
             </p>
           </div>
         ))}
       </div>
-      <CaseExtras project={project} />
+      <CaseLinks stack={project.stack ?? []} liveUrl={project.liveUrl} />
     </section>
   )
 }

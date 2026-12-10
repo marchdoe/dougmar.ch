@@ -2,87 +2,82 @@ import { definePreset } from '@pandacss/dev'
 
 export const elementsPreset = definePreset({
   name: 'elements',
-
   globalCss: {
+    'html, body': {
+      margin: 0,
+      padding: 0,
+    },
     body: {
       background: 'bg',
       color: 'text',
-      margin: 0,
+      lineHeight: '1.55',
+      fontFeatureSettings: '"kern", "liga", "tnum" 0',
       WebkitFontSmoothing: 'antialiased',
       MozOsxFontSmoothing: 'grayscale',
       textRendering: 'optimizeLegibility',
-      fontKerning: 'normal',
-    },
-    '*, *::before, *::after': {
-      boxSizing: 'border-box',
     },
     'h1, h2, h3, h4, h5, h6': {
       margin: 0,
       fontWeight: 'inherit',
       textWrap: 'balance',
     },
-    p: {
-      margin: 0,
-      textWrap: 'pretty',
+    'h1': {
+      textWrap: 'balance',
     },
-    a: {
-      color: 'accent',
+    'p': {
+      textWrap: 'pretty',
+      margin: 0,
+    },
+    'a': {
+      color: 'inherit',
       textDecoration: 'none',
-      transition: 'color 120ms ease',
     },
     'a:hover': {
-      color: 'accentAlt',
+      color: 'accent',
     },
     '::selection': {
       background: 'accent',
       color: 'accentText',
     },
+    'ul, ol': {
+      margin: 0,
+      padding: 0,
+      listStyle: 'none',
+    },
   },
-
   conditions: {
-    _light: '[data-theme=light] &',
-    _dark: '[data-theme=dark] &',
-    _hover: '&:hover',
+    light: '[data-theme=light] &',
+    dark: '[data-theme=dark] &',
+    hover: '&:hover',
   },
-
   theme: {
     tokens: {
       colors: {
-        gold: {
-          50: { value: '#FAF8DC' },
-          100: { value: '#F4EFAC' },
-          200: { value: '#EADF68' },
-          300: { value: '#DCCF34' },
-          400: { value: '#C9BD24' },
-          500: { value: '#AFA41C' },
-          600: { value: '#8C8316' },
-          700: { value: '#686210' },
-          800: { value: '#46420B' },
-          900: { value: '#292705' },
+        green: {
+          50: { value: '#E8F6F0' },
+          100: { value: '#CDEEE1' },
+          200: { value: '#9FDEC8' },
+          300: { value: '#66C9A9' },
+          400: { value: '#2FB389' },
+          500: { value: '#0E9B74' },
+          600: { value: '#0B7D5F' },
+          700: { value: '#0A604A' },
+          800: { value: '#0C4A3C' },
+          900: { value: '#08322A' },
         },
-        cobalt: {
-          50: { value: '#EAF1FA' },
-          100: { value: '#CBDCF0' },
-          200: { value: '#9DBDE0' },
-          300: { value: '#6E9ACF' },
-          400: { value: '#3B6FB4' },
-          500: { value: '#1B4C8C' },
-          600: { value: '#163E72' },
-          700: { value: '#112F58' },
-          800: { value: '#0C213E' },
-          900: { value: '#081627' },
-        },
-        sand: {
-          50: { value: '#FAF8F0' },
-          100: { value: '#F0EDE0' },
-          200: { value: '#DED9C4' },
-          300: { value: '#C3BCA0' },
-          400: { value: '#9E987C' },
-          500: { value: '#77725A' },
-          600: { value: '#585440' },
-          700: { value: '#3E3B2C' },
-          800: { value: '#28261C' },
-          900: { value: '#16150F' },
+        neutral: {
+          0: { value: '#FFFFFF' },
+          25: { value: '#FBFDFC' },
+          50: { value: '#F5F8F6' },
+          100: { value: '#EBF0ED' },
+          200: { value: '#DBE4E0' },
+          300: { value: '#C2CECA' },
+          400: { value: '#94A39D' },
+          500: { value: '#697771' },
+          600: { value: '#4D5A55' },
+          700: { value: '#39443F' },
+          800: { value: '#28312D' },
+          900: { value: '#161D1A' },
         },
       },
       radii: {
@@ -93,24 +88,53 @@ export const elementsPreset = definePreset({
         full: { value: '9999px' },
       },
     },
-
     semanticTokens: {
       colors: {
-        bg: { value: '{colors.gold.300}' },
-        bgAlt: { value: '{colors.gold.400}' },
-        surface: { value: '{colors.gold.200}' },
-        text: { value: '{colors.gold.900}' },
-        textMuted: { value: '{colors.gold.800}' },
-        textFaint: { value: '{colors.gold.700}' },
-        accent: { value: '{colors.cobalt.500}' },
-        accentText: { value: '{colors.gold.50}' },
-        accentAlt: { value: '{colors.cobalt.400}' },
-        border: { value: '#B4A81C' },
-        borderStrong: { value: '{colors.gold.600}' },
-        field: { value: '{colors.gold.300}' },
-        fieldInk: { value: '{colors.gold.900}' },
-        fieldInkMuted: { value: '{colors.gold.800}' },
-        fieldBorder: { value: '{colors.gold.600}' },
+        bg: {
+          value: { base: '{colors.neutral.900}', _light: '{colors.neutral.25}' },
+        },
+        bgAlt: {
+          value: { base: '{colors.green.900}', _light: '{colors.neutral.100}' },
+        },
+        surface: {
+          value: { base: '{colors.neutral.800}', _light: '{colors.neutral.0}' },
+        },
+        text: {
+          value: { base: '{colors.neutral.50}', _light: '{colors.neutral.900}' },
+        },
+        textMuted: {
+          value: { base: '{colors.neutral.300}', _light: '{colors.neutral.600}' },
+        },
+        textFaint: {
+          value: { base: '{colors.neutral.400}', _light: '{colors.neutral.500}' },
+        },
+        accent: {
+          value: { base: '{colors.green.400}', _light: '{colors.green.700}' },
+        },
+        accentText: {
+          value: { base: '{colors.neutral.900}', _light: '{colors.neutral.0}' },
+        },
+        accentAlt: {
+          value: { base: '{colors.green.300}', _light: '{colors.green.400}' },
+        },
+        border: {
+          value: { base: '{colors.neutral.700}', _light: '{colors.neutral.200}' },
+        },
+        borderStrong: {
+          value: { base: '{colors.neutral.500}', _light: '{colors.neutral.500}' },
+        },
+        field: {
+          value: { base: '{colors.green.800}', _light: '{colors.green.800}' },
+        },
+        fieldInk: {
+          value: { base: '{colors.neutral.50}', _light: '{colors.neutral.50}' },
+        },
+        fieldInkMuted: {
+          value: { base: '{colors.green.200}', _light: '{colors.green.200}' },
+        },
+        fieldBorder: {
+          value: { base: '{colors.green.600}', _light: '{colors.green.600}' },
+        },
       },
     },
   },

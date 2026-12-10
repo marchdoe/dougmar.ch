@@ -1,68 +1,96 @@
 import { css } from '../../styled-system/css'
-import { identity } from '../content/about'
 import { BrandLockup } from './BrandLockup'
-
-const linkCls = css({
-  fontFamily: 'body',
-  fontWeight: 'bold',
-  fontVariant: 'small-caps',
-  textTransform: 'lowercase',
-  textStyle: 'sm',
-  letterSpacing: 'wide',
-  color: 'textMuted',
-  paddingBlock: '2',
-  paddingInline: '1',
-  minHeight: '44px',
-  display: 'inline-flex',
-  alignItems: 'center',
-  gap: '2',
-  _hover: { color: 'accent', boxShadow: 'inset 0 -1px 0 currentColor' },
-})
-
-const idxCls = css({ color: 'accent', fontWeight: 'bold', fontVariantNumeric: 'tabular-nums' })
+import { DayMeta } from './generated/DayMeta'
+import { HeroPhrase } from './generated/HeroPhrase'
+import { RailNav } from './generated/RailNav'
 
 export function Sidebar() {
   return (
     <header
       className={css({
-        bg: 'bg',
+        position: 'relative',
+        bg: 'field',
+        color: 'fieldInk',
+        paddingTop: '40px',
+        paddingInline: '26px',
+        paddingBottom: '34px',
         display: 'flex',
         flexDirection: 'column',
-        alignItems: 'center',
-        textAlign: 'center',
-        gap: { base: '2', md: '3' },
-        paddingTop: { base: '3', md: '6' },
-        paddingBottom: { base: '2', md: '6' },
-        paddingInline: { base: '4', md: '6', xl: '8' },
+        overflow: 'hidden',
+        xl: {
+          gridArea: 'rail',
+          minHeight: '100vh',
+          paddingTop: '56px',
+          paddingInline: '44px',
+          paddingBottom: '44px',
+        },
       })}
     >
-      <a
-        href="/"
-        aria-label="Doug March, home"
-        className={css({ color: 'text', _hover: { color: 'text' } })}
-      >
-        <BrandLockup variant="stacked-lg" mode="single-color" color="text" />
-      </a>
-      <nav
-        aria-label="Primary"
+      <div
+        aria-hidden="true"
         className={css({
-          display: 'flex',
-          flexWrap: 'wrap',
-          justifyContent: 'center',
-          columnGap: '5',
-          rowGap: '1',
+          display: 'none',
+          xl: {
+            display: 'block',
+            position: 'absolute',
+            right: '10px',
+            top: '0',
+            bottom: '0',
+            width: '28px',
+            pointerEvents: 'none',
+          },
         })}
       >
-        <a href="/#work" className={linkCls}>
-          <span className={idxCls}>01</span> work
-        </a>
-        <a href="/about" className={linkCls}>
-          <span className={idxCls}>02</span> about
-        </a>
-        <a href={`mailto:${identity.email}`} className={linkCls}>
-          <span className={idxCls}>03</span> contact
-        </a>
-      </nav>
+        <span
+          className={css({
+            position: 'absolute',
+            top: '50%',
+            left: '50%',
+            transform: 'translate(-50%, -50%) rotate(90deg)',
+            transformOrigin: 'center',
+            whiteSpace: 'nowrap',
+            fontFamily: 'display',
+            textTransform: 'uppercase',
+            fontSize: '20px',
+            letterSpacing: '0.5em',
+            color: 'fieldInkMuted',
+          })}
+        >
+          Work Index · MMXXVI
+        </span>
+      </div>
+
+      <div
+        className={css({
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          textAlign: 'center',
+          color: 'fieldInk',
+        })}
+      >
+        <BrandLockup variant="stacked-md" mode="original" roleLine />
+      </div>
+
+      <p
+        className={css({
+          fontFamily: 'display',
+          fontWeight: 'normal',
+          textTransform: 'uppercase',
+          textAlign: 'left',
+          textStyle: '2xl',
+          letterSpacing: '0.01em',
+          lineHeight: '1.02',
+          color: 'fieldInk',
+          marginTop: '30px',
+          xl: { marginTop: '40px' },
+        })}
+      >
+        <HeroPhrase />
+      </p>
+
+      <RailNav />
+      <DayMeta />
     </header>
   )
 }

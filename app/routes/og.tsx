@@ -1,6 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { css } from '../../styled-system/css'
 import { BrandLockup } from '../components/BrandLockup'
+import { HeroPhrase } from '../components/generated/HeroPhrase'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
 
@@ -22,54 +23,34 @@ function OgCard() {
           width: '1200px',
           height: '630px',
           flexShrink: 0,
-          bg: 'bg',
-          color: 'text',
+          boxSizing: 'border-box',
+          bg: 'field',
+          color: 'fieldInk',
           padding: '64px',
           display: 'flex',
           flexDirection: 'column',
-          alignItems: 'center',
-          justifyContent: 'center',
-          gap: '5',
-          textAlign: 'center',
+          justifyContent: 'space-between',
+          alignItems: 'flex-start',
         })}
       >
-        <BrandLockup variant="stacked-lg" mode="single-color" color="text" />
+        <div className={css({ color: 'fieldInk' })}>
+          <BrandLockup variant="stacked-md" mode="original" roleLine />
+        </div>
         <h1
           className={css({
             fontFamily: 'display',
             fontWeight: 'normal',
-            fontSize: '54px',
-            lineHeight: 'tight',
-            textTransform: 'lowercase',
-            color: 'text',
-            maxWidth: '1000px',
+            textTransform: 'uppercase',
+            textAlign: 'left',
+            fontSize: '84px',
+            lineHeight: '0.95',
+            letterSpacing: '0.01em',
+            color: 'fieldInk',
+            maxWidth: '1072px',
           })}
         >
-          Normality is a paved road: It's comfortable to walk, but no flowers grow on it.
+          <HeroPhrase />
         </h1>
-        <span
-          aria-hidden="true"
-          className={css({
-            display: 'block',
-            width: '14px',
-            height: '14px',
-            borderRadius: 'full',
-            bg: 'accent',
-          })}
-        />
-        <span
-          className={css({
-            fontFamily: 'display',
-            fontWeight: 'bold',
-            fontVariant: 'small-caps',
-            textTransform: 'lowercase',
-            letterSpacing: 'wide',
-            fontSize: '26px',
-            color: 'accent',
-          })}
-        >
-          Vincent van Gogh
-        </span>
       </div>
     </div>
   )
