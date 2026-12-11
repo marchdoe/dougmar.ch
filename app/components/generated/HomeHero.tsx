@@ -1,67 +1,95 @@
 import { css } from '../../../styled-system/css'
-import { HeroCenter } from './HeroCenter'
-import { Leaderboard } from './Leaderboard'
+import { identity } from '../../content/about'
+import { BrandLockup } from '../BrandLockup'
+import { ScorePlate } from './ScorePlate'
 
-function HeroQuote() {
-  return (
-    <aside
-      className={css({
-        paddingTop: '36px',
-        paddingBottom: '40px',
-        paddingInline: 'clamp(24px, 6vw, 112px)',
-        borderTopWidth: { base: '1px', lg: '0' },
-        borderTopStyle: 'solid',
-        borderTopColor: 'border',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'center',
-        gap: '18px',
-        gridColumn: { lg: '1' },
-        gridRow: { lg: '1' },
-      })}
-    >
-      <blockquote
-        className={css({
-          fontFamily: 'display',
-          fontStyle: 'italic',
-          fontWeight: 'light',
-          fontSize: 'clamp(18px, 2.1vw, 23px)',
-          lineHeight: '1.28',
-          color: 'textMuted',
-          maxWidth: '28ch',
-        })}
-      >
-        “I can't change the direction of the wind, but I can adjust my sails to always reach my
-        destination.”
-      </blockquote>
-      <div
-        className={css({
-          textStyle: '2xs',
-          letterSpacing: '0.14em',
-          textTransform: 'uppercase',
-          color: 'textFaint',
-        })}
-      >
-        Colin R. Davis
-      </div>
-    </aside>
-  )
-}
+const deck = css({
+  display: 'block',
+  fontFamily: 'display',
+  textTransform: 'uppercase',
+  fontSize: 'clamp(26px, 7.5vw, 52px)',
+  lineHeight: '0.98',
+  letterSpacing: '0.01em',
+})
 
 export function HomeHero() {
   return (
-    <section
+    <header
       className={css({
-        display: 'grid',
-        gridTemplateColumns: { base: '1fr', lg: '0.85fr 1fr 1.28fr' },
-        alignItems: 'stretch',
+        position: 'relative',
+        minHeight: { base: '100vh', lg: '92vh' },
         bg: 'bg',
-        minHeight: { lg: '88vh' },
+        display: { base: 'flex', lg: 'block' },
+        flexDirection: 'column',
+        paddingTop: { base: '28px', lg: '40px' },
+        paddingInline: { base: '5vw', lg: '6vw' },
+        paddingBottom: { base: '44px', lg: '72px' },
+        overflow: 'hidden',
       })}
     >
-      <HeroCenter />
-      <HeroQuote />
-      <Leaderboard />
-    </section>
+      <div
+        className={css({
+          marginBottom: { base: '20px', lg: '0' },
+          position: { base: 'static', lg: 'absolute' },
+          top: { lg: '40px' },
+          left: { lg: '6vw' },
+        })}
+      >
+        <a
+          href="/"
+          aria-label={`${identity.name}, home`}
+          className={css({ display: 'inline-block' })}
+        >
+          <BrandLockup variant="mark-only-md" mode="original" />
+        </a>
+      </div>
+      <h1
+        className={css({
+          margin: '0',
+          textAlign: 'right',
+          alignSelf: 'stretch',
+          fontWeight: 'normal',
+          position: { base: 'static', lg: 'absolute' },
+          right: { lg: '6vw' },
+          bottom: { lg: '150px' },
+          animation: 'wipe 500ms cubic-bezier(0.16, 1, 0.3, 1) both',
+          animationDelay: '0ms',
+        })}
+      >
+        <span className={`${deck} ${css({ color: 'textFaint' })}`}>Pistons</span>
+        <span className={`${deck} ${css({ color: 'textMuted' })}`}>By</span>
+        <span
+          className={css({
+            display: 'block',
+            fontFamily: 'display',
+            textTransform: 'uppercase',
+            color: 'text',
+            fontSize: { base: 'clamp(44px, 13vw, 72px)', lg: 'clamp(72px, 12vw, 160px)' },
+            lineHeight: '0.9',
+            letterSpacing: '-0.015em',
+            marginTop: '0.02em',
+          })}
+        >
+          Seventeen
+        </span>
+      </h1>
+      <ScorePlate />
+      <p
+        className={css({
+          textAlign: 'right',
+          marginTop: { base: '20px', lg: '0' },
+          marginBottom: '0',
+          fontSize: 'clamp(17px, 2.4vw, 22px)',
+          color: 'textMuted',
+          position: { base: 'static', lg: 'absolute' },
+          right: { lg: '6vw' },
+          bottom: { lg: '90px' },
+          animation: 'wipe 500ms cubic-bezier(0.16, 1, 0.3, 1) both',
+          animationDelay: '80ms',
+        })}
+      >
+        <b className={css({ color: 'text', fontWeight: 'bold' })}>Final: 110–93.</b>
+      </p>
+    </header>
   )
 }

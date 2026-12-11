@@ -1,0 +1,80 @@
+[
+  {
+    "critic": "mockup-precheck",
+    "round": 0,
+    "verdict": "REVISE",
+    "feedback": "[check 6] At 360px the page is 374px wide, 14px of horizontal scroll. Find the element wider than the column (a fixed width, a nowrap line, desktop-size type) and fit it to 360px.",
+    "findings": [
+      {
+        "check": 6,
+        "key": "overflow-360",
+        "gap": 14
+      }
+    ],
+    "ts": 1796989705522
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 0,
+    "verdict": "REVISE",
+    "feedback": "1. (Judgment 4) The phone filmstrip doesn't follow the declared `order`. The page goes straight from the standfirst (\"Said flat… Final: 110–93.\") at the bottom of fold 1 to the footer band at the top of fold 2. There is no work index and no site-callout slot, and the desktop has neither under the hero. Add the work index between the standfirst and the footer, using titles and descriptions taken word for word from the records (Spaceman, FishSticks, 15th Club, dougmar.ch, then the experiments). Leave the callout slot after it, above the footer data band.\n2. (Judgment 5) On the gold plate, \"Pistons def. opponent, at home.\" is placeholder copy. Name the real opponent from tonight's box score, or cut the line and let 110–93 stand alone.\n3. (Judgment 6) The footer should be the declared data strip, but at 1440 it currently ends as a thin band with one line (\"A portfolio by Doug March…\"). Make sure the numbered small-caps nav (01 work / 02 about / 03 contact) and the ledger lines sit together in the one full-width data band under the gold rule, as the phone already does.",
+    "channel": "cli-vision",
+    "ts": 1796989727769
+  },
+  {
+    "critic": "mockup-precheck",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "[check 6] At 360px the page is 409px wide, 49px of horizontal scroll. Find the element wider than the column (a fixed width, a nowrap line, desktop-size type) and fit it to 360px.\n[check 6] At 360px, text runs past the edge of the screen and is cut: \"Pistons\" (x 254 to 391), \"By\" (x 349 to 391), \"Seventeen\" (x 71 to 391). Set display type in clamp() with a vw term so it fits the column, and let lines wrap.",
+    "findings": [
+      {
+        "check": 6,
+        "key": "overflow-360",
+        "gap": 49
+      },
+      {
+        "check": 6,
+        "key": "text-cut-360",
+        "gap": 3
+      }
+    ],
+    "ts": 1796989884608
+  },
+  {
+    "critic": "mockup-critic",
+    "round": 1,
+    "verdict": "APPROVE",
+    "feedback": "The red field carries the design: the cream slab SEVENTEEN sits low and flush-right, and the gold 110–93 plate at upper-left pulls the eye across the diagonal to it at 1440, then moves up under the word at 360 as declared, with no top bar competing with the word.",
+    "channel": "cli-vision",
+    "ts": 1796989899752
+  },
+  {
+    "critic": "surface-gate",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "/ @360: <main.flex_1.min-w_0 > header.pos_relative.min-h_100vh.lg:min-h_92vh.bg_bg > div.mt_28px.lg:mt_0.w_100%.max-w_420px> is cut off: its right edge lands at 394px, 34px past the 360px viewport, severing \"Final, Detroit110–93Q-School: three tied at −6Trac...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/ @360: <main.flex_1.min-w_0 > header.pos_relative.min-h_100vh.lg:min-h_92vh.bg_bg > div.mt_28px.lg:mt_0.w_100%.max-w_420px> is cut off: its right edge lands at 394px, 34px past the 360px viewport, severing \"Final, Detroit110–93Q-School: three tied at −6Trac...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: <section.bd-t_3px_solid.bd-t-c_borderStrong.lg:pt_88px.lg:pb_64px > div.d_grid.grid-tc_1fr.gap_28px.lg:gap_48px > dl.m_0.bg_field.bd_2px_solid.bd-c_fieldBorder> is cut off: its right edge lands at 414px, 54px past the 360px viewport, severing \"TypeExperimentYear2008...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: <section.bd-t_3px_solid.bd-t-c_borderStrong.lg:pt_88px.lg:pb_64px > div.d_grid.grid-tc_1fr.gap_28px.lg:gap_48px > div> is cut off: its right edge lands at 414px, 54px past the 360px viewport, severing \"ProblemBuilt over a weekend with the Character140 ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: <section.bd-t_3px_solid.bd-t-c_borderStrong.lg:pt_88px.lg:pb_64px > div.d_grid.grid-tc_1fr.gap_28px.lg:gap_48px > dl.m_0.bg_field.bd_2px_solid.bd-c_fieldBorder> is cut off: its right edge lands at 414px, 54px past the 360px viewport, severing \"TypeExperimentYear2008...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/work/politweets @360: <section.bd-t_3px_solid.bd-t-c_borderStrong.lg:pt_88px.lg:pb_64px > div.d_grid.grid-tc_1fr.gap_28px.lg:gap_48px > div> is cut off: its right edge lands at 414px, 54px past the 360px viewport, severing \"ProblemBuilt over a weekend with the Character140 ...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down.\n/og @1200: og: brand mark starts 0px from the card's left edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\n/og @1200: og: headline line 1 'Pistons' ends 0px from the card's right edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\n/og @1200: og: headline line 2 'By Seventeen' ends 0px from the card's right edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\n/about @360: <section.bd-t_3px_solid.bd-t-c_borderStrong.lg:pt_88px.lg:pb_64px > div.d_flex.ai_baseline.cg_14px.rg_8px > span.fs_xs.fw_bold.tt_uppercase.ls_wider> \"Practice\" at 13.2px bold: #e88577 on #9e1810 is 3.10:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /work/spaceman, /work/fishsticks, /work/15th-club.\n/work/spaceman @360: <div.d_grid.grid-tc_1fr.gap_28px.lg:gap_48px > div > div.fs_xs.fw_bold.tt_uppercase.ls_wider> \"Problem\" at 13.2px bold: #e88577 on #9e1810 is 3.10:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /work/fishsticks, /work/15th-club, /work/teeturn, /work/politweets, /work/twittertale.\n/ @360: <section.bd-t_3px_solid.bd-t-c_borderStrong.lg:pt_88px.lg:pb_64px > div.d_flex.ai_baseline.cg_14px.rg_8px > span.fs_xs.fw_bold.tt_uppercase.ls_wider> \"Selected & experiments\" at 13.2px bold: #e88577 on #840f09 is 3.92:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about.\n/ @360: <a.d_grid.ai_center.cg_16px.rg_4px > span.grid-c_2.lg:grid-c_3.ta_left.lg:ta_right > span.c_textFaint.fv-num_tabular-nums> \"2018\" (x7) at 13.2px: #e88577 on #840f09 is 3.92:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/ @360: <li.bd-b_1px_solid.lg:bd-b_none.bd-b-c_surface > a.d_flex.ai_center.gap_12px.min-h_44px > span.ff_display.fs_xs.c_textFaint.fv_normal> \"01\" (x3) at 13.2px: #e88577 on #840f09 is 3.92:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale.\n/ @360: <footer.bg_bgAlt.bd-t_3px_solid.bd-t-c_borderStrong.pt_24px > div.d_flex.flex-d_column.gap_6px.fs_xs > div.c_textFaint> \"↓2.93% · Aldie, 38°F, cloudy · Dark by 4\" at 13.2px: #e88577 on #840f09 is 3.92:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /about, /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale.\n/ @360: 7 more distinct low-contrast pairs are not listed; the worst is 4.45:1.\n/work @360: <li.bd-b_1px_solid.lg:bd-b_none.bd-b-c_surface > a.d_flex.ai_center.gap_12px.min-h_44px > span.ff_display.fs_xs.c_textFaint.fv_normal> \"01\" (x3) at 13.2px: #e88577 on #840f09 is 3.92:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments.\n/work @360: <footer.bg_bgAlt.bd-t_3px_solid.bd-t-c_borderStrong.pt_24px > div.d_flex.flex-d_column.gap_6px.fs_xs > div.c_textFaint> \"↓2.93% · Aldie, 38°F, cloudy · Dark by 4\" at 13.2px: #e88577 on #840f09 is 3.92:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground. Also on /experiments.\n/work @360: <nav.d_flex.flex-wrap_wrap.cg_1rem.md:cg_2.5rem > a.d_inline-flex.ai_center.min-w_44px.min-h_44px > span.mr_0.25rem.c_fieldInkMuted.fv-num_tabular-nums> \"01\" (x3) at 14px: #9e1810 on #f2b705 is 4.45:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\n/work/15th-club @820: <section.bd-t_3px_solid.bd-t-c_borderStrong.lg:pt_88px.lg:pb_64px > div > p.fs_base.lh_1.5.c_text.max-w_64ch> \"A platform for AI experiments through th\" sets 87 characters on its longest line (2 lines, median 82) at 16px in a 650px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something. Also on /work/spaceman at 820px, /work/spaceman at 1440px, /work/fishsticks at 820px and 2 more.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796990251145
+  },
+  {
+    "critic": "screenshot-critic",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 (phone) — react-engineer: On `/` at 360px the gold score plate (\"Final, Detroit · 110–93 · Q-School: three tied at −6 · Trace · Pak · Dumont de Chassart\") overflows 34px past the viewport and the page does not scroll, so \"Q-School…Trace…\" is permanently cut, not just reflowed. This is the box score the hero deck promises (\"Final: 110-93\"), and it's the second-most-important element in the declared `first_fold` — scale the plate to the 360 column instead of carrying its desktop width down.\n- Section 10 — react-engineer: On `/work/politweets` at 360px two blocks (the Type/Experiment/Year definition list and the Problem text) overflow 54px past the viewport with no scroll, severing \"TypeExperimentYear2008…\" and \"ProblemBuilt over a weekend…\". Same root cause as above — fixed-width children are being carried into a narrower column without a scale-down rule.\n- Section 3 (Readability) — react-engineer: Footer/metadata contrast fails repeatedly across nearly every template: \"Practice\" label 3.10:1, \"Selected & experiments\" 3.92:1, nav numerals \"01/02/03\" 3.92:1–4.45:1, the footer ticker line 3.92:1 — all under the 4.5:1 floor, and all recurring on the shared footer-data-band chrome rather than one page. The `textFaint`/`fieldInkMuted` tokens need to clear 4.5:1 against the red fields they actually sit on.\n- Section 6/Polish — react-engineer: On `/work/15th-club`, `/work/spaceman` and others at 820px, the prose column runs 87 characters on its longest line against an 80-character cap, and the rest of the row sits empty beside it. Cap the column at 45–50ch and set something beside it rather than leaving the row half-dead.\n===END===",
+    "channel": "cli-vision",
+    "ts": 1796990416291
+  },
+  {
+    "critic": "surface-gate",
+    "round": 2,
+    "verdict": "SHIP",
+    "feedback": "/work @360: <nav.d_flex.flex-wrap_wrap.cg_1rem.md:cg_2.5rem > a.d_inline-flex.ai_center.min-w_44px.min-h_44px > span.mr_0.25rem.c_fieldInkMuted.fv-num_tabular-nums> \"01\" (x3) at 14px: #9e1810 on #f2b705 is 4.45:1, under 4.5:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1796990557169
+  },
+  {
+    "critic": "screenshot-critic",
+    "round": "final",
+    "verdict": "SHIP",
+    "feedback": "===VERDICT===\nSHIP\n===END===",
+    "channel": "cli-vision",
+    "ts": 1796990807268
+  }
+]
