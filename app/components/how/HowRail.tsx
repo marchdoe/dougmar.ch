@@ -23,7 +23,12 @@ const railKey = css({
 
 const railValue = css({ color: 'archive.text', fontSize: 'archive.small', wordBreak: 'break-word' })
 
+// A tap target, so 44px tall on a phone (site-health #559) even though the text is 17px.
 const railLink = css({
+  display: 'inline-flex',
+  alignItems: 'center',
+  minHeight: '44px',
+  minWidth: '44px',
   color: 'archive.text',
   textDecoration: 'underline',
   textUnderlineOffset: '3px',
