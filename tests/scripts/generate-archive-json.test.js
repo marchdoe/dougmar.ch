@@ -202,6 +202,8 @@ describe('indexEntry', () => {
     expect(entry).toMatchObject({
       date: '2026-08-20',
       era: 'grammar',
+      pipelineVersion: 'v1',
+      pipelineVersionLabel: 'Version 1',
       moodWord: 'ELECTRIC',
       primaryHue: { h: 210 },
       hasScreenshot: true,
@@ -231,6 +233,9 @@ describe('projectArchive', () => {
 
     const day = JSON.parse(readFileSync(join(outDir, '2026-08-20.json'), 'utf8'))
     expect(day.brief).toBe('Brief for 2026-08-20')
+    expect(day.pipelineVersion).toBe('v1')
+    expect(day.pipelineVersionLabel).toBe('Version 1')
+    expect(index[0].pipelineVersionLabel).toBe('Version 1')
     expect(day.pages).toBe(2)
     expect(day.hasScreenshot).toBe(false)
     expect(day.uniqueness).not.toBeNull()

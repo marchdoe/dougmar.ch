@@ -33,7 +33,7 @@ import { dirname, join } from 'node:path'
 import { ROOT } from './utils/file-manager.js'
 import { isMain } from './utils/cli.js'
 import { archivedDates, readJsonSafe } from './utils/archive-fs.js'
-import { anomaliesOf, buildRecord, pickBuild } from './utils/archive-record.js'
+import { anomaliesOf, buildRecord, pickBuild, pipelineVersionFor } from './utils/archive-record.js'
 import { readRatingForDate } from './utils/ratings.js'
 import { WINDOW, computeUniqueness } from './utils/uniqueness-index.js'
 import { readUniquenessInputs } from './utils/read-uniqueness-history.js'
@@ -221,6 +221,12 @@ export function liftRun(date, archiveDir) {
   }
 }
 
+/** Derived from the date, never stored in record.json. */
+function pipelineVersionFields(date) {
+  const v = pipelineVersionFor(date)
+  return { pipelineVersion: v?.id ?? null, pipelineVersionLabel: v?.label ?? null }
+}
+
 /**
  * The calendar and the dev panel both read the index, so it carries only what a
  * list needs: enough to label a day and color a cell.
@@ -229,6 +235,7 @@ export function indexEntry(record, { hasScreenshot, pages, uniqueness }, archive
   return {
     date: record.date,
     era: record.era,
+    ...pipelineVersionFields(record.date),
     brief: record.brief,
     legacyArchetype: record.legacyArchetype,
     chassis: record.chassis,
@@ -305,7 +312,14 @@ export function projectArchive({ archiveDir, publicDir, outDir }) {
 
     writeFileSync(
       join(outDir, `${date}.json`),
-      JSON.stringify({ ...record, hasScreenshot, pages, uniqueness, run }),
+      JSON.stringify({
+        ...record,
+        ...pipelineVersionFields(date),
+        hasScreenshot,
+        pages,
+        uniqueness,
+        run,
+      }),
       'utf8'
     )
     index.push(indexEntry(record, { hasScreenshot, pages, uniqueness }, archiveDir))

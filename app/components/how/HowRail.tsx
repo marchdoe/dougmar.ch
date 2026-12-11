@@ -41,12 +41,20 @@ const openDesign = css({
   _hover: { background: 'archive.text', color: 'archive.bg' },
 })
 
-function RailRow({ label, value }: { label: string; value: string | null | undefined }) {
+function RailRow({
+  label,
+  value,
+  href,
+}: {
+  label: string
+  value: string | null | undefined
+  href?: string
+}) {
   if (!value) return null
   return (
     <div className={railRow}>
       <span className={railKey}>{label}</span>
-      <span className={railValue}>{value}</span>
+      <span className={railValue}>{href ? <a href={href}>{value}</a> : value}</span>
     </div>
   )
 }
@@ -74,6 +82,7 @@ export function HowRail({
         </p>
       )}
 
+      <RailRow label="Version" value={detail.pipelineVersionLabel} href="/work/dougmar-ch" />
       <RailRow label="Era" value={detail.era} />
       <RailRow label="Chassis" value={detail.chassis} />
       <RailRow label="Archetype" value={detail.legacyArchetype} />

@@ -30,7 +30,7 @@ export const Route = createFileRoute('/how/$date')({
   // follows the same /og/<date>.png convention the home page card uses; a
   // date the pipeline never captured a card for names default.png instead,
   // same as the home page's own og:image falls back today (#399).
-  head: ({ params }) => {
+  head: ({ params, loaderData }) => {
     const title = `How the ${params.date} design was made`
     const url = `${CANONICAL_ORIGIN}/how/${params.date}`
     const image = __OG_IMAGE_DATES__.includes(params.date)
@@ -42,7 +42,11 @@ export const Route = createFileRoute('/how/$date')({
         { property: 'og:title', content: title },
         {
           property: 'og:description',
-          content: `A day-by-day look at how this site built its ${params.date} design.`,
+          content: `A day-by-day look at how this site built its ${params.date} design.${
+            loaderData?.pipelineVersionLabel
+              ? ` Made with ${loaderData.pipelineVersionLabel} of the pipeline.`
+              : ''
+          }`,
         },
         { property: 'og:image', content: image },
         { property: 'og:image:width', content: '1200' },

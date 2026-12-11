@@ -38,6 +38,29 @@ export const ERAS = [
   { era: 'header-declared', start: '2026-08-30', gains: ['header.json'] },
 ]
 
+/**
+ * Which pipeline made a night. v2's start stays null until the night the
+ * one-designer pipeline becomes the nightly default (Spec 14 item 24,
+ * sketchbook/wiki/taste/spec); set it then and every later date reads v2.
+ */
+export const PIPELINE_VERSIONS = [
+  { id: 'v1', label: 'Version 1', start: '2026-03-12' },
+  { id: 'v2', label: 'Version 2', start: null },
+]
+
+/**
+ * @param {string} date `YYYY-MM-DD`
+ * @param {typeof PIPELINE_VERSIONS} [versions] lookup table, overridable for tests
+ * @returns {{ id: string, label: string }|null} null for a date before the archive begins
+ */
+export function pipelineVersionFor(date, versions = PIPELINE_VERSIONS) {
+  let found = null
+  for (const v of versions) {
+    if (v.start !== null && date >= v.start) found = { id: v.id, label: v.label }
+  }
+  return found
+}
+
 /** The eight-name vocabulary the site was built on for five months. Kept as a
  * record of how it was made, and no longer written — today's `archetype.txt`
  * holds free prose, which is dropped rather than preserved as a ninth name. */

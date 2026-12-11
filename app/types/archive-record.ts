@@ -79,6 +79,9 @@ export interface ArchiveRecord {
  * never to this file's fetch.
  */
 export interface ArchiveDetail extends ArchiveRecord {
+  /** Which pipeline made the night, from the date. Null before the archive begins. */
+  pipelineVersion?: string | null
+  pipelineVersionLabel?: string | null
   hasScreenshot: boolean
   pages: number
   /** Composite novelty score against the preceding window, or null when
@@ -114,6 +117,8 @@ export function isArchiveDetail(value: unknown): value is ArchiveDetail {
 export interface ArchiveIndexEntry {
   date: string
   era: string | null
+  pipelineVersion?: string | null
+  pipelineVersionLabel?: string | null
   brief: string | null
   legacyArchetype: string | null
   chassis: string | null
