@@ -40,6 +40,12 @@ describe('renderMockup', () => {
       const tool = await prepareRenderTool(work)
       expect(tool.allowedTools).toEqual(['Read', 'Write', 'Bash(node render.mjs)'])
       expect(tool.command).toBe('node render.mjs')
+      // The agent can Write in this folder and run this file, so the file
+      // itself must be read-only and refused to Write/Edit.
+      expect((await fs.stat(path.join(work, 'render.mjs'))).mode & 0o222).toBe(0)
+      expect(tool.disallowedTools).toEqual(
+        expect.arrayContaining(['Write(render.mjs)', 'Edit(render.mjs)'])
+      )
       await fs.copyFile(FIXTURE, path.join(work, 'mockup.html'))
       const out = execFileSync('node', ['render.mjs'], { cwd: work, encoding: 'utf8' })
       const [wide, phone] = out.trim().split('\n')

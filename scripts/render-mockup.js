@@ -62,7 +62,7 @@ export async function renderMockup(htmlPath, outDir) {
  * `./render/` and prints `wide.png` and `phone.png`.
  *
  * @param {string} workdir absolute path of the call's working directory
- * @returns {Promise<{ allowedTools: string[], command: string }>}
+ * @returns {Promise<{ allowedTools: string[], disallowedTools: string[], command: string }>}
  */
 export async function prepareRenderTool(workdir) {
   const moduleUrl = new URL('./render-mockup.js', import.meta.url).href
@@ -79,8 +79,23 @@ export async function prepareRenderTool(workdir) {
     `}`,
     ``,
   ].join('\n')
-  await fs.writeFile(path.join(workdir, 'render.mjs'), shim)
-  return { allowedTools: ['Read', 'Write', 'Bash(node render.mjs)'], command: 'node render.mjs' }
+  // The agent may Write in this directory and may run this one file, so the
+  // file must not be writable by it: a rewritten shim would be arbitrary code
+  // with the run's environment (the API key in CI). Read-only on disk, and
+  // Write/Edit on it refused by the CLI.
+  const shimPath = path.join(workdir, 'render.mjs')
+  await fs.writeFile(shimPath, shim)
+  await fs.chmod(shimPath, 0o444)
+  return {
+    allowedTools: ['Read', 'Write', 'Bash(node render.mjs)'],
+    disallowedTools: [
+      'Write(render.mjs)',
+      'Edit(render.mjs)',
+      'Write(./render.mjs)',
+      'Edit(./render.mjs)',
+    ],
+    command: 'node render.mjs',
+  }
 }
 
 if (isMain(import.meta.url)) {

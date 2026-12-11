@@ -33,4 +33,16 @@ describe('buildCliArgs tool flags', () => {
     expect(args).toContain('--strict-mcp-config')
     expect(flagValue(args, '--setting-sources')).toBe('')
   })
+
+  it('emits --disallowedTools only when given', () => {
+    expect(buildCliArgs(base)).not.toContain('--disallowedTools')
+    const args = buildCliArgs({
+      ...base,
+      readableDir: '/tmp/x',
+      allowedTools: ['Read', 'Write', 'Bash(node render.mjs)'],
+      disallowedTools: ['Write(render.mjs)', 'Edit(render.mjs)'],
+    })
+    const i = args.indexOf('--disallowedTools')
+    expect(args.slice(i + 1, i + 3)).toEqual(['Write(render.mjs)', 'Edit(render.mjs)'])
+  })
 })

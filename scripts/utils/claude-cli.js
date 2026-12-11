@@ -111,6 +111,8 @@ export function describeCliFailure(code, resultEvent, fullText, stderr) {
  * @param {number} [opts.maxTurns=1]
  * @param {string[]} [opts.allowedTools] tool entries such as `Read` or
  *   `Bash(node /abs/script.js:*)`; replaces the Read-only default
+ * @param {string[]} [opts.disallowedTools] entries the CLI must refuse even
+ *   when the tool is allowed, such as `Write(render.mjs)`
  * @returns {string[]}
  */
 export function buildCliArgs({
@@ -122,6 +124,7 @@ export function buildCliArgs({
   readableDir,
   maxTurns = 1,
   allowedTools,
+  disallowedTools,
 }) {
   // A call with allowedTools gets exactly those tools; the tool names for
   // `--tools` are the entries with any `(pattern)` stripped.
@@ -145,6 +148,7 @@ export function buildCliArgs({
       : readableDir
         ? ['--allowedTools', 'Read']
         : []),
+    ...(disallowedTools?.length ? ['--disallowedTools', ...disallowedTools] : []),
     // No user config and no connectors: see the header comment.
     '--setting-sources',
     '',
@@ -190,6 +194,7 @@ export function buildCliArgs({
  *   read plus the answer.
  * @param {string[]} [options.allowedTools] - Replaces the Read-only tool set with these entries
  *   (see `prepareRenderTool` in render-mockup.js). Use with `readableDir`, which is still the working directory.
+ * @param {string[]} [options.disallowedTools] - `--disallowedTools` entries, refused even when allowed.
  * @returns {Promise<string>} The raw text response from Claude
  */
 export async function callClaudeCLI(agentName, systemPrompt, promptText, options = {}) {
@@ -220,6 +225,7 @@ export async function callClaudeCLI(agentName, systemPrompt, promptText, options
     readableDir,
     maxTurns = 1,
     allowedTools,
+    disallowedTools,
   } = options
 
   // An explicit model ID is required. The 'sonnet' alias this defaulted to is
@@ -292,6 +298,7 @@ export async function callClaudeCLI(agentName, systemPrompt, promptText, options
     readableDir,
     maxTurns,
     allowedTools,
+    disallowedTools,
   })
 
   // Allowlist env vars passed to the child process. Previously we passed
