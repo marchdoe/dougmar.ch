@@ -2,6 +2,7 @@ import { createFileRoute } from '@tanstack/react-router'
 
 import { HowLoading, HowMissing } from '../components/how/HowNotice'
 import { HowRecord } from '../components/how/HowRecord'
+import { pipelineVersionInfo } from '../content/versions'
 import { loadArchiveDetail } from '../lib/archive-data'
 import { readArchiveFile } from '../lib/archive-source'
 import { CANONICAL_ORIGIN } from '../../shared/site-origin.js'
@@ -10,6 +11,12 @@ import { CANONICAL_ORIGIN } from '../../shared/site-origin.js'
 // vite.config.ts at build time (#399) — head() ships in the client bundle,
 // so it cannot ask the filesystem itself.
 declare const __OG_IMAGE_DATES__: string[]
+
+function howDescription(date: string, versionId: string | null | undefined): string {
+  const base = `A day-by-day look at how this site built its ${date} design.`
+  const version = pipelineVersionInfo(versionId)
+  return version ? `${base} Made with ${version.label} of the pipeline.` : base
+}
 
 export const Route = createFileRoute('/how/$date')({
   component: HowPage,
@@ -42,11 +49,7 @@ export const Route = createFileRoute('/how/$date')({
         { property: 'og:title', content: title },
         {
           property: 'og:description',
-          content: `A day-by-day look at how this site built its ${params.date} design.${
-            loaderData?.pipelineVersionLabel
-              ? ` Made with ${loaderData.pipelineVersionLabel} of the pipeline.`
-              : ''
-          }`,
+          content: howDescription(params.date, loaderData?.pipelineVersion),
         },
         { property: 'og:image', content: image },
         { property: 'og:image:width', content: '1200' },

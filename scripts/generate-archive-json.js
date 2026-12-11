@@ -221,12 +221,6 @@ export function liftRun(date, archiveDir) {
   }
 }
 
-/** Derived from the date, never stored in record.json. */
-function pipelineVersionFields(date) {
-  const v = pipelineVersionFor(date)
-  return { pipelineVersion: v?.id ?? null, pipelineVersionLabel: v?.label ?? null }
-}
-
 /**
  * The calendar and the dev panel both read the index, so it carries only what a
  * list needs: enough to label a day and color a cell.
@@ -235,7 +229,7 @@ export function indexEntry(record, { hasScreenshot, pages, uniqueness }, archive
   return {
     date: record.date,
     era: record.era,
-    ...pipelineVersionFields(record.date),
+    pipelineVersion: pipelineVersionFor(record.date),
     brief: record.brief,
     legacyArchetype: record.legacyArchetype,
     chassis: record.chassis,
@@ -314,7 +308,7 @@ export function projectArchive({ archiveDir, publicDir, outDir }) {
       join(outDir, `${date}.json`),
       JSON.stringify({
         ...record,
-        ...pipelineVersionFields(date),
+        pipelineVersion: pipelineVersionFor(date),
         hasScreenshot,
         pages,
         uniqueness,

@@ -44,19 +44,20 @@ export const ERAS = [
  * sketchbook/wiki/taste/spec); set it then and every later date reads v2.
  */
 export const PIPELINE_VERSIONS = [
-  { id: 'v1', label: 'Version 1', start: '2026-03-12' },
-  { id: 'v2', label: 'Version 2', start: null },
+  { id: 'v1', start: '2026-03-12' },
+  { id: 'v2', start: null },
 ]
 
 /**
  * @param {string} date `YYYY-MM-DD`
  * @param {typeof PIPELINE_VERSIONS} [versions] lookup table, overridable for tests
- * @returns {{ id: string, label: string }|null} null for a date before the archive begins
+ * @returns {string|null} the version id, or null for a date before the archive begins.
+ *   Labels and white paper links live in app/content/versions.ts.
  */
 export function pipelineVersionFor(date, versions = PIPELINE_VERSIONS) {
   let found = null
   for (const v of versions) {
-    if (v.start !== null && date >= v.start) found = { id: v.id, label: v.label }
+    if (v.start !== null && date >= v.start) found = v.id
   }
   return found
 }

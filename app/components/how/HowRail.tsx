@@ -1,5 +1,6 @@
 import { css } from '../../../styled-system/css'
 import type { ColorRead } from '../../lib/archive-explainer'
+import { pipelineVersionInfo } from '../../content/versions'
 import type { ArchiveDetail } from '../../types/archive-record'
 import { absent } from './styles'
 
@@ -21,6 +22,13 @@ const railKey = css({
 })
 
 const railValue = css({ color: 'archive.text', fontSize: 'archive.small', wordBreak: 'break-word' })
+
+const railLink = css({
+  color: 'archive.text',
+  textDecoration: 'underline',
+  textUnderlineOffset: '3px',
+  _hover: { color: 'archive.faint' },
+})
 
 const openDesign = css({
   display: 'flex',
@@ -54,7 +62,15 @@ function RailRow({
   return (
     <div className={railRow}>
       <span className={railKey}>{label}</span>
-      <span className={railValue}>{href ? <a href={href}>{value}</a> : value}</span>
+      <span className={railValue}>
+        {href ? (
+          <a className={railLink} href={href}>
+            {value}
+          </a>
+        ) : (
+          value
+        )}
+      </span>
     </div>
   )
 }
@@ -70,6 +86,7 @@ export function HowRail({
   color: ColorRead
   hasDesign: boolean
 }) {
+  const version = pipelineVersionInfo(detail.pipelineVersion)
   return (
     <aside className={rail}>
       {hasDesign ? (
@@ -82,7 +99,7 @@ export function HowRail({
         </p>
       )}
 
-      <RailRow label="Version" value={detail.pipelineVersionLabel} href="/work/dougmar-ch" />
+      <RailRow label="Version" value={version?.label} href={version?.paper} />
       <RailRow label="Era" value={detail.era} />
       <RailRow label="Chassis" value={detail.chassis} />
       <RailRow label="Archetype" value={detail.legacyArchetype} />
