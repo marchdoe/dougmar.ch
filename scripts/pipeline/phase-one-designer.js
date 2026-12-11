@@ -42,6 +42,7 @@ import {
   resolveChassis,
   settleCodegen,
   settleFreshHero,
+  validateCodegen,
   warnOnColorScheme,
   writeBriefArtifact,
   writeChassisFiles,
@@ -55,7 +56,10 @@ import {
 
 /**
  * What `lane.json` records for a night the one designer made. It picked from
- * no lane, and the archive reads an id and a register.
+ * no lane, and the archive reads an id and a register. The lane picker and
+ * the uniqueness index read this id back as a lane they do not know: the
+ * picker ignores it, and the index scores consecutive one-designer nights as
+ * the same lane, which the vote does not read.
  */
 export const ONE_DESIGNER_LANE = Object.freeze({ id: 'one-designer', register: 'open', body: '' })
 
@@ -69,7 +73,7 @@ export const MAX_PRECHECK_REVISIONS = 2
  * @param {{ blocks: string[], reason: string }} request
  */
 function reaskContext({ reason }) {
-  return `## Asked again\n\n${reason}\n\nChange what that needs in ${'`mockup.html`'}, render it and look again, then reply with every block.`
+  return `## Asked again\n\n${reason}\n\nChange what that needs in \`mockup.html\`, render it and look again, then reply with every block.`
 }
 
 /**
@@ -149,7 +153,9 @@ async function retryBlocks(ask, err) {
       return { result, err: last }
     } catch (next) {
       if (next.transport) throw new Error(`one designer failed: ${next.message}`)
-      if (!next.block || !next.reply) break
+      // A rejected spliced reply carries the newest reason; a splice that
+      // failed carries no reply, and the reason before it still stands.
+      if (!next.reply) break
       last = next
     }
   }
@@ -211,16 +217,28 @@ async function applyReply(state, result) {
 async function settleReply(state, ask, result) {
   const fresh = await settleFreshHero(state, ask, result)
   await applyReply(state, fresh)
-  let settled = await settleCodegen(state, ask, fresh, resolveChassis(fresh.chassisId))
-  if (settled !== fresh) {
-    await applyReply(state, settled)
-    const again = await settleCodegen(state, ask, settled, resolveChassis(settled.chassisId))
-    if (again !== settled)
-      throw new Error('one designer reply did not settle after two codegen retries')
-    settled = again
-  }
+  const settled = await settleCodegen(state, ask, fresh, resolveChassis(fresh.chassisId))
+  // settleCodegen's retry wrote the new reply's preset with the first reply's
+  // chassis files; write them for its own chassis and check codegen once more.
+  if (settled !== fresh) await applyAndCheck(state, settled)
   await writeBriefArtifact(state, settled)
   return settled
+}
+
+/**
+ * Write a reply that has already passed codegen, and run codegen on it again,
+ * with no re-ask. Throws when codegen fails, which leaves nothing to ship.
+ * @param {import('./run-state.js').RunState} state
+ * @param {object} result
+ */
+async function applyAndCheck(state, result) {
+  await applyReply(state, result)
+  const codegen = validateCodegen({ root: state.root })
+  if (!codegen.success) {
+    throw new Error(
+      `codegen failed on a reply that passed it before: ${codegen.error?.slice(0, 500)}`
+    )
+  }
 }
 
 /**
@@ -313,9 +331,9 @@ function shouldRevise(findings, previous, round) {
  * @param {import('./run-state.js').RunState} state
  * @param {(extra: object) => ReturnType<typeof runOneDesigner>} ask
  * @param {object} current the settled reply the faults were measured on
- * @param {{ findings: object[], previous: object[]|null }} faults
+ * @param {{ findings: object[], previous: object[]|null, folderDir: string }} faults
  */
-async function revise(state, ask, current, { findings, previous }) {
+async function revise(state, ask, current, { findings, previous, folderDir }) {
   noteRetry()
   try {
     const reply = await ask({
@@ -327,8 +345,10 @@ async function revise(state, ask, current, { findings, previous }) {
     console.warn(
       `  one designer revision failed (non-blocking, keeping the last page): ${err.message}`
     )
-    await applyReply(state, current)
-    await settleCodegen(state, ask, current, resolveChassis(current.chassisId))
+    // Put back the page and the files the faults were measured on. The folder
+    // gets the page too, so the next revision reads the page that shipped.
+    await writeFile(path.join(folderDir, 'mockup.html'), current.mockupHtml, 'utf8')
+    await applyAndCheck(state, current)
     await writeBriefArtifact(state, current)
     return null
   }
@@ -388,7 +408,11 @@ export async function runOneDesignerPhase(state) {
       await writeFile(mockupPath, result.mockupHtml, 'utf8')
       measured = await measureMockup(state, mockupPath, round)
       if (!shouldRevise(measured.findings, previous, round)) break
-      const next = await revise(state, ask, result, { findings: measured.findings, previous })
+      const next = await revise(state, ask, result, {
+        findings: measured.findings,
+        previous,
+        folderDir: folder.dir,
+      })
       if (!next) break
       result = next
       await fillAd(state, result)

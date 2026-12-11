@@ -87,7 +87,7 @@ export function describeRiskTier(risk) {
  * @param {{ root: string }} options repo root to run in
  * @returns {{ success: boolean, error?: string }}
  */
-function validateCodegen({ root }) {
+export function validateCodegen({ root }) {
   console.log('  running pnpm panda codegen...')
   const result = spawnSync('pnpm', ['panda', 'codegen'], {
     cwd: root,

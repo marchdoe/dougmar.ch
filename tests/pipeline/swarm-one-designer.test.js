@@ -167,6 +167,9 @@ describe('ONE_DESIGNER=1', () => {
     const [, blockCall] = run.callsFor('one-designer')
     expect(blockCall.options.purpose).toBe('block-retry')
     expect(blockCall.userPrompt).toContain('return only ===MOTION===')
+    // The page stands, so the block retry gets no tools to change it with.
+    expect(blockCall.options.readableDir).toBeUndefined()
+    expect(blockCall.options.allowedTools).toBeUndefined()
     expect(JSON.parse(run.fakes.archive[0].artifacts['motion.json'])).toMatchObject({
       entrance: 'none',
     })
@@ -204,6 +207,25 @@ describe('ONE_DESIGNER=1', () => {
     expect(resumed.callsFor('react-engineer')[0].userPrompt).toContain(page(3))
   })
 
+  it('keeps the measured page when a revision is rejected', async () => {
+    const scriptPage = (call) => {
+      writeFileSync(path.join(call.options.readableDir, 'mockup.html'), '<script>x()</script>')
+      return designerReply()
+    }
+    const run = await runOneDesigner({
+      agents: { 'one-designer': [designerTurn(0), scriptPage] },
+      mockupCapture: [capture(0, 40)],
+    })
+
+    expect(run.error).toBeNull()
+    expect(run.callsFor('one-designer').map((c) => c.options.purpose)).toEqual([
+      'first',
+      'revision',
+    ])
+    expect(read(run.root, 'signals/today.mockup.html')).toBe(page(0))
+    expect(run.callsFor('react-engineer')[0].userPrompt).toContain(page(0))
+  })
+
   it('stops after two revisions and ships the last page', async () => {
     const run = await runOneDesigner({
       agents: { 'one-designer': [designerTurn(0), designerTurn(1), designerTurn(2)] },
@@ -213,6 +235,23 @@ describe('ONE_DESIGNER=1', () => {
     expect(run.error).toBeNull()
     expect(run.callsFor('one-designer')).toHaveLength(3)
     expect(run.callsFor('react-engineer')[0].userPrompt).toContain(page(2))
+  })
+})
+
+describe('both arms', () => {
+  it('archive the same artifacts, so state.ad and state.design carry the same fields', async () => {
+    const present = (run) =>
+      Object.entries(run.fakes.archive[0].artifacts)
+        .filter(([, v]) => v !== null && v !== undefined)
+        .map(([k]) => k)
+        .sort()
+    const oneDesigner = await runOneDesigner({ agents: { 'one-designer': [designerTurn(0)] } })
+    vi.unstubAllEnvs()
+    const artDirector = await runSwarm()
+
+    expect(oneDesigner.error).toBeNull()
+    expect(artDirector.error).toBeNull()
+    expect(present(oneDesigner)).toEqual(present(artDirector))
   })
 })
 

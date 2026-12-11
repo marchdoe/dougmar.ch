@@ -297,6 +297,7 @@ export async function withFolderMockup(workdir, reply) {
  * A validation error that names what failed, with the reply on it.
  * @param {string} message
  * @param {string} reply
+ * @param {string} [block] the one block the rejection names, for a block retry
  */
 function rejection(message, reply, block) {
   const err = new Error(message)
@@ -458,27 +459,36 @@ export async function runOneDesignerBlockRetry(ctx, { reply, blocks, reason }) {
     purpose: 'block-retry',
     retryContext: blockRequest({ reply, blocks, reason }),
   }
-  const spliced = spliceBlockAnswer(reply, await callOneDesigner(blockCtx), blocks)
+  const answer = await callOneDesigner(blockCtx, { withFolder: false })
+  const spliced = spliceBlockAnswer(reply, answer, blocks)
   if (!spliced.ok) throw new Error(`one designer block retry did not splice: ${spliced.error}`)
   return settleOneDesignerReply(spliced.reply, blockCtx)
 }
 
 /**
  * One call in the designer's folder with the render tool. A transport error
- * arrives with `transport` set, from the CLI.
+ * arrives with `transport` set, from the CLI. `withFolder: false` makes the
+ * call with no tools: a block retry describes the page that stands, so it
+ * must not be able to change it.
  * @param {Parameters<typeof runOneDesigner>[0]} ctx
+ * @param {{ withFolder?: boolean }} [options]
  * @returns {Promise<string>} the reply with the folder's page added
  */
-function callOneDesigner(ctx) {
+function callOneDesigner(ctx, { withFolder = true } = {}) {
   const { workdir, renderTool } = ctx
+  const folder = withFolder
+    ? {
+        readableDir: workdir,
+        tools: renderTool.tools,
+        allowedTools: renderTool.allowedTools,
+        disallowedTools: renderTool.disallowedTools,
+        complete: (reply) => withFolderMockup(workdir, reply),
+      }
+    : {}
   return callTapedCLI('one-designer', ctx.systemPrompt, buildOneDesignerUserPrompt(ctx), {
     ...budgetFor('one-designer'),
     model: modelFor('one-designer'),
     purpose: ctx.purpose,
-    readableDir: workdir,
-    tools: renderTool.tools,
-    allowedTools: renderTool.allowedTools,
-    disallowedTools: renderTool.disallowedTools,
-    complete: (reply) => withFolderMockup(workdir, reply),
+    ...folder,
   })
 }
