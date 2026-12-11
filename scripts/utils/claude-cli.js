@@ -94,6 +94,18 @@ export function describeCliFailure(code, resultEvent, fullText, stderr) {
 }
 
 /**
+ * The tools a designer call needs to render a mockup and look at the result:
+ * Read and Write inside its readable directory, and Bash for the render
+ * script only (scripts/render-mockup.js).
+ *
+ * @returns {string[]}
+ */
+export function renderToolAllowedTools() {
+  const script = fileURLToPath(new URL('../render-mockup.js', import.meta.url))
+  return ['Read', 'Write', `Bash(node ${script}:*)`]
+}
+
+/**
  * The `claude` argument list for one call. Exported so the isolation flags
  * are testable without a child process.
  *
@@ -109,6 +121,8 @@ export function describeCliFailure(code, resultEvent, fullText, stderr) {
  * @param {string[]} [opts.extraCliArgs]
  * @param {string} [opts.readableDir]
  * @param {number} [opts.maxTurns=1]
+ * @param {string[]} [opts.allowedTools] tool entries such as `Read` or
+ *   `Bash(node /abs/script.js:*)`; replaces the Read-only default
  * @returns {string[]}
  */
 export function buildCliArgs({
@@ -119,7 +133,13 @@ export function buildCliArgs({
   extraCliArgs = [],
   readableDir,
   maxTurns = 1,
+  allowedTools,
 }) {
+  // A call with allowedTools gets exactly those tools; the tool names for
+  // `--tools` are the entries with any `(pattern)` stripped.
+  const toolNames = allowedTools?.length
+    ? [...new Set(allowedTools.map((t) => t.replace(/\(.*$/, '')))]
+    : null
   return [
     '-p',
     '--verbose',
@@ -131,8 +151,12 @@ export function buildCliArgs({
     model,
     ...(effort ? ['--effort', effort] : []),
     '--tools',
-    readableDir ? 'Read' : '',
-    ...(readableDir ? ['--allowedTools', 'Read'] : []),
+    toolNames ? toolNames.join(',') : readableDir ? 'Read' : '',
+    ...(toolNames
+      ? ['--allowedTools', ...allowedTools]
+      : readableDir
+        ? ['--allowedTools', 'Read']
+        : []),
     // No user config and no connectors: see the header comment.
     '--setting-sources',
     '',
@@ -176,6 +200,8 @@ export function buildCliArgs({
  *   CLI in this directory, overriding `cwd`; reads outside it are refused (see the header comment).
  * @param {number} [options.maxTurns=1] - `--max-turns`. A call with Read needs one turn per file
  *   read plus the answer.
+ * @param {string[]} [options.allowedTools] - Replaces the Read-only tool set with these entries
+ *   (see `renderToolAllowedTools`). Use with `readableDir`, which is still the working directory.
  * @returns {Promise<string>} The raw text response from Claude
  */
 export async function callClaudeCLI(agentName, systemPrompt, promptText, options = {}) {
@@ -205,6 +231,7 @@ export async function callClaudeCLI(agentName, systemPrompt, promptText, options
     purpose,
     readableDir,
     maxTurns = 1,
+    allowedTools,
   } = options
 
   // An explicit model ID is required. The 'sonnet' alias this defaulted to is
@@ -276,6 +303,7 @@ export async function callClaudeCLI(agentName, systemPrompt, promptText, options
     extraCliArgs,
     readableDir,
     maxTurns,
+    allowedTools,
   })
 
   // Allowlist env vars passed to the child process. Previously we passed
