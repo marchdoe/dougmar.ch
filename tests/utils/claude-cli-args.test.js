@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildCliArgs, renderToolAllowedTools } from '../../scripts/utils/claude-cli.js'
+import { buildCliArgs } from '../../scripts/utils/claude-cli.js'
 
 const base = { model: 'm', systemPrompt: 'sys', settingsPath: '/s.json' }
 const flagValue = (args, flag) => args[args.indexOf(flag) + 1]
@@ -32,11 +32,5 @@ describe('buildCliArgs tool flags', () => {
     expect(args.slice(i + 1, i + 4)).toEqual(allowed)
     expect(args).toContain('--strict-mcp-config')
     expect(flagValue(args, '--setting-sources')).toBe('')
-  })
-
-  it('renderToolAllowedTools names the render script by absolute path', () => {
-    const [read, write, bash] = renderToolAllowedTools()
-    expect([read, write]).toEqual(['Read', 'Write'])
-    expect(bash).toMatch(/^Bash\(node \/.+\/scripts\/render-mockup\.js:\*\)$/)
   })
 })

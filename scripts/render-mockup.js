@@ -9,8 +9,8 @@
  * paths, one per line. Exits non-zero with a message on stderr when the file
  * is missing or a capture fails.
  *
- * The designer agent calls this through the CLI's Bash tool (see
- * `renderToolAllowedTools` in utils/claude-cli.js), so the output is paths
+ * The designer agent runs it through the CLI's Bash tool by way of a shim in
+ * its working directory (see `prepareRenderTool`), so the output is paths
  * only: the agent opens the images with Read.
  */
 import fs from 'node:fs/promises'
@@ -50,6 +50,37 @@ export async function renderMockup(htmlPath, outDir) {
   } finally {
     await browser.close()
   }
+}
+
+/**
+ * Set up the render tool inside a call's working directory (the `readableDir`
+ * of a `callClaudeCLI` call). The CLI's `blockReadsOutsideWorkingDirectories`
+ * refuses a Bash command whose path is outside that directory, so the agent
+ * cannot run this repo's script by path. Instead a shim, `render.mjs`, sits in
+ * the directory and imports `renderMockup` by absolute path (Node's own file
+ * reads are not subject to the block). It renders `./mockup.html` into
+ * `./render/` and prints `wide.png` and `phone.png`.
+ *
+ * @param {string} workdir absolute path of the call's working directory
+ * @returns {Promise<{ allowedTools: string[], command: string }>}
+ */
+export async function prepareRenderTool(workdir) {
+  const moduleUrl = new URL('./render-mockup.js', import.meta.url).href
+  const shim = [
+    `import { renderMockup } from ${JSON.stringify(moduleUrl)}`,
+    `import { fileURLToPath } from 'node:url'`,
+    `const here = (p) => fileURLToPath(new URL(p, import.meta.url))`,
+    `try {`,
+    `  const r = await renderMockup(here('./mockup.html'), here('./render'))`,
+    `  console.log(r.widePath + '\\n' + r.phonePath)`,
+    `} catch (err) {`,
+    `  console.error('render failed: ' + err.message)`,
+    `  process.exit(1)`,
+    `}`,
+    ``,
+  ].join('\n')
+  await fs.writeFile(path.join(workdir, 'render.mjs'), shim)
+  return { allowedTools: ['Read', 'Write', 'Bash(node render.mjs)'], command: 'node render.mjs' }
 }
 
 if (isMain(import.meta.url)) {

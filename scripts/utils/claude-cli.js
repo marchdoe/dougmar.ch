@@ -94,18 +94,6 @@ export function describeCliFailure(code, resultEvent, fullText, stderr) {
 }
 
 /**
- * The tools a designer call needs to render a mockup and look at the result:
- * Read and Write inside its readable directory, and Bash for the render
- * script only (scripts/render-mockup.js).
- *
- * @returns {string[]}
- */
-export function renderToolAllowedTools() {
-  const script = fileURLToPath(new URL('../render-mockup.js', import.meta.url))
-  return ['Read', 'Write', `Bash(node ${script}:*)`]
-}
-
-/**
  * The `claude` argument list for one call. Exported so the isolation flags
  * are testable without a child process.
  *
@@ -201,7 +189,7 @@ export function buildCliArgs({
  * @param {number} [options.maxTurns=1] - `--max-turns`. A call with Read needs one turn per file
  *   read plus the answer.
  * @param {string[]} [options.allowedTools] - Replaces the Read-only tool set with these entries
- *   (see `renderToolAllowedTools`). Use with `readableDir`, which is still the working directory.
+ *   (see `prepareRenderTool` in render-mockup.js). Use with `readableDir`, which is still the working directory.
  * @returns {Promise<string>} The raw text response from Claude
  */
 export async function callClaudeCLI(agentName, systemPrompt, promptText, options = {}) {
