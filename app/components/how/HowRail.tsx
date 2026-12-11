@@ -1,5 +1,6 @@
 import { css } from '../../../styled-system/css'
 import type { ColorRead } from '../../lib/archive-explainer'
+import { pipelineVersionInfo } from '../../content/versions'
 import type { ArchiveDetail } from '../../types/archive-record'
 import { absent } from './styles'
 
@@ -22,6 +23,18 @@ const railKey = css({
 
 const railValue = css({ color: 'archive.text', fontSize: 'archive.small', wordBreak: 'break-word' })
 
+// A tap target, so 44px tall on a phone (site-health #559) even though the text is 17px.
+const railLink = css({
+  display: 'inline-flex',
+  alignItems: 'center',
+  minHeight: '44px',
+  minWidth: '44px',
+  color: 'archive.text',
+  textDecoration: 'underline',
+  textUnderlineOffset: '3px',
+  _hover: { color: 'archive.faint' },
+})
+
 const openDesign = css({
   display: 'flex',
   alignItems: 'center',
@@ -41,12 +54,28 @@ const openDesign = css({
   _hover: { background: 'archive.text', color: 'archive.bg' },
 })
 
-function RailRow({ label, value }: { label: string; value: string | null | undefined }) {
+function RailRow({
+  label,
+  value,
+  href,
+}: {
+  label: string
+  value: string | null | undefined
+  href?: string
+}) {
   if (!value) return null
   return (
     <div className={railRow}>
       <span className={railKey}>{label}</span>
-      <span className={railValue}>{value}</span>
+      <span className={railValue}>
+        {href ? (
+          <a className={railLink} href={href}>
+            {value}
+          </a>
+        ) : (
+          value
+        )}
+      </span>
     </div>
   )
 }
@@ -62,6 +91,7 @@ export function HowRail({
   color: ColorRead
   hasDesign: boolean
 }) {
+  const version = pipelineVersionInfo(detail.pipelineVersion)
   return (
     <aside className={rail}>
       {hasDesign ? (
@@ -74,6 +104,7 @@ export function HowRail({
         </p>
       )}
 
+      <RailRow label="Version" value={version?.label} href={version?.paper} />
       <RailRow label="Era" value={detail.era} />
       <RailRow label="Chassis" value={detail.chassis} />
       <RailRow label="Archetype" value={detail.legacyArchetype} />

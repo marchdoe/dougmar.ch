@@ -11,6 +11,7 @@ import {
   parseBrief,
   parseSignalsBrief,
   pickBuild,
+  pipelineVersionFor,
 } from '../../scripts/utils/archive-record.js'
 
 let archiveDir
@@ -50,6 +51,27 @@ beforeEach(() => {
 
 afterEach(() => {
   rmSync(archiveDir, { recursive: true, force: true })
+})
+
+describe('pipelineVersionFor', () => {
+  it('is null before the archive begins', () => {
+    expect(pipelineVersionFor('2026-03-11')).toBeNull()
+  })
+
+  it('is v1 from its start while v2 has no start date', () => {
+    expect(pipelineVersionFor('2026-03-12')).toBe('v1')
+    expect(pipelineVersionFor('2026-12-10')).toBe('v1')
+  })
+
+  it('switches to the latest version whose start has passed', () => {
+    const table = [
+      { id: 'v1', start: '2026-03-12' },
+      { id: 'v2', start: '2027-01-05' },
+    ]
+    expect(pipelineVersionFor('2027-01-04', table)).toBe('v1')
+    expect(pipelineVersionFor('2027-01-05', table)).toBe('v2')
+    expect(pipelineVersionFor('2027-02-01', table)).toBe('v2')
+  })
 })
 
 describe('eraForDate', () => {

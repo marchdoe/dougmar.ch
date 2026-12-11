@@ -33,7 +33,7 @@ import { dirname, join } from 'node:path'
 import { ROOT } from './utils/file-manager.js'
 import { isMain } from './utils/cli.js'
 import { archivedDates, readJsonSafe } from './utils/archive-fs.js'
-import { anomaliesOf, buildRecord, pickBuild } from './utils/archive-record.js'
+import { anomaliesOf, buildRecord, pickBuild, pipelineVersionFor } from './utils/archive-record.js'
 import { readRatingForDate } from './utils/ratings.js'
 import { WINDOW, computeUniqueness } from './utils/uniqueness-index.js'
 import { readUniquenessInputs } from './utils/read-uniqueness-history.js'
@@ -229,6 +229,7 @@ export function indexEntry(record, { hasScreenshot, pages, uniqueness }, archive
   return {
     date: record.date,
     era: record.era,
+    pipelineVersion: pipelineVersionFor(record.date),
     brief: record.brief,
     legacyArchetype: record.legacyArchetype,
     chassis: record.chassis,
@@ -305,7 +306,14 @@ export function projectArchive({ archiveDir, publicDir, outDir }) {
 
     writeFileSync(
       join(outDir, `${date}.json`),
-      JSON.stringify({ ...record, hasScreenshot, pages, uniqueness, run }),
+      JSON.stringify({
+        ...record,
+        pipelineVersion: pipelineVersionFor(date),
+        hasScreenshot,
+        pages,
+        uniqueness,
+        run,
+      }),
       'utf8'
     )
     index.push(indexEntry(record, { hasScreenshot, pages, uniqueness }, archiveDir))
