@@ -58,9 +58,10 @@ describe('pipelineVersionFor', () => {
     expect(pipelineVersionFor('2026-03-11')).toBeNull()
   })
 
-  it('is v1 from its start while v2 has no start date', () => {
+  it('is v1 up to the night before the one designer, and v2 from 12-12', () => {
     expect(pipelineVersionFor('2026-03-12')).toBe('v1')
-    expect(pipelineVersionFor('2026-12-10')).toBe('v1')
+    expect(pipelineVersionFor('2026-12-11')).toBe('v1')
+    expect(pipelineVersionFor('2026-12-12')).toBe('v2')
   })
 
   it('switches to the latest version whose start has passed', () => {

@@ -39,13 +39,13 @@ export const ERAS = [
 ]
 
 /**
- * Which pipeline made a night. v2's start stays null until the night the
- * one-designer pipeline becomes the nightly default (Spec 14 item 24,
- * sketchbook/wiki/taste/spec); set it then and every later date reads v2.
+ * Which pipeline made a night. v2, the one designer, became the nightly
+ * default on 2026-12-12 (Spec 14 item 24, sketchbook/wiki/taste/spec), so
+ * every date from then on reads v2.
  */
 export const PIPELINE_VERSIONS = [
   { id: 'v1', start: '2026-03-12' },
-  { id: 'v2', start: null },
+  { id: 'v2', start: '2026-12-12' },
 ]
 
 /**
