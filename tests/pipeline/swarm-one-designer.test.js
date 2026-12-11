@@ -152,6 +152,27 @@ describe('ONE_DESIGNER=1', () => {
     expect(read(run.root, 'signals/today.mockup.html')).toBe(page(1))
   })
 
+  it('asks for a rejected describing block alone and splices it in', async () => {
+    const badMotion = (call) => {
+      writeFileSync(path.join(call.options.readableDir, 'mockup.html'), page(0))
+      return designerReply().replace(/^entrance: \w+$/m, 'entrance: bounce')
+    }
+    const run = await runOneDesigner({
+      agents: {
+        'one-designer': [badMotion, '===MOTION===\nentrance: none\nground: static\nreveal: none\n'],
+      },
+    })
+
+    expect(run.error).toBeNull()
+    const [, blockCall] = run.callsFor('one-designer')
+    expect(blockCall.options.purpose).toBe('block-retry')
+    expect(blockCall.userPrompt).toContain('return only ===MOTION===')
+    expect(JSON.parse(run.fakes.archive[0].artifacts['motion.json'])).toMatchObject({
+      entrance: 'none',
+    })
+    expect(read(run.root, 'signals/today.mockup.html')).toBe(page(0))
+  })
+
   it('sends the page back with the precheck findings, then ships the revision', async () => {
     const run = await runOneDesigner({
       agents: { 'one-designer': [designerTurn(0), designerTurn(1)] },

@@ -31,6 +31,7 @@ import { prepareRenderTool } from '../render-mockup.js'
 import { AI_VOCABULARY, CONNECTIVE_TELLS, SELF_REFERENCE } from '../utils/copy-tells.js'
 import { NARROW_VIEWPORT } from '../../elements/chassis/viewports.js'
 import { validateArtDirectorResult } from './art-director.js'
+import { blockRequest, spliceBlockAnswer } from '../utils/ad-block-splice.js'
 
 /** The minutes the prompt asks the designer to spend. The call's cap is in budgets.js. */
 export const ONE_DESIGNER_WORK_MIN = 25
@@ -297,9 +298,10 @@ export async function withFolderMockup(workdir, reply) {
  * @param {string} message
  * @param {string} reply
  */
-function rejection(message, reply) {
+function rejection(message, reply, block) {
   const err = new Error(message)
   err.reply = reply
+  if (block) err.block = block
   return err
 }
 
@@ -418,7 +420,7 @@ export async function settleOneDesignerReply(text, ctx = {}) {
   } catch (err) {
     console.error(`  [one-designer] rejected: ${err.message}`)
     if (ctx.failureDumpPath) await writeFile(ctx.failureDumpPath, text, 'utf8').catch(() => {})
-    throw rejection(err.message, text)
+    throw rejection(err.message, text, err.block)
   }
 
   return composeResult(parsed, text, mockupHtml)
@@ -438,21 +440,45 @@ export async function settleOneDesignerReply(text, ctx = {}) {
  * @returns {ReturnType<typeof settleOneDesignerReply>}
  */
 export async function runOneDesigner(ctx) {
+  return settleOneDesignerReply(await callOneDesigner(ctx), ctx)
+}
+
+/**
+ * Ask for named blocks of a rejected reply again, and splice the answer in
+ * (spec 11 1a, as the Art Director's block retry does). Used when a block
+ * that describes the page failed its check: the page stands, only its
+ * description changes. The spliced reply is checked whole, like a fresh one.
+ * @param {Parameters<typeof runOneDesigner>[0]} ctx
+ * @param {{ reply: string, blocks: string[], reason: string }} request
+ * @returns {ReturnType<typeof settleOneDesignerReply>}
+ */
+export async function runOneDesignerBlockRetry(ctx, { reply, blocks, reason }) {
+  const blockCtx = {
+    ...ctx,
+    purpose: 'block-retry',
+    retryContext: blockRequest({ reply, blocks, reason }),
+  }
+  const spliced = spliceBlockAnswer(reply, await callOneDesigner(blockCtx), blocks)
+  if (!spliced.ok) throw new Error(`one designer block retry did not splice: ${spliced.error}`)
+  return settleOneDesignerReply(spliced.reply, blockCtx)
+}
+
+/**
+ * One call in the designer's folder with the render tool. A transport error
+ * arrives with `transport` set, from the CLI.
+ * @param {Parameters<typeof runOneDesigner>[0]} ctx
+ * @returns {Promise<string>} the reply with the folder's page added
+ */
+function callOneDesigner(ctx) {
   const { workdir, renderTool } = ctx
-  const text = await callTapedCLI(
-    'one-designer',
-    ctx.systemPrompt,
-    buildOneDesignerUserPrompt(ctx),
-    {
-      ...budgetFor('one-designer'),
-      model: modelFor('one-designer'),
-      purpose: ctx.purpose,
-      readableDir: workdir,
-      tools: renderTool.tools,
-      allowedTools: renderTool.allowedTools,
-      disallowedTools: renderTool.disallowedTools,
-      complete: (reply) => withFolderMockup(workdir, reply),
-    }
-  )
-  return settleOneDesignerReply(text, ctx)
+  return callTapedCLI('one-designer', ctx.systemPrompt, buildOneDesignerUserPrompt(ctx), {
+    ...budgetFor('one-designer'),
+    model: modelFor('one-designer'),
+    purpose: ctx.purpose,
+    readableDir: workdir,
+    tools: renderTool.tools,
+    allowedTools: renderTool.allowedTools,
+    disallowedTools: renderTool.disallowedTools,
+    complete: (reply) => withFolderMockup(workdir, reply),
+  })
 }

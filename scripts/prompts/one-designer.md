@@ -133,7 +133,7 @@ texture: none | type-as-texture | vertical | outline | stacked
 
 ===MOBILE===
 carrier: <one sentence: what carries the idea at {{NARROW_PX}}>
-first_fold: <what sits in the first 640px at {{NARROW_PX}}; name the h1, or say why it is below the fold>
+first_fold: <what sits in the first 640px at {{NARROW_PX}}; quote the h1 or its first three words, or say in one clause that it is below the fold and why>
 order: <zones top to bottom at {{NARROW_PX}}, at least two>
 hero_step_360: hero | 5xl | 4xl | 3xl | 2xl
 nav_360: <one line>

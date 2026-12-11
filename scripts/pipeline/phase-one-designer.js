@@ -25,6 +25,7 @@ import {
   formatFolderImages,
   prepareDesignerFolder,
   runOneDesigner,
+  runOneDesignerBlockRetry,
 } from '../agents/one-designer.js'
 import { writeFiles } from '../utils/file-manager.js'
 import { noteRetry } from '../utils/cost-ledger.js'
@@ -111,23 +112,63 @@ async function prepareOneDesigner(state, folder) {
     renderTool: folder.renderTool,
     failureDumpPath: path.join(root, 'signals', 'one-designer-last-failed.txt'),
   }
-  return ({ blockRetry, ...extra }) =>
-    runOneDesigner({
+  return ({ blockRetry, spliceBlocks, ...extra }) => {
+    if (spliceBlocks) return runOneDesignerBlockRetry(base, spliceBlocks)
+    return runOneDesigner({
       ...base,
       ...(blockRetry ? { purpose: 'block-retry', retryContext: reaskContext(blockRetry) } : extra),
     })
+  }
 }
 
 /**
- * The first ask, and one retry with the reason when the reply was rejected.
- * A transport error is thrown: a dead model answers a retry the same way.
+ * How many times a reply rejected over one describing block is asked for
+ * that block alone before the whole reply is asked for again. The 12-10
+ * proof run failed on two different blocks in two whole replies: each whole
+ * re-ask fixed the block it was told about and got another one wrong.
+ */
+export const MAX_BLOCK_RETRIES = 3
+
+/**
+ * Ask for the rejected block alone until the reply settles, a rejection
+ * names no single block, or the retries run out. Returns the settled reply,
+ * or null, and the last rejection.
+ * @param {(extra: object) => ReturnType<typeof runOneDesigner>} ask
+ * @param {Error & { block?: string, reply?: string }} err
+ * @returns {Promise<{ result: object|null, err: Error }>}
+ */
+async function retryBlocks(ask, err) {
+  let last = err
+  for (let i = 0; i < MAX_BLOCK_RETRIES && last.block && last.reply; i++) {
+    console.warn(`  one designer rejected (${last.message}), asking for ===${last.block}=== alone`)
+    noteRetry()
+    try {
+      const result = await ask({
+        spliceBlocks: { reply: last.reply, blocks: [last.block], reason: last.message },
+      })
+      return { result, err: last }
+    } catch (next) {
+      if (next.transport) throw new Error(`one designer failed: ${next.message}`)
+      if (!next.block || !next.reply) break
+      last = next
+    }
+  }
+  return { result: null, err: last }
+}
+
+/**
+ * The first ask; on a rejection that names one block, that block alone
+ * (retryBlocks); then one whole retry with the reason. A transport error is
+ * thrown: a dead model answers a retry the same way.
  * @param {(extra: object) => ReturnType<typeof runOneDesigner>} ask
  */
 async function askWithRetry(ask) {
   try {
     return await ask({ purpose: 'first' })
-  } catch (firstErr) {
-    if (firstErr.transport) throw new Error(`one designer failed: ${firstErr.message}`)
+  } catch (rejected) {
+    if (rejected.transport) throw new Error(`one designer failed: ${rejected.message}`)
+    const { result, err: firstErr } = await retryBlocks(ask, rejected)
+    if (result) return result
     console.warn(`  one designer rejected (${firstErr.message}), asking once more with the reason`)
     noteRetry()
     try {
