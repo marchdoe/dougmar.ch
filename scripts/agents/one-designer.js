@@ -39,6 +39,15 @@ export const ONE_DESIGNER_WORK_MIN = 25
 /** How many recent nights the folder holds, newest first. The digest's window. */
 export const RECENT_NIGHT_IMAGES = 14
 
+/**
+ * What Doug said about a floor night beyond its reference description. 10-17
+ * is kept for its type and colour; its faint halftone fails the no-texture
+ * rule (Spec 14 items 8 and 13).
+ */
+const FLOOR_NOTES = {
+  '2026-10-17': 'Its faint halftone is not the part to copy; the type and colour are.',
+}
+
 /** The file the designer writes, inside its folder. */
 const MOCKUP_FILE = 'mockup.html'
 
@@ -184,13 +193,14 @@ export function formatCopyCheck() {
 export function formatFolderImages({ recent, floor }) {
   const lines = ['## Images in your folder', '']
   lines.push(
-    `The phone images are strips of the page at ${NARROW_VIEWPORT.width} and the widths above it, left to right.`,
+    `Each phone image is the whole page at ${NARROW_VIEWPORT.width}, cut into folds and laid in a row; the first fold is on the left.`,
     ''
   )
   lines.push("### floor/ (Doug's best nights)", '')
   if (floor.length === 0) lines.push('(none this run)')
   for (const night of floor) {
-    lines.push(`- ${night.files.map((f) => `floor/${f}`).join(', ')}: ${night.description}`)
+    const note = FLOOR_NOTES[night.date] ? ` ${FLOOR_NOTES[night.date]}` : ''
+    lines.push(`- ${night.files.map((f) => `floor/${f}`).join(', ')}: ${night.description}${note}`)
   }
   lines.push('', '### recent/ (the last nights, newest first)', '')
   if (recent.length === 0) lines.push('(none this run)')

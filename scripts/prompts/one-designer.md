@@ -35,7 +35,7 @@ Write the mockup to `{{WORKDIR}}/mockup.html`. To see it, run:
 {{RENDER_COMMAND}}
 ```
 
-That writes `wide.png` (1440×900) and `phone.png` ({{NARROW_PX}}, the first fold) into `{{WORKDIR}}/render/`. Read both. Look at the page the way Doug will: is there one idea, does it hold at {{NARROW_PX}}, is anything clipped, does the mark sit in the first fold, does it look like any of the recent nights? Change it and look again. Finish when you would show it to him.
+That writes `wide.png` (1440×900) and `phone.png` ({{NARROW_PX}}, the first fold) into `{{WORKDIR}}/render/`. Read both, and judge the page as Doug will see it, against what he asks for above and against the recent nights. Change it and look again. Finish when you would show it to him.
 
 Once the mockup is done, describe what you built in the blocks below. The engineer and the checks read those descriptions, so they have to match the page.
 

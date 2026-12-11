@@ -347,6 +347,8 @@ async function revise(state, ask, current, { findings, previous, folderDir }) {
     )
     // Put back the page and the files the faults were measured on. The folder
     // gets the page too, so the next revision reads the page that shipped.
+    // That page passed codegen once; if restoring it fails, the build itself
+    // broke, and the phase should stop rather than ship a half-written page.
     await writeFile(path.join(folderDir, 'mockup.html'), current.mockupHtml, 'utf8')
     await applyAndCheck(state, current)
     await writeBriefArtifact(state, current)

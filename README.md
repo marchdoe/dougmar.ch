@@ -80,9 +80,9 @@ scripts/
   daily-redesign.js  the nightly, as CI runs it
   design-agents.js   the orchestrator: runs the pipeline/ phases in order, rolls back on a throw, saves the trace
   collect-signals.js runs scripts/signals/*.js in parallel
-  agents/            Art Director, Mockup Designer, Mockup Critic, Screenshot Critic; the React Engineer runs from pipeline/phase-engineer.js
+  agents/            Art Director, Mockup Designer, Mockup Critic, Screenshot Critic, and the one designer (ONE_DESIGNER=1); the React Engineer runs from pipeline/phase-engineer.js
   prompts/           the agents' system prompts, lanes, and the brand contract
-  pipeline/          the swarm's phases over one run state: context, Art Director, mockup, engineer, build and repair, gate and revisions, archive; plus the variance mandates
+  pipeline/          the swarm's phases over one run state: context, Art Director, mockup (or the one designer in their place), engineer, build and repair, gate and revisions, archive; plus the variance mandates
   utils/             validators, mandates, the surface gate, the archive record, models and budgets
   pipeline-map/      build.js renders docs/pipeline-map/map.json through the vendored viewer template into public/pipeline-map/ (`pnpm pipeline-map`); stale.js lists what changed since the map was last checked (`pnpm pipeline-map:stale`); refresh.js updates the stale nodes through the claude CLI (`pnpm pipeline-map:refresh`); validate.js holds the map checks the tests and the refresh share
 archive/<date>/      that night's record: brief, signals, verdicts, trace, cost, the built files
