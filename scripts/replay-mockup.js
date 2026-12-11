@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 
 /**
- * Replay a saved night through the Art Director and the mockup loop, on a
- * chosen model, and stop before the engineer (spec 11, 1e).
+ * Replay a saved night through the design phases, the Art Director and the
+ * mockup loop or the one designer, on a chosen model, and stop before the
+ * engineer (spec 11, 1e; Plan 14 task 5).
  *
  * Phase 2 of spec 11 is a blind taste test: six past nights, each designed
  * twice, once with Opus 4.8 and once with Opus 5.5 as the Art Director and
@@ -45,17 +46,18 @@
  *
  * The run happens in a temporary git worktree of HEAD, like canary.js, so
  * nothing is written into this checkout's signals/, archive/ or public/. The
- * worktree runs this same file with `--inner`, which runs the swarm's context,
- * Art Director and mockup phases under PIPELINE_TIER=prod, with
- * MODEL_OVERRIDE (models.js) moving only the art-director and mockup-designer
- * to the model under test. The mockup critic runs as production runs it.
- * Nothing after the mockup phase runs: no engineer, build, gate or archive.
+ * worktree runs this same file with `--inner`, which runs the swarm's context
+ * phase and the arm's design phases under PIPELINE_TIER=prod, with
+ * MODEL_OVERRIDE (models.js) moving only the arm's agents to the model under
+ * test. On the default arm the mockup critic runs as production runs it; the
+ * one designer has no critic, so its verdicts.json is empty. Nothing after the
+ * design phases runs: no engineer, build, gate or archive.
  *
  * Written to --out: brief.md, signals-brief.md, mockup.html,
- * mockup-1440.png (the capture the critic loop took), mockup-360.png (the
+ * mockup-1440.png (the 1440 capture of the settled mockup), mockup-360.png (the
  * first fold at 360, taken from the settled mockup), mockup-360-filmstrip.jpg
  * (the critic's phone filmstrip), verdicts.json, cost.json (the ledger),
- * trace.json, replay.json (date, model, wall time, calls, total) and
+ * trace.json, replay.json (date, model, arm, wall time, calls, total) and
  * replay.log.
  *
  * Refuses to run when ANTHROPIC_API_KEY is set (environment or .env) or
@@ -89,6 +91,9 @@ export const REPLAY_MODELS = Object.freeze({ 'opus-4-8': 'opus', 'opus-5-5': 'op
  * The arms, and the agents the model under test replaces in each. The critics
  * keep their prod models.
  */
+/** The pipeline as it ships. */
+export const DEFAULT_ARM = 'art-director'
+
 export const REPLAY_ARMS = Object.freeze({
   'art-director': Object.freeze(['art-director', 'mockup-designer']),
   'one-designer': Object.freeze(['one-designer']),
@@ -112,7 +117,7 @@ export function parseReplayArgs(argv) {
   const date = value('--date')
   const model = value('--model')
   const out = value('--out')
-  const arm = value('--arm') ?? 'art-director'
+  const arm = value('--arm') ?? DEFAULT_ARM
   if (!date || !DATE_RE.test(date)) throw new Error('--date YYYY-MM-DD is required')
   if (!model || !Object.hasOwn(REPLAY_MODELS, model)) {
     throw new Error(`--model must be one of ${Object.keys(REPLAY_MODELS).join(', ')}`)
@@ -131,7 +136,7 @@ export function parseReplayArgs(argv) {
  * @param {string} [arm] a REPLAY_ARMS key
  * @returns {string}
  */
-export function modelOverrideFor(model, arm = 'art-director') {
+export function modelOverrideFor(model, arm = DEFAULT_ARM) {
   const tier = REPLAY_MODELS[model]
   if (!tier) throw new Error(`unknown replay model "${model}"`)
   const agents = REPLAY_ARMS[arm]
@@ -277,7 +282,7 @@ export async function restoreNightInputs({ exec, worktree, sha, date, signals })
  * @param {{ model: string, arm?: string, weights: object|null }} night
  * @returns {NodeJS.ProcessEnv}
  */
-export function replayEnv(base, { model, arm = 'art-director', weights }) {
+export function replayEnv(base, { model, arm = DEFAULT_ARM, weights }) {
   const env = {
     ...base,
     PIPELINE_TIER: 'prod',
@@ -298,7 +303,7 @@ export function replayEnv(base, { model, arm = 'art-director', weights }) {
  * archive phases are not on this list, which is what stops the replay.
  * @param {string} [arm] a REPLAY_ARMS key
  */
-export async function replayPhases(arm = 'art-director') {
+export async function replayPhases(arm = DEFAULT_ARM) {
   const { loadRunContext } = await import('./pipeline/context.js')
   if (arm === 'one-designer') {
     const { runOneDesignerPhase } = await import('./pipeline/phase-one-designer.js')
@@ -468,7 +473,7 @@ async function runInWorktree({ exec, worktree, env, date, model, arm, out }) {
 export async function runReplay({
   date,
   model,
-  arm = 'art-director',
+  arm = DEFAULT_ARM,
   out,
   keep = false,
   exec = defaultExec,
