@@ -1,0 +1,81 @@
+{
+  "total_usd": 4.801773,
+  "estimated": false,
+  "partial": false,
+  "retries": 1,
+  "calls": 5,
+  "byAgent": [
+    {
+      "agent": "one-designer",
+      "purpose": "first",
+      "model": "claude-opus-5-5",
+      "source": "cli",
+      "input": 40,
+      "output": 54802,
+      "cache_read": 2029661,
+      "cache_write": 140582,
+      "cost_usd": 2.6267882,
+      "estimated": false,
+      "ms": 466191,
+      "num_turns": 37
+    },
+    {
+      "agent": "react-engineer",
+      "purpose": "first",
+      "model": "claude-opus-5-5",
+      "source": "cli",
+      "input": 2,
+      "output": 39423,
+      "cache_read": 0,
+      "cache_write": 40279,
+      "cost_usd": 1.1107,
+      "estimated": false,
+      "ms": 320139,
+      "num_turns": 1
+    },
+    {
+      "agent": "screenshot-critic",
+      "purpose": "first",
+      "model": "claude-sonnet-5",
+      "source": "cli",
+      "input": 10,
+      "output": 8589,
+      "cache_read": 94395,
+      "cache_write": 34537,
+      "cost_usd": 0.242937,
+      "estimated": false,
+      "ms": 98072,
+      "num_turns": 11,
+      "channel": "cli-vision"
+    },
+    {
+      "agent": "react-engineer",
+      "purpose": "revision",
+      "model": "claude-opus-5-5",
+      "source": "cli",
+      "input": 2,
+      "output": 11051,
+      "cache_read": 0,
+      "cache_write": 45485,
+      "cost_usd": 0.584908,
+      "estimated": false,
+      "ms": 83181,
+      "num_turns": 1
+    },
+    {
+      "agent": "screenshot-critic",
+      "purpose": "rejudge",
+      "model": "claude-sonnet-5",
+      "source": "cli",
+      "input": 8,
+      "output": 11450,
+      "cache_read": 93640,
+      "cache_write": 25799,
+      "cost_usd": 0.23644,
+      "estimated": false,
+      "ms": 132574,
+      "num_turns": 13,
+      "channel": "cli-vision"
+    }
+  ]
+}

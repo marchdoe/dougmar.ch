@@ -42,10 +42,12 @@ describe('AGENT_BUDGETS', () => {
 
   // 2026-09-22: one-week Opus 5.5 trial for react-engineer (see models.js).
   // effort is the CLI's `--effort` lever, plumbed through callAgent() in
-  // design-agents.js — it must stay off every other agent's budget.
-  it('sets effort only on react-engineer', () => {
-    expect(budgetFor('react-engineer').effort).toBe('high')
-    for (const agent of Object.keys(AGENT_BUDGETS).filter((a) => a !== 'react-engineer')) {
+  // design-agents.js. Plan 14's one designer runs at the same level; it must
+  // stay off every other agent's budget.
+  it('sets effort only on react-engineer and the one designer', () => {
+    const withEffort = ['react-engineer', 'one-designer']
+    for (const agent of withEffort) expect(budgetFor(agent).effort, agent).toBe('high')
+    for (const agent of Object.keys(AGENT_BUDGETS).filter((a) => !withEffort.includes(a))) {
       expect(budgetFor(agent), agent).not.toHaveProperty('effort')
     }
   })

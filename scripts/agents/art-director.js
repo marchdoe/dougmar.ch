@@ -143,41 +143,25 @@ function rejectBlock(block, message) {
  * for that block alone (ad-block-splice.js, spec 11 1a). The spec findings
  * carry none: each compares two blocks, and either one could be the fix.
  *
+ * The one designer (Plan 14) replies in the same blocks without
+ * ===SELF_CHECK===, and passes `requireSelfCheck: false`.
+ *
  * @param {object} parsed
- * @param {{ enforceSpec?: boolean }} [options]
+ * @param {{ enforceSpec?: boolean, requireSelfCheck?: boolean }} [options]
  * @returns {string[]} the spec findings that were tolerated, empty when none
  */
-export function validateArtDirectorResult(parsed, { enforceSpec = true } = {}) {
-  if (!parsed.hero_copy || parsed.hero_copy.length < 3) {
-    throw rejectBlock(
-      'HERO_COPY',
-      'Art Director response missing or empty hero_copy (===HERO_COPY===)'
-    )
-  }
-  if (!parsed.composition) {
-    throw rejectBlock('COMPOSITION', 'Art Director response missing ===COMPOSITION===')
-  }
-  const composition = parseCompositionBlock(parsed.composition)
-  const { valid, errors } = isValidTuple(composition)
-  if (!valid) {
-    throw rejectBlock(
-      'COMPOSITION',
-      `Art Director composition tuple is invalid: ${errors.join('; ')}`
-    )
-  }
-  if (!parsed.composition_rationale || parsed.composition_rationale.length < 10) {
-    throw rejectBlock(
-      'COMPOSITION_RATIONALE',
-      'Art Director response missing or too-short ===COMPOSITION_RATIONALE==='
-    )
-  }
+export function validateArtDirectorResult(
+  parsed,
+  { enforceSpec = true, requireSelfCheck = true } = {}
+) {
+  const composition = validateHeroAndComposition(parsed)
   if (!parsed.chassis_id) {
     throw rejectBlock('CHASSIS_ID', 'Art Director response missing chassis_id (===CHASSIS_ID===)')
   }
   if (!parsed.visual_spec) {
     throw rejectBlock('VISUAL_SPEC', 'Art Director response missing ===VISUAL_SPEC===')
   }
-  if (!parsed.self_check) {
+  if (requireSelfCheck && !parsed.self_check) {
     throw rejectBlock('SELF_CHECK', 'Art Director response missing ===SELF_CHECK===')
   }
   const presetFile = (parsed.files || []).find((f) => f.path === 'elements/preset.ts')
@@ -275,6 +259,39 @@ export function validateArtDirectorResult(parsed, { enforceSpec = true } = {}) {
   validateTypeTreatment(parsed)
   validateMotion(parsed)
   return validateSpec(parsed, enforceSpec)
+}
+
+/**
+ * The first checks, in the order the validator has always made them: the hero
+ * phrase, the composition tuple and its rationale.
+ * @param {object} parsed
+ * @returns {Record<string, string>} the parsed composition tuple
+ */
+function validateHeroAndComposition(parsed) {
+  if (!parsed.hero_copy || parsed.hero_copy.length < 3) {
+    throw rejectBlock(
+      'HERO_COPY',
+      'Art Director response missing or empty hero_copy (===HERO_COPY===)'
+    )
+  }
+  if (!parsed.composition) {
+    throw rejectBlock('COMPOSITION', 'Art Director response missing ===COMPOSITION===')
+  }
+  const composition = parseCompositionBlock(parsed.composition)
+  const { valid, errors } = isValidTuple(composition)
+  if (!valid) {
+    throw rejectBlock(
+      'COMPOSITION',
+      `Art Director composition tuple is invalid: ${errors.join('; ')}`
+    )
+  }
+  if (!parsed.composition_rationale || parsed.composition_rationale.length < 10) {
+    throw rejectBlock(
+      'COMPOSITION_RATIONALE',
+      'Art Director response missing or too-short ===COMPOSITION_RATIONALE==='
+    )
+  }
+  return composition
 }
 
 /**

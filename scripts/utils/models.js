@@ -73,6 +73,9 @@ export const PROD_MODELS = {
   'mockup-critic': 'opus-5-5',
   'react-engineer': 'opus-5-5',
   'screenshot-critic': 'sonnet',
+  // Plan 14: one agent designs the page and looks at its own render, in
+  // place of the Art Director and the mockup loop, behind ONE_DESIGNER=1.
+  'one-designer': 'opus-5-5',
 }
 
 // opus-5-5 ranks above opus so the dev-tier cap below still lands react-

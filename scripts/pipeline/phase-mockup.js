@@ -98,10 +98,13 @@ index.tsx is a single-composition canvas today, not a portfolio hub.`)
 /**
  * The brief every downstream agent reads: hero copy, rationale, the
  * composition declaration, the visual spec and the Art Director's rationale.
+ * The one designer's phase (phase-one-designer.js) builds it the same way
+ * and names its own author.
  * @param {import('./run-state.js').RunState} state
+ * @param {string} [author] who wrote the spec and the rationale
  * @returns {string}
  */
-function buildEnrichedBrief(state) {
+export function buildEnrichedBrief(state, author = 'Art Director') {
   const { result: artDirectorResult, chosenComposition, visualSpec } = state.ad
   return [
     `## Hero Copy (the page must execute this phrase at marquee scale)`,
@@ -118,10 +121,10 @@ function buildEnrichedBrief(state) {
     formatTuple(chosenComposition),
     artDirectorResult.compositionRationale || '',
     '',
-    `## Visual Specification (from the Art Director)`,
+    `## Visual Specification (from the ${author})`,
     visualSpec,
     '',
-    `## Art Director Rationale`,
+    `## ${author} Rationale`,
     artDirectorResult.rationale,
   ].join('\n')
 }
@@ -464,7 +467,7 @@ async function captureMockup(state, loop, round) {
  * @param {object} mockupScreenshot
  * @returns {Array<{ check: number, key: string, gap: number, detail: string }>|null}
  */
-function precheckMockup(state, mockupScreenshot) {
+export function precheckMockup(state, mockupScreenshot) {
   const { measured } = mockupScreenshot
   const facts = mockupScreenshot.facts ?? {}
   if (!measured && !facts.wide && !facts.narrow) return null
@@ -479,7 +482,7 @@ function precheckMockup(state, mockupScreenshot) {
  * @param {number} round
  * @param {Array<object>|null} findings
  */
-function recordPrecheck(state, round, findings) {
+export function recordPrecheck(state, round, findings) {
   if (!findings) return
   const verdict = findings.length ? 'REVISE' : 'APPROVE'
   if (findings.length) {

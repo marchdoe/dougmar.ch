@@ -87,7 +87,7 @@ export function describeRiskTier(risk) {
  * @param {{ root: string }} options repo root to run in
  * @returns {{ success: boolean, error?: string }}
  */
-function validateCodegen({ root }) {
+export function validateCodegen({ root }) {
   console.log('  running pnpm panda codegen...')
   const result = spawnSync('pnpm', ['panda', 'codegen'], {
     cwd: root,
@@ -386,7 +386,7 @@ async function retryForHero(askArtDirector, reason) {
  * @param {object} result a valid reply
  * @returns {Promise<object>} the reply to build from
  */
-async function settleFreshHero(state, askArtDirector, result) {
+export async function settleFreshHero(state, askArtDirector, result) {
   const past = state.inputs.recentHeroes ?? []
   let repeats = findHeroRepeats(result.heroCopy, past)
   if (repeats.length === 0) return result
@@ -439,7 +439,7 @@ function recordHeroRepeat(state, past, { rejected, outcome, settled }) {
  * one that does not exist.
  * @param {string} chassisId
  */
-function resolveChassis(chassisId) {
+export function resolveChassis(chassisId) {
   const chosen = CHASSIS_CATALOG.find((c) => c.id === chassisId)
   if (chosen) return chosen
   console.warn(
@@ -510,7 +510,7 @@ async function writeGenerated(state, relPath, src) {
  * @param {object} artDirectorResult
  * @param {object} chosenChassis
  */
-async function writeChassisFiles(state, artDirectorResult, chosenChassis) {
+export async function writeChassisFiles(state, artDirectorResult, chosenChassis) {
   const { root, signals } = state
   try {
     const chassisPresetSrc = renderChassisPresetFile(chosenChassis)
@@ -587,7 +587,7 @@ async function writeChassisFiles(state, artDirectorResult, chosenChassis) {
  * @param {import('./run-state.js').RunState} state
  * @param {object} artDirectorResult
  */
-async function writeBriefArtifact(state, artDirectorResult) {
+export async function writeBriefArtifact(state, artDirectorResult) {
   try {
     const briefArtifactPath = path.join(state.root, 'signals', 'today.brief.md')
     await writeFile(
@@ -682,7 +682,7 @@ async function refreshGeneratedAfterRetry(state, artDirectorResult, chosenChassi
  * @param {object} chosenChassis
  * @returns {Promise<object>} the settled result
  */
-async function settleCodegen(state, askArtDirector, artDirectorResult, chosenChassis) {
+export async function settleCodegen(state, askArtDirector, artDirectorResult, chosenChassis) {
   const { root } = state
   const codegenResult = validateCodegen({ root })
   if (codegenResult.success) return artDirectorResult
@@ -729,7 +729,7 @@ async function settleCodegen(state, askArtDirector, artDirectorResult, chosenCha
  * (shell.json, composition.json).
  * @param {object} artDirectorResult
  */
-async function parseDeclarations(artDirectorResult) {
+export async function parseDeclarations(artDirectorResult) {
   const { parseShellBlock, parseMeasurablesBlock } = await import('../utils/spec-blocks.js')
   return {
     shellDecl: parseShellBlock(artDirectorResult.shell),
@@ -747,7 +747,7 @@ async function parseDeclarations(artDirectorResult) {
  * @param {object} artDirectorResult
  * @param {Awaited<ReturnType<typeof parseDeclarations>>} decl
  */
-function logDeclarations(artDirectorResult, decl) {
+export function logDeclarations(artDirectorResult, decl) {
   const { headerDecl, typeDecl, motionDecl, shellDecl, measurablesDecl, chosenComposition } = decl
   const { mobileDecl } = decl
   console.log(
@@ -776,7 +776,7 @@ function logDeclarations(artDirectorResult, decl) {
  * @param {object} artDirectorResult
  * @param {object} colorMandate
  */
-async function warnOnColorScheme(artDirectorResult, colorMandate) {
+export async function warnOnColorScheme(artDirectorResult, colorMandate) {
   if (!artDirectorResult.colorScheme || artDirectorResult.colorScheme.__parse_error) return
   const { detectCoffeeShopPalette, validateSchemeAgainstPreset, validateSchemeAgainstMandate } =
     await import('../utils/color-validation.js')

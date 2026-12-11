@@ -172,6 +172,11 @@ describe('traceReplay', () => {
 
 describe('what is taped', () => {
   it('is every paid call before the engineer, and not the engineer or the screenshot critic', () => {
-    expect(TAPED_AGENTS).toEqual(['art-director', 'mockup-designer', 'mockup-critic'])
+    expect(TAPED_AGENTS).toEqual([
+      'art-director',
+      'mockup-designer',
+      'mockup-critic',
+      'one-designer',
+    ])
   })
 })

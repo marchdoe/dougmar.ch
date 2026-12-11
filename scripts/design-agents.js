@@ -46,6 +46,7 @@ import { isMain } from './utils/cli.js'
 import { loadRunContext } from './pipeline/context.js'
 import { runArtDirectorPhase } from './pipeline/phase-art-director.js'
 import { runMockupPhase } from './pipeline/phase-mockup.js'
+import { runOneDesignerPhase } from './pipeline/phase-one-designer.js'
 import { runEngineerPhase } from './pipeline/phase-engineer.js'
 import { runBuildPhase } from './pipeline/phase-build.js'
 import { runGatePhase } from './pipeline/phase-gate.js'
@@ -69,6 +70,16 @@ export { EXTRA_REVISION_ROUND_CAP, MAX_REVISION_ROUNDS } from './pipeline/revisi
 // ---------------------------------------------------------------------------
 // Main orchestrator
 // ---------------------------------------------------------------------------
+
+/**
+ * Whether tonight runs the one designer (Plan 14) instead of the Art Director
+ * and the mockup loop. Off unless `ONE_DESIGNER=1`, so turning it back off is
+ * one environment variable.
+ * @returns {boolean}
+ */
+export function oneDesignerOn() {
+  return process.env.ONE_DESIGNER === '1'
+}
 
 /**
  * Run the design agent swarm.
@@ -113,8 +124,15 @@ export async function runAgentSwarm(context, { onTraceStep, root = ROOT, tape } 
     // (#227). This is the single place every swarm phase runs through, so
     // the emitted line always matches what actually ran.
     await runPhase('context', () => loadRunContext(state))
-    await runPhase('art-director', () => runArtDirectorPhase(state))
-    await runPhase('mockup', () => runMockupPhase(state))
+    if (oneDesignerOn()) {
+      // Plan 14: one agent in place of the Art Director and the mockup loop.
+      // It fills state.ad and state.design in the same shapes, so every
+      // phase below runs unchanged.
+      await runPhase('one-designer', () => runOneDesignerPhase(state))
+    } else {
+      await runPhase('art-director', () => runArtDirectorPhase(state))
+      await runPhase('mockup', () => runMockupPhase(state))
+    }
     await runPhase('engineer', () => runEngineerPhase(state))
     await runPhase('build', () => runBuildPhase(state))
     await runPhase('gate', () => runGatePhase(state))
