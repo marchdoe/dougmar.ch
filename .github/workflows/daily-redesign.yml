@@ -344,6 +344,8 @@ jobs:
           SHIP_GATE: lenient
           # Version 2 (Plan 14): the one designer runs in place of the Art
           # Director and the mockup loop. Delete this line to go back to v1.
+          # /how labels by date (v2 from 2026-12-12), so a dispatch before
+          # that date runs the one designer under a Version 1 label.
           ONE_DESIGNER: '1'
           # Only a manual dispatch that named a run to resume sets this, and
           # the pipeline refuses it again on the schedule event.

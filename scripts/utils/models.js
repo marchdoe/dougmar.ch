@@ -74,7 +74,7 @@ export const PROD_MODELS = {
   'react-engineer': 'opus-5-5',
   'screenshot-critic': 'sonnet',
   // Plan 14: one agent designs the page and looks at its own render, in
-  // place of the Art Director and the mockup loop, behind ONE_DESIGNER=1.
+  // place of the Art Director and the mockup loop, when ONE_DESIGNER=1 (the nightly from 2026-12-12).
   'one-designer': 'opus-5-5',
 }
 

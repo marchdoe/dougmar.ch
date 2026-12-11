@@ -37,9 +37,8 @@
  * The prompts, the code and signals/taste.md and voice.md are HEAD's: the test
  * asks which model designs better with the prompts that would ship.
  *
- * Two arms (Plan 14 task 5). `--arm art-director`, the default, is the
- * pipeline as it ships: the Art Director, then the mockup loop with its
- * critic. `--arm one-designer` runs the one designer in their place
+ * Two arms (Plan 14 task 5). `--arm art-director`, the default, is version
+ * 1: the Art Director, then the mockup loop with its critic. `--arm one-designer` runs the one designer in their place
  * (ONE_DESIGNER=1, scripts/pipeline/phase-one-designer.js), with the model
  * under test on that agent. Both write the same files, so a vote page treats
  * them alike.
@@ -99,7 +98,7 @@ export const REPLAY_MODELS = Object.freeze({ 'opus-4-8': 'opus', 'opus-5-5': 'op
  * The arms, and the agents the model under test replaces in each. The critics
  * keep their prod models.
  */
-/** The pipeline as it ships. */
+/** Version 1, the control arm. */
 export const DEFAULT_ARM = 'art-director'
 
 export const REPLAY_ARMS = Object.freeze({
@@ -327,7 +326,6 @@ export function overlayPriorNights({ worktree, priors, date }) {
     }
     const record = JSON.parse(readFileSync(recordPath, 'utf8'))
     if (replay.hero) record.hero = { ...record.hero, copy: replay.hero }
-    record.replayedFrom = dir
     writeFileSync(recordPath, JSON.stringify(record, null, 2))
     copyFileSync(path.join(dir, 'mockup-1440.png'), path.join(buildDir, 'screenshot.png'))
     const strip = path.join(dir, 'mockup-360-filmstrip.jpg')
