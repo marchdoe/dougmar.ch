@@ -26,7 +26,7 @@ export function FooterLedger() {
       <div className={css({ color: 'textMuted' })}>Guided by Voices · The War on Drugs</div>
       <div className={css({ color: 'textMuted' })}>
         Don McLean, <em className={css({ fontStyle: 'italic', color: 'text' })}>“American Pie,”</em>{' '}
-        81
+        dies at 81
       </div>
     </div>
   )

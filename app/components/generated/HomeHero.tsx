@@ -88,7 +88,6 @@ export function HomeHero() {
           animationDelay: '80ms',
         })}
       >
-        Said flat, the way a score is said.{' '}
         <b className={css({ color: 'text', fontWeight: 'bold' })}>Final: 110–93.</b>
       </p>
     </header>
