@@ -4,8 +4,8 @@ name: Designer tool check
 # `node render.mjs` and reads the screenshots. The nightly pins the claude
 # CLI, and no pinned version had run Bash or read an image in -p mode before
 # this. One small paid call (a few cents) on the designer's model checks it.
-# Run it before ONE_DESIGNER becomes the nightly default and after every CLI
-# bump, with the version the nightly will use.
+# Run it after every CLI bump, with the version the nightly will use, and once
+# the API account has credit (the 12-11 dispatch stopped on an empty balance).
 on:
   workflow_dispatch:
     inputs:

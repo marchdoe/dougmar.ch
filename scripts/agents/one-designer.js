@@ -2,7 +2,7 @@
  * The one designer (Plan 14, spec 14 item 9): one agent that decides tonight's
  * page and builds it as `mockup.html`, renders it, looks at it and revises it,
  * then describes what it built in the Art Director's blocks. It replaces the
- * Art Director and the mockup designer and critic loop behind `ONE_DESIGNER=1`.
+ * Art Director and the mockup designer and critic loop when `ONE_DESIGNER=1` (the nightly from 2026-12-12).
  *
  * The call runs in a private temp folder. The folder holds the recent nights'
  * and the floor nights' captures as images, the render shim

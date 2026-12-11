@@ -37,9 +37,8 @@
  * The prompts, the code and signals/taste.md and voice.md are HEAD's: the test
  * asks which model designs better with the prompts that would ship.
  *
- * Two arms (Plan 14 task 5). `--arm art-director`, the default, is the
- * pipeline as it ships: the Art Director, then the mockup loop with its
- * critic. `--arm one-designer` runs the one designer in their place
+ * Two arms (Plan 14 task 5). `--arm art-director`, the default, is version
+ * 1: the Art Director, then the mockup loop with its critic. `--arm one-designer` runs the one designer in their place
  * (ONE_DESIGNER=1, scripts/pipeline/phase-one-designer.js), with the model
  * under test on that agent. Both write the same files, so a vote page treats
  * them alike.
@@ -57,7 +56,7 @@
  * mockup-1440.png (the 1440 capture of the settled mockup), mockup-360.png (the
  * first fold at 360, taken from the settled mockup), mockup-360-filmstrip.jpg
  * (the critic's phone filmstrip), verdicts.json, cost.json (the ledger),
- * trace.json, replay.json (date, model, arm, wall time, calls, total) and
+ * trace.json, replay.json (date, model, arm, hero line, wall time, calls, total) and
  * replay.log.
  *
  * Refuses to run when ANTHROPIC_API_KEY is set (environment or .env) or
@@ -66,10 +65,17 @@
  *
  * Usage:
  *   node scripts/replay-mockup.js --date YYYY-MM-DD --model opus-4-8|opus-5-5 --out <dir>
- *     [--arm art-director|one-designer] [--keep]
+ *     [--arm art-director|one-designer] [--prior <earlier replay dir>]... [--keep]
  */
 
-import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import {
+  appendFileSync,
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  writeFileSync,
+} from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import {
@@ -83,6 +89,7 @@ import { isMain } from './utils/cli.js'
 import { ROOT } from './utils/file-manager.js'
 import { parseModelOverride } from './utils/models.js'
 import { restoreInputs } from './utils/handoff.js'
+import { pickBuild } from './utils/archive-record.js'
 
 /** The two models the taste test compares, as MODEL_IDS tiers. */
 export const REPLAY_MODELS = Object.freeze({ 'opus-4-8': 'opus', 'opus-5-5': 'opus-5-5' })
@@ -91,7 +98,7 @@ export const REPLAY_MODELS = Object.freeze({ 'opus-4-8': 'opus', 'opus-5-5': 'op
  * The arms, and the agents the model under test replaces in each. The critics
  * keep their prod models.
  */
-/** The pipeline as it ships. */
+/** Version 1, the control arm. */
 export const DEFAULT_ARM = 'art-director'
 
 export const REPLAY_ARMS = Object.freeze({
@@ -105,9 +112,22 @@ const PROTECTED_DIRS = ['signals', 'archive', 'public']
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/
 
 /**
+ * Every `--prior <dir>` in order. Throws on a `--prior` with no directory.
+ * @param {string[]} argv
+ * @returns {string[]}
+ */
+function readPriors(argv) {
+  const priors = argv.flatMap((flag, i) => (flag === '--prior' ? [argv[i + 1]] : []))
+  if (priors.some((p) => !p || p.startsWith('--'))) {
+    throw new Error('--prior needs a replay directory')
+  }
+  return priors
+}
+
+/**
  * The flags, checked. Throws on anything missing or unknown.
  * @param {string[]} argv
- * @returns {{ date: string, model: string, arm: string, out: string, keep: boolean, inner: boolean }}
+ * @returns {{ date: string, model: string, arm: string, out: string, priors: string[], keep: boolean, inner: boolean }}
  */
 export function parseReplayArgs(argv) {
   const value = (flag) => {
@@ -126,7 +146,16 @@ export function parseReplayArgs(argv) {
     throw new Error(`--arm must be one of ${Object.keys(REPLAY_ARMS).join(', ')}`)
   }
   if (!out) throw new Error('--out <dir> is required')
-  return { date, model, arm, out, keep: argv.includes('--keep'), inner: argv.includes('--inner') }
+  const priors = readPriors(argv)
+  return {
+    date,
+    model,
+    arm,
+    out,
+    priors,
+    keep: argv.includes('--keep'),
+    inner: argv.includes('--inner'),
+  }
 }
 
 /**
@@ -274,6 +303,39 @@ export async function restoreNightInputs({ exec, worktree, sha, date, signals })
 }
 
 /**
+ * Make earlier replays look shipped, inside the worktree only: each `--prior`
+ * directory's night gets the replay's hero line in its record and the
+ * replay's mockup as its screenshots. A run of replays over consecutive nights
+ * then sees its own earlier pages in `recent/` and its own earlier lines in
+ * the hero repeat check, as a real run of nights would (Plan 14 task 7).
+ * @param {{ worktree: string, priors: string[], date: string }} args
+ * @returns {string[]} the dates overlaid
+ */
+export function overlayPriorNights({ worktree, priors, date }) {
+  const dates = []
+  for (const dir of priors) {
+    const replay = JSON.parse(readFileSync(path.join(dir, 'replay.json'), 'utf8'))
+    if (!(replay.date < date)) {
+      throw new Error(`--prior ${dir} is for ${replay.date}, not a night before ${date}`)
+    }
+    const dateDir = path.join(worktree, 'archive', replay.date)
+    const recordPath = path.join(dateDir, 'record.json')
+    const { buildDir } = pickBuild(dateDir)
+    if (!existsSync(recordPath) || !buildDir) {
+      throw new Error(`--prior ${dir}: ${replay.date} has no shipped night to stand in for`)
+    }
+    const record = JSON.parse(readFileSync(recordPath, 'utf8'))
+    if (replay.hero) record.hero = { ...record.hero, copy: replay.hero }
+    writeFileSync(recordPath, JSON.stringify(record, null, 2))
+    copyFileSync(path.join(dir, 'mockup-1440.png'), path.join(buildDir, 'screenshot.png'))
+    const strip = path.join(dir, 'mockup-360-filmstrip.jpg')
+    if (existsSync(strip)) copyFileSync(strip, path.join(buildDir, 'screenshot-mobile.jpg'))
+    dates.push(replay.date)
+  }
+  return dates
+}
+
+/**
  * The environment the inner run gets: prod tier, the override, the night's
  * weights and the nightly's run budget. No key and no resume. ONE_DESIGNER is
  * set for that arm and removed for the other, so a value left in the shell
@@ -372,6 +434,22 @@ function briefMarkdown(state, { date, model, arm }) {
 }
 
 /**
+ * replay.json: the run's facts, the hero line it settled on, and the ledger's totals.
+ * @param {object} meta
+ * @param {object} state
+ * @param {{ calls: number, total_usd: number|null, retries: number }} cost
+ */
+function replaySummary(meta, state, cost) {
+  return {
+    ...meta,
+    hero: state.ad?.result?.heroCopy ?? null,
+    calls: cost.calls,
+    total_usd: cost.total_usd,
+    retries: cost.retries,
+  }
+}
+
+/**
  * Write what the replay made, whatever phase it reached.
  * @param {{ state: object, out: string, meta: { date: string, model: string, arm: string }, root: string }} args
  * @returns {Promise<object>} replay.json's contents
@@ -394,7 +472,7 @@ async function writeReplayOutputs({ state, out, meta, root }) {
   put('trace.json', state.trace?.toJSON())
   const cost = summarizeLedger()
   put('cost.json', JSON.stringify(cost, null, 2))
-  const summary = { ...meta, calls: cost.calls, total_usd: cost.total_usd, retries: cost.retries }
+  const summary = replaySummary(meta, state, cost)
   put('replay.json', JSON.stringify(summary, null, 2))
   return summary
 }
@@ -463,6 +541,7 @@ async function runInWorktree({ exec, worktree, env, date, model, arm, out }) {
  * @param {string} args.model a REPLAY_MODELS key
  * @param {string} [args.arm] a REPLAY_ARMS key
  * @param {string} args.out
+ * @param {string[]} [args.priors] earlier replay directories to stand in for shipped nights
  * @param {boolean} [args.keep] leave the worktree behind
  * @param {typeof defaultExec} [args.exec]
  * @param {string} [args.root]
@@ -475,6 +554,7 @@ export async function runReplay({
   model,
   arm = DEFAULT_ARM,
   out,
+  priors = [],
   keep = false,
   exec = defaultExec,
   root = ROOT,
@@ -499,6 +579,14 @@ export async function runReplay({
   try {
     installDeps({ exec, worktree })
     await restoreNightInputs({ exec, worktree, sha, date, signals: night.signals })
+    if (priors.length > 0) {
+      const overlaid = overlayPriorNights({
+        worktree,
+        priors: priors.map((p) => path.resolve(p)),
+        date,
+      })
+      console.log(`  standing in for shipped nights: ${overlaid.join(', ')}`)
+    }
     const childEnv = replayEnv(env, { model, arm, weights: night.weights })
     const result = await runInWorktree({
       exec,

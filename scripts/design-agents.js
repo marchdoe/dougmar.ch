@@ -73,8 +73,8 @@ export { EXTRA_REVISION_ROUND_CAP, MAX_REVISION_ROUNDS } from './pipeline/revisi
 
 /**
  * Whether tonight runs the one designer (Plan 14) instead of the Art Director
- * and the mockup loop. Off unless `ONE_DESIGNER=1`, so turning it back off is
- * one environment variable.
+ * and the mockup loop. Off unless `ONE_DESIGNER=1`. The nightly sets it from
+ * 2026-12-12 (version 2), so going back is deleting one environment line.
  * @returns {boolean}
  */
 export function oneDesignerOn() {
