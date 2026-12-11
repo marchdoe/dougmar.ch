@@ -20,7 +20,7 @@ describe('buildCliArgs tool flags', () => {
   })
 
   it('emits tool names and the exact allowed entries for allowedTools', () => {
-    const allowed = ['Read', 'Write', 'Bash(node /abs/render-mockup.js:*)']
+    const allowed = ['Read', 'Write', 'Bash(node render.mjs)']
     const args = buildCliArgs({
       ...base,
       readableDir: '/tmp/x',
@@ -39,10 +39,20 @@ describe('buildCliArgs tool flags', () => {
     const args = buildCliArgs({
       ...base,
       readableDir: '/tmp/x',
-      allowedTools: ['Read', 'Write', 'Bash(node render.mjs)'],
-      disallowedTools: ['Write(render.mjs)', 'Edit(render.mjs)'],
+      allowedTools: ['Read', 'Edit(./mockup.html)', 'Bash(node render.mjs)'],
+      disallowedTools: ['Edit(./render.mjs)'],
     })
     const i = args.indexOf('--disallowedTools')
-    expect(args.slice(i + 1, i + 3)).toEqual(['Write(render.mjs)', 'Edit(render.mjs)'])
+    expect(args[i + 1]).toBe('Edit(./render.mjs)')
+  })
+
+  it('takes --tools from tools when a rule is spelled for another tool', () => {
+    const args = buildCliArgs({
+      ...base,
+      readableDir: '/tmp/x',
+      tools: ['Read', 'Write', 'Bash'],
+      allowedTools: ['Read', 'Edit(./mockup.html)', 'Bash(node render.mjs)'],
+    })
+    expect(flagValue(args, '--tools')).toBe('Read,Write,Bash')
   })
 })

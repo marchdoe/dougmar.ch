@@ -15,13 +15,53 @@
  */
 import fs from 'node:fs/promises'
 import path from 'node:path'
+import { pathToFileURL } from 'node:url'
 import { isMain } from './utils/cli.js'
-import { CRITIC_MOBILE_VIEWPORT, captureHtmlFileScreenshot } from './utils/snapshot.js'
+import { CRITIC_MOBILE_VIEWPORT } from './utils/snapshot.js'
 
-/** The phone first fold: 360 wide, 640 tall. */
-const PHONE_FOLD = { width: CRITIC_MOBILE_VIEWPORT.width, height: 640 }
+const WIDE = { width: 1440, height: 900 }
+const PHONE = { width: CRITIC_MOBILE_VIEWPORT.width, height: CRITIC_MOBILE_VIEWPORT.height }
+const FONT_HOSTS = new Set(['fonts.googleapis.com', 'fonts.gstatic.com'])
 
 /**
+ * The page may load itself and Google Fonts, and nothing else. The mockup is
+ * written by an agent that reads third-party text, so without this a page could
+ * frame another local file (file:///proc/self/environ) into the screenshot the
+ * agent then reads, or send what it saw out through an image URL.
+ * @param {string} url
+ * @param {string} selfUrl
+ */
+export function isAllowedRequest(url, selfUrl) {
+  if (url === selfUrl) return true
+  try {
+    const u = new URL(url)
+    return u.protocol === 'https:' && FONT_HOSTS.has(u.hostname)
+  } catch {
+    return false
+  }
+}
+
+/**
+ * @param {import('playwright').Browser} browser
+ * @param {string} fileUrl
+ * @param {{ width: number, height: number }} viewport
+ * @param {string} outPath
+ */
+async function captureFold(browser, fileUrl, viewport, outPath) {
+  const page = await browser.newPage({ viewport })
+  await page.route('**/*', (route) =>
+    isAllowedRequest(route.request().url(), fileUrl) ? route.continue() : route.abort()
+  )
+  await page.goto(fileUrl, { waitUntil: 'networkidle' })
+  await page.evaluate(() => document.fonts.ready)
+  await fs.writeFile(outPath, await page.screenshot({ type: 'png', fullPage: false }))
+  await page.close()
+}
+
+/**
+ * One browser, two first folds. Deliberately not `captureHtmlFileScreenshot`:
+ * that is the critic's capture (filmstrips, header crop, layout facts), several
+ * times the work, and the designer calls this on every look.
  * @param {string} htmlPath
  * @param {string} outDir
  * @returns {Promise<{ widePath: string, phonePath: string }>}
@@ -34,18 +74,15 @@ export async function renderMockup(htmlPath, outDir) {
   })
   await fs.mkdir(dir, { recursive: true })
 
-  const { png } = await captureHtmlFileScreenshot(file, { width: 1440, height: 900 })
+  const fileUrl = pathToFileURL(file).href
   const widePath = path.join(dir, 'wide.png')
-  await fs.writeFile(widePath, png)
-
+  const phonePath = path.join(dir, 'phone.png')
   const { chromium } = await import('playwright')
-  const browser = await chromium.launch({ headless: true })
+  // No environment for the browser: nothing in it is the page's business.
+  const browser = await chromium.launch({ headless: true, env: {} })
   try {
-    const page = await browser.newPage({ viewport: { ...PHONE_FOLD } })
-    await page.goto(`file://${file}`, { waitUntil: 'networkidle' })
-    await page.waitForTimeout(1000) // fonts
-    const phonePath = path.join(dir, 'phone.png')
-    await fs.writeFile(phonePath, await page.screenshot({ type: 'png', fullPage: false }))
+    await captureFold(browser, fileUrl, WIDE, widePath)
+    await captureFold(browser, fileUrl, PHONE, phonePath)
     return { widePath, phonePath }
   } finally {
     await browser.close()
@@ -62,16 +99,16 @@ export async function renderMockup(htmlPath, outDir) {
  * `./render/` and prints `wide.png` and `phone.png`.
  *
  * @param {string} workdir absolute path of the call's working directory
- * @returns {Promise<{ allowedTools: string[], disallowedTools: string[], command: string }>}
+ * @returns {Promise<{ tools: string[], allowedTools: string[], disallowedTools: string[], command: string }>}
  */
 export async function prepareRenderTool(workdir) {
   const moduleUrl = new URL('./render-mockup.js', import.meta.url).href
   const shim = [
     `import { renderMockup } from ${JSON.stringify(moduleUrl)}`,
     `import { fileURLToPath } from 'node:url'`,
-    `const here = (p) => fileURLToPath(new URL(p, import.meta.url))`,
+    `const inThisFolder = (p) => fileURLToPath(new URL(p, import.meta.url))`,
     `try {`,
-    `  const r = await renderMockup(here('./mockup.html'), here('./render'))`,
+    `  const r = await renderMockup(inThisFolder('./mockup.html'), inThisFolder('./render'))`,
     `  console.log(r.widePath + '\\n' + r.phonePath)`,
     `} catch (err) {`,
     `  console.error('render failed: ' + err.message)`,
@@ -79,21 +116,19 @@ export async function prepareRenderTool(workdir) {
     `}`,
     ``,
   ].join('\n')
-  // The agent may Write in this directory and may run this one file, so the
-  // file must not be writable by it: a rewritten shim would be arbitrary code
-  // with the run's environment (the API key in CI). Read-only on disk, and
-  // Write/Edit on it refused by the CLI.
+  // The agent writes one file, mockup.html, and runs one file, render.mjs. A
+  // rewritten shim would be arbitrary code with the run's environment (the API
+  // key in CI), so the shim is read-only on disk and denied to every file tool,
+  // and writing is allowed for mockup.html alone. Path rules for writing are
+  // spelled `Edit(path)` and cover the Write tool too; a `Write(path)` rule
+  // matches nothing (code.claude.com/docs/en/permissions).
   const shimPath = path.join(workdir, 'render.mjs')
   await fs.writeFile(shimPath, shim)
   await fs.chmod(shimPath, 0o444)
   return {
-    allowedTools: ['Read', 'Write', 'Bash(node render.mjs)'],
-    disallowedTools: [
-      'Write(render.mjs)',
-      'Edit(render.mjs)',
-      'Write(./render.mjs)',
-      'Edit(./render.mjs)',
-    ],
+    tools: ['Read', 'Write', 'Bash'],
+    allowedTools: ['Read', 'Edit(./mockup.html)', 'Bash(node render.mjs)'],
+    disallowedTools: ['Edit(./render.mjs)'],
     command: 'node render.mjs',
   }
 }

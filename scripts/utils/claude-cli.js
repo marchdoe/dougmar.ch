@@ -23,6 +23,15 @@
  * the CLI in that directory, and relies on the settings file's
  * `blockReadsOutsideWorkingDirectories` to refuse any path outside it. Without
  * that setting a `-p` run reads anywhere on the machine without asking.
+ *
+ * A second exception, for the one designer (Plan 14): `allowedTools` replaces
+ * the Read-only set. The designer gets Read, Write allowed for `./mockup.html`
+ * only (spelled `Edit(./mockup.html)`), and Bash for exactly `node render.mjs`,
+ * a read-only shim in its working folder that renders the mockup
+ * (`prepareRenderTool` in scripts/render-mockup.js). `disallowedTools` denies
+ * every file tool on the shim. Bash cannot run a script by a path outside the working folder, which
+ * is why the shim sits inside it, and the renderer loads nothing but the
+ * mockup and Google Fonts.
  */
 
 import path from 'node:path'
@@ -110,9 +119,11 @@ export function describeCliFailure(code, resultEvent, fullText, stderr) {
  * @param {string} [opts.readableDir]
  * @param {number} [opts.maxTurns=1]
  * @param {string[]} [opts.allowedTools] tool entries such as `Read` or
- *   `Bash(node /abs/script.js:*)`; replaces the Read-only default
+ *   `Bash(node render.mjs)`; replaces the Read-only default
+ * @param {string[]} [opts.tools] names for `--tools` when they differ from
+ *   the allowed entries' names
  * @param {string[]} [opts.disallowedTools] entries the CLI must refuse even
- *   when the tool is allowed, such as `Write(render.mjs)`
+ *   when the tool is allowed, such as `Edit(./render.mjs)`
  * @returns {string[]}
  */
 export function buildCliArgs({
@@ -123,13 +134,16 @@ export function buildCliArgs({
   extraCliArgs = [],
   readableDir,
   maxTurns = 1,
+  tools,
   allowedTools,
   disallowedTools,
 }) {
-  // A call with allowedTools gets exactly those tools; the tool names for
-  // `--tools` are the entries with any `(pattern)` stripped.
+  // A call with allowedTools gets exactly those permissions. `--tools` (which
+  // tools exist at all) is `tools` when given, else the entries' names with any
+  // `(pattern)` stripped. They differ when a rule is spelled for another tool:
+  // `Edit(./mockup.html)` is how the Write tool is allowed one path.
   const toolNames = allowedTools?.length
-    ? [...new Set(allowedTools.map((t) => t.replace(/\(.*$/, '')))]
+    ? (tools ?? [...new Set(allowedTools.map((t) => t.replace(/\(.*$/, '')))])
     : null
   return [
     '-p',
@@ -194,6 +208,7 @@ export function buildCliArgs({
  *   read plus the answer.
  * @param {string[]} [options.allowedTools] - Replaces the Read-only tool set with these entries
  *   (see `prepareRenderTool` in render-mockup.js). Use with `readableDir`, which is still the working directory.
+ * @param {string[]} [options.tools] - `--tools` names, when they differ from the allowed entries'.
  * @param {string[]} [options.disallowedTools] - `--disallowedTools` entries, refused even when allowed.
  * @returns {Promise<string>} The raw text response from Claude
  */
@@ -224,6 +239,7 @@ export async function callClaudeCLI(agentName, systemPrompt, promptText, options
     purpose,
     readableDir,
     maxTurns = 1,
+    tools,
     allowedTools,
     disallowedTools,
   } = options
@@ -297,6 +313,7 @@ export async function callClaudeCLI(agentName, systemPrompt, promptText, options
     extraCliArgs,
     readableDir,
     maxTurns,
+    tools,
     allowedTools,
     disallowedTools,
   })
