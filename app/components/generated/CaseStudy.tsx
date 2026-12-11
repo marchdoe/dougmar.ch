@@ -40,7 +40,7 @@ export function CaseStudy({ project }: { project: Project }) {
               </div>
               <p
                 className={css({
-                  textStyle: 'lg',
+                  textStyle: { base: 'md', lg: 'lg' },
                   lineHeight: '1.45',
                   color: 'textMuted',
                   maxWidth: '46ch',
