@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 
 /**
- * Replay a saved night through the Art Director and the mockup loop, on a
- * chosen model, and stop before the engineer (spec 11, 1e).
+ * Replay a saved night through the design phases, the Art Director and the
+ * mockup loop or the one designer, on a chosen model, and stop before the
+ * engineer (spec 11, 1e; Plan 14 task 5).
  *
  * Phase 2 of spec 11 is a blind taste test: six past nights, each designed
  * twice, once with Opus 4.8 and once with Opus 5.5 as the Art Director and
@@ -36,19 +37,27 @@
  * The prompts, the code and signals/taste.md and voice.md are HEAD's: the test
  * asks which model designs better with the prompts that would ship.
  *
+ * Two arms (Plan 14 task 5). `--arm art-director`, the default, is the
+ * pipeline as it ships: the Art Director, then the mockup loop with its
+ * critic. `--arm one-designer` runs the one designer in their place
+ * (ONE_DESIGNER=1, scripts/pipeline/phase-one-designer.js), with the model
+ * under test on that agent. Both write the same files, so a vote page treats
+ * them alike.
+ *
  * The run happens in a temporary git worktree of HEAD, like canary.js, so
  * nothing is written into this checkout's signals/, archive/ or public/. The
- * worktree runs this same file with `--inner`, which runs the swarm's context,
- * Art Director and mockup phases under PIPELINE_TIER=prod, with
- * MODEL_OVERRIDE (models.js) moving only the art-director and mockup-designer
- * to the model under test. The mockup critic runs as production runs it.
- * Nothing after the mockup phase runs: no engineer, build, gate or archive.
+ * worktree runs this same file with `--inner`, which runs the swarm's context
+ * phase and the arm's design phases under PIPELINE_TIER=prod, with
+ * MODEL_OVERRIDE (models.js) moving only the arm's agents to the model under
+ * test. On the default arm the mockup critic runs as production runs it; the
+ * one designer has no critic, so its verdicts.json is empty. Nothing after the
+ * design phases runs: no engineer, build, gate or archive.
  *
  * Written to --out: brief.md, signals-brief.md, mockup.html,
- * mockup-1440.png (the capture the critic loop took), mockup-360.png (the
+ * mockup-1440.png (the 1440 capture of the settled mockup), mockup-360.png (the
  * first fold at 360, taken from the settled mockup), mockup-360-filmstrip.jpg
  * (the critic's phone filmstrip), verdicts.json, cost.json (the ledger),
- * trace.json, replay.json (date, model, wall time, calls, total) and
+ * trace.json, replay.json (date, model, arm, wall time, calls, total) and
  * replay.log.
  *
  * Refuses to run when ANTHROPIC_API_KEY is set (environment or .env) or
@@ -56,7 +65,8 @@
  * Max-plan run. It runs HEAD, so commit a change before replaying with it.
  *
  * Usage:
- *   node scripts/replay-mockup.js --date YYYY-MM-DD --model opus-4-8|opus-5-5 --out <dir> [--keep]
+ *   node scripts/replay-mockup.js --date YYYY-MM-DD --model opus-4-8|opus-5-5 --out <dir>
+ *     [--arm art-director|one-designer] [--keep]
  */
 
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
@@ -77,8 +87,17 @@ import { restoreInputs } from './utils/handoff.js'
 /** The two models the taste test compares, as MODEL_IDS tiers. */
 export const REPLAY_MODELS = Object.freeze({ 'opus-4-8': 'opus', 'opus-5-5': 'opus-5-5' })
 
-/** The agents the model under test replaces. The critic keeps its prod model. */
-export const REPLAY_AGENTS = Object.freeze(['art-director', 'mockup-designer'])
+/**
+ * The arms, and the agents the model under test replaces in each. The critics
+ * keep their prod models.
+ */
+/** The pipeline as it ships. */
+export const DEFAULT_ARM = 'art-director'
+
+export const REPLAY_ARMS = Object.freeze({
+  'art-director': Object.freeze(['art-director', 'mockup-designer']),
+  'one-designer': Object.freeze(['one-designer']),
+})
 
 /** Checkout dirs a replay must never write into. */
 const PROTECTED_DIRS = ['signals', 'archive', 'public']
@@ -88,7 +107,7 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/
 /**
  * The flags, checked. Throws on anything missing or unknown.
  * @param {string[]} argv
- * @returns {{ date: string, model: string, out: string, keep: boolean, inner: boolean }}
+ * @returns {{ date: string, model: string, arm: string, out: string, keep: boolean, inner: boolean }}
  */
 export function parseReplayArgs(argv) {
   const value = (flag) => {
@@ -98,24 +117,31 @@ export function parseReplayArgs(argv) {
   const date = value('--date')
   const model = value('--model')
   const out = value('--out')
+  const arm = value('--arm') ?? DEFAULT_ARM
   if (!date || !DATE_RE.test(date)) throw new Error('--date YYYY-MM-DD is required')
   if (!model || !Object.hasOwn(REPLAY_MODELS, model)) {
     throw new Error(`--model must be one of ${Object.keys(REPLAY_MODELS).join(', ')}`)
   }
+  if (!Object.hasOwn(REPLAY_ARMS, arm)) {
+    throw new Error(`--arm must be one of ${Object.keys(REPLAY_ARMS).join(', ')}`)
+  }
   if (!out) throw new Error('--out <dir> is required')
-  return { date, model, out, keep: argv.includes('--keep'), inner: argv.includes('--inner') }
+  return { date, model, arm, out, keep: argv.includes('--keep'), inner: argv.includes('--inner') }
 }
 
 /**
- * MODEL_OVERRIDE for a replay: the model under test on the two agents only.
+ * MODEL_OVERRIDE for a replay: the model under test on the arm's agents only.
  * Run through the parser modelFor uses, so a name it would refuse fails here.
  * @param {string} model a REPLAY_MODELS key
+ * @param {string} [arm] a REPLAY_ARMS key
  * @returns {string}
  */
-export function modelOverrideFor(model) {
+export function modelOverrideFor(model, arm = DEFAULT_ARM) {
   const tier = REPLAY_MODELS[model]
   if (!tier) throw new Error(`unknown replay model "${model}"`)
-  const raw = REPLAY_AGENTS.map((agent) => `${agent}=${tier}`).join(',')
+  const agents = REPLAY_ARMS[arm]
+  if (!agents) throw new Error(`unknown replay arm "${arm}"`)
+  const raw = agents.map((agent) => `${agent}=${tier}`).join(',')
   parseModelOverride(raw)
   return raw
 }
@@ -249,31 +275,43 @@ export async function restoreNightInputs({ exec, worktree, sha, date, signals })
 
 /**
  * The environment the inner run gets: prod tier, the override, the night's
- * weights and the nightly's run budget. No key and no resume.
+ * weights and the nightly's run budget. No key and no resume. ONE_DESIGNER is
+ * set for that arm and removed for the other, so a value left in the shell
+ * cannot turn the control arm into the one designer.
  * @param {NodeJS.ProcessEnv} base
- * @param {{ model: string, weights: object|null }} night
+ * @param {{ model: string, arm?: string, weights: object|null }} night
  * @returns {NodeJS.ProcessEnv}
  */
-export function replayEnv(base, { model, weights }) {
+export function replayEnv(base, { model, arm = DEFAULT_ARM, weights }) {
   const env = {
     ...base,
     PIPELINE_TIER: 'prod',
-    MODEL_OVERRIDE: modelOverrideFor(model),
+    MODEL_OVERRIDE: modelOverrideFor(model, arm),
     RUN_BUDGET_MINUTES: '60',
     MOCK_MODE: 'false',
     ...weightsEnv(weights),
   }
   delete env.ANTHROPIC_API_KEY
   delete env.RESUME_HANDOFF
+  delete env.ONE_DESIGNER
+  if (arm === 'one-designer') env.ONE_DESIGNER = '1'
   return env
 }
 
 /**
  * The swarm phases a replay runs, in order. The engineer, build, gate and
  * archive phases are not on this list, which is what stops the replay.
+ * @param {string} [arm] a REPLAY_ARMS key
  */
-export async function replayPhases() {
+export async function replayPhases(arm = DEFAULT_ARM) {
   const { loadRunContext } = await import('./pipeline/context.js')
+  if (arm === 'one-designer') {
+    const { runOneDesignerPhase } = await import('./pipeline/phase-one-designer.js')
+    return [
+      ['context', loadRunContext],
+      ['one-designer', runOneDesignerPhase],
+    ]
+  }
   const { runArtDirectorPhase } = await import('./pipeline/phase-art-director.js')
   const { runMockupPhase } = await import('./pipeline/phase-mockup.js')
   return [
@@ -323,19 +361,19 @@ async function captureFirstFold360(htmlPath) {
 /**
  * The brief the downstream agents read, headed with the one-line design brief.
  * @param {object} state
- * @param {{ date: string, model: string }} meta
+ * @param {{ date: string, model: string, arm: string }} meta
  * @returns {string|null}
  */
-function briefMarkdown(state, { date, model }) {
+function briefMarkdown(state, { date, model, arm }) {
   const ad = state.ad?.result
   if (!ad) return null
   const body = state.design?.enrichedBrief ?? `## Hero Copy\n${ad.heroCopy}`
-  return `# ${date} (replay, ${model})\n\n**Design Brief:** ${ad.designBrief}\n\n${body}\n`
+  return `# ${date} (replay, ${arm}, ${model})\n\n**Design Brief:** ${ad.designBrief}\n\n${body}\n`
 }
 
 /**
  * Write what the replay made, whatever phase it reached.
- * @param {{ state: object, out: string, meta: object, root: string }} args
+ * @param {{ state: object, out: string, meta: { date: string, model: string, arm: string }, root: string }} args
  * @returns {Promise<object>} replay.json's contents
  */
 async function writeReplayOutputs({ state, out, meta, root }) {
@@ -363,9 +401,9 @@ async function writeReplayOutputs({ state, out, meta, root }) {
 
 /**
  * The replay itself, inside the worktree (`--inner`). ROOT is the worktree.
- * @param {{ date: string, model: string, out: string }} args
+ * @param {{ date: string, model: string, arm: string, out: string }} args
  */
-async function runInner({ date, model, out }) {
+async function runInner({ date, model, arm, out }) {
   const { readContext } = await import('./utils/site-context.js')
   const { resetLedger } = await import('./utils/cost-ledger.js')
   const { startTape } = await import('./utils/call-tape.js')
@@ -384,20 +422,21 @@ async function runInner({ date, model, out }) {
   )
   let error = null
   try {
-    await runReplayPhases(state)
+    await runReplayPhases(state, await replayPhases(arm))
   } catch (err) {
     error = err
   }
   const meta = {
     date,
     model,
+    arm,
     modelOverride: process.env.MODEL_OVERRIDE,
     wallMs: Date.now() - started,
     ...(error ? { error: error.message } : {}),
   }
   const summary = await writeReplayOutputs({ state, out, meta, root: ROOT })
   console.log(
-    `\n[replay] ${date} on ${model}: ${summary.calls} model call(s), $${summary.total_usd ?? 'n/a'} list price, ${(summary.wallMs / 60000).toFixed(1)} min`
+    `\n[replay] ${date}, ${arm} on ${model}: ${summary.calls} model call(s), $${summary.total_usd ?? 'n/a'} list price, ${(summary.wallMs / 60000).toFixed(1)} min`
   )
   if (error) throw error
 }
@@ -405,15 +444,15 @@ async function runInner({ date, model, out }) {
 /**
  * Run the inner replay in the worktree, its output streamed to the terminal
  * and to replay.log.
- * @param {{ exec: typeof defaultExec, worktree: string, env: NodeJS.ProcessEnv, date: string, model: string, out: string }} args
+ * @param {{ exec: typeof defaultExec, worktree: string, env: NodeJS.ProcessEnv, date: string, model: string, arm: string, out: string }} args
  */
-async function runInWorktree({ exec, worktree, env, date, model, out }) {
+async function runInWorktree({ exec, worktree, env, date, model, arm, out }) {
   const logPath = path.join(out, 'replay.log')
   const onChunk = (text) => {
     process.stdout.write(text)
     appendFileSync(logPath, text)
   }
-  const command = `node scripts/replay-mockup.js --inner --date ${date} --model ${model} --out ${JSON.stringify(out)}`
+  const command = `node scripts/replay-mockup.js --inner --date ${date} --model ${model} --arm ${arm} --out ${JSON.stringify(out)}`
   return await exec(command, { cwd: worktree, env, onChunk })
 }
 
@@ -422,6 +461,7 @@ async function runInWorktree({ exec, worktree, env, date, model, out }) {
  * @param {object} args
  * @param {string} args.date
  * @param {string} args.model a REPLAY_MODELS key
+ * @param {string} [args.arm] a REPLAY_ARMS key
  * @param {string} args.out
  * @param {boolean} [args.keep] leave the worktree behind
  * @param {typeof defaultExec} [args.exec]
@@ -433,6 +473,7 @@ async function runInWorktree({ exec, worktree, env, date, model, out }) {
 export async function runReplay({
   date,
   model,
+  arm = DEFAULT_ARM,
   out,
   keep = false,
   exec = defaultExec,
@@ -450,14 +491,24 @@ export async function runReplay({
   const sha = findNightCommit({ exec, root, date })
   const night = readNightRecord({ exec, root, sha, date })
   mkdirSync(outDir, { recursive: true })
-  console.log(`replay ${date} (${sha.slice(0, 8)}, build-${night.buildId}) on ${model} → ${outDir}`)
+  console.log(
+    `replay ${date} (${sha.slice(0, 8)}, build-${night.buildId}) ${arm} on ${model} → ${outDir}`
+  )
   const started = Date.now()
   const worktree = createWorktree({ exec, root, now, prefix: 'replay' })
   try {
     installDeps({ exec, worktree })
     await restoreNightInputs({ exec, worktree, sha, date, signals: night.signals })
-    const childEnv = replayEnv(env, { model, weights: night.weights })
-    const result = await runInWorktree({ exec, worktree, env: childEnv, date, model, out: outDir })
+    const childEnv = replayEnv(env, { model, arm, weights: night.weights })
+    const result = await runInWorktree({
+      exec,
+      worktree,
+      env: childEnv,
+      date,
+      model,
+      arm,
+      out: outDir,
+    })
     console.log(`replay wall time with setup: ${((Date.now() - started) / 60000).toFixed(1)} min`)
     return result.status === 0 ? 0 : 1
   } finally {
