@@ -1,51 +1,89 @@
 import { css } from '../../../styled-system/css'
 import { experiments, featuredProject, selectedWork } from '../../content/projects'
-import { FeatureCard } from './FeatureCard'
-import { IndexList } from './IndexList'
+import { RevealSection } from './RevealSection'
+import { SectionHead } from './SectionHead'
 
-export function WorkIndex() {
+const rows = [...(featuredProject ? [featuredProject] : []), ...selectedWork, ...experiments]
+type Row = (typeof rows)[number]
+
+function hrefFor(p: Row): string {
+  if (p.depth === 'lightweight' && p.externalUrl) return p.externalUrl
+  return `/work/${p.slug}`
+}
+
+const rowClass = css({
+  display: 'grid',
+  gridTemplateColumns: { base: 'auto minmax(0, 1fr)', lg: 'auto minmax(0, 1fr) auto' },
+  alignItems: 'center',
+  columnGap: '16px',
+  rowGap: '4px',
+  minHeight: '56px',
+  paddingBlock: '10px',
+  borderTop: '1px solid',
+  borderTopColor: 'surface',
+  color: 'text',
+  _last: { borderBottom: '1px solid', borderBottomColor: 'surface' },
+  '&:hover u': { color: 'accentAlt', textDecorationColor: 'accentAlt' },
+})
+
+function WorkRow({ p, n }: { p: Row; n: number }) {
   return (
-    <main
-      id="work"
-      className={css({
-        paddingTop: '64px',
-        paddingBottom: '40px',
-        paddingInline: 'clamp(24px, 6vw, 112px)',
-        bg: 'bgAlt',
-        '@supports (animation-timeline: view())': {
-          animationName: 'rise',
-          animationTimeline: 'view()',
-          animationRange: 'entry 0% entry 40%',
-          animationFillMode: 'both',
-        },
-      })}
-    >
-      <h2
+    <a href={hrefFor(p)} className={rowClass}>
+      <span
+        className={css({ fontFamily: 'display', fontSize: 'sm', color: 'accent', width: '2.2ch' })}
+      >
+        {String(n).padStart(2, '0')}
+      </span>
+      <span
         className={css({
           fontFamily: 'display',
-          fontWeight: 'bold',
-          fontSize: 'clamp(20px, 2.4vw, 30px)',
+          textTransform: 'uppercase',
+          fontSize: 'clamp(22px, 4vw, 40px)',
+          lineHeight: '1',
           letterSpacing: '-0.01em',
-          marginBottom: '8px',
           color: 'text',
         })}
       >
-        Client work pays the bills.
-      </h2>
-      <p
+        <u
+          className={css({
+            textDecoration: 'underline',
+            textDecorationColor: 'fieldBorder',
+            textUnderlineOffset: '4px',
+            textDecorationThickness: '2px',
+          })}
+        >
+          {p.title}
+        </u>
+      </span>
+      <span
         className={css({
-          textStyle: 'sm',
+          gridColumn: { base: '2', lg: '3' },
+          textAlign: { base: 'left', lg: 'right' },
+          fontSize: 'xs',
+          textTransform: 'uppercase',
+          letterSpacing: 'wide',
           color: 'textMuted',
-          maxWidth: '50ch',
-          marginBottom: '36px',
+          whiteSpace: 'nowrap',
         })}
       >
-        The experiments are where everything starts. Four aces, three experiments, and a pile of
-        weekend builds, each one shipped or it didn't.
-      </p>
-      {featuredProject ? <FeatureCard project={featuredProject} /> : null}
-      <IndexList kind="selected" label="Selected work" items={selectedWork} />
-      <IndexList kind="experiments" label="Experiments" items={experiments} />
-    </main>
+        {p.type} ·{' '}
+        <span className={css({ color: 'textMuted', fontVariantNumeric: 'tabular-nums' })}>
+          {p.year}
+        </span>
+      </span>
+    </a>
+  )
+}
+
+export function WorkIndex() {
+  return (
+    <RevealSection tone="alt" label="Work index">
+      <SectionHead title="The Work" sub="Selected & experiments" />
+      <div className={css({ display: 'flex', flexDirection: 'column' })}>
+        {rows.map((p, i) => (
+          <WorkRow key={p.slug} p={p} n={i + 1} />
+        ))}
+      </div>
+    </RevealSection>
   )
 }

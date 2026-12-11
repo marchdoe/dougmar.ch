@@ -4,6 +4,15 @@ import { BrandLockup } from '../components/BrandLockup'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
 
+const deck = css({
+  display: 'block',
+  fontFamily: 'display',
+  textTransform: 'uppercase',
+  fontSize: '60px',
+  lineHeight: '0.98',
+  letterSpacing: '0.01em',
+})
+
 function OgCard() {
   return (
     <div
@@ -19,61 +28,42 @@ function OgCard() {
     >
       <div
         className={css({
+          boxSizing: 'border-box',
+          position: 'relative',
           width: '1200px',
           height: '630px',
           flexShrink: '0',
           bg: 'bg',
-          padding: '64px',
-          display: 'grid',
-          gridTemplateRows: 'auto 1fr',
-          rowGap: '24px',
           color: 'text',
+          paddingTop: '64px',
+          paddingInline: '72px',
+          paddingBottom: '64px',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          alignItems: 'stretch',
         })}
       >
-        <div className={css({ color: 'text' })}>
-          <BrandLockup variant="horizontal-md" mode="original" />
+        <div className={css({ alignSelf: 'flex-start' })}>
+          <BrandLockup variant="mark-only-md" mode="original" />
         </div>
-        <div
-          className={css({
-            display: 'grid',
-            gridTemplateColumns: '300px 1fr',
-            columnGap: '48px',
-            alignItems: 'center',
-          })}
-        >
-          <div
-            aria-hidden="true"
+        <h1 className={css({ margin: '0', textAlign: 'right', fontWeight: 'normal' })}>
+          <span className={`${deck} ${css({ color: 'textFaint' })}`}>Pistons</span>
+          <span className={`${deck} ${css({ color: 'textMuted' })}`}>By</span>
+          <span
             className={css({
+              display: 'block',
               fontFamily: 'display',
-              fontStyle: 'italic',
-              fontWeight: 'light',
-              fontSize: '340px',
-              lineHeight: '0.86',
-              letterSpacing: '-0.02em',
-              color: 'accent',
-              WebkitTextFillColor: 'transparent',
-              WebkitTextStroke: '6px currentColor',
-              textAlign: 'center',
-            })}
-          >
-            4
-          </div>
-          <h1
-            className={css({
-              fontFamily: 'display',
-              fontStyle: 'italic',
-              fontWeight: 'light',
-              fontSize: '64px',
-              lineHeight: '1.08',
-              letterSpacing: '-0.01em',
+              textTransform: 'uppercase',
               color: 'text',
-              maxWidth: '660px',
-              textAlign: 'left',
+              fontSize: '140px',
+              lineHeight: '0.9',
+              letterSpacing: '-0.015em',
             })}
           >
-            Four holes in one. The scorecard is the first experiment.
-          </h1>
-        </div>
+            Seventeen
+          </span>
+        </h1>
       </div>
     </div>
   )

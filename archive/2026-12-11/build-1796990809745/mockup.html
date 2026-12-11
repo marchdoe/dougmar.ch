@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March — Pistons by seventeen.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One:wght@400&family=Rubik:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#9E1810;        /* red.700 */
+    --surface:#B92016;   /* red.600 */
+    --bgAlt:#840F09;     /* red.800 */
+    --text:#FBF3F1;      /* neutral.50 */
+    --textMuted:#F3B3A8; /* red.200 */
+    --textFaint:#E88577; /* red.300 */
+    --accent:#F2B705;    /* gold.400 */
+    --accentAlt:#FBCB4A; /* gold.300 */
+    --field:#F2B705;     /* gold.400 */
+    --fieldInk:#5C0905;  /* red.900 */
+    --fieldInkMuted:#9E1810; /* red.700 */
+    --fieldBorder:#B38200;   /* gold.600 */
+    --border:#B92016;
+    --borderStrong:#F2B705;
+    --display:'Alfa Slab One', Georgia, serif;
+    --body:'Rubik', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--body);
+    font-weight:400;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  a{color:var(--accent);text-decoration:none;transition:color .2s ease;}
+  a:hover{color:var(--accentAlt);}
+  ::selection{background:var(--accent);color:var(--fieldInk);}
+
+  .page{display:grid;grid-template-rows:auto auto auto auto;min-height:100vh;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    min-height:100vh;
+    background:var(--bg);
+    display:flex;
+    flex-direction:column;
+    padding:28px 5vw 44px;
+    overflow:hidden;
+  }
+
+  .mark{order:1;margin-bottom:20px;}
+  .mark svg{height:52px;width:auto;display:block;}
+
+  .phrase{order:2;margin:0;text-align:right;align-self:stretch;max-width:100%;}
+  .deck{
+    display:block;
+    font-family:var(--display);
+    text-transform:uppercase;
+    color:var(--textMuted);
+    font-size:clamp(26px,7.5vw,52px);
+    line-height:0.98;
+    letter-spacing:0.01em;
+  }
+  .deck.lead{color:var(--textFaint);}
+  .word{
+    display:block;
+    font-family:var(--display);
+    text-transform:uppercase;
+    color:var(--text);
+    font-size:clamp(44px,13vw,72px);
+    line-height:0.9;
+    letter-spacing:-0.015em;
+    margin-top:0.02em;
+    overflow-wrap:break-word;
+  }
+
+  .standfirst{
+    order:4;
+    text-align:right;
+    margin-top:20px;
+    font-size:clamp(17px,2.4vw,22px);
+    font-weight:500;
+    color:var(--textMuted);
+  }
+  .standfirst b{color:var(--text);font-weight:700;}
+
+  /* gold trophy plate */
+  .plate{
+    order:3;
+    margin-top:28px;
+    width:100%;
+    max-width:420px;
+    background:var(--field);
+    border:2px solid var(--fieldBorder);
+    border-radius:6px;
+    padding:22px 24px 20px;
+    color:var(--fieldInk);
+  }
+  .plate-label{
+    font-size:13px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:0.14em;
+    color:var(--fieldInkMuted);
+    margin-bottom:6px;
+  }
+  .plate-score{
+    font-family:var(--display);
+    font-size:clamp(52px,9vw,72px);
+    line-height:0.92;
+    color:var(--fieldInk);
+    letter-spacing:-0.01em;
+  }
+  .plate-teams{
+    font-size:14px;
+    font-weight:500;
+    color:var(--fieldInk);
+    margin-top:4px;
+  }
+  .plate-rule{
+    height:2px;
+    background:var(--fieldBorder);
+    margin:14px 0 12px;
+  }
+  .plate-golf{
+    font-size:14px;
+    font-weight:700;
+    color:var(--fieldInkMuted);
+  }
+  .plate-golf-names{
+    font-size:13px;
+    font-weight:500;
+    color:var(--fieldInk);
+    margin-top:2px;
+  }
+
+  /* ---------- WORK INDEX ---------- */
+  .index{
+    background:var(--bgAlt);
+    border-top:3px solid var(--borderStrong);
+    padding:clamp(40px,6vw,88px) 5vw clamp(32px,5vw,64px);
+  }
+  .index-head{
+    display:flex;
+    align-items:baseline;
+    gap:14px;
+    margin-bottom:22px;
+    flex-wrap:wrap;
+  }
+  .index-head h2{
+    font-family:var(--display);
+    text-transform:uppercase;
+    font-size:clamp(20px,3vw,30px);
+    letter-spacing:0.01em;
+    color:var(--text);
+    font-weight:400;
+  }
+  .index-head .sub{
+    font-size:13px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:0.12em;
+    color:var(--textFaint);
+  }
+  .rows{display:flex;flex-direction:column;}
+  .row{
+    display:grid;
+    grid-template-columns:auto 1fr auto;
+    align-items:center;
+    gap:12px 16px;
+    min-height:56px;
+    padding:10px 0;
+    border-top:1px solid var(--surface);
+    color:var(--text);
+  }
+  .row:last-child{border-bottom:1px solid var(--surface);}
+  .row:hover .r-title{color:var(--accentAlt);}
+  .row:hover .r-title u{text-decoration-color:var(--accentAlt);}
+  .r-num{
+    font-family:var(--display);
+    font-size:15px;
+    color:var(--accent);
+    width:2.2ch;
+  }
+  .r-title{
+    font-family:var(--display);
+    text-transform:uppercase;
+    font-size:clamp(22px,4vw,40px);
+    line-height:1;
+    letter-spacing:-0.01em;
+    color:var(--text);
+  }
+  .r-title u{
+    text-decoration:underline;
+    text-decoration-color:var(--fieldBorder);
+    text-underline-offset:4px;
+    text-decoration-thickness:2px;
+  }
+  .r-meta{
+    text-align:right;
+    font-size:12.5px;
+    font-weight:500;
+    text-transform:uppercase;
+    letter-spacing:0.08em;
+    color:var(--textMuted);
+    white-space:nowrap;
+  }
+  .r-meta .yr{color:var(--textFaint);font-variant-numeric:tabular-nums;}
+
+  /* ---------- CALLOUT SLOT ---------- */
+  .callout{
+    background:var(--surface);
+    border-top:1px solid var(--borderStrong);
+    border-bottom:1px solid var(--borderStrong);
+    padding:22px 5vw;
+    color:var(--textMuted);
+    font-size:14px;
+  }
+  .callout span{color:var(--text);font-weight:500;}
+
+  /* ---------- FOOTER DATA BAND ---------- */
+  .band{
+    background:var(--bgAlt);
+    border-top:3px solid var(--borderStrong);
+    padding:24px 5vw 28px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+  }
+  .nav{
+    list-style:none;
+    margin:0;padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:0;
+  }
+  .nav li{border-bottom:1px solid var(--surface);}
+  .nav a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    min-height:44px;
+    font-size:16px;
+    font-variant-caps:small-caps;
+    text-transform:lowercase;
+    letter-spacing:0.06em;
+    color:var(--accent);
+    font-weight:500;
+  }
+  .nav .num{
+    font-family:var(--display);
+    font-size:13px;
+    color:var(--textFaint);
+    font-variant-caps:normal;
+    letter-spacing:0;
+  }
+  .ledger{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    font-size:12.5px;
+    line-height:1.5;
+  }
+  .ledger .row2{color:var(--textFaint);}
+  .ledger .row2 b{color:var(--accent);font-weight:500;}
+  .ledger .meta{color:var(--textMuted);}
+  .ledger .meta em{font-style:italic;color:var(--text);}
+
+  /* ---------- 820 ---------- */
+  @media (min-width:820px){
+    .hero{padding:40px 6vw 64px;}
+    .row{grid-template-columns:auto minmax(0,1fr) auto;}
+    .band{
+      flex-direction:row;
+      justify-content:space-between;
+      align-items:flex-end;
+      min-height:140px;
+    }
+    .nav{flex-direction:row;gap:28px;}
+    .nav li{border-bottom:none;}
+    .ledger{align-items:flex-end;text-align:right;max-width:52ch;}
+  }
+
+  /* ---------- 1024+ : diagonal composition ---------- */
+  @media (min-width:1024px){
+    .hero{
+      display:block;
+      min-height:92vh;
+      padding:40px 6vw 72px;
+    }
+    .mark{position:absolute;top:40px;left:6vw;margin:0;}
+    .plate{
+      position:absolute;
+      top:120px;
+      left:6vw;
+      width:clamp(260px,32vw,420px);
+      max-width:420px;
+      margin:0;
+    }
+    .phrase{
+      position:absolute;
+      right:6vw;
+      bottom:150px;
+      max-width:none;
+    }
+    .word{font-size:clamp(72px,12vw,160px);}
+    .standfirst{
+      position:absolute;
+      right:6vw;
+      bottom:90px;
+      margin:0;
+    }
+    .index{padding:88px 6vw 64px;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <div class="mark">
+      <svg viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Doug March logo">
+        <title>Doug March logo</title>
+        <path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+        <path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+        <circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+        <circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+        <circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+        <circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+        <circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+        <path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+      </svg>
+    </div>
+
+    <h1 class="phrase">
+      <span class="deck lead">Pistons</span>
+      <span class="deck">By</span>
+      <span class="word">Seventeen</span>
+    </h1>
+
+    <div class="plate">
+      <div class="plate-label">Final — Detroit</div>
+      <div class="plate-score">110&ndash;93</div>
+      <div class="plate-rule"></div>
+      <div class="plate-golf">Q-School: three tied at &minus;6</div>
+      <div class="plate-golf-names">Trace &middot; Pak &middot; Dumont de Chassart</div>
+    </div>
+
+    <p class="standfirst">Said flat, the way a score is said. <b>Final: 110&ndash;93.</b></p>
+  </header>
+
+  <section class="index" aria-label="Work index">
+    <div class="index-head">
+      <h2>The Work</h2>
+      <span class="sub">Selected &amp; experiments</span>
+    </div>
+    <div class="rows">
+      <a class="row" href="#spaceman">
+        <span class="r-num">01</span>
+        <span class="r-title"><u>Spaceman</u></span>
+        <span class="r-meta">Founder · <span class="yr">2018</span></span>
+      </a>
+      <a class="row" href="#fishsticks">
+        <span class="r-num">02</span>
+        <span class="r-title"><u>FishSticks</u></span>
+        <span class="r-meta">SaaS · <span class="yr">2025</span></span>
+      </a>
+      <a class="row" href="#fifteenth-club">
+        <span class="r-num">03</span>
+        <span class="r-title"><u>15th Club</u></span>
+        <span class="r-meta">AI · <span class="yr">2025</span></span>
+      </a>
+      <a class="row" href="#dougmar-ch">
+        <span class="r-num">04</span>
+        <span class="r-title"><u>dougmar.ch</u></span>
+        <span class="r-meta">AI · <span class="yr">2026</span></span>
+      </a>
+      <a class="row" href="#teeturn">
+        <span class="r-num">05</span>
+        <span class="r-title"><u>TeeTurn</u></span>
+        <span class="r-meta">Experiment · <span class="yr">2020</span></span>
+      </a>
+      <a class="row" href="#politweets">
+        <span class="r-num">06</span>
+        <span class="r-title"><u>Politweets</u></span>
+        <span class="r-meta">Experiment · <span class="yr">2008</span></span>
+      </a>
+      <a class="row" href="#twittertale">
+        <span class="r-num">07</span>
+        <span class="r-title"><u>Twittertale</u></span>
+        <span class="r-meta">Experiment · <span class="yr">2008</span></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="callout" aria-label="Site note">
+    A portfolio by <span>Doug March</span> — design and engineering, stated plainly.
+  </section>
+
+  <footer class="band">
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a href="/work"><span class="num">01</span>work</a></li>
+        <li><a href="/about"><span class="num">02</span>about</a></li>
+        <li><a href="/contact"><span class="num">03</span>contact</a></li>
+      </ul>
+    </nav>
+    <div class="ledger">
+      <div class="row2"><b>SPY 703.50</b> &nbsp;&darr;2.93% &middot; Aldie, 38&deg;F, cloudy &middot; Dark by 4:43</div>
+      <div class="meta">Guided by Voices &middot; The War on Drugs</div>
+      <div class="meta">Don McLean, <em>&ldquo;American Pie,&rdquo;</em> 81</div>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

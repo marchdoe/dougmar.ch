@@ -1,71 +1,85 @@
 import { css } from '../../styled-system/css'
 import { identity } from '../content/about'
-import { BrandLockup } from './BrandLockup'
+import { FooterLedger } from './generated/FooterLedger'
 
-const linkClass = css({
-  fontFamily: 'body',
-  fontWeight: 'medium',
-  textStyle: 'sm',
-  textTransform: 'lowercase',
-  letterSpacing: '0.01em',
-  color: 'textMuted',
-  paddingBlock: '11px',
-  borderTopWidth: '1px',
-  borderTopStyle: 'solid',
-  borderTopColor: 'border',
-  display: 'flex',
-  alignItems: 'center',
-  minHeight: '44px',
-  _last: { borderBottomWidth: '1px', borderBottomStyle: 'solid', borderBottomColor: 'border' },
-  _hover: { color: 'accent', textDecoration: 'none' },
-})
+const links = [
+  { n: '01', label: 'work', href: '/work' },
+  { n: '02', label: 'about', href: '/about' },
+  { n: '03', label: 'contact', href: `mailto:${identity.email}` },
+]
 
 export function Sidebar() {
   return (
-    <header
+    <footer
       className={css({
-        minHeight: '120px',
+        bg: 'bgAlt',
+        borderTop: '3px solid',
+        borderTopColor: 'borderStrong',
         paddingTop: '24px',
-        paddingBottom: '18px',
-        paddingInline: 'clamp(24px, 6vw, 112px)',
+        paddingBottom: '28px',
+        paddingInline: '5vw',
         display: 'flex',
-        flexDirection: 'column',
-        alignItems: 'flex-start',
-        gap: '14px',
-        bg: 'bg',
+        flexDirection: { base: 'column', lg: 'row' },
+        justifyContent: { base: 'flex-start', lg: 'space-between' },
+        alignItems: { base: 'stretch', lg: 'flex-end' },
+        minHeight: { lg: '140px' },
+        gap: '20px',
       })}
     >
-      <a
-        href="/"
-        aria-label="Doug March, home"
-        className={css({
-          display: 'inline-flex',
-          alignItems: 'center',
-          color: 'text',
-          _hover: { color: 'text', textDecoration: 'none' },
-        })}
-      >
-        <BrandLockup variant="horizontal-md" mode="original" />
-      </a>
-      <nav
-        aria-label="Primary"
-        className={css({
-          display: { base: 'none', lg: 'flex' },
-          flexDirection: 'column',
-          width: '168px',
-          marginTop: '4px',
-        })}
-      >
-        <a href="/work" className={linkClass}>
-          work
-        </a>
-        <a href="/about" className={linkClass}>
-          about
-        </a>
-        <a href={`mailto:${identity.email}`} className={linkClass}>
-          contact
-        </a>
+      <nav aria-label="Primary">
+        <ul
+          className={css({
+            listStyle: 'none',
+            margin: '0',
+            padding: '0',
+            display: 'flex',
+            flexDirection: { base: 'column', lg: 'row' },
+            columnGap: { base: '0', lg: '28px' },
+          })}
+        >
+          {links.map((l) => (
+            <li
+              key={l.label}
+              className={css({
+                borderBottom: { base: '1px solid', lg: 'none' },
+                borderBottomColor: 'surface',
+              })}
+            >
+              <a
+                href={l.href}
+                className={css({
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '12px',
+                  minHeight: '44px',
+                  minWidth: '44px',
+                  fontSize: 'base',
+                  fontVariant: 'small-caps',
+                  textTransform: 'lowercase',
+                  letterSpacing: 'wide',
+                  color: 'accent',
+                  _hover: { color: 'accentAlt' },
+                })}
+              >
+                {/* textFaint measured under 4.5:1 on bgAlt; textMuted clears it */}
+                <span
+                  className={css({
+                    fontFamily: 'display',
+                    fontSize: 'xs',
+                    color: 'textMuted',
+                    fontVariant: 'normal',
+                    letterSpacing: 'normal',
+                  })}
+                >
+                  {l.n}
+                </span>
+                {l.label}
+              </a>
+            </li>
+          ))}
+        </ul>
       </nav>
-    </header>
+      <FooterLedger />
+    </footer>
   )
 }
