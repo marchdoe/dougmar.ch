@@ -36,6 +36,7 @@ function designerReply({ problems = '' } = {}) {
   return [
     kept.join('').trimEnd(),
     '===INTERIOR_NOTES===\nAbout and work pages carry the ground and the type.',
+    '===FORM===\nname: a scorecard\nidea: The work index reads as one round, hole by hole.',
     '===RATIONALE===\nTonight is about the round.',
     '===DESIGN_BRIEF===\nOne round, one number.',
     `===PROBLEMS===\n${problems}`,
@@ -129,6 +130,10 @@ describe('ONE_DESIGNER=1', () => {
     expect(JSON.parse(artifacts['lane.json'])).toEqual({ laneId: 'one-designer', register: 'open' })
     expect(JSON.parse(artifacts['composition.json'])).toHaveProperty('hero_object')
     expect(JSON.parse(artifacts['header.json'])).toHaveProperty('placement')
+    expect(JSON.parse(artifacts['form.json'])).toEqual({
+      name: 'a scorecard',
+      idea: 'The work index reads as one round, hole by hole.',
+    })
   })
 
   it('puts the PROBLEMS block in the trace', async () => {
@@ -239,19 +244,22 @@ describe('ONE_DESIGNER=1', () => {
 })
 
 describe('both arms', () => {
-  it('archive the same artifacts, so state.ad and state.design carry the same fields', async () => {
+  it('archive the same artifacts, plus the form only the one designer names', async () => {
     const present = (run) =>
       Object.entries(run.fakes.archive[0].artifacts)
         .filter(([, v]) => v !== null && v !== undefined)
         .map(([k]) => k)
         .sort()
     const oneDesigner = await runOneDesigner({ agents: { 'one-designer': [designerTurn(0)] } })
+    expect(oneDesigner.error).toBeNull()
+    // The fakes are shared between runs, so read this arm's list before the
+    // next run replaces it.
+    const oneDesignerArtifacts = present(oneDesigner)
     vi.unstubAllEnvs()
     const artDirector = await runSwarm()
 
-    expect(oneDesigner.error).toBeNull()
     expect(artDirector.error).toBeNull()
-    expect(present(oneDesigner)).toEqual(present(artDirector))
+    expect(oneDesignerArtifacts).toEqual([...present(artDirector), 'form.json'].sort())
   })
 })
 

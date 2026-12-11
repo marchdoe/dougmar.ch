@@ -47,7 +47,7 @@ export function isAllowedRequest(url, selfUrl) {
  * @param {{ width: number, height: number }} viewport
  * @param {string} outPath
  */
-async function captureFold(browser, fileUrl, viewport, outPath) {
+async function captureFold(browser, fileUrl, viewport, outPath, fullPath) {
   const page = await browser.newPage({ viewport })
   await page.route('**/*', (route) =>
     isAllowedRequest(route.request().url(), fileUrl) ? route.continue() : route.abort()
@@ -55,6 +55,9 @@ async function captureFold(browser, fileUrl, viewport, outPath) {
   await page.goto(fileUrl, { waitUntil: 'networkidle' })
   await page.evaluate(() => document.fonts.ready)
   await fs.writeFile(outPath, await page.screenshot({ type: 'png', fullPage: false }))
+  // The whole page too: a designer who sees only the first fold designs a
+  // poster with a list under it (the 12-10 replay said as much).
+  await fs.writeFile(fullPath, await page.screenshot({ type: 'png', fullPage: true }))
   await page.close()
 }
 
@@ -77,13 +80,15 @@ export async function renderMockup(htmlPath, outDir) {
   const fileUrl = pathToFileURL(file).href
   const widePath = path.join(dir, 'wide.png')
   const phonePath = path.join(dir, 'phone.png')
+  const wideFullPath = path.join(dir, 'wide-full.png')
+  const phoneFullPath = path.join(dir, 'phone-full.png')
   const { chromium } = await import('playwright')
   // No environment for the browser: nothing in it is the page's business.
   const browser = await chromium.launch({ headless: true, env: {} })
   try {
-    await captureFold(browser, fileUrl, WIDE, widePath)
-    await captureFold(browser, fileUrl, PHONE, phonePath)
-    return { widePath, phonePath }
+    await captureFold(browser, fileUrl, WIDE, widePath, wideFullPath)
+    await captureFold(browser, fileUrl, PHONE, phonePath, phoneFullPath)
+    return { widePath, phonePath, wideFullPath, phoneFullPath }
   } finally {
     await browser.close()
   }
@@ -109,7 +114,7 @@ export async function prepareRenderTool(workdir) {
     `const inThisFolder = (p) => fileURLToPath(new URL(p, import.meta.url))`,
     `try {`,
     `  const r = await renderMockup(inThisFolder('./mockup.html'), inThisFolder('./render'))`,
-    `  console.log(r.widePath + '\\n' + r.phonePath)`,
+    `  console.log([r.widePath, r.phonePath, r.wideFullPath, r.phoneFullPath].join('\\n'))`,
     `} catch (err) {`,
     `  console.error('render failed: ' + err.message)`,
     `  process.exit(1)`,
@@ -140,9 +145,8 @@ if (isMain(import.meta.url)) {
     process.exit(2)
   }
   try {
-    const { widePath, phonePath } = await renderMockup(htmlPath, outDir)
-    console.log(widePath)
-    console.log(phonePath)
+    const r = await renderMockup(htmlPath, outDir)
+    console.log([r.widePath, r.phonePath, r.wideFullPath, r.phoneFullPath].join('\n'))
   } catch (err) {
     console.error(`render-mockup failed: ${err.message}`)
     process.exit(1)

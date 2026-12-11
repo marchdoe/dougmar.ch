@@ -77,6 +77,7 @@ async function writeArchetype(date, archetype, { root }) {
  * @param {object} run.mobileDecl
  * @param {string|null|undefined} run.heroSource
  * @param {object} run.chosenComposition
+ * @param {{ name: string, idea: string }|null|undefined} run.form the one designer's form
  * @param {{id: string, register: string}} run.chosenLane
  * @param {{canvas_utilization_min: number|null, hero_scale: string|null, color_coverage_min: number|null}|null|undefined} run.measurablesDecl
  *   the Art Director's parsed MEASURABLES block (#456) — persisted as the
@@ -123,6 +124,8 @@ export function archiveArtifacts(run) {
     'motion-strip.jpg': captured('motionStripJpeg'),
     'hero-source.json': json({ source: run.heroSource || null }),
     'composition.json': json(run.chosenComposition),
+    // Tonight's form (same words, new form), read by the next nights' designer.
+    'form.json': run.form ? json(run.form) : null,
     // The rendered silhouette (#255). Null when the capture failed, and
     // written as nothing rather than as an empty object so the uniqueness
     // index reads "no fingerprint" instead of "an empty page".
@@ -205,6 +208,7 @@ function artifactsOf(state) {
     motionDecl: ad.motionDecl,
     heroSource: ad.result.heroSource,
     chosenComposition: ad.chosenComposition,
+    form: ad.result.form ?? null,
     chosenLane: design.chosenLane,
     measurablesDecl: ad.measurablesDecl,
     mockupMeasurableRounds: state.mockupMeasurableRounds,

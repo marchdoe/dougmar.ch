@@ -36,12 +36,12 @@ import { formatSemanticContractForArtDirector } from '../utils/semantic-contract
 import { formatClientMarksForPrompt, readClientMarkSources } from '../utils/client-marks.js'
 import { formatPrecheckForDesigner, precheckMadeProgress } from '../utils/mockup-precheck.js'
 import { formatTuple } from '../utils/composition-grammar.js'
+import { formatRecentForms, readCopyDeck, readRecentForms } from '../utils/page-form.js'
 import {
   logDeclarations,
   parseDeclarations,
   resolveChassis,
   settleCodegen,
-  settleFreshHero,
   validateCodegen,
   warnOnColorScheme,
   writeBriefArtifact,
@@ -85,7 +85,7 @@ function reaskContext({ reason }) {
  * @returns {Promise<(extra: object) => ReturnType<typeof runOneDesigner>>}
  */
 async function prepareOneDesigner(state, folder) {
-  const { root, signals, contentSummary, boundaryId } = state
+  const { root, signals, contentSummary, boundaryId, today } = state
   const systemPrompt = assembleOneDesignerSystemPrompt(
     await loadPrompt('one-designer.md', { root }),
     {
@@ -109,7 +109,11 @@ async function prepareOneDesigner(state, folder) {
     voiceBlock: state.inputs.voiceBlock,
     recentRatings: state.inputs.recentRatings,
     unslopRef: await loadPrompt('unslop.md', { root }),
-    recentHeroes: state.inputs.recentHeroes,
+    copyDeck: readCopyDeck(),
+    recentForms: formatRecentForms(
+      readRecentForms(path.join(root, 'archive'), { before: today }),
+      boundaryId
+    ),
     folderImages: formatFolderImages(folder),
     systemPrompt,
     workdir: folder.dir,
@@ -215,7 +219,10 @@ async function applyReply(state, result) {
  * @returns {Promise<object>} the settled reply
  */
 async function settleReply(state, ask, result) {
-  const fresh = await settleFreshHero(state, ask, result)
+  // The h1 is Doug's name every night (same words, new form), so the hero
+  // repeat check, which rejects a line used in the last 30 days, does not
+  // apply. Tonight's form, not its words, is what must differ.
+  const fresh = result
   await applyReply(state, fresh)
   const settled = await settleCodegen(state, ask, fresh, resolveChassis(fresh.chassisId))
   // settleCodegen's retry wrote the new reply's preset with the first reply's
@@ -376,6 +383,7 @@ function traceDesigner(state, result, rounds, t0) {
       specLength: result.visualSpec.length,
       mockupLength: result.mockupHtml.length,
       problems: result.problems.slice(0, 2000),
+      form: result.form,
     },
     durationMs: Date.now() - t0,
   })
