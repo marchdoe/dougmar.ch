@@ -112,6 +112,11 @@ describe('prompt sources do not spell the phone width out', () => {
       why: 'degrees of hue, not pixels',
     },
     {
+      file: 'one-designer.md',
+      line: '"primary_hue": { "h": <0-360>',
+      why: 'degrees of hue, not pixels',
+    },
+    {
       file: 'impeccable/reference/color-and-contrast.md',
       line: 'hue is 0-360',
       why: 'degrees of hue, in a vendored file',
@@ -286,6 +291,11 @@ describe('prompt sources do not state a type-size floor as a number', () => {
       file: 'art-director.md',
       line: 'measures all text under 24px (18.66px bold)',
       why: 'the same large-text size, in the contrast gate',
+    },
+    {
+      file: 'one-designer.md',
+      line: 'Text under 24px (18.66px bold) needs 4.5:1',
+      why: 'the WCAG large-text size, in the contrast limit',
     },
     {
       file: 'brand-contract.md',

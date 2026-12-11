@@ -50,7 +50,8 @@
  * trial — see models.js). It does not reach callVisionAgent: the engineer
  * runs the CLI path, and callAgent() in design-agents.js spreads this whole
  * object into callClaudeCLI's options, which turns `effort` into a plain
- * `--effort <level>` CLI flag. No other agent carries this key.
+ * `--effort <level>` CLI flag. The one designer carries it too, at the same
+ * level.
  */
 export const AGENT_BUDGETS = {
   // 25 min hard cap — the AD has run 8-17 min of extended thinking.
@@ -60,6 +61,16 @@ export const AGENT_BUDGETS = {
   'react-engineer': { timeoutMs: 1_800_000, stallTimeoutMs: 480_000, effort: 'high' },
   'mockup-critic': { timeoutMs: 600_000, stallTimeoutMs: 300_000, maxTokens: 16_000 },
   'screenshot-critic': { timeoutMs: 600_000, stallTimeoutMs: 300_000, maxTokens: 32_000 },
+  // Plan 14's one designer does the Art Director's and the mockup loop's work
+  // in one call: it writes the page, renders it, looks and revises. Its prompt
+  // asks for about 25 minutes (ONE_DESIGNER_WORK_MIN in agents/one-designer.js);
+  // the cap leaves room past that, and the turn cap bounds the tool loop.
+  'one-designer': {
+    timeoutMs: 2_400_000,
+    stallTimeoutMs: 480_000,
+    effort: 'high',
+    maxTurns: 60,
+  },
 }
 
 /** The call defaults when an agent is not in the table above. */

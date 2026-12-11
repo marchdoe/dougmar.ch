@@ -32,7 +32,12 @@ import { recordUsage } from './cost-ledger.js'
 import { modelFor } from './models.js'
 
 /** The agents whose responses are kept: every paid call before the engineer. */
-export const TAPED_AGENTS = Object.freeze(['art-director', 'mockup-designer', 'mockup-critic'])
+export const TAPED_AGENTS = Object.freeze([
+  'art-director',
+  'mockup-designer',
+  'mockup-critic',
+  'one-designer',
+])
 
 /**
  * @typedef {{ agent: string, text: string, channel: string }} TapeEntry
@@ -119,7 +124,11 @@ function bookReplay(agentName) {
  * @param {string} agentName
  * @param {string} systemPrompt
  * @param {string} promptText
- * @param {object} [options] as `callClaudeCLI`
+ * @param {object} [options] as `callClaudeCLI`, plus `complete`
+ * @param {(text: string) => Promise<string>} [options.complete] turns a live
+ *   reply into the text that is kept and returned. The one designer writes
+ *   `mockup.html` to its folder instead of into its reply, and a replay has no
+ *   folder, so the file is added to the text here and the tape holds both.
  * @returns {Promise<string>}
  */
 export async function callTapedCLI(agentName, systemPrompt, promptText, options = {}) {
@@ -130,7 +139,9 @@ export async function callTapedCLI(agentName, systemPrompt, promptText, options 
     recorded.push(replay)
     return replay.text
   }
-  const text = await callClaudeCLI(agentName, systemPrompt, promptText, options)
+  const { complete, ...cliOptions } = options
+  const reply = await callClaudeCLI(agentName, systemPrompt, promptText, cliOptions)
+  const text = complete ? await complete(reply) : reply
   recorded.push({ agent: agentName, text, channel: 'cli' })
   return text
 }
