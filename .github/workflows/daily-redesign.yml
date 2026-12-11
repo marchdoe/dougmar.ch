@@ -238,7 +238,8 @@ jobs:
         # 2.1.94+, PR #40) sent the legacy thinking.type=enabled param, which
         # claude-opus-4-8 rejects with a 400 — this broke every scheduled run
         # after the explicit-model-ID change (066e703) merged. Current CLIs
-        # send adaptive thinking. Verify bumps with a workflow_dispatch dry run.
+        # send adaptive thinking. Verify bumps with a workflow_dispatch dry run,
+        # and run designer-tool-check.yml with the new version too.
         #
         # No --ignore-scripts: 2.1.207 and later install, then `claude --version` exits 1
         # with "native binary not installed". The package's postinstall is what
