@@ -40,6 +40,7 @@ const {
   dateReferencesHeader,
   findNightCommit,
   modelOverrideFor,
+  overlayPriorNights,
   parseReplayArgs,
   replayPhases,
   readNightRecord,
@@ -73,9 +74,16 @@ describe('parseReplayArgs', () => {
       model: 'opus-5-5',
       arm: 'art-director',
       out: 'x',
+      priors: [],
       keep: true,
       inner: false,
     })
+  })
+
+  it('reads every --prior, and refuses one with no directory', () => {
+    const args = ['--date', NIGHT, '--model', 'opus-5-5', '--out', 'x']
+    expect(parseReplayArgs([...args, '--prior', 'a', '--prior', 'b']).priors).toEqual(['a', 'b'])
+    expect(() => parseReplayArgs([...args, '--prior', '--keep'])).toThrow(/--prior/)
   })
 
   it('reads --arm, and refuses an arm it does not know', () => {
@@ -330,5 +338,48 @@ describe('runReplay refusals', () => {
     } finally {
       error.mockRestore()
     }
+  })
+})
+
+describe('standing earlier replays in for shipped nights', () => {
+  let worktree
+  let prior
+  beforeEach(() => {
+    worktree = mkdtempSync(path.join(tmpdir(), 'overlay-wt-'))
+    prior = mkdtempSync(path.join(tmpdir(), 'overlay-prior-'))
+    const build = path.join(worktree, 'archive', '2026-01-02', 'build-1')
+    mkdirSync(build, { recursive: true })
+    writeFileSync(path.join(build, 'screenshot.png'), 'shipped')
+    writeFileSync(
+      path.join(worktree, 'archive', '2026-01-02', 'record.json'),
+      JSON.stringify({ date: '2026-01-02', hero: { copy: 'shipped line', source: 'x' } })
+    )
+    writeFileSync(
+      path.join(prior, 'replay.json'),
+      JSON.stringify({ date: '2026-01-02', hero: 'replayed line' })
+    )
+    writeFileSync(path.join(prior, 'mockup-1440.png'), 'replayed')
+    writeFileSync(path.join(prior, 'mockup-360-filmstrip.jpg'), 'strip')
+  })
+  afterEach(() => {
+    rmSync(worktree, { recursive: true, force: true })
+    rmSync(prior, { recursive: true, force: true })
+  })
+
+  it("puts the replay's line and pictures where the night's own were", () => {
+    expect(overlayPriorNights({ worktree, priors: [prior], date: '2026-01-03' })).toEqual([
+      '2026-01-02',
+    ])
+    const night = path.join(worktree, 'archive', '2026-01-02')
+    const record = JSON.parse(readFileSync(path.join(night, 'record.json'), 'utf8'))
+    expect(record.hero).toEqual({ copy: 'replayed line', source: 'x' })
+    expect(readFileSync(path.join(night, 'build-1', 'screenshot.png'), 'utf8')).toBe('replayed')
+    expect(readFileSync(path.join(night, 'build-1', 'screenshot-mobile.jpg'), 'utf8')).toBe('strip')
+  })
+
+  it('refuses a replay that is not before the night', () => {
+    expect(() => overlayPriorNights({ worktree, priors: [prior], date: '2026-01-02' })).toThrow(
+      /not a night before/
+    )
   })
 })
