@@ -113,6 +113,19 @@ const PROTECTED_DIRS = ['signals', 'archive', 'public']
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/
 
 /**
+ * Every `--prior <dir>` in order. Throws on a `--prior` with no directory.
+ * @param {string[]} argv
+ * @returns {string[]}
+ */
+function readPriors(argv) {
+  const priors = argv.flatMap((flag, i) => (flag === '--prior' ? [argv[i + 1]] : []))
+  if (priors.some((p) => !p || p.startsWith('--'))) {
+    throw new Error('--prior needs a replay directory')
+  }
+  return priors
+}
+
+/**
  * The flags, checked. Throws on anything missing or unknown.
  * @param {string[]} argv
  * @returns {{ date: string, model: string, arm: string, out: string, priors: string[], keep: boolean, inner: boolean }}
@@ -134,9 +147,7 @@ export function parseReplayArgs(argv) {
     throw new Error(`--arm must be one of ${Object.keys(REPLAY_ARMS).join(', ')}`)
   }
   if (!out) throw new Error('--out <dir> is required')
-  const priors = argv.flatMap((flag, i) => (flag === '--prior' ? [argv[i + 1]] : []))
-  if (priors.some((p) => !p || p.startsWith('--')))
-    throw new Error('--prior needs a replay directory')
+  const priors = readPriors(argv)
   return {
     date,
     model,
@@ -425,6 +436,22 @@ function briefMarkdown(state, { date, model, arm }) {
 }
 
 /**
+ * replay.json: the run's facts, the hero line it settled on, and the ledger's totals.
+ * @param {object} meta
+ * @param {object} state
+ * @param {{ calls: number, total_usd: number|null, retries: number }} cost
+ */
+function replaySummary(meta, state, cost) {
+  return {
+    ...meta,
+    hero: state.ad?.result?.heroCopy ?? null,
+    calls: cost.calls,
+    total_usd: cost.total_usd,
+    retries: cost.retries,
+  }
+}
+
+/**
  * Write what the replay made, whatever phase it reached.
  * @param {{ state: object, out: string, meta: { date: string, model: string, arm: string }, root: string }} args
  * @returns {Promise<object>} replay.json's contents
@@ -447,13 +474,7 @@ async function writeReplayOutputs({ state, out, meta, root }) {
   put('trace.json', state.trace?.toJSON())
   const cost = summarizeLedger()
   put('cost.json', JSON.stringify(cost, null, 2))
-  const summary = {
-    ...meta,
-    hero: state.ad?.result?.heroCopy ?? null,
-    calls: cost.calls,
-    total_usd: cost.total_usd,
-    retries: cost.retries,
-  }
+  const summary = replaySummary(meta, state, cost)
   put('replay.json', JSON.stringify(summary, null, 2))
   return summary
 }
