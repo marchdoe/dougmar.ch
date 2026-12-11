@@ -25,6 +25,9 @@ vi.mock('../../scripts/pipeline/phase-art-director.js', () => ({
   runArtDirectorPhase: phase('art-director'),
 }))
 vi.mock('../../scripts/pipeline/phase-mockup.js', () => ({ runMockupPhase: phase('mockup') }))
+vi.mock('../../scripts/pipeline/phase-one-designer.js', () => ({
+  runOneDesignerPhase: phase('one-designer'),
+}))
 vi.mock('../../scripts/pipeline/phase-engineer.js', () => ({
   runEngineerPhase: phase('engineer'),
 }))
@@ -38,6 +41,7 @@ const {
   findNightCommit,
   modelOverrideFor,
   parseReplayArgs,
+  replayPhases,
   readNightRecord,
   replayEnv,
   restoreNightInputs,
@@ -64,7 +68,22 @@ describe('parseReplayArgs', () => {
   it('reads the three flags and --keep', () => {
     expect(
       parseReplayArgs(['--date', NIGHT, '--model', 'opus-5-5', '--out', 'x', '--keep'])
-    ).toEqual({ date: NIGHT, model: 'opus-5-5', out: 'x', keep: true, inner: false })
+    ).toEqual({
+      date: NIGHT,
+      model: 'opus-5-5',
+      arm: 'art-director',
+      out: 'x',
+      keep: true,
+      inner: false,
+    })
+  })
+
+  it('reads --arm, and refuses an arm it does not know', () => {
+    const args = ['--date', NIGHT, '--model', 'opus-5-5', '--out', 'x']
+    expect(parseReplayArgs([...args, '--arm', 'one-designer']).arm).toBe('one-designer')
+    expect(() => parseReplayArgs([...args, '--arm', 'lane'])).toThrow(
+      /--arm must be one of art-director, one-designer/
+    )
   })
 
   it('refuses a bad date, an unknown model and a missing --out', () => {
@@ -102,6 +121,19 @@ describe('the model override', () => {
     expect(env.PATH).toBe('/bin')
     expect(env).not.toHaveProperty('ANTHROPIC_API_KEY')
     expect(env).not.toHaveProperty('RESUME_HANDOFF')
+  })
+
+  it('moves only the one designer on that arm', () => {
+    expect(modelOverrideFor('opus-5-5', 'one-designer')).toBe('one-designer=opus-5-5')
+  })
+
+  it('switches the one designer on for its arm and off for the other', () => {
+    const night = { model: 'opus-5-5', weights: null }
+    const stray = { PATH: '/bin', ONE_DESIGNER: '1' }
+    expect(replayEnv(stray, night)).not.toHaveProperty('ONE_DESIGNER')
+    const arm = replayEnv({ PATH: '/bin' }, { ...night, arm: 'one-designer' })
+    expect(arm.ONE_DESIGNER).toBe('1')
+    expect(arm.MODEL_OVERRIDE).toBe('one-designer=opus-5-5')
   })
 
   it('leaves a weight the night did not record unset', () => {
@@ -246,6 +278,16 @@ describe('stopping before the engineer', () => {
       log.mockRestore()
     }
     expect(phaseCalls).toEqual(['context', 'art-director', 'mockup'])
+  })
+
+  it('runs the context and one designer phases on that arm, and nothing after them', async () => {
+    const log = vi.spyOn(console, 'log').mockImplementation(() => {})
+    try {
+      await runReplayPhases({}, await replayPhases('one-designer'))
+    } finally {
+      log.mockRestore()
+    }
+    expect(phaseCalls).toEqual(['context', 'one-designer'])
   })
 })
 
