@@ -66,6 +66,7 @@ const LABELS: Record<string, string> = {
   'design-director': 'Design Director',
   'token-designer': 'Token Designer',
   'unified-designer': 'Unified Designer',
+  'one-designer': 'Designer',
   'surface-gate': 'Surface gate',
   'build-validation': 'Build',
 }
@@ -81,6 +82,8 @@ const AGENTS = new Set([
   'design-director',
   'token-designer',
   'unified-designer',
+  // Version 2 (Plan 14): one agent in place of the Art Director and the mockup loop.
+  'one-designer',
 ])
 
 const titleCase = (name: string): string =>
