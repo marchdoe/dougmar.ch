@@ -376,6 +376,15 @@ describe('the pipeline map page (#737)', () => {
       expect(readFileSync(out, 'utf8')).toContain('Content-Security-Policy')
     })
 
+    it("pins version 1's frozen map page, rendered from the same template", () => {
+      const out = join(root, 'dist', 'client', 'pipeline-map', 'v1', 'index.html')
+      mkdirSync(dirname(out), { recursive: true })
+      writeFileSync(out, readFileSync(join('public', 'pipeline-map', 'v1', 'index.html'), 'utf8'))
+      const result = pinBuildOutput({ root })
+      expect(result.success).toBe(true)
+      expect(readFileSync(out, 'utf8')).toContain('Content-Security-Policy')
+    })
+
     it('refuses the same scripts on any other page', () => {
       const out = join(root, 'dist', 'client', 'elsewhere', 'index.html')
       mkdirSync(dirname(out), { recursive: true })

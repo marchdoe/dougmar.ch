@@ -18,6 +18,7 @@ import {
   swatchFor,
 } from '../lib/archive-calendar'
 import { loadArchiveIndex } from '../lib/archive-data'
+import { pipelineVersionIds, pipelineVersionInfo } from '../content/versions'
 import { css } from '../../styled-system/css'
 import type { ArchiveIndexEntry } from '../types/archive-record'
 import { CANONICAL_ORIGIN } from '../../shared/site-origin.js'
@@ -107,6 +108,12 @@ const standfirst = css({
   marginTop: '18px',
   lineHeight: '1.7',
   maxWidth: '58ch',
+})
+
+const versionLink = css({
+  color: 'inherit',
+  textDecoration: 'underline',
+  textUnderlineOffset: '0.2em',
 })
 
 const bar = css({
@@ -327,6 +334,35 @@ function hueVars(entry: ArchiveIndexEntry) {
   return { '--day': swatchFor(entry), '--ink': inkFor(entry) } as React.CSSProperties
 }
 
+/**
+ * How many of the designs each pipeline version made, with the white paper
+ * that explains it (Spec 14 item 25). A version with no nights yet is left out.
+ */
+function VersionCounts({ entries }: { entries: ArchiveIndexEntry[] }) {
+  const counted = pipelineVersionIds
+    .map((id) => ({
+      id,
+      info: pipelineVersionInfo(id),
+      count: entries.filter((e) => e.pipelineVersion === id).length,
+    }))
+    .filter((v) => v.info && v.count > 0)
+  if (counted.length === 0) return null
+  return (
+    <p className={standfirst} data-archive-versions="">
+      {counted.map((v, i) => (
+        <span key={v.id}>
+          {i > 0 ? ' ' : null}
+          {v.info?.label} made {v.count}.{' '}
+          <a href={v.info?.paper} className={versionLink}>
+            {v.id === 'v1' ? 'How it worked' : 'How it works'}
+          </a>
+          .
+        </span>
+      ))}
+    </p>
+  )
+}
+
 function ArchivePage() {
   const [entries, setEntries] = useState<ArchiveIndexEntry[]>([])
   // Three states, not two. `loaded` alone could not tell "the archive is
@@ -376,6 +412,7 @@ function ArchivePage() {
             around.
           </p>
         ) : null}
+        <VersionCounts entries={sorted} />
       </header>
 
       {!loaded ? null : status === 'error' ? (

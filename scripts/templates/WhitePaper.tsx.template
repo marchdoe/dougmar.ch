@@ -72,6 +72,32 @@ function ProcessMapNote({ note }: { note: ProcessMap | undefined }) {
   )
 }
 
+type Versions = NonNullable<(typeof projects)[number]['versions']>
+
+/** What changed since the last pipeline version, with links to its frozen papers. */
+function VersionsSection({ versions }: { versions: Versions | undefined }) {
+  if (!versions) return null
+  return (
+    <section className={sectionClass} aria-labelledby="wp-versions">
+      <h2 id="wp-versions" className={sideHeadClass}>
+        {versions.heading}
+      </h2>
+      <div>
+        <p className={proseClass}>{versions.text}</p>
+        <ul className={plainListClass}>
+          {versions.links.map((link) => (
+            <li key={link.href} className={referenceClass}>
+              <a href={link.href} className={linkClass}>
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )
+}
+
 export function WhitePaper() {
   const paper = projects.find((p) => p.slug === WHITE_PAPER_SLUG)
   if (!paper) return null
@@ -133,6 +159,8 @@ export function WhitePaper() {
           <p className={proseClass}>{paper.approach}</p>
         </section>
       )}
+
+      <VersionsSection versions={paper.versions} />
 
       {paper.process && paper.process.length > 0 && (
         <section className={sectionClass} aria-labelledby="wp-process">

@@ -111,7 +111,13 @@ describe('the pipeline map route, in dev and on Vercel', () => {
       expect(res.writeHead, url).toHaveBeenCalledWith(200, expect.anything())
       expect(next).not.toHaveBeenCalled()
     }
-    for (const url of ['/pipeline-map-x', '/about', '/archive/']) {
+    for (const url of ['/pipeline-map/v1', '/pipeline-map/v1/']) {
+      const res = { writeHead: vi.fn(), end: vi.fn() }
+      mw({ url } as never, res as never, vi.fn())
+      expect(res.writeHead, url).toHaveBeenCalledWith(200, expect.anything())
+      expect(String(res.end.mock.calls[0][0]), url).toContain('version 1')
+    }
+    for (const url of ['/pipeline-map-x', '/pipeline-map/v2', '/about', '/archive/']) {
       const next = vi.fn()
       mw({ url } as never, { writeHead: vi.fn(), end: vi.fn() } as never, next)
       expect(next, url).toHaveBeenCalled()

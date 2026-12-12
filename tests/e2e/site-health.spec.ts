@@ -123,17 +123,22 @@ test.describe('site health — the white paper holds its layout', () => {
       'Problem',
       'Constraints',
       'Approach',
+      'What changed in version 2',
       'Process',
       'Decisions',
       'Outcome',
       'References',
       'Built with',
     ])
-    await expect(paper.locator('ol > li')).toHaveCount(8)
+    // Version 2's steps: signals, designer, precheck, engineer, build, critic, archive.
+    await expect(paper.locator('ol > li')).toHaveCount(7)
     await expect(paper.locator('ol > li h3').first()).toHaveText('Signals')
     await expect(paper.locator('ol > li h3').last()).toHaveText('Archive')
     await expect(paper.locator('a[href^="https://chadfowler.com/"]')).toHaveCount(3)
     await expect(paper.locator('a[href="/pipeline-map/"]')).toHaveCount(1)
+    // Version 1's paper and map, frozen (Spec 14 item 25).
+    await expect(paper.locator('a[href="/archive/2026-12-11/work/dougmar-ch.html"]')).toHaveCount(1)
+    await expect(paper.locator('a[href="/pipeline-map/v1/"]')).toHaveCount(1)
 
     // The title stays the route's, and there is one of it.
     await expect(page.locator('h1')).toHaveCount(1)
@@ -973,8 +978,14 @@ test.describe('site health — the pipeline map (#738)', () => {
     expect(errors.filter((e) => !/fonts\.(googleapis|gstatic)\.com|ERR_/.test(e))).toEqual([])
   })
 
-  test('the root view draws 13 nodes', async ({ page }) => {
+  test('the root view draws 12 nodes', async ({ page }) => {
     await page.goto('/pipeline-map/')
+    await expect(page.locator('svg.map-svg .node')).toHaveCount(12)
+  })
+
+  test("version 1's frozen map still draws its 13", async ({ page }) => {
+    await page.goto('/pipeline-map/v1/')
+    await expect(page).toHaveTitle(/version 1/)
     await expect(page.locator('svg.map-svg .node')).toHaveCount(13)
   })
 

@@ -10,12 +10,15 @@ import type { Plugin } from 'vite'
 // 307s the slashed form to the slash-less one and then hands it to the SPA, so
 // without this the page is only reachable in production.
 
-const MAP_URL = /^\/pipeline-map\/?$/
+// /pipeline-map/v1/ is version 1's map, frozen (Spec 14 item 25).
+const MAP_URL = /^\/pipeline-map(\/v1)?\/?$/
 
 export function pipelineMapMiddleware(roots: string[]) {
   return (req: IncomingMessage, res: ServerResponse, next: () => void) => {
-    if (!MAP_URL.test((req.url ?? '').split('?')[0])) return next()
-    const page = roots.map((r) => resolve(r, 'index.html')).find((p) => existsSync(p))
+    const match = MAP_URL.exec((req.url ?? '').split('?')[0])
+    if (!match) return next()
+    const file = match[1] ? 'v1/index.html' : 'index.html'
+    const page = roots.map((r) => resolve(r, file)).find((p) => existsSync(p))
     if (!page) return next()
     res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' })
     return res.end(readFileSync(page))

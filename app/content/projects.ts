@@ -103,7 +103,7 @@ export const projects: Project[] = [
       'Every run costs tokens, so anything decidable by arithmetic should not be decided by a model.',
     ],
     approach:
-      "Each morning a pipeline of Claude agents rebuilds the site from nothing. An art director reads the day's signals and writes a specification: a composition drawn from eight independent axes, a type and colour scale, the hero line, and whether the page carries a shell at all. A mockup designer renders that specification at full fidelity, an engineer rebuilds it as the real site, and two separate critics can send any of it back. What the agents may touch is enumerated in a list. The content files, this sentence included, are refused at the write layer.",
+      'Each morning a Claude agent designs the site from nothing. It gets the same words every night: my name, my role, a short statement and the list of my work. Its job is to find a new way to show them. It names the form it will use, builds the page as one HTML file, screenshots it at desktop and phone width, and changes it until it would show it to me. An engineer rebuilds that page as the real site, and code and a critic check the result. What the agents may touch is enumerated in a list. The content files, this sentence included, are refused at the write layer.',
     process: [
       {
         phase: 'Signals',
@@ -111,19 +111,14 @@ export const projects: Project[] = [
         produces: "The day's raw material",
       },
       {
-        phase: 'Art Director',
-        does: 'Picks a composition from eight axes rather than a named layout, sets the tokens, writes the hero line, declares the shell.',
-        produces: 'A specification',
+        phase: 'Designer',
+        does: "Looks at the last two weeks of pages and my best nights, picks a form none of them used, and builds the day's design as one self-contained HTML file. It screenshots its own page and revises it.",
+        produces: 'A mockup and its form',
       },
       {
-        phase: 'Mockup Designer',
-        does: "Builds the day's design as one self-contained HTML file, at full fidelity, before any React exists.",
-        produces: 'A mockup',
-      },
-      {
-        phase: 'Mockup critic',
-        does: 'Judges the mockup on its own terms and can demand a revision.',
-        produces: 'A verdict',
+        phase: 'Precheck',
+        does: 'Measures the mockup for contrast, clipped text, tap targets and type size, and sends it back with the numbers.',
+        produces: 'A measured page',
       },
       {
         phase: 'React Engineer',
@@ -142,7 +137,7 @@ export const projects: Project[] = [
       },
       {
         phase: 'Archive',
-        does: 'Seals the day into the wayback machine, writes its record, and scores it against the previous seven builds.',
+        does: 'Seals the day into the wayback machine, writes its record and its form, and scores it against the previous seven builds.',
         produces: 'Provenance',
       },
     ],
@@ -151,10 +146,22 @@ export const projects: Project[] = [
       linkLabel: 'Open the pipeline map',
       href: '/pipeline-map/',
     },
+    versions: {
+      heading: 'What changed in version 2',
+      text: 'Version 1 ran from 12 March to 11 December 2026. An art director wrote a specification, a mockup designer drew it, a critic sent it back, and then the engineer built it. On 12 December one designer replaced the first three, and the words on the home page stopped changing. The version 1 white paper and map are kept as they were.',
+      links: [
+        { label: 'Version 1 white paper', href: '/archive/2026-12-11/work/dougmar-ch.html' },
+        { label: 'Version 1 pipeline map', href: '/pipeline-map/v1/' },
+      ],
+    },
     decisions: [
       {
-        decision: 'A composition grammar instead of named layouts',
-        why: 'Eight named archetypes became a cage. The model kept reaching for the same three. Replacing the names with eight independent axes removed the vocabulary that was causing the repetition.',
+        decision: 'One designer instead of a committee',
+        why: 'For months an art director chose from menus and a second agent drew what it was told. Every night picked something different from the menus, and the pages still came out the same. One agent that decides, builds and looks at its own page won five of six nights in a blind vote against that pipeline.',
+      },
+      {
+        decision: 'The same words every night',
+        why: 'Even one designer kept writing a new slogan and building a poster around it. Fixing the words moved the variety into the form. The six test nights came out as a Gantt chart, a record sleeve, a chip datasheet, a card catalogue, a golf scorecard and a shelf of books.',
       },
       {
         decision: 'The uniqueness score is arithmetic, not a model',
