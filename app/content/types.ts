@@ -37,6 +37,8 @@ export type Project = {
   process?: { phase: string; does: string; produces: string }[]
   /** A pointer from the process section to a page that draws it. */
   processMap?: { text: string; linkLabel: string; href: string }
+  /** How this version differs from the last, with links to the earlier version's papers. */
+  versions?: { heading: string; text: string; links: { label: string; href: string }[] }
   /** The forks that were live, and what settled them. */
   decisions?: { decision: string; why: string }[]
   /** External lineage worth reading. */

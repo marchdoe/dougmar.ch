@@ -275,6 +275,13 @@ describe('<WhitePaper>', () => {
   it('links every reference, and leaves the h1 to the route', () => {
     for (const ref of paper.references) expect(html).toContain(`href="${ref.url}"`)
     expect(html).not.toContain('<h1')
-    expect(html.match(/<h2/g)).toHaveLength(8)
+    // Eight sections plus "What changed in version 2" (Spec 14 item 25).
+    expect(html.match(/<h2/g)).toHaveLength(9)
+  })
+
+  it('links the frozen version 1 paper and map', () => {
+    expect(html).toContain('What changed in version 2')
+    expect(html).toContain('href="/archive/2026-12-11/work/dougmar-ch.html"')
+    expect(html).toContain('href="/pipeline-map/v1/"')
   })
 })

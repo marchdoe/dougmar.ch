@@ -1,8 +1,8 @@
 {
- "title": "dougmar.ch nightly pipeline",
+ "title": "dougmar.ch nightly pipeline, version 2",
  "pack": "dougmar.ch",
- "branch": "main @ 91b0d8db",
- "basis": "91b0d8db02510298b7985c5ca85aadddd68cb35c",
+ "branch": "docs/version-2-explainers @ 92bf2684",
+ "basis": "92bf26841e1add18c3fe4994174db5840caf3a9e",
  "sourcesBase": "",
  "kinds": {
   "agent": "a model call",
@@ -42,7 +42,7 @@
    "kind": "workflow",
    "what": "The job that holds the paid work: install, test main, collect inputs, run [[daily-redesign-js]], then the [[render-gate]] and staging. 80-minute job timeout; `RUN_BUDGET_MINUTES=60` is the pipeline's own deadline.",
    "when": "After [[guard-job]] sets `run=true`.",
-   "how": "Steps in order: checkout, pnpm install, Playwright chromium (cached by version), `claude` CLI pinned to 2.1.280, [[main-red-check]], [[collect-ratings]], [[collect-signals]], [[collect-references]], [[prior-attempts]], resume steps if any, the pipeline, render check, stage, upload. Env `SHIP_GATE=lenient`; `WEIGHT_SIGNALS`, `WEIGHT_INSPIRATION`, `WEIGHT_RATINGS` default to 5 and `WEIGHT_RISK` to empty.",
+   "how": "Steps in order: checkout, pnpm install, Playwright chromium (cached by version), `claude` CLI pinned to 2.1.280, [[main-red-check]], [[collect-ratings]], [[collect-signals]], [[collect-references]], [[prior-attempts]], resume steps if any, the pipeline, render check, stage, upload. Env `SHIP_GATE=lenient` and `ONE_DESIGNER=1` (version 2; deleting that line goes back to version 1); `WEIGHT_SIGNALS`, `WEIGHT_INSPIRATION`, `WEIGHT_RATINGS` default to 5 and `WEIGHT_RISK` to empty.",
    "source": [
     ".github/workflows/daily-redesign.yml"
    ]
@@ -133,7 +133,7 @@
    "kind": "script",
    "what": "Harvests the owner's rating comments from open `daily-rating` issues into `archive/<date>/rating-<ts>.json` and closes each harvested issue.",
    "when": "First data step in [[redesign-job]]; needs `GH_TOKEN`, never fails the run.",
-   "how": "Only comments from OWNER, MEMBER or COLLABORATOR count, and the issue itself must be opened by a known account, because comment text reaches the Art Director prompt. Grade A or B ratings promote the screenshot into `references/`.",
+   "how": "Only comments from OWNER, MEMBER or COLLABORATOR count, and the issue itself must be opened by a known account, because comment text reaches the designer's prompt. Grade A or B ratings promote the screenshot into `references/`.",
    "source": [
     "scripts/collect-ratings.js"
    ]
@@ -155,11 +155,12 @@
    "id": "collect-references",
    "label": "collect-references.js",
    "kind": "script",
-   "what": "Writes `signals/today.references.md`, the design reference library the Art Director selects from.",
+   "what": "Writes `signals/today.references.md`, the design reference library.",
    "when": "Step in [[redesign-job]] after [[collect-signals]].",
-   "how": "With no fresh brief on disk (the normal case) it hands over the whole library and lets the Art Director choose.",
+   "how": "With no fresh brief on disk (the normal case) it hands over the whole library. Version 2's one designer is not given this file: its reference images are the floor nights in `references/index.yml`, copied into [[designer-folder]]. The step still runs, and the file is still staged with the night.",
    "source": [
-    "scripts/collect-references.js"
+    "scripts/collect-references.js",
+    "scripts/utils/reference-tiers.js"
    ]
   },
   {
@@ -199,9 +200,9 @@
    "id": "design-agents-js",
    "label": "design-agents.js",
    "kind": "script",
-   "what": "`runAgentSwarm`: runs seven phases in order through `runPhase`, which prints `[phase]` lines: context, art-director, mockup, engineer, build, gate, archive.",
+   "what": "`runAgentSwarm`: runs the phases in order through `runPhase`, which prints `[phase]` lines: context, one-designer, engineer, build, gate, archive. With `ONE_DESIGNER` unset, `art-director` and `mockup` run in place of `one-designer` (version 1).",
    "when": "Called by [[daily-redesign-js]]; also by `scripts/run-pipeline.js` and the canary.",
-   "how": "Resets the [[cost-ledger]], starts the [[call-tape]], builds run state with a deadline. On a throw it rolls the checkout back; in `finally` it saves the trace ([[failure-artifact]] on failure).",
+   "how": "Resets the [[cost-ledger]], starts the [[call-tape]], builds run state with a deadline. `oneDesignerOn()` reads `ONE_DESIGNER=1`, which the nightly sets. On a throw it rolls the checkout back; in `finally` it saves the trace ([[failure-artifact]] on failure).",
    "source": [
     "scripts/design-agents.js",
     "scripts/pipeline/phase-events.js",
@@ -214,7 +215,7 @@
    "kind": "script",
    "what": "Loads the prompts, references, a backup of yesterday's files, archive history and the mandates the later agents read.",
    "when": "First phase of [[design-agents-js]].",
-   "how": "Builds the recent-ratings block, the permanent [[taste-md]], the owner's `signals/voice.md`, and the mobile record of recent nights. `buildVoiceBlock` (`taste-memory.js`) reads voice.md the same way as the taste file, trimmed and capped at 16 KB, into an \"Owner Voice\" block that goes only to the [[art-director]], after the taste block in its prompt, so hero and deck copy has a register to match. Signals are wrapped as data with a per-run boundary id (`data-boundary.js`).",
+   "how": "Builds the recent-ratings block, the permanent [[taste-md]], the owner's `signals/voice.md`, and the mobile record of recent nights. `buildVoiceBlock` (`taste-memory.js`) reads voice.md the same way as the taste file, trimmed and capped at 16 KB, into an \"Owner Voice\" block for the [[one-designer]], after the taste block in its prompt. It still loads `signals/today.references.md`, which only the version 1 Art Director reads. Signals are wrapped as data with a per-run boundary id (`data-boundary.js`).",
    "source": [
     "scripts/pipeline/context.js",
     "scripts/utils/ratings.js",
@@ -225,9 +226,9 @@
    "id": "models-tiers",
    "label": "Model tiers",
    "kind": "script",
-   "what": "Resolves each agent to an explicit model ID. Prod: Art Director and Mockup Designer on `claude-opus-4-8`; Mockup Critic and React Engineer on `claude-opus-5-5`; Screenshot Critic on `claude-sonnet-5`.",
+   "what": "Resolves each agent to an explicit model ID. Prod: the one designer and the React Engineer on `claude-opus-5-5`; Screenshot Critic on `claude-sonnet-5`. The version 1 entries (Art Director and Mockup Designer on `claude-opus-4-8`, Mockup Critic on `claude-opus-5-5`) stay in the table but are not called.",
    "when": "Every model call. `PIPELINE_TIER=dev|prod` overrides; with no override an `ANTHROPIC_API_KEY` means prod and no key means dev.",
-   "how": "Dev caps every agent at `claude-sonnet-5` to spare the Max-plan Opus budget. `MODEL_OVERRIDE=agent=tier,...` swaps one agent for a run. Per-agent timeouts in `budgets.js`: 25 min Art Director, 30 min designer and engineer, 10 min critics.",
+   "how": "Dev caps every agent at `claude-sonnet-5` to spare the Max-plan Opus budget. `MODEL_OVERRIDE=agent=tier,...` swaps one agent for a run; [[replay-tool]] sets it. Per-agent limits in `budgets.js`: one designer 40 min, effort `high`, 60 turns (its prompt asks for about 25 minutes); engineer 30 min; critics 10 min.",
    "source": [
     "scripts/utils/models.js",
     "scripts/utils/budgets.js"
@@ -239,7 +240,7 @@
    "kind": "gate",
    "what": "A wall-clock deadline (`RUN_BUDGET_MINUTES`, default 60) registered once and applied to every model call.",
    "when": "From run state creation to the end.",
-   "how": "`pastDeadline()` stops new mockup rounds, repair attempts and extra revision rounds, and each call's timeout is clamped to what is left so the 80-minute job timeout never kills a call mid-flight.",
+   "how": "`pastDeadline()` stops the designer's pre-check revisions, repair attempts and extra revision rounds, and each call's timeout is clamped to what is left so the 80-minute job timeout never kills a call mid-flight. A run already past its deadline before the one designer starts fails with nothing to ship.",
    "source": [
     "scripts/utils/run-budget.js",
     "scripts/pipeline/run-state.js"
@@ -249,11 +250,12 @@
    "id": "call-tape",
    "label": "Call tape",
    "kind": "script",
-   "what": "Records the raw text of every paid response before the engineer (Art Director and mockup loop), per agent in order.",
+   "what": "Records the raw text of every paid response before the engineer, per agent in order. In version 2 that is the one designer's replies.",
    "when": "During the first two stages of every run; replayed on a resume.",
-   "how": "On a resume the same parsers and validators run on the taped text, so there is one code path. The engineer and screenshot critic are never taped. A tape that runs out falls through to the live call.",
+   "how": "The designer's page is read from its folder and added to the reply as a `===FILE:mockup.html===` block before the reply is taped, so a resume has the page without the folder. On a resume the same parsers and validators run on the taped text. The engineer and screenshot critic are never taped. A tape that runs out falls through to the live call.",
    "source": [
-    "scripts/utils/call-tape.js"
+    "scripts/utils/call-tape.js",
+    "scripts/agents/one-designer.js"
    ]
   },
   {
@@ -273,7 +275,7 @@
    "kind": "script",
    "what": "Replays recorded agent responses at the CLI seam so the whole swarm runs without model calls.",
    "when": "`MOCK_MODE=true`, used by tests and `node scripts/canary.js --mock`. package.json has no `canary` script; `pnpm pipeline:canary` runs the same file. `FIXTURE_DIR` picks the corpus (`fixtures/agents/` or `fixtures/canary/`).",
-   "how": "Fixtures are indexed per agent per process, so a second engineer call replays its own response. Parsers, validators, gates and archive writes all run for real.",
+   "how": "Fixtures are indexed per agent per process, so a second engineer call replays its own response. Parsers, validators, gates and archive writes all run for real. The corpora hold only version 1's agents (no `one-designer` fixtures), so a mock run takes the version 1 path with `ONE_DESIGNER` unset.",
    "source": [
     "scripts/utils/agent-fixtures.js",
     "scripts/canary.js"
@@ -292,85 +294,32 @@
    ]
   },
   {
-   "id": "art-director",
-   "label": "Art Director",
-   "kind": "agent",
-   "sublabel": "Opus 4.8",
-   "what": "One decision: hero copy, composition tuple, typography chassis, the full `elements/preset.ts`, and the visual spec blocks (measurables, shell, header, composition, mobile, type treatment, motion). The SHELL block's `brand_color_mode` is `original`, `single-color`, or one mode per colour scheme (`light=original dark=single-color`) when the header's ground passes the Brand Contract's contrast test in one scheme and fails it in the other (owner, 2026-10-19). Replaced an older director + spec critic + token designer trio.",
-   "when": "Phase 2 of the swarm, after [[context-phase]].",
-   "how": "Model `claude-opus-4-8`. A rejected reply gets a block retry (only the failed blocks, spliced back by `ad-block-splice.js`), then one full retry with the error. A hero phrase used in the last 30 days is rejected the same way by the [[hero-repeat-check]]. A codegen failure asks it once more.",
-   "source": [
-    "scripts/agents/art-director.js",
-    "scripts/pipeline/phase-art-director.js",
-    "scripts/prompts/art-director.md"
-   ]
-  },
-  {
-   "id": "hero-repeat-check",
-   "label": "Fresh-hero check",
-   "kind": "gate",
-   "what": "Rejects a hero phrase that repeats a night from the last 30 days, or contains or is contained in one of four words or more.",
-   "when": "After the Art Director's first valid reply, and again after a codegen retry (spec 11, 1b).",
-   "how": "Ask for a new phrase as a block retry, then a full retry. If that also repeats, the whole Art Director runs once more.",
-   "source": [
-    "scripts/utils/hero-repeat.js",
-    "scripts/pipeline/phase-art-director.js"
-   ]
-  },
-  {
    "id": "orchestrator-codegen",
    "label": "Chassis codegen",
    "kind": "script",
-   "what": "Writes the files no model authors: `__root.tsx` from a frozen template with the chassis's Google Fonts URL, `elements/chassis-preset.ts`, and the brand lockup, site callout, material and white-paper components.",
-   "when": "Right after the Art Director settles, from the chassis it chose out of `elements/chassis/*.js`.",
-   "how": "Pure transforms in `chassis.js` (font tokens, step table, spacing). Then `pnpm panda codegen`, which regenerates `styled-system/` from the preset. Engineer output that names these files is dropped.",
+   "what": "Writes the files no model authors: `__root.tsx` from a frozen template with the chassis's Google Fonts URL, `elements/chassis-preset.ts`, and the brand lockup, site callout, material and white-paper components. The same settle step writes the designer's `elements/preset.ts` and `today.brief.md`.",
+   "when": "After the [[one-designer]]'s reply is accepted, from the chassis it named out of `elements/chassis/*.js`, and after each revision.",
+   "how": "Pure transforms in `chassis.js` (font tokens, step table, spacing). Then `pnpm panda codegen`, which regenerates `styled-system/` from the preset. A codegen failure asks the designer once more; a new reply is written again for its own chassis and checked once more. These are the Art Director phase's settle steps, reused. Engineer output that names these files is dropped.",
    "source": [
     "scripts/utils/chassis.js",
+    "scripts/pipeline/phase-one-designer.js",
     "scripts/pipeline/phase-art-director.js",
     "elements/chassis/index.js",
     "scripts/templates/__root.tsx.template"
    ]
   },
   {
-   "id": "mockup-designer",
-   "label": "Mockup Designer",
-   "kind": "agent",
-   "sublabel": "Opus 4.8",
-   "what": "Writes one self-contained `signals/today.mockup.html` for the day's design. A revision is a patch to the previous page, not a regeneration.",
-   "when": "Phase 3, round 0 and up to two revision rounds.",
-   "how": "Model `claude-opus-4-8`. System prompt is assembled with a size cap and a lane from `selectLane` (17 lanes, biased by the composition tuple, steered away from the last 3 builds). Also gets the lessons block (last 7 critic findings). A crashed revision keeps the earlier mockup.",
-   "source": [
-    "scripts/agents/mockup-designer.js",
-    "scripts/pipeline/phase-mockup.js",
-    "scripts/utils/select-lane.js",
-    "scripts/utils/lessons.js"
-   ]
-  },
-  {
    "id": "mockup-precheck",
    "label": "Mockup pre-check",
    "kind": "gate",
-   "what": "Measures in code what the critic used to estimate: canvas, colour and hero scale against the Art Director's declarations, mark size, the mark's colour mode (bare, or one per colour scheme) against the full-colour contrast test on its ground, and the pixel-contrast probe on text.",
-   "when": "Each mockup round, after the screenshot at 1440 and phone width and before the critic.",
-   "how": "Findings carry a check number, key, gap and instruction. Recorded as a `mockup-precheck` verdict (REVISE or APPROVE). A fault whose gap shrank under 25% since the last round counts as no progress and ends the loop.",
+   "what": "Measures the designer's page in code: canvas, colour and hero scale against the designer's declarations, mark size, the mark's colour mode (bare, or one per colour scheme) against the full-colour contrast test on its ground, and the pixel-contrast probe on text.",
+   "when": "After the [[one-designer]]'s reply settles, on a 1440 screenshot of `signals/today.mockup.html`, and again after each revision.",
+   "how": "Findings carry a check number, key, gap and instruction, recorded as a `mockup-precheck` verdict (REVISE or APPROVE). Faults send the page back to the designer, at most twice. The loop also ends when a fault's gap shrank under 25% since the last round, when the deadline has passed, or when a revision fails, which keeps the last page. There is no mockup critic after it.",
    "source": [
     "scripts/utils/mockup-precheck.js",
+    "scripts/pipeline/phase-one-designer.js",
     "scripts/utils/brand-mark-contrast.js",
     "scripts/utils/pixel-contrast.js"
-   ]
-  },
-  {
-   "id": "mockup-critic",
-   "label": "Mockup Critic",
-   "kind": "agent",
-   "sublabel": "Opus 5.5",
-   "what": "A blocking vision judge over the mockup screenshot. Judges freshness, legibility, hierarchy, the hero in the first fold at 1440 and 360, copy against the work records, and header, footer and ground declarations.",
-   "when": "Each mockup round, after [[mockup-precheck]].",
-   "how": "Model `claude-opus-5-5`. Verdict APPROVE or REVISE; a malformed reply fails closed to REVISE but with no feedback, so it does not buy another designer round. At most 2 revisions (3 designer calls). If never approved, `settleMockupRound` ships the round with the smallest measured shortfall.",
-   "source": [
-    "scripts/agents/mockup-critic.js",
-    "scripts/pipeline/phase-mockup.js",
-    "scripts/prompts/mockup-critic.md"
    ]
   },
   {
@@ -378,9 +327,9 @@
    "label": "React Engineer",
    "kind": "agent",
    "sublabel": "Opus 5.5",
-   "what": "Translates the approved mockup into the production TSX files (Layout, Sidebar, routes, components) using Panda CSS and the day's tokens.",
-   "when": "Phase 4, after the mockup settles.",
-   "how": "Model `claude-opus-5-5`, effort `high`. Live: `PROD_MODELS` still maps it to the `opus-5-5` tier. The `models.js` header calls it a one-week trial from 2026-09-22, after Sonnet 5 started at 37 gate errors against 4; reverting means setting it back to `opus`. One retry on a stall. A reply that is incomplete or breaks the declared shell posture is repaired by a patch, not asked for again in full. Unused generated components are swept.",
+   "what": "Translates the one designer's settled mockup into the production TSX files (Layout, Sidebar, routes, components) using Panda CSS and the day's tokens.",
+   "when": "Phase 3, after the mockup settles.",
+   "how": "Model `claude-opus-5-5`, effort `high`. Reads the mockup HTML as its fidelity target and the designer's interior notes for About and Work. Live: `PROD_MODELS` still maps it to the `opus-5-5` tier. The `models.js` header calls it a one-week trial from 2026-09-22, after Sonnet 5 started at 37 gate errors against 4; reverting means setting it back to `opus`. One retry on a stall. A reply that is incomplete or breaks the declared shell posture is repaired by a patch, not asked for again in full. Unused generated components are swept.",
    "source": [
     "scripts/pipeline/phase-engineer.js",
     "scripts/prompts/react-engineer.md",
@@ -432,7 +381,7 @@
    "label": "Build gate",
    "kind": "gate",
    "what": "`validateBuild`: pre-build validation of generated files, `pnpm build`, build-output smoke checks, and the [[static-checks]], all run and reported together.",
-   "when": "Phase 5 after the engineer, and after every repair or revision.",
+   "when": "Phase 4 after the engineer, and after every repair or revision.",
    "how": "Every gate that can run does, so one repair sees all the failures. Smoke checks are skipped if the build made no output. Build timeout 120 seconds. Output goes to `archive/<date>/last-build-output.txt`.",
    "source": [
     "scripts/utils/build-validator.js",
@@ -491,7 +440,7 @@
    "id": "mockup-drift-gate",
    "label": "Mockup drift gate",
    "kind": "gate",
-   "what": "Compares the build to the approved mockup. Two faults are raised to errors on `/` at 1440: the largest text is a different text (`mockup-hierarchy`), or a top-3 text is under half or over twice its mockup size (`mockup-scale`).",
+   "what": "Compares the build to the designer's settled mockup. Two faults are raised to errors on `/` at 1440: the largest text is a different text (`mockup-hierarchy`), or a top-3 text is under half or over twice its mockup size (`mockup-scale`).",
    "when": "Each [[surface-gate]] round.",
    "how": "They force revisions but never block the ship and never earn the extra round. What survives ships as a `DRIFTED` verdict listed in the [[rating-issue]].",
    "source": [
@@ -504,7 +453,7 @@
    "label": "Gate phase",
    "kind": "script",
    "what": "Snapshots the passing build, then runs surface gate, screenshot critic, revisions, final re-judge and the ship decision.",
-   "when": "Phase 6 of [[design-agents-js]], after the build passes.",
+   "when": "Phase 5 of [[design-agents-js]], after the build passes.",
    "how": "`snapshotPassingState` first, so a broken revision restores today's files, not yesterday's. Then [[surface-gate]], [[screenshot-critic]], [[engineer-revision]] rounds, then [[ship-gate]].",
    "source": [
     "scripts/pipeline/phase-gate.js",
@@ -529,7 +478,7 @@
    "kind": "script",
    "what": "Captures the `/og` share card to `public/og/<date>.png`, writes `archetype.txt`, and archives the build with every artifact the run collected.",
    "when": "Last phase of the swarm, after [[ship-gate]].",
-   "how": "`archive()` writes `brief.md`, `build.json`, [[cost-json]], a copy of `preset.ts`, `screenshot.png`, [[verdicts-json]], phone/tablet captures under `viewports/`, `responsive-metrics.json` and `record.json`, copies the site HTML to `public/archive/<date>/`, then reseals every archived page. The og capture is best-effort.",
+   "how": "`archive()` writes `brief.md`, `build.json`, [[cost-json]], a copy of `preset.ts`, `screenshot.png`, [[verdicts-json]], [[form-json]], `lane.json` (lane id `one-designer`), phone/tablet captures under `viewports/`, `responsive-metrics.json` and `record.json`, copies the site HTML to `public/archive/<date>/`, then reseals every archived page. The og capture is best-effort.",
    "source": [
     "scripts/pipeline/phase-archive.js",
     "scripts/utils/archiver.js",
@@ -576,7 +525,7 @@
    "label": "signals/today.yml",
    "kind": "state",
    "what": "The day's signal values (weather, news, market, quote and the rest), with `today.meta.yml` for provider status.",
-   "when": "Written by [[collect-signals]]; read by the Art Director and, on a resume, restored from the handoff.",
+   "when": "Written by [[collect-signals]]; read by the [[one-designer]] and, on a resume, restored from the handoff.",
    "how": "The date inside it is the Eastern day every archive path is keyed on. The quote signal is a random draw, which is why a resume restores the file rather than re-collecting.",
    "source": [
     "scripts/collect-signals.js",
@@ -600,7 +549,7 @@
    "label": "signals/taste.md",
    "kind": "state",
    "what": "The owner's hand-kept, all-time taste memory, plus a section of local canary notes.",
-   "when": "Read in the [[context-phase]] and fed to the Art Director and Mockup Designer.",
+   "when": "Read in the [[context-phase]] and fed to the [[one-designer]].",
    "how": "Unlike the 10-build ratings window, nothing prunes it. `pnpm taste` appends to it.",
    "source": [
     "scripts/pipeline/context.js",
@@ -613,7 +562,7 @@
    "kind": "state",
    "what": "One harvested rating: date, grade, worked, didnt, try, timestamp.",
    "when": "Written by [[collect-ratings]]; staged by the workflow with `archive/*/rating-*.json`.",
-   "how": "Recent ratings feed the Art Director prompt through `buildRecentRatingsBlock`.",
+   "how": "Recent ratings feed the one designer's prompt through `buildRecentRatingsBlock`.",
    "source": [
     "scripts/collect-ratings.js",
     "scripts/utils/ratings.js"
@@ -623,9 +572,9 @@
    "id": "preset-ts",
    "label": "elements/preset.ts",
    "kind": "state",
-   "what": "The Art Director's Panda preset: the day's palette and semantic colours.",
-   "when": "Written by the Art Director phase; read by the mockup phase and the engineer.",
-   "how": "Only the Art Director owns it. The engineer's repair brief leaves it out. Copied into the build archive.",
+   "what": "The designer's Panda preset: the day's palette and semantic colours, from its `===FILE:elements/preset.ts===` block.",
+   "when": "Written when the [[one-designer]]'s reply settles; read by the engineer.",
+   "how": "Only the designer writes it. The engineer's repair brief leaves it out. Copied into the build archive.",
    "source": [
     "elements/preset.ts",
     "scripts/pipeline/engineer-tools.js"
@@ -647,11 +596,11 @@
    "id": "mockup-html",
    "label": "signals/today.mockup.html",
    "kind": "state",
-   "what": "The settled mockup page. It never enters the build.",
-   "when": "Written each round by [[mockup-designer]].",
-   "how": "The engineer receives it, with interior notes, as the thing to translate.",
+   "what": "The settled mockup page, copied from the designer's folder. It never enters the build.",
+   "when": "Written by the phase from the [[one-designer]]'s reply, and again after each revision.",
+   "how": "The pre-check measures it; the engineer receives it, with interior notes, as the thing to translate.",
    "source": [
-    "scripts/pipeline/phase-mockup.js"
+    "scripts/pipeline/phase-one-designer.js"
    ]
   },
   {
@@ -670,12 +619,13 @@
    "id": "archive-dir",
    "label": "archive/<date>/build-N",
    "kind": "state",
-   "what": "The night's permanent record: brief, signals brief, preset copy, screenshot, viewports, metrics, [[verdicts-json]], [[cost-json]], and `record.json`.",
+   "what": "The night's permanent record: brief, signals brief, preset copy, screenshot, viewports, metrics, [[verdicts-json]], [[cost-json]], [[form-json]], and `record.json`.",
    "when": "Written by [[archive-phase]]; committed by [[publish-job]].",
-   "how": "`record.json` on main is what [[backstop-script]] reads to decide a night exists.",
+   "how": "`record.json` on main is what [[backstop-script]] reads to decide a night exists. `/how/<date>` labels each night Version 1 or Version 2 by its date: `PIPELINE_VERSIONS` starts version 2 on 2026-12-12, and `app/content/versions.ts` holds the labels.",
    "source": [
     "scripts/utils/archiver.js",
-    "scripts/utils/archive-record.js"
+    "scripts/utils/archive-record.js",
+    "app/content/versions.ts"
    ]
   },
   {
@@ -694,7 +644,7 @@
    "id": "verdicts-json",
    "label": "verdicts.json",
    "kind": "state",
-   "what": "Every verdict the night produced: pre-check, mockup critic, surface gate, screenshot critic, ship gate.",
+   "what": "Every verdict the night produced: pre-check, surface gate, screenshot critic, ship gate. Version 2 has no mockup critic verdict.",
    "when": "Collected in run state; written to the build dir.",
    "how": "Feeds the lessons block, `record.json` and the needs-human and shipped-with-faults sections of the [[rating-issue]].",
    "source": [
@@ -795,6 +745,97 @@
     "app/components/LiveRail.tsx",
     "app/routes/__root.tsx",
     "app/content/rail.ts"
+   ]
+  },
+  {
+   "id": "one-designer",
+   "label": "One designer",
+   "kind": "agent",
+   "sublabel": "Opus 5.5",
+   "what": "One agent decides tonight's page and builds it: it writes `mockup.html`, renders it with the [[render-tool]], looks at the screenshots and revises, then describes what it built. Replaces version 1's Art Director, Mockup Designer and Mockup Critic.",
+   "when": "Phase 2 of the swarm when `ONE_DESIGNER=1` (the nightly from 2026-12-12), after [[context-phase]]. Asked again by [[mockup-precheck]] faults, up to two revisions.",
+   "how": "Model `claude-opus-5-5`, effort `high`, in its [[designer-folder]]. The reply uses the Art Director's blocks (hero copy, chassis, colour scheme, visual spec, measurables, shell, header, type treatment, mobile, motion, composition, `elements/preset.ts`) plus `INTERIOR_NOTES`, [[form-json]]'s `FORM` and `PROBLEMS`, and is checked by the Art Director's validators minus the self-check. `HERO_COPY` must be Doug's name from the [[word-list]]; any other line is asked again. A rejected block is asked for alone up to three times, then the whole reply once with the reason. There is no hero repeat check: the words repeat every night and the form must not.",
+   "source": [
+    "scripts/agents/one-designer.js",
+    "scripts/pipeline/phase-one-designer.js",
+    "scripts/prompts/one-designer.md",
+    "scripts/utils/models.js",
+    "scripts/utils/budgets.js"
+   ]
+  },
+  {
+   "id": "render-tool",
+   "label": "render.mjs",
+   "kind": "script",
+   "sublabel": "render tool",
+   "what": "The designer's way to see its page. A read-only shim in the folder imports `renderMockup` and writes `render/wide.png` (1440x900 first fold), `phone.png` (360x640), `wide-full.png` and `phone-full.png`, then prints the four paths for the agent to open with Read.",
+   "when": "Each time the [[one-designer]] runs `node render.mjs`.",
+   "how": "The call gets the tools Read, Write and Bash, allowed only as `Read`, `Edit(./mockup.html)` and `Bash(node render.mjs)`, with `Edit(./render.mjs)` denied. The page may load itself and Google Fonts and nothing else; every other request is aborted, so a page cannot frame a local file or send out what it saw. The browser starts with no environment.",
+   "source": [
+    "scripts/render-mockup.js"
+   ]
+  },
+  {
+   "id": "designer-folder",
+   "label": "Designer folder",
+   "kind": "state",
+   "sublabel": "private temp dir",
+   "what": "The one designer's working directory: `recent/` holds the 1440 fold and phone strip of the last 14 nights, `floor/` holds Doug's best nights (the `floor` tier of `references/index.yml`), plus the [[render-tool]] shim and the `mockup.html` the agent writes.",
+   "when": "Made by `prepareDesignerFolder` at the start of the phase; deleted when the phase ends.",
+   "how": "A `mkdtemp` folder resolved through realpath, because the CLI's read check compares real paths. The prompt lists every image with its date and, for floor nights, Doug's note. A block retry runs with no tools, so it can describe the page but not change it.",
+   "source": [
+    "scripts/agents/one-designer.js",
+    "scripts/utils/reference-tiers.js"
+   ]
+  },
+  {
+   "id": "word-list",
+   "label": "Fixed words",
+   "kind": "state",
+   "sublabel": "app/content",
+   "what": "The copy every night carries: Doug's name as the page's h1, his role and statement, the Work and About links, and every project in order with its type and year.",
+   "when": "Read by `readCopyDeck` for each designer prompt; the name is read again to check `HERO_COPY`.",
+   "how": "Read from `app/content/about.ts` and `app/content/projects.ts`, so it changes only when Doug edits his content. \"Same words, new form\": the words stay, the way the page shows them changes. A reply whose h1 is not the name, ignoring case and spacing, is rejected.",
+   "source": [
+    "scripts/utils/page-form.js",
+    "app/content/about.ts",
+    "app/content/projects.ts"
+   ]
+  },
+  {
+   "id": "form-json",
+   "label": "form.json",
+   "kind": "state",
+   "sublabel": "recent forms",
+   "what": "Tonight's form, the way the page shows the fixed words (a ledger, a map, a scorecard): a `name` and an `idea` from the designer's `===FORM===` block.",
+   "when": "Written beside the build by [[archive-phase]]; the next nights read the last 14.",
+   "how": "`readRecentForms` lists the forms of the 14 nights before tonight, and the prompt says tonight's form is none of these and no near relative. The list goes in as data inside a boundary tag. Nights from before the form was recorded have no file and are skipped. A reply with no `name:` line is rejected.",
+   "source": [
+    "scripts/utils/page-form.js",
+    "scripts/pipeline/phase-archive.js"
+   ]
+  },
+  {
+   "id": "designer-tool-check",
+   "label": "Designer tool check",
+   "kind": "workflow",
+   "what": "A manual check that the pinned `claude` CLI lets the one designer work: it writes `mockup.html`, runs `node render.mjs` and gets both images, reads a picture of a random word and names it, and is refused when it tries to write a second file or overwrite the shim.",
+   "when": "Manual dispatch with `cli_version` (default 2.1.280, the version the nightly pins). Run after every CLI bump.",
+   "how": "One small paid call on the designer's model and tool settings, with `PIPELINE_TIER=prod`. Exits 1 when any step fails.",
+   "source": [
+    ".github/workflows/designer-tool-check.yml",
+    "scripts/check-designer-tools.js"
+   ]
+  },
+  {
+   "id": "replay-tool",
+   "label": "replay-mockup.js",
+   "kind": "script",
+   "what": "Replays a past night through the design phases on a chosen model and stops before the engineer, for blind votes. `--arm one-designer` runs version 2, `--arm art-director` (the default) runs version 1.",
+   "when": "By hand, on the Max plan; refuses to run with `ANTHROPIC_API_KEY` set or under GitHub Actions.",
+   "how": "Runs in a temporary worktree of HEAD with the night's signals from its `trace.json` and the archive as it stood that night. `MODEL_OVERRIDE` moves only the arm's agent to the model under test. Each `--prior <dir>` makes an earlier replay look shipped inside the worktree, so a run of replays sees its own recent forms. Writes the mockup, captures, `form.json`, cost and trace to `--out`.",
+   "source": [
+    "scripts/replay-mockup.js"
    ]
   }
  ],
@@ -961,43 +1002,22 @@
    "when": "start"
   },
   {
-   "id": "e24-context-phase-art-director",
+   "id": "e24-context-phase-one-designer",
    "from": "context-phase",
-   "to": "art-director",
-   "label": "brief and mandates",
+   "to": "one-designer",
+   "label": "taste, voice, ratings",
    "when": "after context"
   },
   {
-   "id": "e25-references-md-art-director",
-   "from": "references-md",
-   "to": "art-director",
-   "label": "reference library",
-   "when": "after context"
-  },
-  {
-   "id": "e26-call-tape-art-director",
+   "id": "e26-call-tape-one-designer",
    "from": "call-tape",
-   "to": "art-director",
+   "to": "one-designer",
    "label": "replay if resumed",
    "when": "tape has an entry"
   },
   {
-   "id": "e27-art-director-hero-repeat-check",
-   "from": "art-director",
-   "to": "hero-repeat-check",
-   "label": "hero phrase",
-   "when": "valid reply"
-  },
-  {
-   "id": "e28-hero-repeat-check-art-director",
-   "from": "hero-repeat-check",
-   "to": "art-director",
-   "label": "repeat, ask again",
-   "when": "phrase used in last 30 days"
-  },
-  {
-   "id": "e29-art-director-orchestrator-codegen",
-   "from": "art-director",
+   "id": "e29-one-designer-orchestrator-codegen",
+   "from": "one-designer",
    "to": "orchestrator-codegen",
    "label": "chassis and preset",
    "when": "reply accepted"
@@ -1017,32 +1037,18 @@
    "when": "after codegen"
   },
   {
-   "id": "e32-orchestrator-codegen-art-director",
+   "id": "e32-orchestrator-codegen-one-designer",
    "from": "orchestrator-codegen",
-   "to": "art-director",
+   "to": "one-designer",
    "label": "codegen failed",
    "when": "panda codegen fails; one more ask"
   },
   {
-   "id": "e33-preset-ts-mockup-designer",
-   "from": "preset-ts",
-   "to": "mockup-designer",
-   "label": "tokens",
-   "when": "phase 3"
-  },
-  {
-   "id": "e34-taste-md-mockup-designer",
-   "from": "taste-md",
-   "to": "mockup-designer",
-   "label": "taste memory",
-   "when": "phase 3"
-  },
-  {
-   "id": "e35-mockup-designer-mockup-html",
-   "from": "mockup-designer",
+   "id": "e35-one-designer-mockup-html",
+   "from": "one-designer",
    "to": "mockup-html",
-   "label": "writes mockup",
-   "when": "each round"
+   "label": "settled page",
+   "when": "each reply"
   },
   {
    "id": "e36-mockup-html-mockup-precheck",
@@ -1052,32 +1058,18 @@
    "when": "each round"
   },
   {
-   "id": "e37-mockup-precheck-mockup-critic",
+   "id": "e39-mockup-precheck-one-designer",
    "from": "mockup-precheck",
-   "to": "mockup-critic",
-   "label": "measured findings",
-   "when": "each round"
-  },
-  {
-   "id": "e38-mockup-critic-mockup-designer",
-   "from": "mockup-critic",
-   "to": "mockup-designer",
-   "label": "REVISE feedback",
-   "when": "REVISE and rounds left (max 2)"
-  },
-  {
-   "id": "e39-mockup-precheck-mockup-designer",
-   "from": "mockup-precheck",
-   "to": "mockup-designer",
+   "to": "one-designer",
    "label": "measured faults",
-   "when": "faults and progress made"
+   "when": "faults, progress made, at most 2 revisions"
   },
   {
-   "id": "e40-mockup-critic-react-engineer",
-   "from": "mockup-critic",
+   "id": "e40-mockup-precheck-react-engineer",
+   "from": "mockup-precheck",
    "to": "react-engineer",
-   "label": "approved mockup",
-   "when": "APPROVE, or rounds spent, or no progress"
+   "label": "settled mockup",
+   "when": "no faults, no progress, revisions spent, or deadline"
   },
   {
    "id": "e41-chassis-preset-ts-react-engineer",
@@ -1234,10 +1226,10 @@
    "when": "past deadline"
   },
   {
-   "id": "e63-run-budget-mockup-designer",
+   "id": "e63-run-budget-one-designer",
    "from": "run-budget",
-   "to": "mockup-designer",
-   "label": "stops new rounds",
+   "to": "one-designer",
+   "label": "stops revisions",
    "when": "past deadline"
   },
   {
@@ -1493,13 +1485,6 @@
    "when": "guards the night"
   },
   {
-   "id": "e100-mock-mode-art-director",
-   "from": "mock-mode",
-   "to": "art-director",
-   "label": "fixture reply",
-   "when": "MOCK_MODE=true"
-  },
-  {
    "id": "e101-canary-mock-mode",
    "from": "canary",
    "to": "mock-mode",
@@ -1528,6 +1513,62 @@
    "when": "every page"
   },
   {
+   "id": "e105-designer-folder-one-designer",
+   "from": "designer-folder",
+   "to": "one-designer",
+   "label": "recent and floor images",
+   "when": "every call but a block retry"
+  },
+  {
+   "id": "e106-one-designer-render-tool",
+   "from": "one-designer",
+   "to": "render-tool",
+   "label": "node render.mjs",
+   "when": "whenever it wants to look"
+  },
+  {
+   "id": "e108-word-list-one-designer",
+   "from": "word-list",
+   "to": "one-designer",
+   "label": "same words",
+   "when": "every call"
+  },
+  {
+   "id": "e109-form-json-one-designer",
+   "from": "form-json",
+   "to": "one-designer",
+   "label": "forms taken",
+   "when": "last 14 nights"
+  },
+  {
+   "id": "e110-archive-phase-form-json",
+   "from": "archive-phase",
+   "to": "form-json",
+   "label": "writes tonight's form",
+   "when": "ship"
+  },
+  {
+   "id": "e111-designer-tool-check-render-tool",
+   "from": "designer-tool-check",
+   "to": "render-tool",
+   "label": "write, render, refuse",
+   "when": "manual, after a CLI bump"
+  },
+  {
+   "id": "e112-replay-tool-one-designer",
+   "from": "replay-tool",
+   "to": "one-designer",
+   "label": "--arm one-designer",
+   "when": "blind-vote replay"
+  },
+  {
+   "id": "e113-mockup-precheck-legibility-probe",
+   "from": "mockup-precheck",
+   "to": "legibility-probe",
+   "label": "pixel contrast",
+   "when": "text on the page"
+  },
+  {
    "id": "s-start",
    "from": "daily-redesign-wf",
    "to": "collect-signals",
@@ -1535,39 +1576,32 @@
    "when": "the scheduled trigger or a manual dispatch passes the guard job"
   },
   {
-   "id": "s-ad",
+   "id": "s-design",
    "from": "collect-signals",
-   "to": "art-director",
+   "to": "one-designer",
    "label": "signals and ratings",
-   "when": "signals/today.yml, the references and the owner ratings are on disk"
+   "when": "signals/today.yml and the owner ratings are on disk"
   },
   {
-   "id": "s-mock",
-   "from": "art-director",
-   "to": "mockup-designer",
-   "label": "preset and brief",
-   "when": "the Art Director's reply parses and passes the hero-repeat check"
-  },
-  {
-   "id": "s-crit",
-   "from": "mockup-designer",
-   "to": "mockup-critic",
-   "label": "mockup HTML",
-   "when": "the mockup passes its pre-check"
+   "id": "s-precheck",
+   "from": "one-designer",
+   "to": "mockup-precheck",
+   "label": "mockup.html",
+   "when": "the designer's reply parses, names Doug as the h1 and passes codegen"
   },
   {
    "id": "s-rev",
-   "from": "mockup-critic",
-   "to": "mockup-designer",
-   "label": "REVISE",
-   "when": "the critic asks for another round and rounds remain"
+   "from": "mockup-precheck",
+   "to": "one-designer",
+   "label": "measured faults",
+   "when": "the page has faults, the last revision made progress, and fewer than two revisions ran"
   },
   {
    "id": "s-eng",
-   "from": "mockup-critic",
+   "from": "mockup-precheck",
    "to": "react-engineer",
-   "label": "approved mockup",
-   "when": "the critic says SHIP, or the rounds run out"
+   "label": "settled mockup",
+   "when": "no measured faults, or the revisions are spent"
   },
   {
    "id": "s-build",
@@ -1638,14 +1672,13 @@
    "id": "root",
    "parent": null,
    "title": "The nightly spine",
-   "caption": "Each night: signals, the Art Director, the mockup loop, the engineer, three gates, then publish. A failure leaves a handoff that a resume picks up. Open a stage for its parts.",
+   "caption": "Each night: signals, the one designer, its measured pre-check, the engineer, three gates, then publish. A failure leaves a handoff that a resume picks up. Open a stage for its parts.",
    "nodeIds": [
     "daily-redesign-wf",
     "nightly-backstop-wf",
     "collect-signals",
-    "art-director",
-    "mockup-designer",
-    "mockup-critic",
+    "one-designer",
+    "mockup-precheck",
     "react-engineer",
     "build-gate",
     "ship-gate",
@@ -1656,9 +1689,8 @@
    ],
    "edges": [
     "s-start",
-    "s-ad",
-    "s-mock",
-    "s-crit",
+    "s-design",
+    "s-precheck",
     "s-rev",
     "s-eng",
     "s-build",
@@ -1675,8 +1707,8 @@
     "collect-signals": {
      "opensView": "v-inputs"
     },
-    "mockup-critic": {
-     "opensView": "v-mockup"
+    "one-designer": {
+     "opensView": "v-design"
     },
     "react-engineer": {
      "opensView": "v-engineer"
@@ -1695,9 +1727,8 @@
     "nightly-backstop-wf": [0, 1],
     "daily-redesign-wf": [0.5, 0],
     "collect-signals": [1, 1],
-    "art-director": [1.5, 0],
-    "mockup-designer": [2, 1],
-    "mockup-critic": [2.5, 0],
+    "one-designer": [2, 1],
+    "mockup-precheck": [2.5, 0],
     "react-engineer": [3, 1],
     "build-gate": [3.5, 0],
     "ship-gate": [4, 1],
@@ -1711,7 +1742,7 @@
    "id": "v-inputs",
    "parent": "root",
    "title": "Inputs and context",
-   "caption": "Ratings, signals and references are gathered before any paid call, and the context phase turns them into the Art Director's brief.",
+   "caption": "Ratings, signals and references are gathered before any paid call, and the context phase turns them into the one designer's brief.",
    "nodeIds": [
     "redesign-job",
     "main-red-check",
@@ -1726,8 +1757,7 @@
     "failure-issue",
     "taste-md",
     "context-phase",
-    "art-director",
-    "hero-repeat-check",
+    "one-designer",
     "orchestrator-codegen",
     "preset-ts",
     "chassis-preset-ts",
@@ -1747,79 +1777,96 @@
     "e21-signals-today-context-phase",
     "e22-taste-md-context-phase",
     "e23-rating-json-context-phase",
-    "e24-context-phase-art-director",
-    "e25-references-md-art-director",
-    "e27-art-director-hero-repeat-check",
-    "e28-hero-repeat-check-art-director",
-    "e29-art-director-orchestrator-codegen",
+    "e24-context-phase-one-designer",
+    "e29-one-designer-orchestrator-codegen",
     "e30-orchestrator-codegen-preset-ts",
     "e31-orchestrator-codegen-chassis-preset-ts",
-    "e32-orchestrator-codegen-art-director"
+    "e32-orchestrator-codegen-one-designer"
    ],
    "layout": {
-    "failure-issue": [0, 0],
     "redesign-job": [0, 1],
     "rating-issue": [0, 2],
-    "taste-md": [0, 3],
-    "models-tiers": [0, 4],
+    "failure-issue": [0, 5],
+    "taste-md": [0, 0],
+    "models-tiers": [0, 3],
     "main-red-check": [1, 1],
     "collect-ratings": [2, 1],
+    "rating-json": [3, 0],
     "collect-signals": [3, 1],
-    "rating-json": [3, 2],
-    "collect-references": [4, 0],
-    "signals-today": [4, 2],
-    "prior-attempts": [5, 0],
-    "references-md": [5, 1],
-    "context-phase": [5, 3],
-    "art-director": [6, 1],
-    "hero-repeat-check": [7, 0],
-    "orchestrator-codegen": [7, 2],
+    "signals-today": [4, 0],
+    "collect-references": [4, 2],
+    "prior-attempts": [5, 1],
+    "context-phase": [5, 0],
+    "references-md": [5, 5],
+    "one-designer": [6, 0],
+    "orchestrator-codegen": [7, 0],
     "preset-ts": [8, 5],
     "chassis-preset-ts": [8, 6]
    }
   },
   {
-   "id": "v-mockup",
+   "id": "v-design",
    "parent": "root",
-   "title": "The mockup loop",
-   "caption": "Designer, measured pre-check and critic, up to two revisions, ending on approval, no progress, or the deadline.",
+   "title": "The one designer",
+   "caption": "One agent writes the page, renders it and looks, then settles its preset and chassis. Code measures the page and may send it back twice. Fixed words, a new form each night.",
    "nodeIds": [
-    "art-director",
+    "context-phase",
+    "word-list",
+    "form-json",
+    "designer-folder",
+    "render-tool",
+    "designer-tool-check",
+    "one-designer",
+    "replay-tool",
+    "call-tape",
+    "run-budget",
+    "orchestrator-codegen",
     "preset-ts",
-    "taste-md",
-    "mockup-designer",
+    "chassis-preset-ts",
     "mockup-html",
     "mockup-precheck",
-    "mockup-critic",
     "legibility-probe",
-    "run-budget",
-    "react-engineer",
-    "call-tape"
+    "react-engineer"
    ],
    "edges": [
-    "e26-call-tape-art-director",
-    "e33-preset-ts-mockup-designer",
-    "e34-taste-md-mockup-designer",
-    "e35-mockup-designer-mockup-html",
+    "e24-context-phase-one-designer",
+    "e26-call-tape-one-designer",
+    "e29-one-designer-orchestrator-codegen",
+    "e30-orchestrator-codegen-preset-ts",
+    "e31-orchestrator-codegen-chassis-preset-ts",
+    "e32-orchestrator-codegen-one-designer",
+    "e35-one-designer-mockup-html",
     "e36-mockup-html-mockup-precheck",
-    "e37-mockup-precheck-mockup-critic",
-    "e38-mockup-critic-mockup-designer",
-    "e39-mockup-precheck-mockup-designer",
-    "e40-mockup-critic-react-engineer",
-    "e42-preset-ts-react-engineer",
-    "e63-run-budget-mockup-designer"
+    "e39-mockup-precheck-one-designer",
+    "e40-mockup-precheck-react-engineer",
+    "e63-run-budget-one-designer",
+    "e105-designer-folder-one-designer",
+    "e106-one-designer-render-tool",
+    "e108-word-list-one-designer",
+    "e109-form-json-one-designer",
+    "e111-designer-tool-check-render-tool",
+    "e112-replay-tool-one-designer",
+    "e113-mockup-precheck-legibility-probe",
+    "e41-chassis-preset-ts-react-engineer",
+    "e42-preset-ts-react-engineer"
    ],
    "layout": {
-    "legibility-probe": [0, 0],
-    "run-budget": [0, 1],
-    "taste-md": [0, 3],
-    "preset-ts": [0, 5],
-    "mockup-designer": [1, 0],
-    "call-tape": [1, 4],
-    "art-director": [2, 1],
-    "mockup-html": [2, 4],
-    "mockup-precheck": [3, 1],
-    "mockup-critic": [4, 0],
+    "designer-folder": [1, 1],
+    "designer-tool-check": [2, 0],
+    "word-list": [0, 2],
+    "form-json": [0, 3],
+    "context-phase": [0, 4],
+    "call-tape": [0, 5],
+    "run-budget": [1, 3],
+    "replay-tool": [1, 5],
+    "one-designer": [2, 2],
+    "render-tool": [3, 0],
+    "orchestrator-codegen": [3, 2],
+    "preset-ts": [4, 1],
+    "chassis-preset-ts": [4, 2],
+    "mockup-html": [3, 4],
+    "mockup-precheck": [4, 4],
+    "legibility-probe": [5, 5],
     "react-engineer": [5, 2]
    }
   },
@@ -2016,9 +2063,7 @@
    "caption": "Which model each agent runs on, how the dev tier caps them, and where spend is recorded.",
    "nodeIds": [
     "models-tiers",
-    "art-director",
-    "mockup-designer",
-    "mockup-critic",
+    "one-designer",
     "react-engineer",
     "engineer-repair",
     "engineer-revision",
@@ -2029,33 +2074,29 @@
     "run-budget",
     "prior-attempts",
     "notify-job",
-    "mock-mode"
+    "replay-tool"
    ],
    "edges": [
-    "e26-call-tape-art-director",
-    "e38-mockup-critic-mockup-designer",
-    "e40-mockup-critic-react-engineer",
+    "e26-call-tape-one-designer",
     "e54-screenshot-critic-engineer-revision",
     "e58-engineer-revision-screenshot-critic",
     "e62-run-budget-engineer-revision",
-    "e63-run-budget-mockup-designer",
+    "e63-run-budget-one-designer",
     "e70-cost-ledger-cost-json",
-    "e100-mock-mode-art-director"
+    "e112-replay-tool-one-designer"
    ],
    "layout": {
-    "mockup-critic": [0, 0],
-    "models-tiers": [0, 1],
-    "prior-attempts": [0, 2],
-    "run-budget": [0, 3],
-    "mock-mode": [0, 4],
-    "call-tape": [0, 5],
-    "engineer-repair": [0, 6],
-    "notify-job": [0, 7],
+    "call-tape": [0, 1],
+    "run-budget": [0, 0],
     "cost-ledger": [0, 8],
-    "react-engineer": [1, 0],
-    "mockup-designer": [1, 2],
-    "engineer-revision": [1, 3],
-    "art-director": [1, 4],
+    "replay-tool": [0, 3],
+    "models-tiers": [0, 2],
+    "react-engineer": [0, 4],
+    "engineer-repair": [0, 5],
+    "prior-attempts": [0, 6],
+    "notify-job": [0, 7],
+    "one-designer": [1, 1],
+    "engineer-revision": [1, 0],
     "cost-json": [1, 9],
     "screenshot-critic": [2, 0]
    }
@@ -2078,7 +2119,8 @@
     "publish-job",
     "rating-issue",
     "live-rail",
-    "site-health-spec"
+    "site-health-spec",
+    "form-json"
    ],
    "edges": [
     "e60-ship-gate-archive-phase",
@@ -2097,7 +2139,8 @@
     "e85-publish-job-rating-issue",
     "e96-verdicts-json-rating-issue",
     "e102-live-rail-site-health-spec",
-    "e103-live-rail-archive-seal"
+    "e103-live-rail-archive-seal",
+    "e110-archive-phase-form-json"
    ],
    "layout": {
     "ship-gate": [0, 2],
@@ -2112,16 +2155,18 @@
     "site-health-spec": [3, 4],
     "nightly-patch": [4, 2],
     "publish-job": [5, 2],
-    "rating-issue": [7, 1]
+    "rating-issue": [7, 1],
+    "form-json": [2, 1]
    }
   }
  ],
  "notes": [
-  "Built 2026-10-17 from origin/main e362a4f0 by reading the two workflows, scripts/pipeline/*, scripts/agents/*, scripts/utils/{models,budgets,call-tape,handoff,surface-gate,build-validator}.js, tests/e2e/site-health.spec.ts and LiveRail.tsx. Nothing was run and no model was called.",
-  "Models are from scripts/utils/models.js PROD_MODELS: Art Director and Mockup Designer claude-opus-4-8; Mockup Critic and React Engineer claude-opus-5-5; Screenshot Critic claude-sonnet-5. The react-engineer entry is live on this commit; the source comment still calls it a one-week trial from 2026-09-22. Dev tier caps all at claude-sonnet-5.",
-  "Round counts: mockup revisions 2 (3 designer calls), build repairs 3, critic-driven engineer revisions 3 with a fourth when earned, hard cap 4.",
+  "This map is version 2 of the nightly pipeline, the default from 2026-12-12 (`ONE_DESIGNER=1` in daily-redesign.yml). Version 1, with the Art Director, Mockup Designer and Mockup Critic, is frozen at /pipeline-map/v1/.",
+  "Rewritten 2026-12-11 against 92bf2684 by reading scripts/design-agents.js, scripts/pipeline/phase-one-designer.js, scripts/agents/one-designer.js, scripts/render-mockup.js, scripts/utils/page-form.js, scripts/check-designer-tools.js, scripts/replay-mockup.js and the two workflows. The first build (2026-10-17, from e362a4f0) covered the rest. Nothing was run and no model was called.",
+  "Models are from scripts/utils/models.js PROD_MODELS: the one designer and the React Engineer claude-opus-5-5; Screenshot Critic claude-sonnet-5. The react-engineer entry is live on this commit; the source comment still calls it a one-week trial from 2026-09-22. Dev tier caps all at claude-sonnet-5. Version 1's agents keep their entries but are not called.",
+  "Round counts: designer revisions for measured faults 2, block retries 3 then one whole retry, build repairs 3, critic-driven engineer revisions 3 with a fourth when earned, hard cap 4.",
   "The workflow sets SHIP_GATE=lenient, so faults other than legibility ship with a SHIPPED-WITH-FAULTS verdict. PIPELINE_TIER is not set in the workflow; the API key selects prod."
  ],
  "authors": {},
- "version": "1"
+ "version": "2"
 }
