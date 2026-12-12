@@ -1,42 +1,42 @@
 import { css } from '../../../styled-system/css'
 
-export function SectionHead({ title, sub }: { title: string; sub: string }) {
+const head = css({
+  bg: 'bg',
+  color: 'text',
+  minWidth: '0px',
+  gridColumn: '1 / -1',
+  display: 'flex',
+  flexWrap: 'wrap',
+  justifyContent: 'space-between',
+  alignItems: 'baseline',
+  gap: '12px',
+  paddingTop: { base: '34px', xl: '48px' },
+  paddingBottom: { base: '12px', xl: '14px' },
+  paddingInline: { base: '14px', md: '20px', xl: '28px' },
+})
+
+const title = css({
+  fontFamily: 'display',
+  fontStyle: 'normal',
+  fontSize: { base: '2xl', xl: '3xl' },
+  lineHeight: '1',
+  letterSpacing: 'tight',
+  textTransform: 'uppercase',
+  color: 'text',
+})
+
+const count = css({
+  fontFamily: 'display',
+  fontWeight: 'semibold',
+  fontSize: 'sm',
+  color: 'textMuted',
+})
+
+export function SectionHead({ title: text, meta }: { title: string; meta?: string }) {
   return (
-    <div
-      className={css({
-        display: 'flex',
-        alignItems: 'baseline',
-        columnGap: '14px',
-        rowGap: '8px',
-        marginBottom: '22px',
-        flexWrap: 'wrap',
-      })}
-    >
-      <h2
-        className={css({
-          fontFamily: 'display',
-          textTransform: 'uppercase',
-          fontSize: 'clamp(20px, 3vw, 30px)',
-          letterSpacing: '0.01em',
-          lineHeight: 'tight',
-          color: 'text',
-          fontWeight: 'normal',
-        })}
-      >
-        {title}
-      </h2>
-      {/* textFaint measured under 4.5:1 on bg and bgAlt; textMuted clears both */}
-      <span
-        className={css({
-          fontSize: 'xs',
-          fontWeight: 'bold',
-          textTransform: 'uppercase',
-          letterSpacing: 'wider',
-          color: 'textMuted',
-        })}
-      >
-        {sub}
-      </span>
+    <div className={head}>
+      <h2 className={title}>{text}</h2>
+      {meta ? <span className={count}>{meta}</span> : null}
     </div>
   )
 }
