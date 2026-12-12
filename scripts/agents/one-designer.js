@@ -32,6 +32,7 @@ import { AI_VOCABULARY, CONNECTIVE_TELLS, SELF_REFERENCE } from '../utils/copy-t
 import { NARROW_VIEWPORT } from '../../elements/chassis/viewports.js'
 import { validateArtDirectorResult } from './art-director.js'
 import { blockRequest, spliceBlockAnswer } from '../utils/ad-block-splice.js'
+import { isOwnerName, ownerName, parseFormBlock } from '../utils/page-form.js'
 
 /** The minutes the prompt asks the designer to spend. The call's cap is in budgets.js. */
 export const ONE_DESIGNER_WORK_MIN = 25
@@ -211,20 +212,9 @@ export function formatFolderImages({ recent, floor }) {
 }
 
 /**
- * The hero lines the repeat check rejects tonight, as data.
- * @param {Array<{ date: string, hero: string }>} recentHeroes
- * @param {string} boundaryId
- */
-function formatRecentHeroes(recentHeroes, boundaryId) {
-  if (!recentHeroes?.length) return ''
-  const list = recentHeroes.map((h) => `- ${h.date}: ${h.hero}`).join('\n')
-  return `## Lines the site has led with in the last 30 days\n\nCode rejects tonight's h1 if it is one of these or contains one.\n\n${wrapAsData('briefs', list, boundaryId)}`
-}
-
-/**
  * The user prompt. Pure, so a test can drive it.
  *
- * The signals and the recent hero lines are text a stranger or an earlier
+ * The signals are text a stranger or an earlier
  * model run wrote, so each goes inside a boundary tag (data-boundary.js).
  *
  * @param {{
@@ -241,7 +231,8 @@ function formatRecentHeroes(recentHeroes, boundaryId) {
  *   voiceBlock?: string,
  *   recentRatings?: string,
  *   unslopRef?: string,
- *   recentHeroes?: Array<{ date: string, hero: string }>,
+ *   copyDeck?: string,
+ *   recentForms?: string,
  *   folderImages: string,
  *   retryContext?: string,
  * }} ctx
@@ -261,7 +252,8 @@ export function buildOneDesignerUserPrompt({
   voiceBlock,
   recentRatings,
   unslopRef,
-  recentHeroes,
+  copyDeck,
+  recentForms,
   folderImages,
   retryContext,
 }) {
@@ -269,6 +261,8 @@ export function buildOneDesignerUserPrompt({
     tasteMemoryBlock,
     voiceBlock,
     recentRatings && `## Doug's recent ratings\n\n${recentRatings}`,
+    copyDeck,
+    recentForms,
     folderImages,
     `## Today's signals\n\n${wrapAsData('signals', `\`\`\`yaml\n${serialiseSignals(signals)}\n\`\`\``, boundaryId)}`,
     `## Site content\n\n${contentSummary}`,
@@ -278,7 +272,6 @@ export function buildOneDesignerUserPrompt({
     brandContract,
     `## Brand mark SVG (original colours)\n\n\`\`\`html\n${brandSvg}\n\`\`\`\n\n## Brand mark SVG (single colour, currentColor)\n\n\`\`\`html\n${brandMonoSvg}\n\`\`\``,
     clientMarksBlock,
-    formatRecentHeroes(recentHeroes, boundaryId),
     formatCopyCheck(),
     unslopRef && `## Writing reference (unslop)\n\n${unslopRef}`,
     retryContext,
@@ -399,6 +392,7 @@ function composeResult(parsed, text, mockupHtml) {
     mockupHtml,
     interiorNotes: parsed.interior_notes,
     problems: parsed.problems || '',
+    form: parseFormBlock(parsed.form),
   }
 }
 
@@ -428,6 +422,10 @@ export async function settleOneDesignerReply(text, ctx = {}) {
     }
     mockupHtml = mockupFromReply(parsed)
     if (!parsed.interior_notes) throw new Error('reply missing ===INTERIOR_NOTES===')
+    if (!parseFormBlock(parsed.form)) throw new Error('reply missing ===FORM=== with a name: line')
+    if (!isOwnerName(parsed.hero_copy)) {
+      throw new Error(`HERO_COPY must be Doug's name, "${ownerName()}", not "${parsed.hero_copy}"`)
+    }
   } catch (err) {
     console.error(`  [one-designer] rejected: ${err.message}`)
     if (ctx.failureDumpPath) await writeFile(ctx.failureDumpPath, text, 'utf8').catch(() => {})

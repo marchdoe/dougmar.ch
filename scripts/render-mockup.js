@@ -4,9 +4,10 @@
  *
  * Usage: node scripts/render-mockup.js <html-path> <outdir>
  *
- * Writes `<outdir>/wide.png` (the 1440x900 first fold) and
- * `<outdir>/phone.png` (the 360x640 first fold) and prints the two absolute
- * paths, one per line. Exits non-zero with a message on stderr when the file
+ * Writes `<outdir>/wide.png` (the 1440x900 first fold), `<outdir>/phone.png`
+ * (the 360x640 first fold), and `wide-full.png` and `phone-full.png` (the
+ * whole page at each width), and prints the four absolute paths, one per
+ * line. Exits non-zero with a message on stderr when the file
  * is missing or a capture fails.
  *
  * The designer agent runs it through the CLI's Bash tool by way of a shim in
@@ -45,9 +46,10 @@ export function isAllowedRequest(url, selfUrl) {
  * @param {import('playwright').Browser} browser
  * @param {string} fileUrl
  * @param {{ width: number, height: number }} viewport
- * @param {string} outPath
+ * @param {string} outPath the first fold
+ * @param {string} fullPath the whole page
  */
-async function captureFold(browser, fileUrl, viewport, outPath) {
+async function captureFold(browser, fileUrl, viewport, outPath, fullPath) {
   const page = await browser.newPage({ viewport })
   await page.route('**/*', (route) =>
     isAllowedRequest(route.request().url(), fileUrl) ? route.continue() : route.abort()
@@ -55,6 +57,9 @@ async function captureFold(browser, fileUrl, viewport, outPath) {
   await page.goto(fileUrl, { waitUntil: 'networkidle' })
   await page.evaluate(() => document.fonts.ready)
   await fs.writeFile(outPath, await page.screenshot({ type: 'png', fullPage: false }))
+  // The whole page too: a designer who sees only the first fold designs a
+  // poster with a list under it (the 12-10 replay said as much).
+  await fs.writeFile(fullPath, await page.screenshot({ type: 'png', fullPage: true }))
   await page.close()
 }
 
@@ -77,13 +82,15 @@ export async function renderMockup(htmlPath, outDir) {
   const fileUrl = pathToFileURL(file).href
   const widePath = path.join(dir, 'wide.png')
   const phonePath = path.join(dir, 'phone.png')
+  const wideFullPath = path.join(dir, 'wide-full.png')
+  const phoneFullPath = path.join(dir, 'phone-full.png')
   const { chromium } = await import('playwright')
   // No environment for the browser: nothing in it is the page's business.
   const browser = await chromium.launch({ headless: true, env: {} })
   try {
-    await captureFold(browser, fileUrl, WIDE, widePath)
-    await captureFold(browser, fileUrl, PHONE, phonePath)
-    return { widePath, phonePath }
+    await captureFold(browser, fileUrl, WIDE, widePath, wideFullPath)
+    await captureFold(browser, fileUrl, PHONE, phonePath, phoneFullPath)
+    return { widePath, phonePath, wideFullPath, phoneFullPath }
   } finally {
     await browser.close()
   }
@@ -96,7 +103,7 @@ export async function renderMockup(htmlPath, outDir) {
  * cannot run this repo's script by path. Instead a shim, `render.mjs`, sits in
  * the directory and imports `renderMockup` by absolute path (Node's own file
  * reads are not subject to the block). It renders `./mockup.html` into
- * `./render/` and prints `wide.png` and `phone.png`.
+ * `./render/` and prints the four paths renderMockup writes.
  *
  * @param {string} workdir absolute path of the call's working directory
  * @returns {Promise<{ tools: string[], allowedTools: string[], disallowedTools: string[], command: string }>}
@@ -109,7 +116,7 @@ export async function prepareRenderTool(workdir) {
     `const inThisFolder = (p) => fileURLToPath(new URL(p, import.meta.url))`,
     `try {`,
     `  const r = await renderMockup(inThisFolder('./mockup.html'), inThisFolder('./render'))`,
-    `  console.log(r.widePath + '\\n' + r.phonePath)`,
+    `  console.log([r.widePath, r.phonePath, r.wideFullPath, r.phoneFullPath].join('\\n'))`,
     `} catch (err) {`,
     `  console.error('render failed: ' + err.message)`,
     `  process.exit(1)`,
@@ -140,9 +147,8 @@ if (isMain(import.meta.url)) {
     process.exit(2)
   }
   try {
-    const { widePath, phonePath } = await renderMockup(htmlPath, outDir)
-    console.log(widePath)
-    console.log(phonePath)
+    const r = await renderMockup(htmlPath, outDir)
+    console.log([r.widePath, r.phonePath, r.wideFullPath, r.phoneFullPath].join('\n'))
   } catch (err) {
     console.error(`render-mockup failed: ${err.message}`)
     process.exit(1)

@@ -26,6 +26,13 @@ describe('renderMockup', () => {
     expect(phonePath).toBe(path.join(outDir, 'phone.png'))
     expect(pngSize(await fs.readFile(widePath))).toEqual({ width: 1440, height: 900 })
     expect(pngSize(await fs.readFile(phonePath))).toEqual({ width: 360, height: 640 })
+    // The whole page: at least the fold, and as tall as the page runs.
+    expect(
+      pngSize(await fs.readFile(path.join(outDir, 'wide-full.png'))).height
+    ).toBeGreaterThanOrEqual(900)
+    expect(
+      pngSize(await fs.readFile(path.join(outDir, 'phone-full.png'))).height
+    ).toBeGreaterThanOrEqual(640)
   }, 60_000)
 
   it('names the file in the error when the mockup is missing', async () => {

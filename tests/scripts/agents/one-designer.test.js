@@ -140,7 +140,8 @@ describe('buildOneDesignerUserPrompt', () => {
     brandMonoSvg: '<svg id="mono"/>',
     tasteMemoryBlock: '## Owner Taste Memory',
     voiceBlock: '## Owner Voice',
-    recentHeroes: [{ date: '2026-12-09', hero: 'Nineteen under.' }],
+    copyDeck: '## The words (the same every night)',
+    recentForms: '## Forms the recent nights used',
     folderImages: formatFolderImages({
       recent: [{ date: '2026-12-09', files: ['2026-12-09-1440.png'] }],
       floor: [],
@@ -156,9 +157,11 @@ describe('buildOneDesignerUserPrompt', () => {
     expect(prompt).toContain('<svg id="mono"/>')
   })
 
-  it('lists the recent hero lines as data', () => {
+  it('carries the words and the recent forms, and no recent hero lines', () => {
     const prompt = buildOneDesignerUserPrompt(ctx)
-    expect(prompt).toMatch(/<briefs-a1b2c3d4>\n- 2026-12-09: Nineteen under\.\n<\/briefs-a1b2c3d4>/)
+    expect(prompt).toContain('## The words (the same every night)')
+    expect(prompt).toContain('## Forms the recent nights used')
+    expect(prompt).not.toContain('Lines the site has led with')
   })
 
   it('carries the copy check words', () => {

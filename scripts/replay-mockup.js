@@ -55,7 +55,8 @@
  * Written to --out: brief.md, signals-brief.md, mockup.html,
  * mockup-1440.png (the 1440 capture of the settled mockup), mockup-360.png (the
  * first fold at 360, taken from the settled mockup), mockup-360-filmstrip.jpg
- * (the critic's phone filmstrip), verdicts.json, cost.json (the ledger),
+ * (the critic's phone filmstrip), verdicts.json, form.json (the one designer's
+ * form), cost.json (the ledger),
  * trace.json, replay.json (date, model, arm, hero line, wall time, calls, total) and
  * replay.log.
  *
@@ -307,7 +308,8 @@ export async function restoreNightInputs({ exec, worktree, sha, date, signals })
  * directory's night gets the replay's hero line in its record and the
  * replay's mockup as its screenshots. A run of replays over consecutive nights
  * then sees its own earlier pages in `recent/` and its own earlier lines in
- * the hero repeat check, as a real run of nights would (Plan 14 task 7).
+ * the hero repeat check (the one designer sees its earlier forms instead,
+ * from each replay's form.json), as a real run of nights would (Plan 14 task 7).
  * @param {{ worktree: string, priors: string[], date: string }} args
  * @returns {string[]} the dates overlaid
  */
@@ -328,8 +330,13 @@ export function overlayPriorNights({ worktree, priors, date }) {
     if (replay.hero) record.hero = { ...record.hero, copy: replay.hero }
     writeFileSync(recordPath, JSON.stringify(record, null, 2))
     copyFileSync(path.join(dir, 'mockup-1440.png'), path.join(buildDir, 'screenshot.png'))
-    const strip = path.join(dir, 'mockup-360-filmstrip.jpg')
-    if (existsSync(strip)) copyFileSync(strip, path.join(buildDir, 'screenshot-mobile.jpg'))
+    for (const [from, to] of [
+      ['mockup-360-filmstrip.jpg', 'screenshot-mobile.jpg'],
+      ['form.json', 'form.json'],
+    ]) {
+      if (existsSync(path.join(dir, from)))
+        copyFileSync(path.join(dir, from), path.join(buildDir, to))
+    }
     dates.push(replay.date)
   }
   return dates
@@ -434,6 +441,16 @@ function briefMarkdown(state, { date, model, arm }) {
 }
 
 /**
+ * Tonight's form as form.json, or null on a night without one.
+ * @param {object} state
+ * @returns {string|null}
+ */
+function formJson(state) {
+  const form = state.ad?.result?.form
+  return form ? JSON.stringify(form, null, 2) : null
+}
+
+/**
  * replay.json: the run's facts, the hero line it settled on, and the ledger's totals.
  * @param {object} meta
  * @param {object} state
@@ -469,6 +486,7 @@ async function writeReplayOutputs({ state, out, meta, root }) {
     put('mockup-360.png', await captureFirstFold360(path.join(out, 'mockup.html')))
   }
   put('verdicts.json', JSON.stringify(state.verdicts ?? [], null, 2))
+  put('form.json', formJson(state))
   put('trace.json', state.trace?.toJSON())
   const cost = summarizeLedger()
   put('cost.json', JSON.stringify(cost, null, 2))
