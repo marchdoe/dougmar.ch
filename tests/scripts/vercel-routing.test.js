@@ -91,6 +91,15 @@ describe('the pipeline map (#738)', () => {
     expect(config.rewrites.indexOf(rule)).toBeLessThan(config.rewrites.indexOf(shellRule))
   })
 
+  it("answers version 1's frozen map too, before the catch-all", () => {
+    const v1 = config.rewrites.find((r) => r.source === '/pipeline-map/v1')
+    expect(v1?.destination).toBe('/pipeline-map/v1/index.html')
+    expect(config.rewrites.indexOf(v1)).toBeLessThan(config.rewrites.indexOf(shellRule))
+    expect(
+      readFileSync(path.join(ROOT, 'public', 'pipeline-map', 'v1', 'index.html'), 'utf8')
+    ).toContain('version 1')
+  })
+
   it('is left to the filesystem with its slash, so the catch-all never sees it', () => {
     // A static file wins before rewrites run; this only checks the page ships.
     expect(readFileSync(path.join(ROOT, 'public', 'pipeline-map', 'index.html'), 'utf8')).toContain(

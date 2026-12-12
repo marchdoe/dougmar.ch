@@ -14,8 +14,15 @@ import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const TEMPLATE_PATH = path.join(ROOT, 'scripts/pipeline-map/template.html')
-const MAP_PATH = path.join(ROOT, 'docs/pipeline-map/map.json')
-const OUT_PATH = path.join(ROOT, 'public/pipeline-map/index.html')
+/**
+ * The maps the site serves: the current pipeline, and version 1 frozen as it
+ * stood when the one designer replaced it (Spec 14 item 25). Nothing edits
+ * the v1 map; stale.js and the refresh only read the current one.
+ */
+export const MAP_PAGES = [
+  { map: 'docs/pipeline-map/map.json', page: 'public/pipeline-map/index.html' },
+  { map: 'docs/pipeline-map/v1/map.json', page: 'public/pipeline-map/v1/index.html' },
+]
 
 export const BLOB = 'https://github.com/marchdoe/dougmar.ch/blob/main/'
 
@@ -100,19 +107,22 @@ export function renderPipelineMap(template, map) {
 
 function main() {
   const template = readFileSync(TEMPLATE_PATH, 'utf8')
-  const map = JSON.parse(readFileSync(MAP_PATH, 'utf8'))
-  let out
-  try {
-    out = renderPipelineMap(template, map)
-  } catch (err) {
-    console.error(err.message)
-    process.exit(1)
+  for (const { map: mapPath, page } of MAP_PAGES) {
+    const map = JSON.parse(readFileSync(path.join(ROOT, mapPath), 'utf8'))
+    let out
+    try {
+      out = renderPipelineMap(template, map)
+    } catch (err) {
+      console.error(`${mapPath}: ${err.message}`)
+      process.exit(1)
+    }
+    const outPath = path.join(ROOT, page)
+    mkdirSync(path.dirname(outPath), { recursive: true })
+    writeFileSync(outPath, out, 'utf8')
+    console.log(
+      `${page} ${out.length} chars, ${map.nodes.length} nodes, ${map.edges.length} edges, ${map.views.length} views`
+    )
   }
-  mkdirSync(path.dirname(OUT_PATH), { recursive: true })
-  writeFileSync(OUT_PATH, out, 'utf8')
-  console.log(
-    `${path.relative(ROOT, OUT_PATH)} ${out.length} chars, ${map.nodes.length} nodes, ${map.edges.length} edges, ${map.views.length} views`
-  )
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main()

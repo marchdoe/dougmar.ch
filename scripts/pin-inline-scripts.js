@@ -297,6 +297,13 @@ export function shouldPin(relativePath) {
 export const PIPELINE_MAP_PAGE = 'pipeline-map/index.html'
 
 /**
+ * Both map pages: the current one and version 1's frozen copy. They render
+ * from the same template, and the map data is not hashed, so one allowlist
+ * covers both.
+ */
+export const PIPELINE_MAP_PAGES = [PIPELINE_MAP_PAGE, 'pipeline-map/v1/index.html']
+
+/**
  * The script bodies the pipeline map page may carry: the ones in a fresh
  * render of its committed sources. See the `pipeline-map` shape above.
  *
@@ -335,7 +342,9 @@ export function pinBuildOutput({ root = ROOT } = {}) {
   for (const relativePath of relativePaths) {
     const filePath = path.join(distClient, relativePath)
     const html = readFileSync(filePath, 'utf8')
-    const allowed = relativePath === PIPELINE_MAP_PAGE ? pipelineMapScripts({ root }) : undefined
+    const allowed = PIPELINE_MAP_PAGES.includes(relativePath)
+      ? pipelineMapScripts({ root })
+      : undefined
     const { html: pinned, hashes, rejected } = pinHtml(html, { allowed })
     files.push({ file: relativePath, hashCount: hashes.length })
     writes.push({ filePath, pinned })
