@@ -82,6 +82,26 @@ function tsString(src, key) {
 }
 
 /**
+ * Doug's name as app/content/about.ts spells it: every night's h1.
+ * @param {string} [root] the repo, by default this module's own
+ * @returns {string}
+ */
+export function ownerName(root = REPO_ROOT) {
+  return tsString(readFileSync(path.join(root, 'app/content/about.ts'), 'utf8'), 'name')
+}
+
+/**
+ * Whether a reply's h1 is Doug's name, ignoring case and spacing (a page
+ * may set it in capitals).
+ * @param {string|undefined} heroCopy
+ * @param {string} [name]
+ */
+export function isOwnerName(heroCopy, name = ownerName()) {
+  const norm = (s) => (s ?? '').replace(/\s+/g, ' ').trim().toLowerCase()
+  return norm(heroCopy) === norm(name)
+}
+
+/**
  * The copy every night carries, read from app/content so it changes when
  * Doug edits his content and nowhere else.
  * @param {string} [root] the repo, by default this module's own
@@ -90,8 +110,12 @@ function tsString(src, key) {
 export function readCopyDeck(root = REPO_ROOT) {
   const about = readFileSync(path.join(root, 'app/content/about.ts'), 'utf8')
   const projects = readFileSync(path.join(root, 'app/content/projects.ts'), 'utf8')
+  // Anchored on slug: a project's slug, title, type and year sit together,
+  // and a looser match runs into the titles nested in a project's references.
   const work = [
-    ...projects.matchAll(/title:\s*'([^']+)'[\s\S]*?type:\s*'([^']+)'[\s\S]*?year:\s*(\d+)/g),
+    ...projects.matchAll(
+      /slug:\s*'[^']+',\s*title:\s*'([^']+)',\s*type:\s*'([^']+)',\s*year:\s*(\d+)/g
+    ),
   ].map((m) => `- ${m[1]} (${m[2]}, ${m[3]})`)
   return [
     '## The words (the same every night)',

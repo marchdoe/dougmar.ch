@@ -33,8 +33,12 @@ const DROPPED = ['SELF_CHECK', 'HERO_SOURCE', 'ARCHETYPE']
 function designerReply({ problems = '' } = {}) {
   const parts = fixtureFor('art-director').split(/^(?====[A-Z_]+(?::[^=\n]+)?===$)/m)
   const kept = parts.filter((p) => !DROPPED.some((name) => p.startsWith(`===${name}===`)))
+  // The one designer's h1 is always Doug's name.
+  const named = kept.map((p) =>
+    p.startsWith('===HERO_COPY===') ? '===HERO_COPY===\nDoug March\n\n' : p
+  )
   return [
-    kept.join('').trimEnd(),
+    named.join('').trimEnd(),
     '===INTERIOR_NOTES===\nAbout and work pages carry the ground and the type.',
     '===FORM===\nname: a scorecard\nidea: The work index reads as one round, hole by hole.',
     '===RATIONALE===\nTonight is about the round.',
@@ -154,6 +158,22 @@ describe('ONE_DESIGNER=1', () => {
     const [, retry] = run.callsFor('one-designer')
     expect(retry.options.purpose).toBe('retry')
     expect(retry.userPrompt).toContain("no mockup.html in the designer's folder")
+    expect(read(run.root, 'signals/today.mockup.html')).toBe(page(1))
+  })
+
+  it('asks again when the h1 is a slogan, not his name', async () => {
+    const slogan = (call) => {
+      writeFileSync(path.join(call.options.readableDir, 'mockup.html'), page(0))
+      return designerReply().replace(
+        '===HERO_COPY===\nDoug March',
+        '===HERO_COPY===\nTen years as Spaceman.'
+      )
+    }
+    const run = await runOneDesigner({ agents: { 'one-designer': [slogan, designerTurn(1)] } })
+
+    expect(run.error).toBeNull()
+    const [, retry] = run.callsFor('one-designer')
+    expect(retry.userPrompt).toContain(`HERO_COPY must be Doug's name`)
     expect(read(run.root, 'signals/today.mockup.html')).toBe(page(1))
   })
 

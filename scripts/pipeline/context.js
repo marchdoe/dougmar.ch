@@ -15,7 +15,8 @@ import { formatSemanticContractForPrompt } from '../utils/semantic-contract.js'
 import { formatPatternPropsForPrompt, readPatternProps } from '../utils/pattern-props.js'
 import { computeMandateSections } from './mandates.js'
 import { buildNightDigest, DIGEST_NIGHTS } from '../utils/night-digest.js'
-import { formatOlderHeroes, readRecentHeroes } from '../utils/hero-repeat.js'
+import { formatOlderHeroes, normaliseHeroPhrase, readRecentHeroes } from '../utils/hero-repeat.js'
+import { ownerName } from '../utils/page-form.js'
 import { readRecentDates } from '../utils/recent-builds.js'
 
 /**
@@ -103,7 +104,13 @@ async function loadPrompts(root) {
  * @returns {{ recentNights: string, recentHeroes: import('../utils/hero-repeat.js').PastHero[] }}
  */
 function readRecentNights(archiveDir, today) {
-  const recentHeroes = readRecentHeroes(archiveDir, { before: today })
+  // From 12-12 the one designer's h1 is Doug's name every night. Left in, it
+  // would make the Art Director's repeat check reject his name if the nightly
+  // ever goes back to v1, so his name is never a recent line.
+  const name = normaliseHeroPhrase(ownerName())
+  const recentHeroes = readRecentHeroes(archiveDir, { before: today }).filter(
+    (h) => normaliseHeroPhrase(h.hero) !== name
+  )
   const digest = buildNightDigest(archiveDir, { before: today })
   const shown = readRecentDates(archiveDir, { lookbackDays: DIGEST_NIGHTS, before: today })
   const older = shown.length > 0 ? formatOlderHeroes(recentHeroes, shown.at(-1)) : ''

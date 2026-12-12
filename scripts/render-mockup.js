@@ -4,9 +4,10 @@
  *
  * Usage: node scripts/render-mockup.js <html-path> <outdir>
  *
- * Writes `<outdir>/wide.png` (the 1440x900 first fold) and
- * `<outdir>/phone.png` (the 360x640 first fold) and prints the two absolute
- * paths, one per line. Exits non-zero with a message on stderr when the file
+ * Writes `<outdir>/wide.png` (the 1440x900 first fold), `<outdir>/phone.png`
+ * (the 360x640 first fold), and `wide-full.png` and `phone-full.png` (the
+ * whole page at each width), and prints the four absolute paths, one per
+ * line. Exits non-zero with a message on stderr when the file
  * is missing or a capture fails.
  *
  * The designer agent runs it through the CLI's Bash tool by way of a shim in
@@ -45,7 +46,8 @@ export function isAllowedRequest(url, selfUrl) {
  * @param {import('playwright').Browser} browser
  * @param {string} fileUrl
  * @param {{ width: number, height: number }} viewport
- * @param {string} outPath
+ * @param {string} outPath the first fold
+ * @param {string} fullPath the whole page
  */
 async function captureFold(browser, fileUrl, viewport, outPath, fullPath) {
   const page = await browser.newPage({ viewport })
@@ -101,7 +103,7 @@ export async function renderMockup(htmlPath, outDir) {
  * cannot run this repo's script by path. Instead a shim, `render.mjs`, sits in
  * the directory and imports `renderMockup` by absolute path (Node's own file
  * reads are not subject to the block). It renders `./mockup.html` into
- * `./render/` and prints `wide.png` and `phone.png`.
+ * `./render/` and prints the four paths renderMockup writes.
  *
  * @param {string} workdir absolute path of the call's working directory
  * @returns {Promise<{ tools: string[], allowedTools: string[], disallowedTools: string[], command: string }>}

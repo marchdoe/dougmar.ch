@@ -308,7 +308,8 @@ export async function restoreNightInputs({ exec, worktree, sha, date, signals })
  * directory's night gets the replay's hero line in its record and the
  * replay's mockup as its screenshots. A run of replays over consecutive nights
  * then sees its own earlier pages in `recent/` and its own earlier lines in
- * the hero repeat check, as a real run of nights would (Plan 14 task 7).
+ * the hero repeat check (the one designer sees its earlier forms instead,
+ * from each replay's form.json), as a real run of nights would (Plan 14 task 7).
  * @param {{ worktree: string, priors: string[], date: string }} args
  * @returns {string[]} the dates overlaid
  */

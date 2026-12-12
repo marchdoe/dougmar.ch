@@ -32,7 +32,7 @@ import { AI_VOCABULARY, CONNECTIVE_TELLS, SELF_REFERENCE } from '../utils/copy-t
 import { NARROW_VIEWPORT } from '../../elements/chassis/viewports.js'
 import { validateArtDirectorResult } from './art-director.js'
 import { blockRequest, spliceBlockAnswer } from '../utils/ad-block-splice.js'
-import { parseFormBlock } from '../utils/page-form.js'
+import { isOwnerName, ownerName, parseFormBlock } from '../utils/page-form.js'
 
 /** The minutes the prompt asks the designer to spend. The call's cap is in budgets.js. */
 export const ONE_DESIGNER_WORK_MIN = 25
@@ -423,6 +423,9 @@ export async function settleOneDesignerReply(text, ctx = {}) {
     mockupHtml = mockupFromReply(parsed)
     if (!parsed.interior_notes) throw new Error('reply missing ===INTERIOR_NOTES===')
     if (!parseFormBlock(parsed.form)) throw new Error('reply missing ===FORM=== with a name: line')
+    if (!isOwnerName(parsed.hero_copy)) {
+      throw new Error(`HERO_COPY must be Doug's name, "${ownerName()}", not "${parsed.hero_copy}"`)
+    }
   } catch (err) {
     console.error(`  [one-designer] rejected: ${err.message}`)
     if (ctx.failureDumpPath) await writeFile(ctx.failureDumpPath, text, 'utf8').catch(() => {})

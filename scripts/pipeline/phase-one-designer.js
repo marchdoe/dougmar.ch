@@ -4,8 +4,9 @@
  *
  * One agent decides the page, builds `mockup.html`, renders it and looks at it
  * (agents/one-designer.js). Its reply is in the Art Director's blocks, so this
- * phase settles it with the Art Director phase's own steps: the hero repeat
- * check, the preset and the orchestrator-owned files, `today.brief.md`, and
+ * phase settles it with the Art Director phase's own steps, minus the hero
+ * repeat check (the h1 is Doug's name every night): the preset and the
+ * orchestrator-owned files, `today.brief.md`, and
  * codegen with its one retry. Then the mockup precheck measures the finished
  * page, and a page with measured faults goes back to the designer with the
  * findings, at most twice. There is no mockup critic: the designer judged its
@@ -68,7 +69,7 @@ export const MAX_PRECHECK_REVISIONS = 2
 
 /**
  * The instruction a re-ask carries when a step asks for some blocks again
- * (the hero repeat check's block retry). The designer has no block splice:
+ * (askForBlocks in phase-art-director.js). The designer has no block splice:
  * it changes the page and replies whole.
  * @param {{ blocks: string[], reason: string }} request
  */
@@ -78,7 +79,7 @@ function reaskContext({ reason }) {
 
 /**
  * Everything the designer is asked with, once, as a function of what differs
- * between asks. `blockRetry` arrives from settleFreshHero and is turned into a
+ * between asks. `blockRetry` arrives from askForBlocks and is turned into a
  * whole re-ask.
  * @param {import('./run-state.js').RunState} state
  * @param {Awaited<ReturnType<typeof prepareDesignerFolder>>} folder
@@ -209,8 +210,10 @@ async function applyReply(state, result) {
 }
 
 /**
- * A valid reply through the Art Director phase's settle steps: the hero
- * repeat check, the files, and codegen. When codegen's retry brings a new
+ * A valid reply through the Art Director phase's settle steps: the files
+ * and codegen. The hero repeat check, which rejects a line used in the last
+ * 30 days, is left out: the h1 is Doug's name every night (same words, new
+ * form), and tonight's form, not its words, is what must differ. When codegen's retry brings a new
  * reply, its files are written again for its own chassis and codegen runs
  * once more on them. Throws when codegen fails after its retry.
  * @param {import('./run-state.js').RunState} state
@@ -219,15 +222,11 @@ async function applyReply(state, result) {
  * @returns {Promise<object>} the settled reply
  */
 async function settleReply(state, ask, result) {
-  // The h1 is Doug's name every night (same words, new form), so the hero
-  // repeat check, which rejects a line used in the last 30 days, does not
-  // apply. Tonight's form, not its words, is what must differ.
-  const fresh = result
-  await applyReply(state, fresh)
-  const settled = await settleCodegen(state, ask, fresh, resolveChassis(fresh.chassisId))
+  await applyReply(state, result)
+  const settled = await settleCodegen(state, ask, result, resolveChassis(result.chassisId))
   // settleCodegen's retry wrote the new reply's preset with the first reply's
   // chassis files; write them for its own chassis and check codegen once more.
-  if (settled !== fresh) await applyAndCheck(state, settled)
+  if (settled !== result) await applyAndCheck(state, settled)
   await writeBriefArtifact(state, settled)
   return settled
 }

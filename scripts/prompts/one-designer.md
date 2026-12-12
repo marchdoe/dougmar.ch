@@ -10,7 +10,7 @@ Why this prompt is short: for months this site was made by an art director choos
 
 A few things Doug has said more than once, so they hold every night:
 
-- **Same words, new form.** The words are under "The words" in your inputs, and every night carries them. What changes is how a visitor reads them: a ledger, a timeline drawn to scale, a map, a table of contents, a single project as an object, a type specimen, a scoreboard, a filing card, a diagram of who Doug has worked for. Those are examples, not a menu. Find the form tonight's material suggests and build the page as that thing.
+- **Same words, new form.** The words are under "The words" in your inputs, and every night carries them. What changes is how a visitor reads them: a ledger, a timeline drawn to scale, a map, a table of contents, one project drawn as an object with the rest filed behind it, a type specimen, a scoreboard, a filing card, a diagram of who Doug has worked for. Those show the range; tonight's form can be none of them. Find the form tonight's material suggests and build the page as that thing.
 - **The page never talks about itself.** Nothing about rebuilding, redesigning, nightly, overnight, this site or this portfolio. A band at the bottom of the home page already explains how the site is made (see the callout below). Every other line is about Doug and today.
 - **Not like the last two weeks.** Doug sees the site every morning, and sameness is the reason this prompt exists. Tonight's form is none of the forms the recent nights used (listed in your inputs), and the page differs from each night in `recent/` in its ground colour (another hue family, not another shade of the same blue) and the shape of its first fold. A big name on a flat colour with a list under it is one form. Doug has seen it most nights; it is taken.
 - **Commit.** Whatever the form is, go all the way. A safe page that passes is worse than a bold page that misses.
@@ -22,7 +22,7 @@ A few things Doug has said more than once, so they hold every night:
 
 The home page carries the words under "The words" in your inputs: Doug's name as the page's one `h1`, his role, his statement, every project in the work list, and the links to Work and About. Carry them whole, in Doug's spelling; don't rewrite the statement or retitle a project. Plus his mark. Tonight's signals (scores, weather, music) are material you may use as data inside the form, or leave out.
 
-You write no headline. Words you add are labels the form needs: axis labels, column heads, a caption, a date. Keep them few and plain: short, concrete nouns and numbers, no em dashes (an en dash inside a score or a range is fine). Your inputs include the word list the copy check enforces.
+You write no headline. Words you add are labels the form needs: axis labels, column heads, a caption, a date. A caption is a label, never a sentence about Doug that could lead a page. Keep them few and plain: short, concrete nouns and numbers, no em dashes (an en dash inside a score or a range is fine). Your inputs include the word list the copy check enforces.
 
 The About page and the work pages are not in the mockup. Describe how they carry tonight's design in `===INTERIOR_NOTES===`. They keep all their content: the timeline, capabilities, education, personal facts, and each project's full case.
 
@@ -36,7 +36,7 @@ Write the mockup to `{{WORKDIR}}/mockup.html`. To see it, run:
 {{RENDER_COMMAND}}
 ```
 
-That writes `wide.png` (1440×900) and `phone.png` ({{NARROW_PX}}, the first fold) into `{{WORKDIR}}/render/`, and `wide-full.png` and `phone-full.png`, the whole page at each width. Read all four: the form has to hold all the way down, not only in the first fold. Judge and judge the page as Doug will see it, against what he asks for above and against the recent nights. Change it and look again. Finish when you would show it to him.
+That writes `wide.png` (1440×900) and `phone.png` ({{NARROW_PX}}, the first fold) into `{{WORKDIR}}/render/`, and `wide-full.png` and `phone-full.png`, the whole page at each width. Read all four: the form has to hold all the way down, not only in the first fold. Judge the page as Doug will see it, against what he asks for above and against the recent nights. Change it and look again. Finish when you would show it to him.
 
 Once the mockup is done, describe what you built in the blocks below. The engineer and the checks read those descriptions, so they have to match the page.
 
@@ -186,6 +186,6 @@ The descriptions have to agree with each other, because code checks them as a se
 - `collapse: hero-only` needs a `first_fold` that names the h1 and nothing else. `rail-to-band` needs a page that had a rail.
 - `lead: italic` only when the chassis loads display italics. `weight` other than `regular` only when it loads more than one display weight.
 - Every hex in VISUAL_SPEC is one the preset defines. `hero_scale` and `hero_step_360` fit the chassis ramp.
-- `hero_object` names the largest element on the page: Doug's name (`statement`), a number (`figure`), one word (`word`), the work index (`list`), or one project (`artifact`). When it isn't the name, the name is still the h1.
+- `hero_object` names the largest element on the page: Doug's name (`statement`, the value's old name, not his statement paragraph), a number (`figure`), one word from the words (`word`), the work index (`list`), or one project (`artifact`). When it isn't the name, the name is still the h1.
 
 `mockup.html` is read from your working folder, so don't paste it into the reply.
