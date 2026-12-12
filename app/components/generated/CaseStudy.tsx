@@ -1,61 +1,40 @@
-import type { projects } from '../../content/projects'
-import { css } from '../../../styled-system/css'
-import { CaseLinks } from './CaseLinks'
-import { CaseNarrative } from './CaseNarrative'
-import { CasePlate } from './CasePlate'
-import { RevealSection } from './RevealSection'
+import { CellGroup } from './CellGroup'
+import { ClientGrid } from './ClientGrid'
+import { OutboundLinks } from './OutboundLinks'
+import { SectionHead } from './SectionHead'
+import { SheetFrame } from './SheetFrame'
+import { SheetHead } from './SheetHead'
+import { SheetIntro } from './SheetIntro'
+import { caseLinks, caseMeta, caseNotes } from './caseData'
+import { type Project, parts } from './parts'
 
-type Project = (typeof projects)[number]
-
-export function CaseStudy({ project }: { project: Project }) {
-  const lead = project.problem ?? project.description ?? ''
+function StackSection({ stack }: { stack: string[] }) {
+  if (stack.length === 0) return null
+  const items = stack.map((s, i) => ({
+    label: `Layer ${String(i + 1).padStart(2, '0')}`,
+    value: s,
+  }))
   return (
     <>
-      <RevealSection tone="plain" label="Overview">
-        <div
-          className={css({
-            display: 'grid',
-            gridTemplateColumns: {
-              base: 'minmax(0, 1fr)',
-              lg: 'minmax(260px, 360px) minmax(0, 1fr)',
-            },
-            gap: { base: '28px', lg: '48px' },
-            alignItems: 'start',
-          })}
-        >
-          <CasePlate project={project} />
-          {lead ? (
-            <div className={css({ minWidth: '0' })}>
-              <div
-                className={css({
-                  fontSize: 'xs',
-                  fontWeight: 'bold',
-                  textTransform: 'uppercase',
-                  letterSpacing: 'wider',
-                  color: 'textMuted',
-                  marginBottom: '8px',
-                })}
-              >
-                Problem
-              </div>
-              <p
-                className={css({
-                  textStyle: { base: 'md', lg: 'lg' },
-                  lineHeight: '1.45',
-                  color: 'textMuted',
-                  maxWidth: '46ch',
-                  margin: '0',
-                  overflowWrap: 'break-word',
-                })}
-              >
-                {lead}
-              </p>
-            </div>
-          ) : null}
-        </div>
-      </RevealSection>
-      <CaseNarrative project={project} />
-      <CaseLinks project={project} />
+      <SectionHead title="Stack" meta={`${stack.length} parts`} />
+      <CellGroup items={items} />
     </>
+  )
+}
+
+export function CaseStudy({ project, n }: { project: Project; n: number }) {
+  return (
+    <SheetFrame>
+      <SheetHead
+        title={project.title}
+        sheetLabel={`Part ${n} of ${parts.length}`}
+        cells={caseMeta(project, n)}
+        compact
+      />
+      <SheetIntro notes={caseNotes(project)} />
+      <StackSection stack={project.stack ?? []} />
+      <ClientGrid clients={project.clients ?? []} />
+      <OutboundLinks links={caseLinks(project)} />
+    </SheetFrame>
   )
 }

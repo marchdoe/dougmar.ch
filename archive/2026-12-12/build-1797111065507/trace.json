@@ -1,0 +1,1354 @@
+{
+  "date": "2026-12-12",
+  "startedAt": "2026-12-12T21:02:14.259Z",
+  "completedAt": "2026-12-12T21:31:11.448Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 17
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 0.6,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Saturday",
+          "is_weekend": true,
+          "day_index": 6
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "sponsors/mksglu",
+              "description": "",
+              "language": "JavaScript",
+              "stars": null
+            },
+            {
+              "name": "sponsors/zed-industries",
+              "description": "",
+              "language": "Rust",
+              "stars": null
+            },
+            {
+              "name": "langbot-app/LangBot/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "BaaRai/ARTEX/stargazers",
+              "description": "",
+              "language": "Go",
+              "stars": null
+            },
+            {
+              "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2/stargazers",
+              "description": "",
+              "language": "Lua",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "PGA Tour Q-School presented by Korn Ferry",
+          "status": "In Progress",
+          "leaders": [
+            {
+              "name": "Rico Hoey",
+              "position": "1",
+              "score": "-12"
+            },
+            {
+              "name": "Cole Hammer",
+              "position": "2",
+              "score": "-10"
+            },
+            {
+              "name": "Travis Trace",
+              "position": "3",
+              "score": "-10"
+            },
+            {
+              "name": "Greyson Sigg",
+              "position": "4",
+              "score": "-9"
+            },
+            {
+              "name": "Adam Svensson",
+              "position": "5",
+              "score": "-9"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "The abc conjecture [pdf]",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+              "score": 339,
+              "by": "asdfologist"
+            },
+            {
+              "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+              "url": "https://github.com/McFredward/TableTop-Beamer",
+              "score": 168,
+              "by": "coconutrandom"
+            },
+            {
+              "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+              "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+              "score": 163,
+              "by": "throwaway887228"
+            },
+            {
+              "title": "Critical security update in Home Assistant 2026.12.2",
+              "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+              "score": 67,
+              "by": "coryalthoff"
+            },
+            {
+              "title": "Search smuggling: AI rigs its research to prove its point",
+              "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+              "score": 629,
+              "by": "LatentFox"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": []
+        },
+        "lunar": {
+          "phase": "waxing crescent",
+          "illumination": 0.186,
+          "days_into_cycle": 4.19
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "705.2900",
+          "change": "1.7900",
+          "change_percent": "0.2544%",
+          "direction": "up"
+        },
+        "music": {
+          "bands": [
+            "The War on Drugs",
+            "Wet Leg",
+            "Radiohead"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "Pentagon cannot retaliate against Mark Kelly for urging troops to disobey illegal orders, appeals court says - NBC News",
+              "source": "NBC News",
+              "url": "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075"
+            },
+            {
+              "title": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
+              "source": "Google News",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1p..."
+            },
+            {
+              "title": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider - CNN",
+              "source": "CNN",
+              "url": "https://www.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm"
+            },
+            {
+              "title": "Jake Dickert won't coach Wake Forest in CFP - ESPN",
+              "source": "ESPN",
+              "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp"
+            },
+            {
+              "title": "Janet Jackson says Justin Timberlake was treated 'unfairly' after Super Bowl controversy - ABC News - Breaking News, Latest News and Videos",
+              "source": "Abcnews.com",
+              "url": "https://abcnews.com/GMA/Culture/janet-jackson-justin-timberlake-treated-unfairly-after-super/story"
+            }
+          ]
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 12,
+          "day_of_year": 346,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "Watching users is how you make products better",
+              "url": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
+              "source": "jan.miksovsky.com",
+              "description": "While execs pursue their dreams of AI riches, I doubt they’re going to spend time on boring details like confirming their apps meet real needs."
+            },
+            {
+              "title": "The human-centered approach designers bring to AI evals",
+              "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+              "source": "uxdesign.cc",
+              "description": "If we know users best, shouldn’t we have a say in how we assess AI systems’ reliability?"
+            },
+            {
+              "title": "So all software is free as in money now?",
+              "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+              "source": "matduggan.com",
+              "description": "AI can already clone Lightroom, but not the trust of the people who use it."
+            },
+            {
+              "title": "Slop Sans",
+              "url": "https://www.mixfont.com/experiments/slop-sans",
+              "source": "mixfont.com",
+              "description": "AI’s favorite font is now available to humans. Slop Sans is a free, downloadable font that looks like it was AI-generated."
+            },
+            {
+              "title": "Do readability scores actually measure readability?",
+              "url": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
+              "source": "gerireid.com",
+              "description": "We say we write for an 11 year old, but can a score prove it?"
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:26",
+          "sunset": "16:43",
+          "daylight_hours": 9.3
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Sunny",
+          "temp_f": 47.6,
+          "temp_c": 8.6,
+          "humidity": 48,
+          "wind_mph": 6.3,
+          "wind_dir": "SSW",
+          "feels_like_f": 44.6
+        },
+        "date": "2026-12-12"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-12T21:02:14.311Z"
+    },
+    {
+      "name": "one-designer",
+      "phase": 1,
+      "input": {
+        "revisions": 1
+      },
+      "output": {
+        "hero_copy": "Doug March",
+        "composition": {
+          "columns": "irregular-twelve",
+          "axis": "vertical",
+          "symmetry": "left-weighted",
+          "hero_zone": "upper-left",
+          "density": "dense",
+          "rhythm": "syncopated",
+          "shell_posture": "folded-into-hero",
+          "field_ratio": "drenched",
+          "collapse": "reorder",
+          "hero_object": "statement"
+        },
+        "chassisId": "anybody-franklin",
+        "specLength": 2497,
+        "mockupLength": 19892,
+        "problems": "The statement in about.ts contains an em dash (\"engineering — not as a generalist\"). The brief says to carry it whole in Doug's spelling, but the copy check rejects em dashes on every visible line. I kept Doug's text as written, so the copy check may flag a line that comes from the hand-maintained content file. The measured lockup fault came from the mark link's aria-label \"Doug March, home\", which is now \"Home\". Inline sed and python edits are blocked in this environment, so I rewrote mockup.html whole with that one change and rendered it again.",
+        "form": {
+          "name": "an engineering drawing sheet",
+          "idea": "The words fill a technical drawing. Doug's name is the title cell of the title block, his role, statement, date and site fill the cells beside it, and his seven projects are the numbered parts list."
+        }
+      },
+      "durationMs": 772673,
+      "timestamp": "2026-12-12T21:15:06.995Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 2694,
+        "briefLength": 4963,
+        "mockupLength": 19892
+      },
+      "output": {
+        "files": [
+          "app/components/generated/styles.tsx",
+          "app/components/generated/SheetFrame.tsx",
+          "app/components/generated/FootStrip.tsx",
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/parts.tsx",
+          "app/components/generated/SheetNav.tsx",
+          "app/components/generated/HomeMasthead.tsx",
+          "app/components/generated/HomeSpecs.tsx",
+          "app/components/generated/HomeNotes.tsx",
+          "app/components/generated/HomeSignals.tsx",
+          "app/components/generated/PartRow.tsx",
+          "app/components/generated/PartsList.tsx",
+          "app/components/generated/SheetHead.tsx",
+          "app/components/generated/SheetIntro.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/CellGroup.tsx",
+          "app/components/generated/RevisionTable.tsx",
+          "app/components/generated/ClientGrid.tsx",
+          "app/components/generated/OutboundLinks.tsx",
+          "app/components/generated/caseData.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 531623,
+      "timestamp": "2026-12-12T21:23:58.693Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/CellGroup.tsx",
+          "app/components/generated/ClientGrid.tsx",
+          "app/components/generated/FootStrip.tsx",
+          "app/components/generated/HomeMasthead.tsx",
+          "app/components/generated/HomeNotes.tsx",
+          "app/components/generated/HomeSignals.tsx",
+          "app/components/generated/HomeSpecs.tsx",
+          "app/components/generated/OutboundLinks.tsx",
+          "app/components/generated/PartRow.tsx",
+          "app/components/generated/PartsList.tsx",
+          "app/components/generated/RevisionTable.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/SheetFrame.tsx",
+          "app/components/generated/SheetHead.tsx",
+          "app/components/generated/SheetIntro.tsx",
+          "app/components/generated/SheetNav.tsx",
+          "app/components/generated/caseData.tsx",
+          "app/components/generated/parts.tsx",
+          "app/components/generated/styles.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/CapabilitiesSection.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/CaseNarrative.tsx",
+          "app/components/generated/CasePlate.tsx",
+          "app/components/generated/FooterLedger.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/PageMark.tsx",
+          "app/components/generated/PersonalPlate.tsx",
+          "app/components/generated/RevealSection.tsx",
+          "app/components/generated/ScorePlate.tsx",
+          "app/components/generated/TimelineSection.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WorkMissing.tsx",
+          "app/components/generated/WorkTitle.tsx"
+        ]
+      },
+      "durationMs": 9,
+      "timestamp": "2026-12-12T21:23:58.703Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-12T21:24:08.196Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 60,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<li.bg_bg > a.d_grid.grid-template-areas_\"b_name_name\"_\"b_type_year\".md:grid-template-areas_\"b_name_type_year\".cg_12px > span.grid-area_name.ff_display.font-styl> holds text wider than its own box: \"Spaceman...\" needs 402px and the box is 358px, so 44px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<li.bg_bg > a.d_grid.grid-template-areas_\"b_name_name\"_\"b_type_year\".md:grid-template-areas_\"b_name_type_year\".cg_12px > span.grid-area_name.ff_display.font-styl> holds text wider than its own box: \"Spaceman...\" needs 402px and the box is 358px, so 44px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 12px wider than the 360px viewport (scrollWidth 372)"
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<a.pos_relative.min-w_0px.bg_bg.c_text > span.ff_display.font-style_italic.fw_bold.fs_2xl > span.font-style_normal.fw_normal.fs_0.7em> is cut off: its right edge lands at 372px, 12px past the 360px viewport, severing \"→...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 12px wider than the 360px viewport (scrollWidth 372)"
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<a.pos_relative.min-w_0px.bg_bg.c_text > span.ff_display.font-style_italic.fw_bold.fs_2xl > span.font-style_normal.fw_normal.fs_0.7em> is cut off: its right edge lands at 372px, 12px past the 360px viewport, severing \"→...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"Spaceman...\" needs 969px and the box is 842px, so 127px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"Spaceman...\" needs 969px and the box is 842px, so 127px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"FishSticks...\" needs 958px and the box is 842px, so 116px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"FishSticks...\" needs 958px and the box is 842px, so 116px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 4px wider than the 360px viewport (scrollWidth 364)"
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"dougmar.ch...\" needs 338px and the box is 308px, so 30px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 4px wider than the 360px viewport (scrollWidth 364)"
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"dougmar.ch...\" needs 338px and the box is 308px, so 30px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"dougmar.ch...\" needs 462px and the box is 453px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"dougmar.ch...\" needs 462px and the box is 453px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"dougmar.ch...\" needs 1114px and the box is 842px, so 272px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"dougmar.ch...\" needs 1114px and the box is 842px, so 272px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.grid-c_1_/_-1.md:grid-c_5_/_7.xl:grid-c_9_/_13.md:grid-r_1_/_2 > div.pos_relative.min-w_0px.bg_bg.c_text > div.ff_display.fw_semibold.lh_1.1.fs_base> holds text wider than its own box: \"Experiment...\" needs 202px and the box is 184px, so 18px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.grid-c_1_/_-1.md:grid-c_5_/_7.xl:grid-c_9_/_13.md:grid-r_1_/_2 > div.pos_relative.min-w_0px.bg_bg.c_text > div.ff_display.fw_semibold.lh_1.1.fs_base> holds text wider than its own box: \"Experiment...\" needs 202px and the box is 184px, so 18px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"Politweets...\" needs 1019px and the box is 842px, so 177px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.grid-c_1_/_-1.md:grid-c_5_/_7.xl:grid-c_9_/_13.md:grid-r_1_/_2 > div.pos_relative.min-w_0px.bg_bg.c_text > div.ff_display.fw_semibold.lh_1.1.fs_base> holds text wider than its own box: \"Experiment...\" needs 202px and the box is 184px, so 18px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"Twittertale...\" needs 333px and the box is 308px, so 25px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"Twittertale...\" needs 333px and the box is 308px, so 25px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<footer.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_bg.c_text > a.ff_display.fw_semibold.fs_sm.lh_1.1> holds text wider than its own box: \"hello@dougmar.ch...\" needs 144px and the box is 140px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"Politweets...\" needs 1019px and the box is 842px, so 177px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.grid-c_1_/_-1.md:grid-c_5_/_7.xl:grid-c_9_/_13.md:grid-r_1_/_2 > div.pos_relative.min-w_0px.bg_bg.c_text > div.ff_display.fw_semibold.lh_1.1.fs_base> holds text wider than its own box: \"Experiment...\" needs 202px and the box is 184px, so 18px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"Twittertale...\" needs 456px and the box is 453px, so 3px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"Twittertale...\" needs 456px and the box is 453px, so 3px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"Twittertale...\" needs 1098px and the box is 842px, so 256px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.grid-c_1_/_-1.md:grid-c_5_/_7.xl:grid-c_9_/_13.md:grid-r_1_/_2 > div.pos_relative.min-w_0px.bg_bg.c_text > div.ff_display.fw_semibold.lh_1.1.fs_base> holds text wider than its own box: \"Experiment...\" needs 202px and the box is 184px, so 18px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/og",
+            "viewport": "og",
+            "width": 1200,
+            "scheme": "light",
+            "kind": "og-fit",
+            "severity": "error",
+            "detail": "og: brand mark ends 0px from the card's right edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text."
+          },
+          {
+            "surface": "/og",
+            "viewport": "og",
+            "width": 1200,
+            "scheme": "light",
+            "kind": "og-fit",
+            "severity": "error",
+            "detail": "og: <span> line 1 'Title' starts 0px from the card's left edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text."
+          },
+          {
+            "surface": "/og",
+            "viewport": "og",
+            "width": 1200,
+            "scheme": "light",
+            "kind": "og-fit",
+            "severity": "error",
+            "detail": "og: <span> line 1 'Sheet 1 of 3' starts 0px from the card's left edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text."
+          },
+          {
+            "surface": "/og",
+            "viewport": "og",
+            "width": 1200,
+            "scheme": "light",
+            "kind": "og-fit",
+            "severity": "error",
+            "detail": "og: headline line 1 'Doug' starts 0px from the card's left edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text."
+          },
+          {
+            "surface": "/og",
+            "viewport": "og",
+            "width": 1200,
+            "scheme": "light",
+            "kind": "og-fit",
+            "severity": "error",
+            "detail": "og: headline line 2 'March' starts 0px from the card's left edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bd_2px_solid.bd-c_borderStrong.d_grid.gap_1px > div.pos_relative.min-w_0px.bg_field.c_fieldInk > h1.ff_display.fs_3xl.xl:fs_5xl.font-style_italic> holds text wider than its own box: \"Twittertale...\" needs 1098px and the box is 842px, so 256px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.grid-c_1_/_-1.md:grid-c_5_/_7.xl:grid-c_9_/_13.md:grid-r_1_/_2 > div.pos_relative.min-w_0px.bg_bg.c_text > div.ff_display.fw_semibold.lh_1.1.fs_base> holds text wider than its own box: \"Experiment...\" needs 202px and the box is 184px, so 18px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "line-length",
+            "severity": "error",
+            "owner": "react-engineer",
+            "rank": 84,
+            "key": "line-length|div.grid-c_1_/_-1.md:grid-c_1_/_5.xl:grid-c_1_/_9.d_flex > div.flex-g_1.bg_bg.c_text.pt_24px > p.ff_body.fs_lede.md:fs_md.lh_1.55",
+            "detail": "<div.grid-c_1_/_-1.md:grid-c_1_/_5.xl:grid-c_1_/_9.d_flex > div.flex-g_1.bg_bg.c_text.pt_24px > p.ff_body.fs_lede.md:fs_md.lh_1.55> \"1.Golf is full of data, ritual, and deci\" sets 84 characters on its longest line (2 lines, median 84) at 22.62px in a 842px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something. Also on /about at 1440px, /work/fishsticks at 1440px, /work/teeturn at 1440px."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'spaceman' moved from (521, 887) in the mockup to (545, 1163) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'parts list' moved from (179, 731) in the mockup to (211, 947) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'2018' moved from (1337, 887) in the mockup to (1325, 1163) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'7 items 2008-2026' moved from (1299, 737) in the mockup to (1293, 955) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'1' moved from (96, 888) in the mockup to (98, 1163) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-hierarchy",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "largest text in mockup is 'doug' (72px); in build it is 'doug' (72px)",
+              "facts": {
+                "shape": "reordered",
+                "dropped": [
+                  {
+                    "text": "spaceman",
+                    "mockupPx": 40
+                  }
+                ],
+                "leader": {
+                  "text": "doug",
+                  "mockupPx": 72
+                },
+                "buildLeader": {
+                  "text": "doug",
+                  "buildPx": 72,
+                  "mockupPx": 72
+                },
+                "leaderLost": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'11' moved from (210, 533) in the mockup to (217, 671) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'dm dm' moved from (65, 535) in the mockup to (73, 675) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 733) in the mockup to (180, 911) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'1.' moved from (32, 610) in the mockup to (33, 766) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 360px: 'doug' still leads, but the mockup's 'spaceman' (40px) fell out of the build's three largest texts. Restore the mockup's sizes."
+          ]
+        }
+      },
+      "durationMs": 42618,
+      "timestamp": "2026-12-12T21:24:50.822Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5 (Polish) — react-engineer: Case-study `h1` titles are severed by their own box at 1440px across nearly every project: \"Spaceman\" cut by 127px (confirmed in the /work/spaceman filmstrip, fold 1, where the headline runs under the Mark/Part No. column), \"Politweets\" by 177px, \"Twittertale\" by 256px, \"dougmar.ch\" by 272px, \"FishSticks\" by 116px. This is a systemic sizing bug, not a one-off: the title-cell `h1` needs to be set with a fluid/clamp size that"
+      },
+      "durationMs": 76851,
+      "timestamp": "2026-12-12T21:26:07.674Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/CellGroup.tsx",
+          "app/components/generated/ClientGrid.tsx",
+          "app/components/generated/FootStrip.tsx",
+          "app/components/generated/HomeMasthead.tsx",
+          "app/components/generated/HomeNotes.tsx",
+          "app/components/generated/HomeSignals.tsx",
+          "app/components/generated/HomeSpecs.tsx",
+          "app/components/generated/OutboundLinks.tsx",
+          "app/components/generated/PartRow.tsx",
+          "app/components/generated/PartsList.tsx",
+          "app/components/generated/RevisionTable.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/SheetFrame.tsx",
+          "app/components/generated/SheetHead.tsx",
+          "app/components/generated/SheetIntro.tsx",
+          "app/components/generated/SheetNav.tsx",
+          "app/components/generated/caseData.tsx",
+          "app/components/generated/parts.tsx",
+          "app/components/generated/styles.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 8,
+      "timestamp": "2026-12-12T21:27:43.049Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 56,
+        "feedback": "**Issues:**\n- Section 5 (Polish) — react-engineer: Case-study `h1` titles are severed by their own box at 1440px across nearly every project: \"Spaceman\" cut by 127px (confirmed in the /work/spaceman filmstrip, fold 1, where the headline runs under the Mark/Part No. column), \"Politweets\" by 177px, \"Twittertale\" by 256px, \"dougmar.ch\" by 272px, \"FishSticks\" by 116px. This is a systemic sizing bug, not a one-off: the title-cell `h1` needs to be set with a fluid/clamp size that fits the actual colum"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 6,
+        "written": 6,
+        "deleted": 0,
+        "merged": 26
+      },
+      "durationMs": 101839,
+      "timestamp": "2026-12-12T21:27:49.514Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'spaceman' moved from (521, 887) in the mockup to (545, 1163) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'parts list' moved from (179, 731) in the mockup to (211, 947) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'2018' moved from (1337, 887) in the mockup to (1325, 1163) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'7 items 2008-2026' moved from (1299, 737) in the mockup to (1293, 955) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'1' moved from (96, 888) in the mockup to (98, 1163) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'11' moved from (210, 533) in the mockup to (217, 671) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'dm dm' moved from (65, 535) in the mockup to (73, 675) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 733) in the mockup to (180, 911) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'1.' moved from (32, 610) in the mockup to (33, 766) in the build; crossed the fold"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 42459,
+      "timestamp": "2026-12-12T21:28:31.973Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5/Mockup fidelity — react-engineer: At 1440 the \"Work\" and \"About\" nav cells (row B, columns 7–8) run the word right to the cell's border and drop the arrow glyph entirely — the mockup shows \"Work →\" and \"About →\" with clear room between the word and the arrow before the border. The same cells render correctly with the arrow visible at both 820 (tablet) and 360 (phone), so this is a 1440-specific overflow where the nav label is sized too large for its ",
+        "channel": "cli-vision"
+      },
+      "durationMs": 151048,
+      "timestamp": "2026-12-12T21:31:03.024Z"
+    }
+  ]
+}

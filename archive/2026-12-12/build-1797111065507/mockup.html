@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,400;0,600;0,800;1,400;1,600;1,800&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #C4A8F2;
+    --bgAlt: #EAE0FB;
+    --surface: #D9C8F7;
+    --text: #1E0B40;
+    --textMuted: #361870;
+    --textFaint: #52289C;
+    --accent: #4F1FB8;
+    --accentText: #F5F0FD;
+    --accentAlt: #6E3FC4;
+    --border: #361870;
+    --borderStrong: #1E0B40;
+    --field: #361870;
+    --fieldInk: #EAE0FB;
+    --fieldInkMuted: #C4A8F2;
+    --fieldBorder: #6E3FC4;
+    --display: 'Anybody', system-ui, sans-serif;
+    --body: 'Libre Franklin', system-ui, sans-serif;
+    --hero: clamp(72px, calc(53.3px + 5.185vw), 128px);
+    --s3xl: clamp(36px, calc(26.7px + 2.59vw), 64px);
+    --s2xl: clamp(30px, calc(25.3px + 1.3vw), 44px);
+    --sxl: clamp(26px, calc(22.7px + 0.93vw), 36px);
+    --slg: 24px;
+    --smd: 20px;
+    --slede: 18px;
+    --sbase: 16px;
+    --ssm: 14px;
+    --sxs: 13px;
+    --s2xs: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--bg); }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body);
+    font-size: var(--sbase);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  /* ---------- the sheet: a drawing frame with zone markers ---------- */
+  .sheet { position: relative; padding: 34px 10px 10px; }
+  .zones-top, .zones-bottom {
+    position: absolute;
+    left: 12px; right: 12px;
+    height: 24px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: var(--s2xs);
+    color: var(--textMuted);
+    letter-spacing: 0.04em;
+  }
+  .zones-top { top: 6px; }
+  .zones-bottom { display: none; }
+  .zones-side { display: none; }
+  .frame {
+    border: 2px solid var(--borderStrong);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--borderStrong);
+    gap: 1px;
+  }
+  .cell {
+    background: var(--bg);
+    padding: 12px 14px 14px;
+    position: relative;
+    min-width: 0;
+  }
+  .label {
+    display: block;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: var(--s2xs);
+    line-height: 1.2;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--textFaint);
+    margin-bottom: 6px;
+  }
+  .field { background: var(--field); color: var(--fieldInk); }
+  .field .label { color: var(--fieldInkMuted); }
+  .deg { font-family: var(--body); font-weight: 500; }
+
+  /* logo cell */
+  .c-logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 112px;
+  }
+  .c-logo a { display: inline-flex; min-height: 52px; min-width: 52px; }
+  .c-logo svg { height: 52px; width: auto; display: block; margin-top: 4px; }
+
+  .val {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: var(--slg);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+  .c-date, .c-loc, .c-sun, .c-drawn, .c-scale {
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .c-date .sub { font-size: var(--ssm); color: var(--textMuted); margin-top: 6px; font-family: var(--body); }
+  .c-drawn .val, .c-loc .val, .c-sun .val { font-size: var(--smd); }
+
+  /* title cell */
+  .c-title {
+    grid-column: 1 / -1;
+    padding-top: 12px;
+    padding-bottom: 18px;
+    min-height: 236px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .c-title .tags { display: flex; justify-content: space-between; gap: 12px; }
+  h1 {
+    font-family: var(--display);
+    font-style: italic;
+    font-weight: 800;
+    font-size: var(--hero);
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    color: var(--fieldInk);
+    margin-top: 28px;
+  }
+  h1 span { display: block; }
+
+  .c-role { grid-column: 1 / -1; }
+  .c-role .val {
+    font-style: italic;
+    font-size: var(--sxl);
+    line-height: 1.05;
+    letter-spacing: -0.015em;
+  }
+
+  .c-notes { grid-column: 1 / -1; padding-bottom: 20px; }
+  .c-notes p {
+    font-size: var(--slede);
+    line-height: 1.55;
+    max-width: 62ch;
+  }
+  .c-notes .n {
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: var(--ssm);
+    color: var(--textMuted);
+    margin-right: 6px;
+  }
+
+  .c-sheets {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--borderStrong);
+  }
+  .c-sheet {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 112px;
+    transition: background 120ms ease;
+  }
+  .c-sheet:hover { background: var(--surface); }
+  .c-sheet .go {
+    font-family: var(--display);
+    font-style: italic;
+    font-weight: 800;
+    font-size: var(--s2xl);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .c-sheet .arrow { font-style: normal; font-weight: 400; font-size: 0.7em; }
+
+  /* ---------- parts list ---------- */
+  .c-parts-head {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding-top: 34px;
+    padding-bottom: 12px;
+  }
+  .c-parts-head h2 {
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: var(--sxl);
+    line-height: 1;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+  }
+  .c-parts-head .count { font-family: var(--display); font-weight: 600; font-size: var(--ssm); color: var(--textMuted); }
+  .parts {
+    grid-column: 1 / -1;
+    list-style: none;
+    background: var(--borderStrong);
+    display: grid;
+    gap: 1px;
+  }
+  .colheads { display: none; }
+  .parts li { background: var(--bg); }
+  .parts a {
+    display: grid;
+    grid-template-columns: 44px 1fr auto;
+    grid-template-areas: "b name name" "b type year";
+    column-gap: 12px;
+    align-items: center;
+    padding: 14px 14px;
+    min-height: 76px;
+    transition: background 120ms ease;
+  }
+  .parts a:hover { background: var(--surface); }
+  .balloon {
+    grid-area: b;
+    width: 40px; height: 40px;
+    border: 2px solid var(--borderStrong);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: var(--ssm);
+    line-height: 1;
+  }
+  .pname {
+    grid-area: name;
+    font-family: var(--display);
+    font-style: italic;
+    font-weight: 800;
+    font-size: 30px;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .ptype {
+    grid-area: type;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: var(--s2xs);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--textMuted);
+    margin-top: 6px;
+  }
+  .pyear {
+    grid-area: year;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: var(--ssm);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    margin-top: 6px;
+  }
+  .parts li.lead .pname { font-size: 40px; line-height: 0.95; }
+  .parts li.lead a { min-height: 104px; }
+
+  /* callout placeholder */
+  .c-callout {
+    grid-column: 1 / -1;
+    background: var(--bgAlt);
+    height: 280px;
+    display: grid;
+    place-items: center;
+    padding: 0;
+  }
+  .c-callout span { font-size: var(--ssm); color: var(--textMuted); font-family: var(--display); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
+
+  /* footer: the last strip of the title block */
+  .c-foot { min-height: 76px; display: flex; flex-direction: column; justify-content: space-between; }
+  .c-foot .val { font-size: var(--ssm); min-height: 44px; display: flex; align-items: flex-end; }
+  .c-foot a.val { text-decoration: underline; text-underline-offset: 3px; }
+  .c-foot.wide { grid-column: 1 / -1; }
+
+  /* ---------- tablet ---------- */
+  @media (min-width: 720px) {
+    .sheet { padding: 40px 38px 40px; }
+    .zones-top, .zones-bottom { left: 38px; right: 38px; height: 34px; font-size: var(--sxs); }
+    .zones-top { top: 4px; }
+    .zones-bottom { display: flex; bottom: 4px; }
+    .zones-side {
+      display: flex;
+      position: absolute;
+      top: 40px; bottom: 40px;
+      width: 38px;
+      flex-direction: column;
+      justify-content: space-around;
+      align-items: center;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: var(--sxs);
+      color: var(--textMuted);
+    }
+    .zones-side.l { left: 0; }
+    .zones-side.r { right: 0; }
+    .frame { grid-template-columns: repeat(6, 1fr); }
+    .c-title { grid-column: 1 / 5; grid-row: 1 / 3; min-height: 380px; padding: 16px 20px 22px; }
+    .c-logo { grid-column: 5 / 7; grid-row: 1; }
+    .c-date { grid-column: 5 / 7; grid-row: 2; }
+    .c-role { grid-column: 1 / 5; }
+    .c-drawn { grid-column: 5 / 6; }
+    .c-scale { grid-column: 6 / 7; }
+    .c-notes { grid-column: 1 / 5; padding: 16px 20px 24px; }
+    .c-sheets { grid-column: 5 / 7; grid-template-columns: 1fr; }
+    .c-loc { grid-column: 1 / 4; }
+    .c-sun { grid-column: 4 / 7; }
+    .c-loc .val, .c-sun .val { font-size: var(--slg); }
+    .parts a { grid-template-columns: 56px 1fr 160px 90px; grid-template-areas: "b name type year"; padding: 14px 20px; }
+    .pname { font-size: var(--s3xl); line-height: 0.95; }
+    .parts li.lead .pname { font-size: var(--hero); line-height: 0.9; }
+    .parts li.lead a { min-height: 132px; }
+    .ptype { margin-top: 0; font-size: var(--sxs); }
+    .pyear { margin-top: 0; font-size: var(--smd); letter-spacing: -0.01em; }
+    .balloon { width: 44px; height: 44px; }
+    .colheads {
+      display: grid;
+      grid-template-columns: 56px 1fr 160px 90px;
+      column-gap: 12px;
+      padding: 10px 20px;
+      background: var(--bg);
+    }
+    .colheads span { margin: 0; }
+    .colheads span:last-child { text-align: right; }
+    .c-callout { height: 220px; }
+    .c-foot { grid-column: span 2; }
+    .c-foot.wide { grid-column: span 2; }
+  }
+
+  /* ---------- desktop ---------- */
+  @media (min-width: 1200px) {
+    .sheet { padding: 44px 44px 44px; }
+    .zones-top, .zones-bottom { left: 44px; right: 44px; height: 40px; }
+    .zones-side { top: 44px; bottom: 44px; width: 44px; }
+    .frame { grid-template-columns: repeat(12, 1fr); }
+    .c-title { grid-column: 1 / 9; grid-row: 1 / 4; min-height: 0; padding: 18px 28px 28px; }
+    .c-title h1 { margin-top: 0; }
+    .c-logo { grid-column: 9 / 11; grid-row: 1; min-height: 150px; padding: 16px 20px; }
+    .c-logo svg { height: 56px; }
+    .c-date { grid-column: 11 / 13; grid-row: 1; padding: 16px 20px; }
+    .c-role { grid-column: 9 / 13; grid-row: 2; padding: 16px 20px 20px; }
+    .c-drawn { grid-column: 9 / 11; grid-row: 3; padding: 16px 20px; }
+    .c-scale { grid-column: 11 / 13; grid-row: 3; padding: 16px 20px; }
+    .c-notes { grid-column: 1 / 7; grid-row: 4 / 6; padding: 20px 28px 28px; }
+    .c-notes p { font-size: var(--smd); }
+    .c-sheets { grid-column: 7 / 9; grid-row: 4 / 6; }
+    .c-sheet { padding: 16px 20px; }
+    .c-loc { grid-column: 9 / 13; grid-row: 4; padding: 16px 20px; }
+    .c-sun { grid-column: 9 / 13; grid-row: 5; padding: 16px 20px; }
+    .c-parts-head { padding: 48px 28px 14px; }
+    .parts a { grid-template-columns: 72px 1fr 220px 120px; padding: 14px 28px; min-height: 92px; }
+    .colheads { grid-template-columns: 72px 1fr 220px 120px; padding: 12px 28px; }
+    .pyear { font-size: var(--slg); }
+    .parts li.lead a { min-height: 168px; }
+    .c-callout { height: 180px; }
+    .c-foot { grid-column: span 3; padding: 16px 20px; }
+    .c-foot.wide { grid-column: span 6; padding: 16px 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="zones-top" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
+  <div class="zones-side l" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div>
+  <div class="zones-side r" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div>
+
+  <main class="frame">
+    <div class="cell field c-logo">
+      <span class="label">Mark</span>
+      <a href="/" aria-label="Home">
+<svg width="71" height="59" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg>
+      </a>
+    </div>
+
+    <div class="cell c-date">
+      <span class="label">Date</span>
+      <div><div class="val">12 Dec 2026</div><div class="sub">Saturday</div></div>
+    </div>
+
+    <div class="cell field c-title">
+      <div class="tags"><span class="label">Title</span><span class="label">Sheet 1 of 3</span></div>
+      <h1><span>Doug</span><span>March</span></h1>
+    </div>
+
+    <div class="cell c-role">
+      <span class="label">Discipline</span>
+      <div class="val">Product Designer &amp; Developer</div>
+    </div>
+
+    <div class="cell c-drawn">
+      <span class="label">Drawn / Checked</span>
+      <div class="val">DM / DM</div>
+    </div>
+
+    <div class="cell c-scale">
+      <span class="label">Scale</span>
+      <div class="val">1:1</div>
+    </div>
+
+    <div class="cell c-notes">
+      <span class="label">Notes</span>
+      <p><span class="n">1.</span>I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</p>
+    </div>
+
+    <nav class="c-sheets" aria-label="Sheets">
+      <a class="cell c-sheet" href="/work">
+        <span class="label">Sheet 2</span>
+        <span class="go">Work <span class="arrow">→</span></span>
+      </a>
+      <a class="cell c-sheet" href="/about">
+        <span class="label">Sheet 3</span>
+        <span class="go">About <span class="arrow">→</span></span>
+      </a>
+    </nav>
+
+    <div class="cell c-loc">
+      <span class="label">Site</span>
+      <div class="val">Aldie, VA &middot; Sunny 48<span class="deg">°</span>F</div>
+    </div>
+
+    <div class="cell c-sun">
+      <span class="label">Daylight</span>
+      <div class="val">07:26–16:43</div>
+    </div>
+
+    <div class="cell c-parts-head">
+      <h2>Parts list</h2>
+      <span class="count">7 items &middot; 2008–2026</span>
+    </div>
+
+    <ol class="parts">
+      <li class="colheads" aria-hidden="true"><span class="label">Item</span><span class="label">Part</span><span class="label">Type</span><span class="label">Year</span></li>
+      <li class="lead"><a href="/work/spaceman"><span class="balloon">1</span><span class="pname">Spaceman</span><span class="ptype">Founder</span><span class="pyear">2018</span></a></li>
+      <li><a href="/work/fishsticks"><span class="balloon">2</span><span class="pname">FishSticks</span><span class="ptype">SaaS</span><span class="pyear">2025</span></a></li>
+      <li><a href="/work/15th-club"><span class="balloon">3</span><span class="pname">15th Club</span><span class="ptype">AI</span><span class="pyear">2025</span></a></li>
+      <li><a href="/work/dougmar-ch"><span class="balloon">4</span><span class="pname">dougmar.ch</span><span class="ptype">AI</span><span class="pyear">2026</span></a></li>
+      <li><a href="/work/teeturn"><span class="balloon">5</span><span class="pname">TeeTurn</span><span class="ptype">Experiment</span><span class="pyear">2020</span></a></li>
+      <li><a href="/work/politweets"><span class="balloon">6</span><span class="pname">Politweets</span><span class="ptype">Experiment</span><span class="pyear">2008</span></a></li>
+      <li><a href="/work/twittertale"><span class="balloon">7</span><span class="pname">Twittertale</span><span class="ptype">Experiment</span><span class="pyear">2008</span></a></li>
+    </ol>
+
+    <div class="cell c-callout"><span>SiteCallout</span></div>
+
+    <div class="cell c-foot wide">
+      <span class="label">Drawn by</span>
+      <div class="val">Doug March &middot; Ashburn, Virginia</div>
+    </div>
+    <div class="cell c-foot">
+      <span class="label">Contact</span>
+      <a class="val" href="mailto:hello@dougmar.ch">hello@dougmar.ch</a>
+    </div>
+    <div class="cell c-foot">
+      <span class="label">Rev</span>
+      <div class="val">© 2026</div>
+    </div>
+  </main>
+
+  <div class="zones-bottom" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
+</div>
+</body>
+</html>

@@ -38,7 +38,7 @@ import { applyTheme, resolveTheme } from '../lib/theme'
 const archiveLink = css({
   display: 'block',
   background: 'bg',
-  color: 'textMuted',
+  color: 'textFaint',
   fontSize: 'xs',
   letterSpacing: '0.08em',
   textAlign: 'center',
@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-12-11'
-const PREV_DATE: string | null = '2026-12-10'
-const ARCHIVE_COUNT = 216
+const DESIGN_DATE = '2026-12-12'
+const PREV_DATE: string | null = '2026-12-11'
+const ARCHIVE_COUNT = 217
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -74,28 +74,28 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { title: 'Pistons by seventeen.' },
-      { property: 'og:title', content: 'Pistons by seventeen.' },
+      { title: 'Doug March' },
+      { property: 'og:title', content: 'Doug March' },
       {
         property: 'og:description',
         content:
-          'Trophy-plate poster: SEVENTEEN stacked flush-right on a committed red field, the box score reversed on a gold plate.',
+          'Doug March as an engineering drawing sheet: a lilac title block with his name in the flooded violet title cell, his statement as note 1, and his seven projects as a balloon-numbered parts list.',
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-11.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-12.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
       { property: 'og:type', content: 'website' },
       { name: 'twitter:card', content: 'summary_large_image' },
-      { name: 'twitter:title', content: 'Pistons by seventeen.' },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-11.png' },
+      { name: 'twitter:title', content: 'Doug March' },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-12.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Alfa+Slab+One:wght@400&family=Rubik:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Libre+Franklin:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
       },
     ],
     scripts: [{ children: THEME_INIT_SCRIPT }],
@@ -315,7 +315,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 216 designs
+            Archive · 217 designs
           </a>
         )}
         <ScrollRestoration />
