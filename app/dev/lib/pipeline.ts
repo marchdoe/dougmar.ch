@@ -19,6 +19,8 @@ export type PipelineStatus = 'idle' | 'running' | 'success' | 'error' | 'cooldow
 export type PhaseStatus = 'pending' | 'active' | 'done'
 
 export interface Phase {
+  /** The `phase` id phase-events.js emits; set on the event-driven tracker's rows. */
+  id?: string
   label: string
   pattern: string
   status: PhaseStatus
@@ -167,6 +169,8 @@ const PHASE_ORDER: ReadonlyArray<{ id: string; label: string; estimated?: boolea
   { id: 'context', label: 'Read context' },
   { id: 'art-director', label: 'Art direction', estimated: true },
   { id: 'mockup', label: 'Mockup design', estimated: true },
+  // Version 2 (Plan 14): one designer in place of the two rows above.
+  { id: 'one-designer', label: 'Design', estimated: true },
   { id: 'engineer', label: 'Engineering', estimated: true },
   { id: 'build', label: 'Build & validate' },
   { id: 'gate', label: 'Gate & critique' },
@@ -175,7 +179,8 @@ const PHASE_ORDER: ReadonlyArray<{ id: string; label: string; estimated?: boolea
 
 /** The event-driven tracker's phases, all pending — swapped in on the first `[phase]` event a run's stream carries. */
 export function makeEventPhases(): Phase[] {
-  return PHASE_ORDER.map(({ label, estimated }) => ({
+  return PHASE_ORDER.map(({ id, label, estimated }) => ({
+    id,
     label,
     pattern: '',
     status: 'pending' as PhaseStatus,
@@ -195,14 +200,31 @@ export function makeEventPhases(): Phase[] {
  * ignored rather than thrown on.
  */
 export function advanceFromEvent(prev: Phase[], event: PhaseEvent, now: number): Phase[] {
-  const idx = PHASE_ORDER.findIndex((p) => p.id === event.phase)
+  if (!PHASE_ORDER.some((p) => p.id === event.phase)) return prev
+  const rows = dropOtherVersion(prev, event)
+  const idx = rows.findIndex((p) => p.id === event.phase)
   if (idx === -1) return prev
   if (event.status === 'start') {
-    return prev.map((p, i) => {
+    return rows.map((p, i) => {
       if (i < idx) return p.status !== 'done' ? finish(p, now) : p
       if (i === idx) return { ...p, status: 'active', startedAt: p.startedAt ?? now }
       return p
     })
   }
-  return prev.map((p, i) => (i === idx ? finish(p, now) : p))
+  return rows.map((p, i) => (i === idx ? finish(p, now) : p))
+}
+
+/** Rows only version 1 runs, and the row only version 2 runs. */
+const V1_DESIGN = new Set(['art-director', 'mockup'])
+const V2_DESIGN = 'one-designer'
+
+/**
+ * The first design phase to start says which version is running, and the
+ * other version's design rows leave the tracker, so neither sits pending.
+ */
+function dropOtherVersion(rows: Phase[], event: PhaseEvent): Phase[] {
+  if (event.status !== 'start') return rows
+  if (event.phase === V2_DESIGN) return rows.filter((p) => !V1_DESIGN.has(p.id ?? ''))
+  if (V1_DESIGN.has(event.phase)) return rows.filter((p) => p.id !== V2_DESIGN)
+  return rows
 }

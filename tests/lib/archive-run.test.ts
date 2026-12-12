@@ -160,6 +160,14 @@ describe('runStages with a trace only', () => {
     expect(rows[0]).toMatchObject({ label: 'Static Checks', kind: 'gate' })
   })
 
+  it("counts version 2's one designer as an agent", () => {
+    const rows = runStages({
+      ...traceOnly,
+      steps: [step('one-designer', 900000, traceOnly.completedAt ?? '')],
+    })
+    expect(rows[0]).toMatchObject({ label: 'Designer', kind: 'agent' })
+  })
+
   it('is empty for an empty steps array', () => {
     expect(runStages({ ...traceOnly, steps: [] })).toEqual([])
     expect(runStages({ ...traced, steps: [], calls: [] })).toEqual([])

@@ -98,6 +98,25 @@ describe('advanceFromEvent', () => {
     expect(advanceFromEvent(phases, { phase: 'future-phase', status: 'start' }, 1000)).toBe(phases)
   })
 
+  it('a version 2 run drops the art direction and mockup rows when the one designer starts', () => {
+    let phases = advanceFromEvent(makeEventPhases(), { phase: 'context', status: 'start' }, 1000)
+    phases = advanceFromEvent(phases, { phase: 'one-designer', status: 'start' }, 2000)
+    expect(phases.map((p) => p.label)).not.toContain('Art direction')
+    expect(phases.map((p) => p.label)).not.toContain('Mockup design')
+    expect(phases.find((p) => p.label === 'Design')?.status).toBe('active')
+    phases = advanceFromEvent(phases, { phase: 'engineer', status: 'start' }, 5000)
+    expect(phases.find((p) => p.label === 'Design')?.durationMs).toBe(3000)
+  })
+
+  it('a version 1 run drops the one designer row when art direction starts', () => {
+    const phases = advanceFromEvent(
+      makeEventPhases(),
+      { phase: 'art-director', status: 'start' },
+      1000
+    )
+    expect(phases.map((p) => p.label)).not.toContain('Design')
+  })
+
   it('a start finishes every earlier phase and activates the named one', () => {
     let phases = advanceFromEvent(
       makeEventPhases(),
@@ -133,7 +152,7 @@ describe('advanceFromEvent', () => {
   it('marks the AI-calling phases estimated, for the ProgressSection bar', () => {
     const phases = makeEventPhases()
     const estimated = phases.filter((p) => p.estimated).map((p) => p.label)
-    expect(estimated).toEqual(['Art direction', 'Mockup design', 'Engineering'])
+    expect(estimated).toEqual(['Art direction', 'Mockup design', 'Design', 'Engineering'])
   })
 })
 
