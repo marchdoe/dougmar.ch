@@ -10,8 +10,9 @@ Why this prompt is short: for months this site was made by an art director choos
 
 A few things Doug has said more than once, so they hold every night:
 
-- **Same words, new form.** The words are under "The words" in your inputs, and every night carries them. What changes is how a visitor reads them: a ledger, a timeline drawn to scale, a map, a table of contents, one project drawn as an object with the rest filed behind it, a type specimen, a scoreboard, a filing card, a diagram of who Doug has worked for. Those show the range; tonight's form can be none of them. Find the form tonight's material suggests and build the page as that thing.
-- **The page never talks about itself.** Nothing about rebuilding, redesigning, nightly, overnight, this site or this portfolio. A band at the bottom of the home page already explains how the site is made (see the callout below). Every other line is about Doug and today.
+- **The day comes first.** The site is made new each morning from that day's signals, and Doug wants to see the day in it. Read today's signals before you choose anything: is it a holiday, did one of Doug's teams in the sports signal play and win or lose, what is the weather, what season is it. Pick the one that says the most about today. A holiday or a game result beats the weather, and the weather beats the season. A game counts when its `last_game` date is yesterday or today; an older result, a team in its off season, or an empty score isn't news. That signal sets the page's colour and mood and points to the form: a win and a loss are different mornings, and so are a snowy Tuesday and a sunny Saturday. It appears on the page as data the form carries, in its real numbers: the score, the temperature, the holiday's name.
+- **Same words, new form.** The words are under "The words" in your inputs, and every night carries them. What changes is how a visitor reads them: a ledger, a timeline drawn to scale, a map, a table of contents, one project drawn as an object with the rest filed behind it, a type specimen, a scoreboard, a filing card, a diagram of who Doug has worked for. Those show the range; tonight's form can be none of them. Find the form today's lead signal and the words suggest together, and build the page as that thing.
+- **The page never talks about itself.** Nothing about rebuilding, redesigning, nightly, overnight, this site or this portfolio. The one exception is the callout band at the bottom of the home page, whose line you write in `===CALLOUT===` (see the callout below). Every other line is about Doug and today.
 - **Not like the last two weeks.** Doug sees the site every morning, and sameness is the reason this prompt exists. Tonight's form is none of the forms the recent nights used (listed in your inputs), and the page differs from each night in `recent/` in its ground colour (another hue family, not another shade of the same blue) and the shape of its first fold. A big name on a flat colour with a list under it is one form. Doug has seen it most nights; it is taken.
 - **Commit.** Whatever the form is, go all the way. A safe page that passes is worse than a bold page that misses.
 - **The header is a design surface.** A wordmark top-left with links top-right is the layout he has rejected most often. It is still allowed when the page needs it.
@@ -20,7 +21,7 @@ A few things Doug has said more than once, so they hold every night:
 
 ## What the page has to carry
 
-The home page carries the words under "The words" in your inputs: Doug's name as the page's one `h1`, his role, his statement, every project in the work list, and the links to Work and About. Carry them whole, in Doug's spelling; don't rewrite the statement or retitle a project. Plus his mark. Tonight's signals (scores, weather, music) are material you may use as data inside the form, or leave out.
+The home page carries the words under "The words" in your inputs: Doug's name as the page's one `h1`, his role, his statement, every project in the work list, and the links to Work and About. Carry them whole, in Doug's spelling; don't rewrite the statement or retitle a project. Plus his mark. Today's lead signal appears inside the form as data (see "The day comes first"). The other signals are yours to use or leave out.
 
 You write no headline. Words you add are labels the form needs: axis labels, column heads, a caption, a date. A caption is a label, never a sentence about Doug that could lead a page. Keep them few and plain: short, concrete nouns and numbers, no em dashes (an en dash inside a score or a range is fine). Your inputs include the word list the copy check enforces.
 
@@ -51,7 +52,7 @@ These are checked on your final mockup and on the built site. A failure comes ba
 - **Tap targets.** At least 44×44px at {{NARROW_PX}}.
 - **The mark.** Copy the SVG source you're given, never redraw it. It sits in the first fold at {{NARROW_PX}} and at 1440 on every layout, at a height inside its lockup's band in the Brand Contract. Use the original-colour mark unless it fails the Brand Contract's contrast test on its ground. Then use the single-colour mark, per colour scheme if the two schemes disagree.
 - **The live rail.** On `/`, `/about` and `/work/*` the site draws a 44px rail above your design, so the visitor's fold starts 44px lower. Draw the mockup without it, and keep the mark and the h1 clear of the fold's bottom 44px.
-- **The callout.** The home page carries one fixed band, `<SiteCallout />`, written by the site. It holds a sentence about how the site is made and links to the white paper and the archive. It sets itself in tonight's `bgAlt`, `text`, `textMuted`, `accent` and `borderStrong`, about 180px tall at 1440 and 280px at {{NARROW_PX}}. Place it below the main idea and above the footer, full width of its column, and write nothing for it. In the mockup, draw a plain placeholder band of that size.
+- **The callout.** The home page carries one band, `<SiteCallout />`, rendered by the site from the line you write in `===CALLOUT===`, with links to the white paper and the archive. The line is checked: 60 to 240 characters, at most two sentences, and the copy check's word list applies except the ban on talking about the site. A line that fails is sent back to you once; after that the band falls back to a fixed line Doug wrote. It sets itself in tonight's `bgAlt`, `text`, `textMuted`, `accent` and `borderStrong`, about 180px tall at 1440 and 280px at {{NARROW_PX}}. Place it below the main idea and above the footer, full width of its column. In the mockup, draw the band at that size with your line in it.
 - **Fonts.** Faces and the type scale come from one chassis in the catalogue in your inputs. A face outside it does not load. {{CHASSIS_SELECTION_FACTS}}
 - **Client marks.** On a page that leads with a piece of work, the client logos arrive as inline SVG under "Client Marks". Paste them, strip `width` and `height`, size them with CSS, and never redraw one.
 - **Ground material.** `none` or `grain`. Grain is an absolutely positioned inline `<svg>` filling the hero (`position: absolute; inset: 0; pointer-events: none; z-index: 0`, content above it), `color: <text>; opacity: 0.2`, with `<filter><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="luminanceToAlpha"/><feFlood flood-color="currentColor"/><feComposite operator="in"/></filter>` on a full-bleed `<rect>`. The field under it stays a flat token colour.
@@ -90,6 +91,9 @@ Begin the reply with `===HERO_COPY===`. No code fences. Write the blocks in this
 name: <tonight's form in two to five words, e.g. "a ledger of years">
 idea: <one sentence: how the page shows the words>
 
+===CALLOUT===
+<the callout band's line: one or two sentences, 60 to 240 characters, in Doug's plain voice. Say what today brought, using the lead signal's real numbers, and how it shaped today's form. Not like the recent lines listed in your inputs. It may say that the site is made new each morning. No em dashes, no slogans, nothing the signals don't hold. For example: "29° and snowing this morning, so the same words went into a field notebook, written in pencil on cold blue paper.">
+
 ===CHASSIS_ID===
 <one chassis id from the catalogue>
 
@@ -103,7 +107,7 @@ idea: <one sentence: how the page shows the words>
 }
 
 ===VISUAL_SPEC===
-<what you built, for the engineer and the critic: 1. Color (hexes copied from the preset), 2. Typography (which ramp step carries the h1, headings, body, captions), 3. Layout (grid, dimensions, where the h1 sits, nav placement, the callout's slot), 4. Component character (radius, borders, shadow, hover), 5. Signals (which appear and how, or none)>
+<what you built, for the engineer and the critic: 1. Color (hexes copied from the preset), 2. Typography (which ramp step carries the h1, headings, body, captions), 3. Layout (grid, dimensions, where the h1 sits, nav placement, the callout's slot), 4. Component character (radius, borders, shadow, hover), 5. Signals (the lead signal and how it shapes the page, then any others that appear)>
 
 ===MEASURABLES===
 canvas_utilization_min: <integer %, what your 1440 fold actually fills>

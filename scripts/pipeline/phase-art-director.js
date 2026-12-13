@@ -567,6 +567,7 @@ export async function writeChassisFiles(state, artDirectorResult, chosenChassis)
         date: runDate(signals),
         archiveCount: countArchivedDesigns(path.join(root, 'archive')),
         archiveLinkInk: archiveInks.callout.token,
+        line: artDirectorResult.callout ?? null,
       })
     )
     console.log(`  [chassis] wrote SiteCallout.tsx from template`)
@@ -659,6 +660,7 @@ async function refreshGeneratedAfterRetry(state, artDirectorResult, chosenChassi
         date: runDate(signals),
         archiveCount: countArchivedDesigns(path.join(root, 'archive')),
         archiveLinkInk: archiveLinkInks(artDirectorResult.presetTs).callout.token,
+        line: artDirectorResult.callout ?? null,
       })
     )
     console.log('  [chassis] regenerated SiteCallout.tsx after codegen retry')

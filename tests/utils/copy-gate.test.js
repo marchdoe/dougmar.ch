@@ -269,6 +269,18 @@ describe('runCopyGate', () => {
     })
   })
 
+  it("masks the night's callout line, which may talk about the site", () => {
+    const line =
+      'Aldie is 48° and sunny, so this site went onto an engineering drawing this morning.'
+    write(
+      'app/components/SiteCallout.tsx',
+      `const TODAY_LINE: string | null = ${JSON.stringify(line)}\n`
+    )
+    expect(readCopyExemptions(root).contentTexts).toEqual([line])
+    write('app/components/SiteCallout.tsx', 'const TODAY_LINE: string | null = null\n')
+    expect(readCopyExemptions(root).contentTexts).toEqual([])
+  })
+
   it('ignores an unattributed quote and a missing signals file', () => {
     write('signals/today.yml', 'quote:\n  text: Hope — is the thing.\n')
     expect(readCopyExemptions(root).quoteText).toBe('')

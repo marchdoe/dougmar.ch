@@ -1,12 +1,13 @@
 /**
  * The home page callout (#532).
  *
- * The site may not talk about itself: the Art Director prompt says so and
+ * The site may not talk about itself: the designer's prompt says so and
  * SELF_REFERENCE in copy-tells.js fails the build over it. One element is
- * allowed to, because no agent writes it. The copy is hand-written in
- * app/content/callout.ts, the component is rendered from a frozen template on
- * every run the way BrandLockup.tsx and Material.tsx are, and the engineer's
- * whole part is placing `<SiteCallout />` on the home page.
+ * allowed to. Its line is the designer's for the night, written from the day's
+ * signals and checked by page-callout.js, with Doug's hand-written line in
+ * app/content/callout.ts as the fallback. The component is rendered from a
+ * frozen template on every run the way BrandLockup.tsx and Material.tsx are,
+ * and the engineer's whole part is placing `<SiteCallout />` on the home page.
  *
  * The callout also carries home's link into the archive. __root.tsx renders
  * that link on every other page and skips it on `/`, so home says the idea
@@ -21,8 +22,10 @@
  *   SITE_CALLOUT_OWNER      app/components/SiteCallout.tsx
  *   SITE_CALLOUT_CONTENT    app/content/callout.ts, the one content file the
  *                           copy gate does not report on
- *   renderSiteCalloutFile   the component, with the run's date and the archive
- *                           count written in
+ *   renderSiteCalloutFile   the component, with the run's date, the night's
+ *                           line and the archive count written in
+ *   readStampedCalloutLine  the line back out of the component, for the
+ *                           copy gate
  *   checkCalloutPlacement   the build-validator rule for app/routes/index.tsx
  */
 
@@ -44,23 +47,37 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/
 /**
  * Render `app/components/SiteCallout.tsx` for a run.
  *
- * The date is the run's (`runDate(signals)`), not the wall clock: the line is
- * picked from it, and a rollback restores yesterday's file along with
- * yesterday's design, so the line and the design never disagree.
+ * The date is the run's (`runDate(signals)`), not the wall clock: the fixed
+ * line is picked from it when the night has none, and a rollback restores
+ * yesterday's file along with yesterday's design, so the line and the design
+ * never disagree.
  *
  * The archive link's ink is chosen per night against `bgAlt` by
  * `archiveLinkInks` (archive-link-ink.js) and passed in as a semantic token
  * name; `textMuted` is the default (#566).
  *
- * @param {{ date: string, archiveCount?: number, archiveLinkInk?: string }} args
+ * The line is the designer's for the night (page-callout.js), already
+ * checked; null keeps Doug's fixed line from app/content/callout.ts.
+ *
+ * @param {{ date: string, archiveCount?: number, archiveLinkInk?: string, line?: string|null }} args
  * @returns {string} TSX source
  */
-export function renderSiteCalloutFile({ date, archiveCount = 0, archiveLinkInk = 'textMuted' }) {
+export function renderSiteCalloutFile({
+  date,
+  archiveCount = 0,
+  archiveLinkInk = 'textMuted',
+  line = null,
+}) {
   if (!DATE.test(String(date))) {
     throw new Error(`SiteCallout needs a YYYY-MM-DD date, got: ${date}`)
   }
   const template = readFileSync(TEMPLATE_PATH, 'utf8')
-  for (const placeholder of ['{{DESIGN_DATE}}', '{{ARCHIVE_COUNT}}', '{{ARCHIVE_LINK_INK}}']) {
+  for (const placeholder of [
+    '{{DESIGN_DATE}}',
+    '{{CALLOUT_LINE}}',
+    '{{ARCHIVE_COUNT}}',
+    '{{ARCHIVE_LINK_INK}}',
+  ]) {
     if (!template.includes(placeholder)) {
       throw new Error(`SiteCallout.tsx.template missing ${placeholder} placeholder`)
     }
@@ -68,8 +85,29 @@ export function renderSiteCalloutFile({ date, archiveCount = 0, archiveLinkInk =
   const count = Number.isInteger(archiveCount) && archiveCount >= 0 ? archiveCount : 0
   return template
     .replaceAll('{{DESIGN_DATE}}', date)
+    .replaceAll('{{CALLOUT_LINE}}', () => (line ? JSON.stringify(line) : 'null'))
     .replaceAll('{{ARCHIVE_COUNT}}', String(count))
     .replaceAll('{{ARCHIVE_LINK_INK}}', assertArchiveLinkInk(archiveLinkInk))
+}
+
+/**
+ * The night's line as stamped into SiteCallout.tsx, or null when the file
+ * shows the fixed line. The copy gate masks it out of the rendered text of
+ * `/`, the way it masks the lines in app/content/callout.ts.
+ *
+ * @param {string|null} source contents of app/components/SiteCallout.tsx
+ * @returns {string|null}
+ */
+export function readStampedCalloutLine(source) {
+  // Stamped with double quotes; Biome may rewrite them to single quotes.
+  const m = /const TODAY_LINE[^=]*=\s*(["'])((?:\\.|(?!\1).)*)\1/.exec(source ?? '')
+  if (!m) return null
+  const body = m[1] === "'" ? m[2].replace(/\\'/g, "'").replace(/"/g, '\\"') : m[2]
+  try {
+    return JSON.parse(`"${body}"`)
+  } catch {
+    return null
+  }
 }
 
 /**

@@ -18,6 +18,7 @@ import {
   SITE_CALLOUT_CONTENT,
   SITE_CALLOUT_OWNER,
   checkCalloutPlacement,
+  readStampedCalloutLine,
   renderSiteCalloutFile,
 } from '../../scripts/utils/site-callout.js'
 import { MUTABLE_FILES, ORCHESTRATOR_FILES } from '../../scripts/utils/site-context.js'
@@ -84,6 +85,27 @@ describe('the callout lines', () => {
 
 // ─── The component ───────────────────────────────────────────────────────────
 
+describe("the night's line", () => {
+  it('stamps the line and reads it back, quotes and all', () => {
+    const line = 'It\'s 48° and "sunny" in Aldie, so the words became a weather log this morning.'
+    const src = renderSiteCalloutFile({ date: '2026-12-13', archiveCount: 3, line })
+    expect(src).toContain(`const TODAY_LINE: string | null = ${JSON.stringify(line)}`)
+    expect(readStampedCalloutLine(src)).toBe(line)
+  })
+
+  it('reads a line Biome rewrote to single quotes', () => {
+    const src = `const TODAY_LINE: string | null = 'It\\'s "sunny" today'`
+    expect(readStampedCalloutLine(src)).toBe('It\'s "sunny" today')
+  })
+
+  it('stamps null without a line, so the fixed line shows', () => {
+    const src = renderSiteCalloutFile({ date: '2026-12-13' })
+    expect(src).toContain('const TODAY_LINE: string | null = null')
+    expect(src).toContain('{TODAY_LINE ?? calloutLineFor(DESIGN_DATE)}')
+    expect(readStampedCalloutLine(src)).toBeNull()
+  })
+})
+
 describe('renderSiteCalloutFile', () => {
   it('writes the date and the count into the source', () => {
     const src = renderSiteCalloutFile({ date: '2026-09-20', archiveCount: 141 })
@@ -118,13 +140,14 @@ describe('renderSiteCalloutFile', () => {
     )
   })
 
-  it('the committed component is the template with three values filled in', () => {
+  it('the committed component is the template with four values filled in', () => {
     const date = generated.match(/const DESIGN_DATE = '(\d{4}-\d{2}-\d{2})'/)?.[1]
     const archiveCount = Number(generated.match(/const ARCHIVE_COUNT = (\d+)/)?.[1])
     const archiveLinkInk = generated.match(/const secondary = css\(\{\n {2}color: '(\w+)'/)?.[1]
     expect(date).toBeTruthy()
     expect(ARCHIVE_LINK_INKS).toContain(archiveLinkInk)
-    expect(generated).toBe(renderSiteCalloutFile({ date, archiveCount, archiveLinkInk }))
+    const line = readStampedCalloutLine(generated)
+    expect(generated).toBe(renderSiteCalloutFile({ date, archiveCount, archiveLinkInk, line }))
   })
 
   it("names only colours every night's preset defines", () => {

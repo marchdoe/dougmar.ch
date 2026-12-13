@@ -37,7 +37,7 @@ import path from 'node:path'
 import * as yaml from 'js-yaml'
 import { EM_DASH, ORPHAN_SEPARATOR_FIX, findOrphanSeparator, findTells } from './copy-tells.js'
 import { ROOT } from './file-manager.js'
-import { SITE_CALLOUT_CONTENT } from './site-callout.js'
+import { readStampedCalloutLine, SITE_CALLOUT_CONTENT, SITE_CALLOUT_OWNER } from './site-callout.js'
 import { ENGINEER_FILES } from './site-context.js'
 import { CAN_OPEN_STRING, EXPRESSION_KEYWORDS, stripComments } from './token-gate.js'
 
@@ -80,7 +80,7 @@ const flat = (s) => s.replace(/\s+/g, ' ').trim()
 /**
  * @typedef {object} CopyExemptions
  * @property {string} quoteText the day's attributed quote, whitespace-flattened, or ''
- * @property {string[]} contentTexts hand-written content sentences that carry a tell
+ * @property {string[]} contentTexts content sentences and the night's callout line that carry a tell
  */
 
 /**
@@ -106,14 +106,19 @@ function readQuoteText(root) {
 
 function readContentTexts(root) {
   const dir = path.join(root, CONTENT_DIR)
-  if (!existsSync(dir)) return []
   const texts = []
-  for (const f of readdirSync(dir).filter((f) => f.endsWith('.ts'))) {
+  const files = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.ts')) : []
+  for (const f of files) {
     for (const { text } of extractCopy(readFileSync(path.join(dir, f), 'utf8'))) {
       const t = flat(text)
       if (t.length >= MIN_EXEMPT_CHARS && findTells(t).length) texts.push(t)
     }
   }
+  // The designer's callout line may talk about the site (page-callout.js
+  // checks it for every other tell before it is stamped).
+  const callout = path.join(root, SITE_CALLOUT_OWNER)
+  const stamped = existsSync(callout) ? readStampedCalloutLine(readFileSync(callout, 'utf8')) : null
+  if (stamped && findTells(flat(stamped)).length) texts.push(flat(stamped))
   return texts
 }
 
@@ -604,8 +609,9 @@ function listTs(root, dir) {
  * callout's lines, which are about the site on purpose (#532), and reporting
  * them would put the same three warnings in every critic prompt. Nothing else
  * is exempt. `readContentTexts` still reads the file, which is what masks
- * those lines out of the rendered text of `/`, and app/components/SiteCallout.tsx
- * holds no copy of its own and was never on this list.
+ * those lines out of the rendered text of `/`. app/components/SiteCallout.tsx
+ * is not on this list either: its one string is the designer's callout line,
+ * checked by page-callout.js before it was stamped, and masked the same way.
  *
  * @param {string} root
  * @returns {string[]} repo-relative paths that exist
