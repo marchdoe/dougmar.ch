@@ -41,6 +41,7 @@ function designerReply({ problems = '' } = {}) {
     named.join('').trimEnd(),
     '===INTERIOR_NOTES===\nAbout and work pages carry the ground and the type.',
     '===FORM===\nname: a scorecard\nidea: The work index reads as one round, hole by hole.',
+    '===CALLOUT===\nA bogey-free 66 led the field this morning, so the same words went onto a scorecard in fairway green.',
     '===RATIONALE===\nTonight is about the round.',
     '===DESIGN_BRIEF===\nOne round, one number.',
     `===PROBLEMS===\n${problems}`,
@@ -138,6 +139,12 @@ describe('ONE_DESIGNER=1', () => {
       name: 'a scorecard',
       idea: 'The work index reads as one round, hole by hole.',
     })
+    expect(artifacts['callout.txt']).toBe(
+      'A bogey-free 66 led the field this morning, so the same words went onto a scorecard in fairway green.\n'
+    )
+    expect(read(run.root, 'app/components/SiteCallout.tsx')).toContain(
+      'const TODAY_LINE: string | null = "A bogey-free 66 led the field this morning, so the same words went onto a scorecard in fairway green."'
+    )
   })
 
   it('puts the PROBLEMS block in the trace', async () => {
@@ -159,6 +166,35 @@ describe('ONE_DESIGNER=1', () => {
     expect(retry.options.purpose).toBe('retry')
     expect(retry.userPrompt).toContain("no mockup.html in the designer's folder")
     expect(read(run.root, 'signals/today.mockup.html')).toBe(page(1))
+  })
+
+  it('asks again for a callout line that fails its check', async () => {
+    const dashed = (call) => {
+      writeFileSync(path.join(call.options.readableDir, 'mockup.html'), page(0))
+      return designerReply().replace('this morning, so', 'this morning — so')
+    }
+    const run = await runOneDesigner({ agents: { 'one-designer': [dashed, designerTurn(1)] } })
+
+    expect(run.error).toBeNull()
+    const [, retry] = run.callsFor('one-designer')
+    expect(retry.userPrompt).toContain('CALLOUT has em dash')
+    expect(run.fakes.archive[0].artifacts['callout.txt']).toBe(
+      'A bogey-free 66 led the field this morning, so the same words went onto a scorecard in fairway green.\n'
+    )
+  })
+
+  it('ships the fixed line when the retry still has no callout', async () => {
+    const noCallout = (round) => (call) => {
+      writeFileSync(path.join(call.options.readableDir, 'mockup.html'), page(round))
+      return designerReply().replace(/===CALLOUT===\n[^\n]*\n\n/, '')
+    }
+    const run = await runOneDesigner({ agents: { 'one-designer': [noCallout(0), noCallout(1)] } })
+
+    expect(run.error).toBeNull()
+    expect(run.fakes.archive[0].artifacts['callout.txt']).toBeNull()
+    expect(read(run.root, 'app/components/SiteCallout.tsx')).toContain(
+      'const TODAY_LINE: string | null = null'
+    )
   })
 
   it('asks again when the h1 is a slogan, not his name', async () => {
@@ -279,7 +315,9 @@ describe('both arms', () => {
     const artDirector = await runSwarm()
 
     expect(artDirector.error).toBeNull()
-    expect(oneDesignerArtifacts).toEqual([...present(artDirector), 'form.json'].sort())
+    expect(oneDesignerArtifacts).toEqual(
+      [...present(artDirector), 'callout.txt', 'form.json'].sort()
+    )
   })
 })
 

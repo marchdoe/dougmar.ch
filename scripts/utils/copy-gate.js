@@ -37,7 +37,7 @@ import path from 'node:path'
 import * as yaml from 'js-yaml'
 import { EM_DASH, ORPHAN_SEPARATOR_FIX, findOrphanSeparator, findTells } from './copy-tells.js'
 import { ROOT } from './file-manager.js'
-import { SITE_CALLOUT_CONTENT } from './site-callout.js'
+import { readStampedCalloutLine, SITE_CALLOUT_CONTENT, SITE_CALLOUT_OWNER } from './site-callout.js'
 import { ENGINEER_FILES } from './site-context.js'
 import { CAN_OPEN_STRING, EXPRESSION_KEYWORDS, stripComments } from './token-gate.js'
 
@@ -106,14 +106,19 @@ function readQuoteText(root) {
 
 function readContentTexts(root) {
   const dir = path.join(root, CONTENT_DIR)
-  if (!existsSync(dir)) return []
   const texts = []
-  for (const f of readdirSync(dir).filter((f) => f.endsWith('.ts'))) {
+  const files = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.ts')) : []
+  for (const f of files) {
     for (const { text } of extractCopy(readFileSync(path.join(dir, f), 'utf8'))) {
       const t = flat(text)
       if (t.length >= MIN_EXEMPT_CHARS && findTells(t).length) texts.push(t)
     }
   }
+  // The designer's callout line may talk about the site (page-callout.js
+  // checks it for every other tell before it is stamped).
+  const callout = path.join(root, SITE_CALLOUT_OWNER)
+  const stamped = existsSync(callout) ? readStampedCalloutLine(readFileSync(callout, 'utf8')) : null
+  if (stamped && findTells(flat(stamped)).length) texts.push(flat(stamped))
   return texts
 }
 

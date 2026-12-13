@@ -8,8 +8,10 @@ import { calloutLineFor, siteCallout } from '../content/callout'
  *
  * It is the one place the site says what it is doing, which is the subject
  * every agent is banned from (SELF_REFERENCE in scripts/utils/copy-tells.js).
- * So no agent writes it. The copy is hand-written in app/content/callout.ts,
- * the engineer places <SiteCallout /> on the home page below the hero and
+ * The line is the designer's, written each night from the day's signals and
+ * checked by scripts/utils/page-callout.js, and stamped below as TODAY_LINE.
+ * When there is none, Doug's fixed line in app/content/callout.ts shows. The
+ * engineer places <SiteCallout /> on the home page below the hero and
  * above the footer, and scripts/utils/build-validator.js fails the build when
  * app/routes/index.tsx does not render it. See #532.
  *
@@ -28,12 +30,13 @@ import { calloutLineFor, siteCallout } from '../content/callout'
  * 4.5:1 on `bgAlt`, written in below by the orchestrator
  * (scripts/utils/archive-link-ink.js).
  *
- * DATE. The run's date and the archive count are written in below by the
- * orchestrator. The line is picked from the date, never from the visitor's
- * clock, so an archived page shows the line it shipped with.
+ * DATE. The run's date, the night's line and the archive count are written
+ * in below by the orchestrator, never read from the visitor's clock, so an
+ * archived page shows the line it shipped with.
  */
 
 const DESIGN_DATE = '2026-12-13'
+const TODAY_LINE: string | null = null
 const ARCHIVE_COUNT = 217
 
 const root = css({
@@ -112,7 +115,7 @@ export function SiteCallout() {
   return (
     <aside aria-label={siteCallout.label} className={root} data-site-callout>
       <div className={inner}>
-        <p className={line}>{calloutLineFor(DESIGN_DATE)}</p>
+        <p className={line}>{TODAY_LINE ?? calloutLineFor(DESIGN_DATE)}</p>
         <div className={links}>
           <a
             href={siteCallout.whitePaper.href}

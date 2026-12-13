@@ -32,6 +32,7 @@ import { AI_VOCABULARY, CONNECTIVE_TELLS, SELF_REFERENCE } from '../utils/copy-t
 import { NARROW_VIEWPORT } from '../../elements/chassis/viewports.js'
 import { validateArtDirectorResult } from './art-director.js'
 import { blockRequest, spliceBlockAnswer } from '../utils/ad-block-splice.js'
+import { calloutProblems, parseCalloutBlock } from '../utils/page-callout.js'
 import { isOwnerName, ownerName, parseFormBlock } from '../utils/page-form.js'
 
 /** The minutes the prompt asks the designer to spend. The call's cap is in budgets.js. */
@@ -393,7 +394,25 @@ function composeResult(parsed, text, mockupHtml) {
     interiorNotes: parsed.interior_notes,
     problems: parsed.problems || '',
     form: parseFormBlock(parsed.form),
+    callout: parsed.callout_line ?? null,
   }
+}
+
+/**
+ * The night's callout line, or null for Doug's fixed line. A first reply
+ * with a bad line is sent back with the reason; a retry's bad line ships the
+ * night with the fixed line rather than failing it over one sentence.
+ * @param {string|undefined} block the ===CALLOUT=== block
+ * @param {{ retryContext?: string }} ctx
+ * @returns {string|null}
+ */
+function settleCallout(block, ctx) {
+  const line = parseCalloutBlock(block)
+  const problems = calloutProblems(line)
+  if (!problems.length) return line
+  if (!ctx.retryContext) throw new Error(problems.join('; '))
+  console.warn(`  [one-designer] callout falls back to the fixed line: ${problems.join('; ')}`)
+  return null
 }
 
 /**
@@ -426,6 +445,7 @@ export async function settleOneDesignerReply(text, ctx = {}) {
     if (!isOwnerName(parsed.hero_copy)) {
       throw new Error(`HERO_COPY must be Doug's name, "${ownerName()}", not "${parsed.hero_copy}"`)
     }
+    parsed.callout_line = settleCallout(parsed.callout, ctx)
   } catch (err) {
     console.error(`  [one-designer] rejected: ${err.message}`)
     if (ctx.failureDumpPath) await writeFile(ctx.failureDumpPath, text, 'utf8').catch(() => {})

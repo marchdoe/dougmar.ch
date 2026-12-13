@@ -78,6 +78,7 @@ async function writeArchetype(date, archetype, { root }) {
  * @param {string|null|undefined} run.heroSource
  * @param {object} run.chosenComposition
  * @param {{ name: string, idea: string }|null|undefined} run.form the one designer's form
+ * @param {string|null|undefined} run.callout the one designer's callout line
  * @param {{id: string, register: string}} run.chosenLane
  * @param {{canvas_utilization_min: number|null, hero_scale: string|null, color_coverage_min: number|null}|null|undefined} run.measurablesDecl
  *   the Art Director's parsed MEASURABLES block (#456) — persisted as the
@@ -126,6 +127,8 @@ export function archiveArtifacts(run) {
     'composition.json': json(run.chosenComposition),
     // Tonight's form (same words, new form), read by the next nights' designer.
     'form.json': run.form ? json(run.form) : null,
+    // The home callout's line, when the designer's passed its check.
+    'callout.txt': run.callout ? `${run.callout}\n` : null,
     // The rendered silhouette (#255). Null when the capture failed, and
     // written as nothing rather than as an empty object so the uniqueness
     // index reads "no fingerprint" instead of "an empty page".
@@ -209,6 +212,7 @@ function artifactsOf(state) {
     heroSource: ad.result.heroSource,
     chosenComposition: ad.chosenComposition,
     form: ad.result.form ?? null,
+    callout: ad.result.callout ?? null,
     chosenLane: design.chosenLane,
     measurablesDecl: ad.measurablesDecl,
     mockupMeasurableRounds: state.mockupMeasurableRounds,

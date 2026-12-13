@@ -52,15 +52,28 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/
  * `archiveLinkInks` (archive-link-ink.js) and passed in as a semantic token
  * name; `textMuted` is the default (#566).
  *
- * @param {{ date: string, archiveCount?: number, archiveLinkInk?: string }} args
+ * The line is the designer's for the night (page-callout.js), already
+ * checked; null keeps Doug's fixed line from app/content/callout.ts.
+ *
+ * @param {{ date: string, archiveCount?: number, archiveLinkInk?: string, line?: string|null }} args
  * @returns {string} TSX source
  */
-export function renderSiteCalloutFile({ date, archiveCount = 0, archiveLinkInk = 'textMuted' }) {
+export function renderSiteCalloutFile({
+  date,
+  archiveCount = 0,
+  archiveLinkInk = 'textMuted',
+  line = null,
+}) {
   if (!DATE.test(String(date))) {
     throw new Error(`SiteCallout needs a YYYY-MM-DD date, got: ${date}`)
   }
   const template = readFileSync(TEMPLATE_PATH, 'utf8')
-  for (const placeholder of ['{{DESIGN_DATE}}', '{{ARCHIVE_COUNT}}', '{{ARCHIVE_LINK_INK}}']) {
+  for (const placeholder of [
+    '{{DESIGN_DATE}}',
+    '{{CALLOUT_LINE}}',
+    '{{ARCHIVE_COUNT}}',
+    '{{ARCHIVE_LINK_INK}}',
+  ]) {
     if (!template.includes(placeholder)) {
       throw new Error(`SiteCallout.tsx.template missing ${placeholder} placeholder`)
     }
@@ -68,8 +81,29 @@ export function renderSiteCalloutFile({ date, archiveCount = 0, archiveLinkInk =
   const count = Number.isInteger(archiveCount) && archiveCount >= 0 ? archiveCount : 0
   return template
     .replaceAll('{{DESIGN_DATE}}', date)
+    .replaceAll('{{CALLOUT_LINE}}', () => (line ? JSON.stringify(line) : 'null'))
     .replaceAll('{{ARCHIVE_COUNT}}', String(count))
     .replaceAll('{{ARCHIVE_LINK_INK}}', assertArchiveLinkInk(archiveLinkInk))
+}
+
+/**
+ * The night's line as stamped into SiteCallout.tsx, or null when the file
+ * shows the fixed line. The copy gate masks it out of the rendered text of
+ * `/`, the way it masks the lines in app/content/callout.ts.
+ *
+ * @param {string|null} source contents of app/components/SiteCallout.tsx
+ * @returns {string|null}
+ */
+export function readStampedCalloutLine(source) {
+  // Stamped with double quotes; Biome may rewrite them to single quotes.
+  const m = /const TODAY_LINE[^=]*=\s*(["'])((?:\\.|(?!\1).)*)\1/.exec(source ?? '')
+  if (!m) return null
+  const body = m[1] === "'" ? m[2].replace(/\\'/g, "'").replace(/"/g, '\\"') : m[2]
+  try {
+    return JSON.parse(`"${body}"`)
+  } catch {
+    return null
+  }
 }
 
 /**
