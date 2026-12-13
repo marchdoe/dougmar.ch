@@ -37,6 +37,7 @@ import { formatSemanticContractForArtDirector } from '../utils/semantic-contract
 import { formatClientMarksForPrompt, readClientMarkSources } from '../utils/client-marks.js'
 import { formatPrecheckForDesigner, precheckMadeProgress } from '../utils/mockup-precheck.js'
 import { formatTuple } from '../utils/composition-grammar.js'
+import { formatRecentCallouts, readRecentCallouts } from '../utils/page-callout.js'
 import { formatRecentForms, readCopyDeck, readRecentForms } from '../utils/page-form.js'
 import {
   logDeclarations,
@@ -111,10 +112,13 @@ async function prepareOneDesigner(state, folder) {
     recentRatings: state.inputs.recentRatings,
     unslopRef: await loadPrompt('unslop.md', { root }),
     copyDeck: readCopyDeck(),
-    recentForms: formatRecentForms(
-      readRecentForms(path.join(root, 'archive'), { before: today }),
-      boundaryId
-    ),
+    recentForms: [
+      formatRecentForms(readRecentForms(path.join(root, 'archive'), { before: today }), boundaryId),
+      formatRecentCallouts(
+        readRecentCallouts(path.join(root, 'archive'), { before: today }),
+        boundaryId
+      ),
+    ].join('\n\n'),
     folderImages: formatFolderImages(folder),
     systemPrompt,
     workdir: folder.dir,

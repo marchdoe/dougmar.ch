@@ -177,7 +177,9 @@ describe('ONE_DESIGNER=1', () => {
 
     expect(run.error).toBeNull()
     const [, retry] = run.callsFor('one-designer')
+    expect(retry.options.purpose).toBe('block-retry')
     expect(retry.userPrompt).toContain('CALLOUT has em dash')
+    expect(retry.userPrompt).toContain('return only ===CALLOUT===')
     expect(run.fakes.archive[0].artifacts['callout.txt']).toBe(
       'A bogey-free 66 led the field this morning, so the same words went onto a scorecard in fairway green.\n'
     )

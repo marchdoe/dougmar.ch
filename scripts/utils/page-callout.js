@@ -13,7 +13,12 @@
  *
  * @module
  */
+import { existsSync, readFileSync } from 'node:fs'
+import path from 'node:path'
 import { findTells } from './copy-tells.js'
+import { wrapAsData } from './data-boundary.js'
+import { FORM_LOOKBACK } from './page-form.js'
+import { readRecentBuilds } from './recent-builds.js'
 
 export const CALLOUT_MIN_CHARS = 60
 export const CALLOUT_MAX_CHARS = 240
@@ -60,4 +65,37 @@ export function calloutProblems(line) {
     problems.push(`CALLOUT has ${hit.label}. ${hit.fix}`)
   }
   return problems
+}
+
+/**
+ * The callout lines of the nights before `before`, newest first, so tonight's
+ * can be told apart from them. Nights that shipped the fixed line have no
+ * `callout.txt` and are left out.
+ * @param {string} archiveDir
+ * @param {{ before: string, nights?: number }} opts
+ * @returns {Array<{ date: string, line: string }>}
+ */
+export function readRecentCallouts(archiveDir, { before, nights = FORM_LOOKBACK }) {
+  const lines = []
+  for (const { date, buildDir } of readRecentBuilds(archiveDir, { lookbackDays: nights, before })) {
+    const file = path.join(buildDir, 'callout.txt')
+    if (!existsSync(file)) continue
+    const line = readFileSync(file, 'utf8').trim()
+    if (line) lines.push({ date, line })
+  }
+  return lines
+}
+
+/**
+ * The recent callout lines, for the prompt. An earlier model run wrote them,
+ * so they go inside a boundary tag (data-boundary.js).
+ * @param {Array<{ date: string, line: string }>} lines
+ * @param {string} boundaryId
+ * @returns {string}
+ */
+export function formatRecentCallouts(lines, boundaryId) {
+  const head = '## Callout lines the recent nights used'
+  if (lines.length === 0) return `${head}\n\nNone recorded yet.`
+  const list = lines.map((l) => `- ${l.date}: ${l.line}`).join('\n')
+  return `${head}\n\nTonight's line is about today, and reads like none of these.\n\n${wrapAsData('briefs', list, boundaryId)}`
 }

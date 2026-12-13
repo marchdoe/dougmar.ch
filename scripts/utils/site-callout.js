@@ -1,12 +1,13 @@
 /**
  * The home page callout (#532).
  *
- * The site may not talk about itself: the Art Director prompt says so and
+ * The site may not talk about itself: the designer's prompt says so and
  * SELF_REFERENCE in copy-tells.js fails the build over it. One element is
- * allowed to, because no agent writes it. The copy is hand-written in
- * app/content/callout.ts, the component is rendered from a frozen template on
- * every run the way BrandLockup.tsx and Material.tsx are, and the engineer's
- * whole part is placing `<SiteCallout />` on the home page.
+ * allowed to. Its line is the designer's for the night, written from the day's
+ * signals and checked by page-callout.js, with Doug's hand-written line in
+ * app/content/callout.ts as the fallback. The component is rendered from a
+ * frozen template on every run the way BrandLockup.tsx and Material.tsx are,
+ * and the engineer's whole part is placing `<SiteCallout />` on the home page.
  *
  * The callout also carries home's link into the archive. __root.tsx renders
  * that link on every other page and skips it on `/`, so home says the idea
@@ -21,8 +22,10 @@
  *   SITE_CALLOUT_OWNER      app/components/SiteCallout.tsx
  *   SITE_CALLOUT_CONTENT    app/content/callout.ts, the one content file the
  *                           copy gate does not report on
- *   renderSiteCalloutFile   the component, with the run's date and the archive
- *                           count written in
+ *   renderSiteCalloutFile   the component, with the run's date, the night's
+ *                           line and the archive count written in
+ *   readStampedCalloutLine  the line back out of the component, for the
+ *                           copy gate
  *   checkCalloutPlacement   the build-validator rule for app/routes/index.tsx
  */
 
@@ -44,9 +47,10 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/
 /**
  * Render `app/components/SiteCallout.tsx` for a run.
  *
- * The date is the run's (`runDate(signals)`), not the wall clock: the line is
- * picked from it, and a rollback restores yesterday's file along with
- * yesterday's design, so the line and the design never disagree.
+ * The date is the run's (`runDate(signals)`), not the wall clock: the fixed
+ * line is picked from it when the night has none, and a rollback restores
+ * yesterday's file along with yesterday's design, so the line and the design
+ * never disagree.
  *
  * The archive link's ink is chosen per night against `bgAlt` by
  * `archiveLinkInks` (archive-link-ink.js) and passed in as a semantic token

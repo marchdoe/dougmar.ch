@@ -80,7 +80,7 @@ const flat = (s) => s.replace(/\s+/g, ' ').trim()
 /**
  * @typedef {object} CopyExemptions
  * @property {string} quoteText the day's attributed quote, whitespace-flattened, or ''
- * @property {string[]} contentTexts hand-written content sentences that carry a tell
+ * @property {string[]} contentTexts content sentences and the night's callout line that carry a tell
  */
 
 /**
@@ -609,8 +609,9 @@ function listTs(root, dir) {
  * callout's lines, which are about the site on purpose (#532), and reporting
  * them would put the same three warnings in every critic prompt. Nothing else
  * is exempt. `readContentTexts` still reads the file, which is what masks
- * those lines out of the rendered text of `/`, and app/components/SiteCallout.tsx
- * holds no copy of its own and was never on this list.
+ * those lines out of the rendered text of `/`. app/components/SiteCallout.tsx
+ * is not on this list either: its one string is the designer's callout line,
+ * checked by page-callout.js before it was stamped, and masked the same way.
  *
  * @param {string} root
  * @returns {string[]} repo-relative paths that exist

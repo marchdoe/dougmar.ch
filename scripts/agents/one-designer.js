@@ -410,7 +410,12 @@ function settleCallout(block, ctx) {
   const line = parseCalloutBlock(block)
   const problems = calloutProblems(line)
   if (!problems.length) return line
-  if (!ctx.retryContext) throw new Error(problems.join('; '))
+  if (!ctx.retryContext) {
+    // Named, so the retry asks for this one block, not a whole new page.
+    const err = new Error(problems.join('; '))
+    err.block = 'CALLOUT'
+    throw err
+  }
   console.warn(`  [one-designer] callout falls back to the fixed line: ${problems.join('; ')}`)
   return null
 }

@@ -297,7 +297,7 @@
    "id": "orchestrator-codegen",
    "label": "Chassis codegen",
    "kind": "script",
-   "what": "Writes the files no model authors: `__root.tsx` from a frozen template with the chassis's Google Fonts URL, `elements/chassis-preset.ts`, and the brand lockup, site callout, material and white-paper components. The same settle step writes the designer's `elements/preset.ts` and `today.brief.md`.",
+   "what": "Writes the files no model authors: `__root.tsx` from a frozen template with the chassis's Google Fonts URL, `elements/chassis-preset.ts`, and the brand lockup, site callout, material and white-paper components. The site callout carries the designer's checked [[callout-txt]] line, or Doug's fixed line when there is none. The same settle step writes the designer's `elements/preset.ts` and `today.brief.md`.",
    "when": "After the [[one-designer]]'s reply is accepted, from the chassis it named out of `elements/chassis/*.js`, and after each revision.",
    "how": "Pure transforms in `chassis.js` (font tokens, step table, spacing). Then `pnpm panda codegen`, which regenerates `styled-system/` from the preset. A codegen failure asks the designer once more; a new reply is written again for its own chassis and checked once more. These are the Art Director phase's settle steps, reused. Engineer output that names these files is dropped.",
    "source": [
@@ -305,7 +305,8 @@
     "scripts/pipeline/phase-one-designer.js",
     "scripts/pipeline/phase-art-director.js",
     "elements/chassis/index.js",
-    "scripts/templates/__root.tsx.template"
+    "scripts/templates/__root.tsx.template",
+    "scripts/utils/site-callout.js"
    ]
   },
   {
@@ -478,7 +479,7 @@
    "kind": "script",
    "what": "Captures the `/og` share card to `public/og/<date>.png`, writes `archetype.txt`, and archives the build with every artifact the run collected.",
    "when": "Last phase of the swarm, after [[ship-gate]].",
-   "how": "`archive()` writes `brief.md`, `build.json`, [[cost-json]], a copy of `preset.ts`, `screenshot.png`, [[verdicts-json]], [[form-json]], `lane.json` (lane id `one-designer`), phone/tablet captures under `viewports/`, `responsive-metrics.json` and `record.json`, copies the site HTML to `public/archive/<date>/`, then reseals every archived page. The og capture is best-effort.",
+   "how": "`archive()` writes `brief.md`, `build.json`, [[cost-json]], a copy of `preset.ts`, `screenshot.png`, [[verdicts-json]], [[form-json]], [[callout-txt]], `lane.json` (lane id `one-designer`), phone/tablet captures under `viewports/`, `responsive-metrics.json` and `record.json`, copies the site HTML to `public/archive/<date>/`, then reseals every archived page. The og capture is best-effort.",
    "source": [
     "scripts/pipeline/phase-archive.js",
     "scripts/utils/archiver.js",
@@ -752,9 +753,9 @@
    "label": "One designer",
    "kind": "agent",
    "sublabel": "Opus 5.5",
-   "what": "One agent decides tonight's page and builds it: it writes `mockup.html`, renders it with the [[render-tool]], looks at the screenshots and revises, then describes what it built. Replaces version 1's Art Director, Mockup Designer and Mockup Critic.",
+   "what": "One agent decides tonight's page from the day's lead signal (a holiday, a game result, the weather, the season) and builds it: it writes `mockup.html`, renders it with the [[render-tool]], looks at the screenshots and revises, then describes what it built. Replaces version 1's Art Director, Mockup Designer and Mockup Critic.",
    "when": "Phase 2 of the swarm when `ONE_DESIGNER=1` (the nightly from 2026-12-12), after [[context-phase]]. Asked again by [[mockup-precheck]] faults, up to two revisions.",
-   "how": "Model `claude-opus-5-5`, effort `high`, in its [[designer-folder]]. The reply uses the Art Director's blocks (hero copy, chassis, colour scheme, visual spec, measurables, shell, header, type treatment, mobile, motion, composition, `elements/preset.ts`) plus `INTERIOR_NOTES`, [[form-json]]'s `FORM` and `PROBLEMS`, and is checked by the Art Director's validators minus the self-check. `HERO_COPY` must be Doug's name from the [[word-list]]; any other line is asked again. A rejected block is asked for alone up to three times, then the whole reply once with the reason. There is no hero repeat check: the words repeat every night and the form must not.",
+   "how": "Model `claude-opus-5-5`, effort `high`, in its [[designer-folder]]. The reply uses the Art Director's blocks (hero copy, chassis, colour scheme, visual spec, measurables, shell, header, type treatment, mobile, motion, composition, `elements/preset.ts`) plus `INTERIOR_NOTES`, [[form-json]]'s `FORM`, [[callout-txt]]'s `CALLOUT` and `PROBLEMS`, and is checked by the Art Director's validators minus the self-check. `HERO_COPY` must be Doug's name from the [[word-list]]; any other line is asked again. A rejected block is asked for alone up to three times, then the whole reply once with the reason. There is no hero repeat check: the words repeat every night and the form must not.",
    "source": [
     "scripts/agents/one-designer.js",
     "scripts/pipeline/phase-one-designer.js",
@@ -812,6 +813,22 @@
    "how": "`readRecentForms` lists the forms of the 14 nights before tonight, and the prompt says tonight's form is none of these and no near relative. The list goes in as data inside a boundary tag. Nights from before the form was recorded have no file and are skipped. A reply with no `name:` line is rejected.",
    "source": [
     "scripts/utils/page-form.js",
+    "scripts/pipeline/phase-archive.js"
+   ]
+  },
+  {
+   "id": "callout-txt",
+   "label": "callout.txt",
+   "kind": "state",
+   "sublabel": "the day's line",
+   "what": "The home callout's line for the night: one or two sentences from the designer's `===CALLOUT===` block on what today's signals brought and how they shaped the form. The one piece of agent copy allowed to talk about the site.",
+   "when": "Checked when the [[one-designer]]'s reply arrives, stamped into `SiteCallout.tsx` by [[orchestrator-codegen]], and written beside the build by [[archive-phase]].",
+   "how": "`calloutProblems` wants 60 to 240 characters, at most two sentences, no URL, and every copy tell except self-reference. A first reply that fails is asked again with the reason; a retry that still fails ships Doug's fixed line from `app/content/callout.ts`, so one sentence never fails a night. The copy gate masks the stamped line out of the rendered text of `/`.",
+   "source": [
+    "scripts/utils/page-callout.js",
+    "scripts/utils/site-callout.js",
+    "scripts/templates/SiteCallout.tsx.template",
+    "app/content/callout.ts",
     "scripts/pipeline/phase-archive.js"
    ]
   },
@@ -1665,6 +1682,27 @@
    "to": "daily-redesign-wf",
    "label": "dispatch",
    "when": "no night exists for today by the backstop's check"
+  },
+  {
+   "id": "e114-one-designer-callout-txt",
+   "from": "one-designer",
+   "to": "callout-txt",
+   "label": "writes the day's line",
+   "when": "each reply"
+  },
+  {
+   "id": "e115-callout-txt-orchestrator-codegen",
+   "from": "callout-txt",
+   "to": "orchestrator-codegen",
+   "label": "stamped into SiteCallout",
+   "when": "settle"
+  },
+  {
+   "id": "e116-archive-phase-callout-txt",
+   "from": "archive-phase",
+   "to": "callout-txt",
+   "label": "keeps the line",
+   "when": "ship"
   }
  ],
  "views": [
@@ -1826,7 +1864,8 @@
     "mockup-html",
     "mockup-precheck",
     "legibility-probe",
-    "react-engineer"
+    "react-engineer",
+    "callout-txt"
    ],
    "edges": [
     "e24-context-phase-one-designer",
@@ -2120,7 +2159,8 @@
     "rating-issue",
     "live-rail",
     "site-health-spec",
-    "form-json"
+    "form-json",
+    "callout-txt"
    ],
    "edges": [
     "e60-ship-gate-archive-phase",

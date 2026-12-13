@@ -1,8 +1,13 @@
-import { describe, expect, it } from 'vitest'
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import path from 'node:path'
+import { afterEach, describe, expect, it } from 'vitest'
 import {
   CALLOUT_MAX_CHARS,
   calloutProblems,
+  formatRecentCallouts,
   parseCalloutBlock,
+  readRecentCallouts,
 } from '../../scripts/utils/page-callout.js'
 
 const GOOD =
@@ -50,5 +55,37 @@ describe('calloutProblems', () => {
 
   it('refuses a URL', () => {
     expect(calloutProblems(`${GOOD.slice(0, 80)} https://example.com`).join(' ')).toMatch(/URL/)
+  })
+})
+
+describe('recent callouts', () => {
+  let dir
+  afterEach(() => dir && rmSync(dir, { recursive: true, force: true }))
+
+  it('lists the earlier nights that wrote a line, newest first, inside a boundary', () => {
+    dir = mkdtempSync(path.join(tmpdir(), 'callouts-'))
+    for (const [date, line] of [
+      ['2026-12-11', 'Pistons by seventeen.'],
+      ['2026-12-12', null],
+      ['2026-12-13', 'Overcast and 52°.'],
+      ['2026-12-14', 'Tonight, not before.'],
+    ]) {
+      const build = path.join(dir, date, 'build-1')
+      mkdirSync(build, { recursive: true })
+      writeFileSync(path.join(build, 'build.json'), '{}')
+      if (line) writeFileSync(path.join(build, 'callout.txt'), `${line}\n`)
+    }
+    const lines = readRecentCallouts(dir, { before: '2026-12-14' })
+    expect(lines).toEqual([
+      { date: '2026-12-13', line: 'Overcast and 52°.' },
+      { date: '2026-12-11', line: 'Pistons by seventeen.' },
+    ])
+    const text = formatRecentCallouts(lines, 'a1b2c3d4')
+    expect(text).toContain('reads like none of these')
+    expect(text).toContain('- 2026-12-13: Overcast and 52°.')
+  })
+
+  it('says so when no night has a line yet', () => {
+    expect(formatRecentCallouts([], 'a1b2c3d4')).toContain('None recorded yet.')
   })
 })
