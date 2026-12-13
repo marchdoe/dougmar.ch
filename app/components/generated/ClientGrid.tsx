@@ -1,54 +1,68 @@
 import { css } from '../../../styled-system/css'
-import { SectionHead } from './SectionHead'
+import type { projects } from '../../content/projects'
 
-type Client = { name: string; logo?: string }
+type Project = (typeof projects)[number]
 
-const grid = css({
-  gridColumn: '1 / -1',
-  display: 'flex',
-  flexWrap: 'wrap',
-  gap: '1px',
-  bg: 'borderStrong',
-  minWidth: '0px',
-})
-
-const tile = css({
-  flexGrow: 1,
-  flexBasis: { base: '40%', md: '22%' },
-  minHeight: { base: '104px', xl: '128px' },
-  bg: 'bgAlt',
-  color: 'text',
-  display: 'flex',
-  alignItems: 'center',
-  justifyContent: 'center',
-  padding: '4',
-})
-
-const logo = css({ maxWidth: '100%', maxHeight: '56px', width: 'auto', height: 'auto' })
-
-const name = css({
-  fontFamily: 'display',
-  fontWeight: 'semibold',
-  fontSize: { base: 'base', md: 'lg' },
-  textAlign: 'center',
-})
-
-export function ClientGrid({ clients }: { clients: Client[] }) {
+export function ClientGrid({ project }: { project: Project }) {
+  const clients = project.clients ?? []
   if (clients.length === 0) return null
   return (
-    <>
-      <SectionHead title="Clients" meta={`${clients.length} clients`} />
-      <div className={grid}>
+    <section className={css({ marginTop: '48px', minWidth: '0' })}>
+      <h2
+        className={css({
+          fontFamily: 'display',
+          fontWeight: 'bold',
+          fontVariationSettings: "'wdth' 118",
+          fontSize: '32px',
+          lineHeight: '1',
+          color: 'text',
+          marginBottom: '16px',
+        })}
+      >
+        Clients
+      </h2>
+      <ul
+        className={css({
+          listStyle: 'none',
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fill, minmax(140px, 1fr))',
+          bg: 'surface',
+          borderStyle: 'solid',
+          borderWidth: '2px',
+          borderColor: 'borderStrong',
+        })}
+      >
         {clients.map((c) => (
-          <div key={c.name} className={tile}>
+          <li
+            key={c.name}
+            className={css({
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              minHeight: '96px',
+              paddingBlock: '3',
+              paddingInline: '2',
+              fontSize: 'sm',
+              fontWeight: 'bold',
+              textAlign: 'center',
+              color: 'text',
+              borderBottom: '1px solid',
+              borderBottomColor: 'border',
+            })}
+          >
             {c.logo ? (
-              <img src={c.logo} alt={c.name} loading="lazy" className={logo} />
+              <img
+                src={c.logo}
+                alt={c.name}
+                loading="lazy"
+                className={css({ maxHeight: '40px', width: 'auto', maxWidth: '100%' })}
+              />
             ) : (
-              <span className={name}>{c.name}</span>
+              c.name
             )}
-          </div>
+          </li>
         ))}
-      </div>
-    </>
+      </ul>
+    </section>
   )
 }

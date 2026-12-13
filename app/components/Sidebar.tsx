@@ -1,95 +1,49 @@
 import { css } from '../../styled-system/css'
+import { identity } from '../content/about'
 
-const columns = ['1', '2', '3', '4', '5', '6', '7', '8']
-const rows = ['A', 'B', 'C', 'D', 'E', 'F']
-
-const zonesTop = css({
-  position: 'absolute',
-  left: { base: '12px', md: '38px', xl: '44px' },
-  right: { base: '12px', md: '38px', xl: '44px' },
-  top: { base: '6px', md: '4px' },
-  height: { base: '24px', md: '34px', xl: '40px' },
-  display: 'flex',
-  justifyContent: 'space-around',
+const footLink = css({
+  display: 'inline-flex',
   alignItems: 'center',
-  fontFamily: 'display',
+  minHeight: '44px',
+  paddingInline: '2',
   fontWeight: 'semibold',
-  fontSize: { base: '2xs', md: 'xs' },
-  letterSpacing: 'wide',
-  color: 'textMuted',
-})
-
-const zonesBottom = css({
-  position: 'absolute',
-  left: { base: '12px', md: '38px', xl: '44px' },
-  right: { base: '12px', md: '38px', xl: '44px' },
-  bottom: '4px',
-  height: { base: '24px', md: '34px', xl: '40px' },
-  display: { base: 'none', md: 'flex' },
-  justifyContent: 'space-around',
-  alignItems: 'center',
-  fontFamily: 'display',
-  fontWeight: 'semibold',
-  fontSize: 'xs',
-  letterSpacing: 'wide',
-  color: 'textMuted',
-})
-
-const zonesLeft = css({
-  position: 'absolute',
-  left: '0px',
-  top: { md: '40px', xl: '44px' },
-  bottom: { md: '40px', xl: '44px' },
-  width: { md: '38px', xl: '44px' },
-  display: { base: 'none', md: 'flex' },
-  flexDirection: 'column',
-  justifyContent: 'space-around',
-  alignItems: 'center',
-  fontFamily: 'display',
-  fontWeight: 'semibold',
-  fontSize: 'xs',
-  color: 'textMuted',
-})
-
-const zonesRight = css({
-  position: 'absolute',
-  right: '0px',
-  top: { md: '40px', xl: '44px' },
-  bottom: { md: '40px', xl: '44px' },
-  width: { md: '38px', xl: '44px' },
-  display: { base: 'none', md: 'flex' },
-  flexDirection: 'column',
-  justifyContent: 'space-around',
-  alignItems: 'center',
-  fontFamily: 'display',
-  fontWeight: 'semibold',
-  fontSize: 'xs',
-  color: 'textMuted',
+  color: 'text',
+  textDecoration: 'underline',
+  textUnderlineOffset: '3px',
+  textDecorationColor: 'accent',
 })
 
 export function Sidebar() {
   return (
-    <>
-      <div aria-hidden="true" className={zonesTop}>
-        {columns.map((c) => (
-          <span key={c}>{c}</span>
-        ))}
-      </div>
-      <div aria-hidden="true" className={zonesLeft}>
-        {rows.map((r) => (
-          <span key={r}>{r}</span>
-        ))}
-      </div>
-      <div aria-hidden="true" className={zonesRight}>
-        {rows.map((r) => (
-          <span key={r}>{r}</span>
-        ))}
-      </div>
-      <div aria-hidden="true" className={zonesBottom}>
-        {columns.map((c) => (
-          <span key={c}>{c}</span>
-        ))}
-      </div>
-    </>
+    <footer
+      className={css({
+        display: 'flex',
+        flexWrap: 'wrap',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        rowGap: '4px',
+        columnGap: '20px',
+        paddingTop: { base: '16px', xl: '22px' },
+        paddingBottom: { base: '24px', xl: '30px' },
+        fontSize: '14px',
+        color: 'textMuted',
+      })}
+    >
+      <span>{identity.name}, Ashburn, Virginia</span>
+      <nav
+        aria-label="Footer"
+        className={css({ display: 'flex', flexWrap: 'wrap', rowGap: '0', columnGap: '10px' })}
+      >
+        <a href={`mailto:${identity.email}`} className={footLink}>
+          {identity.email}
+        </a>
+        <a href="/work" className={footLink}>
+          Work
+        </a>
+        <a href="/about" className={footLink}>
+          About
+        </a>
+      </nav>
+    </footer>
   )
 }

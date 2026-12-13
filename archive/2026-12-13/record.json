@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-13",
+  "era": "header-declared",
+  "generatedAt": "2026-12-13T21:12:12.289Z",
+  "buildId": "1797196326776",
+  "attempts": 1,
+  "brief": "A solved word search on Sunday pink: Doug's seven projects circled in ballpoint blue in a 12 by 12 grid beside his name, with an answer key below.",
+  "rationale": "Doug's work is seven names spread across eighteen years, from a weekend Twitter hack in 2008 to a golf app this year. A word search puts all seven names in one grid, each found and circled. The blue circles cross each other the way the projects do: Spaceman runs across, and FishSticks, 15th Club and dougmar.ch drop through it.\n\nIt's Sunday, and the page takes its cue from the back of a weekend paper: newsprint pink, a white card, a ballpoint blue. Anybody's wide heavy caps run the name, the puzzle title and the project titles, and Libre Franklin carries the grid letters and the statement, so the puzzle and the copy read as one printed page. The list below the grid is the answer key. Each project gets its square and direction (\"D6 →\"), its type and its year, and it links to the case.\n\nThis time the mark has moved into the puzzle's header, on the white card. There the full-colour mark passes contrast, so the green and blue reach the page instead of a single-colour stamp on the pink.",
+  "filesChanged": [
+    "elements/preset.ts",
+    "app/components/Layout.tsx",
+    "app/components/Sidebar.tsx",
+    "app/components/generated/PrimaryNav.tsx",
+    "app/components/generated/answerKey.tsx",
+    "app/components/generated/PuzzleGrid.tsx",
+    "app/components/generated/PuzzleCard.tsx",
+    "app/components/generated/HomeHero.tsx",
+    "app/components/generated/WorkRow.tsx",
+    "app/components/generated/WorkList.tsx",
+    "app/components/generated/InteriorFrame.tsx",
+    "app/components/generated/AboutIntro.tsx",
+    "app/components/generated/SectionHead.tsx",
+    "app/components/generated/TimelineClues.tsx",
+    "app/components/generated/CapabilitiesCard.tsx",
+    "app/components/generated/FactsList.tsx",
+    "app/components/generated/CaseHeader.tsx",
+    "app/components/generated/Narrative.tsx",
+    "app/components/generated/ClientGrid.tsx",
+    "app/components/generated/CaseStudy.tsx",
+    "app/components/generated/MissingProject.tsx",
+    "app/routes/index.tsx",
+    "app/routes/about.tsx",
+    "app/routes/work.$slug.tsx",
+    "app/routes/og.tsx"
+  ],
+  "legacyArchetype": null,
+  "signals": {
+    "air_quality": {
+      "aqi_index": 1,
+      "uv_index": 0.5,
+      "air_quality_label": "Good"
+    },
+    "books": {
+      "currently_reading": []
+    },
+    "day_of_week": {
+      "day": "Sunday",
+      "is_weekend": true,
+      "day_index": 0
+    },
+    "github": {
+      "repos": [
+        {
+          "name": "sponsors/mksglu",
+          "description": "",
+          "language": "JavaScript",
+          "stars": null
+        },
+        {
+          "name": "sponsors/DietrichGebert",
+          "description": "",
+          "language": "JavaScript",
+          "stars": null
+        },
+        {
+          "name": "cloudflare/security-audit-skill/stargazers",
+          "description": "",
+          "language": "JavaScript",
+          "stars": null
+        },
+        {
+          "name": "twobirdsfly/Hentai-Park/stargazers",
+          "description": "",
+          "language": "TypeScript",
+          "stars": null
+        },
+        {
+          "name": "koala73/worldmonitor/stargazers",
+          "description": "",
+          "language": "TypeScript",
+          "stars": null
+        }
+      ]
+    },
+    "golf": {
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "status": "Final",
+      "leaders": [
+        {
+          "name": "Rico Hoey",
+          "position": "1",
+          "score": "-14"
+        },
+        {
+          "name": "Adrien Dumont de Chassart",
+          "position": "2",
+          "score": "-13"
+        },
+        {
+          "name": "Matthew Watkins",
+          "position": "3",
+          "score": "-11"
+        },
+        {
+          "name": "Thomas Ponder",
+          "position": "4",
+          "score": "-11"
+        },
+        {
+          "name": "Greyson Sigg",
+          "position": "5",
+          "score": "-11"
+        }
+      ]
+    },
+    "hacker_news": {
+      "stories": [
+        {
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "score": 129,
+          "by": "theanonymousone"
+        },
+        {
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "url": "https://gravitylinux.org/blog/m4-release/",
+          "score": 40,
+          "by": "ADevWithAnIdea"
+        },
+        {
+          "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+          "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+          "score": 99,
+          "by": "leephillips"
+        },
+        {
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "score": 67,
+          "by": "xnx"
+        },
+        {
+          "title": "First steps on a new server",
+          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+          "score": 272,
+          "by": "dalvrosa"
+        }
+      ]
+    },
+    "holidays": {
+      "today": null,
+      "upcoming": []
+    },
+    "lunar": {
+      "phase": "waxing crescent",
+      "illumination": 0.273,
+      "days_into_cycle": 5.17
+    },
+    "market": {
+      "symbol": "SPY",
+      "price": "705.2900",
+      "change": "1.7900",
+      "change_percent": "0.2544%",
+      "direction": "up"
+    },
+    "music": {
+      "bands": [
+        "The War on Drugs",
+        "Guided by Voices"
+      ],
+      "rotation": true
+    },
+    "news": {
+      "headlines": [
+        {
+          "title": "2026 Army-Navy Game: Live updates, score, how to watch - NCAA.com",
+          "source": "NCAA.com",
+          "url": "https://www.ncaa.com/live-updates/football/fbs/2026-army-navy-game-live-updates-score-how-watch"
+        },
+        {
+          "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway - NPR",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
+        },
+        {
+          "title": "Tyson Fury's longtime manager calls on him to retire after ugly Anthony Joshua loss: 'Age is catching up' - Yahoo Sports",
+          "source": "Yahoo Entertainment",
+          "url": "https://sports.yahoo.com/boxing/article/tyson-furys-longtime-manager-calls-on-him-to-retire-after-ugly-anthony-joshua-loss-age-is-catching-up-173819075.html"
+        },
+        {
+          "title": "Indiana ATC says it will not enforce federal hemp ban - WTHR",
+          "source": "WTHR",
+          "url": "https://www.wthr.com/article/money/consumer/indiana-atc-says-it-will-not-enforce-federal-hemp-ban-thc-marijuana-law-regulation-delta-8-delta-9-products/531-1f4eb379-b09e-4420-9fba-65ceef9552ca"
+        },
+        {
+          "title": "Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74 - Deadline",
+          "source": "Deadline",
+          "url": "http://deadline.com/2026/12/al-leong-dead-1237248926/"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Remember, hope is a good thing, maybe the best of things.",
+      "author": "Stephen King"
+    },
+    "season": {
+      "season": "winter",
+      "month": 12,
+      "day": 13,
+      "day_of_year": 347,
+      "month_name": "December"
+    },
+    "sidebar": {
+      "links": [
+        {
+          "title": "Watching users is how you make products better",
+          "url": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
+          "source": "jan.miksovsky.com",
+          "description": "While execs pursue their dreams of AI riches, I doubt they’re going to spend time on boring details like confirming their apps meet real needs."
+        },
+        {
+          "title": "The human-centered approach designers bring to AI evals",
+          "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+          "source": "uxdesign.cc",
+          "description": "If we know users best, shouldn’t we have a say in how we assess AI systems’ reliability?"
+        },
+        {
+          "title": "So all software is free as in money now?",
+          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+          "source": "matduggan.com",
+          "description": "AI can already clone Lightroom, but not the trust of the people who use it."
+        },
+        {
+          "title": "Slop Sans",
+          "url": "https://www.mixfont.com/experiments/slop-sans",
+          "source": "mixfont.com",
+          "description": "AI’s favorite font is now available to humans. Slop Sans is a free, downloadable font that looks like it was AI-generated."
+        },
+        {
+          "title": "Do readability scores actually measure readability?",
+          "url": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
+          "source": "gerireid.com",
+          "description": "We say we write for an 11 year old, but can a score prove it?"
+        }
+      ]
+    },
+    "sports": {
+      "teams": [
+        {
+          "name": "Detroit Lions",
+          "league": "NFL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Red Wings",
+          "league": "NHL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Pistons",
+          "league": "NBA",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Tigers",
+          "league": "MLB",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        }
+      ]
+    },
+    "sun": {
+      "sunrise": "07:26",
+      "sunset": "16:43",
+      "daylight_hours": 9.3
+    },
+    "weather": {
+      "location": "Aldie, Virginia",
+      "conditions": "Overcast",
+      "temp_f": 51.6,
+      "temp_c": 10.9,
+      "humidity": 61,
+      "wind_mph": 7.8,
+      "wind_dir": "S",
+      "feels_like_f": 47.3
+    },
+    "date": "2026-12-13"
+  },
+  "hero": {
+    "copy": "Doug March",
+    "rationale": "Tonight the work list is a word search. Doug's seven projects are hidden in a 12 by 12 grid, each one already found and circled in blue ink, and the list below names each one by its grid square. The puzzle sits on Sunday morning's pink ground, like the back page of a weekend paper. It's not a poster, a drawing sheet or a ledger, and the first fold is a square grid of letters beside the name. Pink is a hue family none of the last two weeks used.",
+    "source": null
+  },
+  "chassis": "anybody-franklin",
+  "adBrief": {
+    "visualSpecification": "1. Color. Ground bg #F6A3B8 fills the page. The puzzle card is surface/field #FFF1F4 with a 2px #1A1013 frame. The callout band is bgAlt #FCC6D3. Ink is text #1A1013. Role, date and list metadata are textMuted #3D0C1F. Grid labels and the \"7 found\" count are textFaint #6E1D38. Filler letters and list hairlines are #9A2A4E. The accent #213296 is the ballpoint blue of the answer circles, the list coordinates, the nav arrows and hover states.\n2. Typography. Anybody display at wdth 118, weight 800. The h1 \"Doug March\" is on the hero step over two lines: 72px at 360, 104px at 720, 128px at 1440. Mid-register steps: \"Work\" section head 32px rising to 56px, project titles 26px rising to 36px, nav labels at 24px, puzzle title at 18–22px. Libre Franklin carries the body: the statement at 16px rising to 18px (max 34em), grid letters at 14–22px, and labels at 12–14px in uppercase with 0.09em tracking.\n3. Layout. At 360 one column: date, h1, role, the puzzle at full width, statement, a two-cell Work/About bar, the work list, the callout, the footer. At 720 the list goes to two columns. At 1100+ a two-column sheet: the left column (fluid) holds date, h1, role, statement and the Work/About bar pinned to its bottom. The right column (652px) holds the puzzle card, about 708px tall. Below, a full-width \"Work\" head over a 4-column list. Each entry is coordinate plus arrow (e.g. \"D6 →\") in blue, then title, then \"Founder, 2018\". The callout placeholder spans the full page width after the list: 280px at 360, 200px at 720, 180px at 1440. A footer line comes last.\n4. Component character. Square corners everywhere except the answer pills, which are fully rounded 2–3px blue outlines over the grid cells. Rules are 2px ink on frames and section heads, 1px #9A2A4E between list rows. No shadows. Hover turns titles and nav labels blue.\n5. Signals. The date only (\"Sunday, 13 December 2026\"), top left. No scores, weather or music.",
+    "rationale": "Doug's work is seven names spread across eighteen years, from a weekend Twitter hack in 2008 to a golf app this year. A word search puts all seven names in one grid, each found and circled. The blue circles cross each other the way the projects do: Spaceman runs across, and FishSticks, 15th Club and dougmar.ch drop through it.\n\nIt's Sunday, and the page takes its cue from the back of a weekend paper: newsprint pink, a white card, a ballpoint blue. Anybody's wide heavy caps run the name, the puzzle title and the project titles, and Libre Franklin carries the grid letters and the statement, so the puzzle and the copy read as one printed page. The list below the grid is the answer key. Each project gets its square and direction (\"D6 →\"), its type and its year, and it links to the case.\n\nThis time the mark has moved into the puzzle's header, on the white card. There the full-colour mark passes contrast, so the green and blue reach the page instead of a single-colour stamp on the pink.",
+    "compositionRationale": "The puzzle is the work index, so it takes the heavier right half and the name holds the left. On a phone the puzzle moves up above the statement, so the grid shows in the first fold. The list below is the answer key: each entry gives a grid square and a direction, which ties the readable index back to the grid."
+  },
+  "tokens": {
+    "colors": {
+      "ramps": {
+        "rose": {
+          "50": "#FFF1F4",
+          "100": "#FCC6D3",
+          "200": "#F6A3B8",
+          "300": "#EE7F9C",
+          "400": "#DD5A80",
+          "500": "#C23E66",
+          "600": "#9A2A4E",
+          "700": "#6E1D38",
+          "800": "#3D0C1F",
+          "900": "#26070F"
+        },
+        "ink": {
+          "50": "#EEF0FB",
+          "100": "#CDD3F3",
+          "200": "#A3AEE8",
+          "300": "#7484D6",
+          "400": "#4A5CC2",
+          "500": "#3346AE",
+          "600": "#213296",
+          "700": "#1A2777",
+          "800": "#131C57",
+          "900": "#0C1238"
+        },
+        "plum": {
+          "50": "#FAF6F7",
+          "100": "#EDE4E7",
+          "200": "#D6C8CD",
+          "300": "#B5A2A9",
+          "400": "#8F7880",
+          "500": "#6B555D",
+          "600": "#4D3A41",
+          "700": "#33242A",
+          "800": "#241A1D",
+          "900": "#1A1013"
+        }
+      },
+      "semantic": {
+        "bg": "{colors.rose.200}",
+        "bgAlt": "{colors.rose.100}",
+        "surface": "{colors.rose.50}",
+        "text": "{colors.plum.900}",
+        "textMuted": "{colors.rose.800}",
+        "textFaint": "{colors.rose.700}",
+        "accent": "{colors.ink.600}",
+        "accentText": "{colors.rose.50}",
+        "accentAlt": "{colors.ink.800}",
+        "border": "{colors.rose.600}",
+        "borderStrong": "{colors.plum.900}",
+        "field": "{colors.rose.50}",
+        "fieldInk": "{colors.plum.900}",
+        "fieldInkMuted": "{colors.rose.700}",
+        "fieldBorder": "{colors.plum.900}"
+      }
+    },
+    "radii": {
+      "none": "0",
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "full": "9999px"
+    }
+  },
+  "colorScheme": {
+    "primary_hue": {
+      "h": 344,
+      "s": 84,
+      "l": 80,
+      "name": "sunday pink"
+    },
+    "secondary_accent": {
+      "h": 231,
+      "s": 64,
+      "l": 36,
+      "name": "ballpoint blue"
+    },
+    "neutral_family": {
+      "tinted_toward": "plum",
+      "name": "plum ink"
+    },
+    "mood_word": "puzzled",
+    "color_story": "Newsprint pink fills the page, the puzzle sits on a near-white card, and the only saturated colour is the blue ink that circles the answers."
+  },
+  "shell": {
+    "nav": null,
+    "footer": "one plain line under the callout: \"Doug March, Ashburn, Virginia\" left; email, Work and About as underlined links right, 44px tap height",
+    "brand_lockup": "mark-only-md",
+    "brand_color_mode": "original",
+    "ground_strategy": "drench",
+    "ground_material": "none"
+  },
+  "header": {
+    "placement": "folded-into-hero",
+    "height_px": 64,
+    "mark_px": 48,
+    "wordmark_step": "none",
+    "wordmark_weight": 800,
+    "role_line": "present",
+    "nav_step": "md",
+    "nav_case": "title",
+    "nav_form": "labels",
+    "nav": "The original-colour mark heads the puzzle card, left of \"Word search\", on the"
+  },
+  "verdicts": [
+    {
+      "critic": "mockup-precheck",
+      "round": 0,
+      "verdict": "REVISE",
+      "feedback": "[check 4] The lockup is declared mark-only-md (mark only), but \"Doug March\" is set under the mark. Remove the name from the lockup.",
+      "findings": [
+        {
+          "check": 4,
+          "key": "lockup",
+          "gap": 1
+        }
+      ],
+      "ts": 1797195361037
+    },
+    {
+      "critic": "mockup-precheck",
+      "round": 1,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1797195544603
+    },
+    {
+      "critic": "surface-gate",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "/work/spaceman @360: <div.min-w_0 > header > h1.mt_12px.textStyle_4xl.ff_display.fw_bold> holds text wider than its own box: \"Spaceman...\" needs 337px and the box is 328px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @360: <div.min-w_0 > header > h1.mt_12px.textStyle_4xl.ff_display.fw_bold> holds text wider than its own box: \"Spaceman...\" needs 337px and the box is 328px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @1440: <section.mt_48px.min-w_0 > ul.li-s_none.d_grid.bg_surface.border-style_solid > li.d_flex.ai_center.jc_center.min-h_96px> holds text wider than its own box: \"WorkAround...\" needs 79px and the box is 68px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @360: <div.min-w_0 > header > h1.mt_12px.textStyle_4xl.ff_display.fw_bold> holds text wider than its own box: \"FishSticks...\" needs 333px and the box is 328px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @1440: <section.mt_48px.min-w_0 > ul.li-s_none.d_grid.bg_surface.border-style_solid > li.d_flex.ai_center.jc_center.min-h_96px> holds text wider than its own box: \"WorkAround...\" needs 79px and the box is 68px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @360: <div.min-w_0 > header > h1.mt_12px.textStyle_4xl.ff_display.fw_bold> holds text wider than its own box: \"FishSticks...\" needs 333px and the box is 328px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @360: document is 44px wider than the 360px viewport (scrollWidth 404)\n/work/dougmar-ch @360: <div.min-w_0 > header > h1.mt_12px.textStyle_4xl.ff_display.fw_bold> holds text wider than its own box: \"dougmar.ch...\" needs 388px and the box is 328px, so 60px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @360: document is 44px wider than the 360px viewport (scrollWidth 404)\n/work/dougmar-ch @360: <div.min-w_0 > header > h1.mt_12px.textStyle_4xl.ff_display.fw_bold> holds text wider than its own box: \"dougmar.ch...\" needs 388px and the box is 328px, so 60px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @360: document is 11px wider than the 360px viewport (scrollWidth 371)\n/work/politweets @360: <div.min-w_0 > header > h1.mt_12px.textStyle_4xl.ff_display.fw_bold> holds text wider than its own box: \"Politweets...\" needs 355px and the box is 328px, so 27px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @360: document is 11px wider than the 360px viewport (scrollWidth 371)\n/work/politweets @360: <div.min-w_0 > header > h1.mt_12px.textStyle_4xl.ff_display.fw_bold> holds text wider than its own box: \"Politweets...\" needs 355px and the box is 328px, so 27px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @360: document is 38px wider than the 360px viewport (scrollWidth 398)\n/work/twittertale @360: <div.min-w_0 > header > h1.mt_12px.textStyle_4xl.ff_display.fw_bold> holds text wider than its own box: \"Twittertale...\" needs 382px and the box is 328px, so 54px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @360: document is 38px wider than the 360px viewport (scrollWidth 398)\n/work/twittertale @360: <div.min-w_0 > header > h1.mt_12px.textStyle_4xl.ff_display.fw_bold> holds text wider than its own box: \"Twittertale...\" needs 382px and the box is 328px, so 54px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/og @1200: og: <div> line 1 'Product Designer & Developer' ends 0px from the card's right edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\n/og @1200: og: headline line 1 'Doug' starts 0px from the card's left edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\n/og @1200: og: headline line 2 'March' starts 0px from the card's left edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\n/og @1200: og: brand mark starts 12px from the card's top edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\n/work/fishsticks @820: <div.min-w_0 > section.mt_48px > p.fs_16px.lh_1.55.max-w_60ch.c_text> \"Kids struggle to practice spelling lists\" (x3) sets 94 characters on its longest line (3 lines, median 89.5) at 16px in a 660px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something. Also on /work/spaceman at 820px, /work/spaceman at 1440px, /work/fishsticks at 1440px and 8 more.\n/ @820: <div.d_flex.xl:d_grid.flex-d_column.cg_80px > div.d_contents.xl:d_flex.flex-d_column.xl:min-h_716px > p.order_5.mt_24px.xl:mt_32px.fs_16px> \"I work at the intersection of design and\" sets 88 characters on its longest line (4 lines, median 84) at 16px in a 660px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1797195891928
+    },
+    {
+      "critic": "screenshot-critic",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10/5 — react-engineer: `/work/dougmar-ch` at 360px: the document is 44px wider than the viewport (horizontal scroll) and the h1 \"dougmar.ch\" is severed mid-word, losing 60px of the title (needs 388px, box is 328px). This is the worst of the case-study pages and breaks the explicit \"no horizontal scroll\" rule for phone.\n- Section 10/5 — react-engineer: `/work/twittertale` at 360px: document overflows 38px wider than the viewport and the h1 \"Twittertale\" is cut off by 54px, same h1-sizing bug as above.\n- Section 10/5 — react-engineer: `/work/politweets` at 360px: document overflows 11px wider than the viewport and the h1 \"Politweets\" is cut off by 27px.\n- Section 5 — react-engineer: `/work/spaceman` and `/work/fishsticks` h1 titles are also clipped at 360px (9px and 5px respectively) — the case-study `h1.textStyle_4xl` step does not fit the 328px mobile column across every project; it needs to shrink with `clamp()` or wrap instead of overflowing.\n- Section 5 — react-engineer: at 1440px on `/work/spaceman`, the Clients grid cell holding \"WorkAround\" clips 11px of the logo/label text (`ul.bg_surface > li.min-h_96px`); widen the cell or reduce the label size to fit.\n- Section 5 — react-engineer: the `/og` share card sets the headline and mark flush to the card edges (0px, 0px, 12px from the 40px safe margin) — step the type down for the full name + long role so the lockup stays inside the safe zone instead of running to the edge.\n\n===END===",
+      "channel": "cli-vision",
+      "ts": 1797195988558
+    },
+    {
+      "critic": "surface-gate",
+      "round": 2,
+      "verdict": "SHIP",
+      "feedback": "app/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1797196084163
+    },
+    {
+      "critic": "screenshot-critic",
+      "round": "final",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 6 — react-engineer: On the `/work/spaceman` case study (desktop filmstrip), fold 2 of 3 is mostly dead canvas: the \"Outcome\" paragraph and \"Visit Spaceman ↗\" link occupy only the top ~10% of the fold's height, the client-logo strip at the far right edge ends partway down too, and the remaining ~half of the fold's full 1440px width is plain pink with no content before the footer fold begins. Fill this transition with more outcome/meta content or compress the vertical rhythm so the page doesn't leave a bare gap this size.\n\n===END===",
+      "channel": "cli-vision",
+      "ts": 1797196323633
+    },
+    {
+      "critic": "ship-gate",
+      "verdict": "SHIPPED-WITH-FAULTS",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 6 — react-engineer: On the `/work/spaceman` case study (desktop filmstrip), fold 2 of 3 is mostly dead canvas: the \"Outcome\" paragraph and \"Visit Spaceman ↗\" link occupy only the top ~10% of the fold's height, the client-logo strip at the far right edge ends partway down too, and the remaining ~half of the fold's full 1440px width is plain pink with no content before the footer fold begins. Fill this transition with more outcome/meta content or compress the vertical rhythm so the page doesn't leave a bare gap this size.\n\n===END===",
+      "ts": 1797196323633
+    }
+  ],
+  "composition": {
+    "columns": "two-asymmetric",
+    "axis": "horizontal",
+    "symmetry": "right-weighted",
+    "hero_zone": "interleaved",
+    "density": "dense",
+    "rhythm": "syncopated",
+    "shell_posture": "folded-into-hero",
+    "field_ratio": "balanced",
+    "collapse": "reorder",
+    "hero_object": "list"
+  },
+  "lane": {
+    "laneId": "one-designer",
+    "register": "open"
+  },
+  "cost": {
+    "total_usd": 7.716472,
+    "estimated": false,
+    "partial": false,
+    "calls": 6,
+    "retries": 2,
+    "byAgent": [
+      {
+        "agent": "one-designer",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 36,
+        "output": 118954,
+        "cache_read": 2360614,
+        "cache_write": 211257,
+        "cost_usd": 4.5414028,
+        "estimated": false,
+        "ms": 1105168,
+        "num_turns": 36
+      },
+      {
+        "agent": "one-designer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 14,
+        "output": 19922,
+        "cache_read": 445430,
+        "cache_write": 79657,
+        "cost_usd": 1.124838,
+        "estimated": false,
+        "ms": 172319,
+        "num_turns": 10
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 34793,
+        "cache_read": 0,
+        "cache_write": 38196,
+        "cost_usd": 1.001436,
+        "estimated": false,
+        "ms": 291546,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "first",
+        "model": "claude-sonnet-5",
+        "source": "cli",
+        "input": 6,
+        "output": 6851,
+        "cache_read": 51371,
+        "cache_write": 36576,
+        "cost_usd": 0.2251002,
+        "estimated": false,
+        "ms": 77163,
+        "num_turns": 12,
+        "channel": "cli-vision"
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 5780,
+        "cache_read": 0,
+        "cache_write": 46135,
+        "cost_usd": 0.484688,
+        "estimated": false,
+        "ms": 44209,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "rejudge",
+        "model": "claude-sonnet-5",
+        "source": "cli",
+        "input": 6,
+        "output": 18498,
+        "cache_read": 60793,
+        "cache_write": 35464,
+        "cost_usd": 0.3390066,
+        "estimated": false,
+        "ms": 219958,
+        "num_turns": 11,
+        "channel": "cli-vision"
+      }
+    ]
+  },
+  "measurables": {
+    "declared": {
+      "canvas_utilization_min": 82,
+      "hero_scale": "128px",
+      "color_coverage_min": 95
+    },
+    "declaredAt": "2026-12-13T21:12:06.776Z",
+    "measured": {
+      "canvas_utilization": 100,
+      "color_coverage": 100,
+      "hero_px": 128
+    },
+    "measuredAt": "2026-12-13T21:12:12.287Z",
+    "method": "Measured at 1440x900 on a 20px grid over the viewport at scroll position zero. canvas_utilization: % of grid cells touched by an element carrying designed content (visible text, an image/SVG/video/canvas, a background colour distinct from the page background and not transparent, or a background image such as a gradient). A background set on html or body counts as painting the page, unless it is opaque white; ::before and ::after boxes count on the same terms. color_coverage: % of grid cells whose sampled background, background-image stops or text colour is chromatic (HSL saturation > 12%, lightness 8-92%). hero_px: the largest computed font-size among first-fold elements that set visible text."
+  },
+  "surfaceGate": {
+    "ran": true,
+    "error": null,
+    "round": null
+  }
+}
