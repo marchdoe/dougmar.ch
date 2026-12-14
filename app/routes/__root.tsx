@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-12-13'
-const PREV_DATE: string | null = '2026-12-12'
-const ARCHIVE_COUNT = 218
+const DESIGN_DATE = '2026-12-14'
+const PREV_DATE: string | null = '2026-12-13'
+const ARCHIVE_COUNT = 219
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -79,16 +79,16 @@ export const Route = createRootRoute({
       {
         property: 'og:description',
         content:
-          "A solved word search on Sunday pink: Doug's seven projects circled in ballpoint blue in a 12 by 12 grid beside his name, with an answer key below.",
+          "A Lions trading card for the morning after a 31–24 win: Doug's name, role and statement on a Honolulu-blue front, his seven projects and Sunday's score on the back, both laid on Lions silver.",
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-13.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-14.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
       { property: 'og:type', content: 'website' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: 'Doug March' },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-13.png' },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-14.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
@@ -315,7 +315,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 218 designs
+            Archive · 219 designs
           </a>
         )}
         <ScrollRestoration />
