@@ -18,6 +18,7 @@ import {
   STRANDED_FIX,
   WORD_BREAK_FIX,
 } from '../../scripts/utils/render-health.js'
+import { readStampedCalloutLine } from '../../scripts/utils/site-callout.js'
 import { CANONICAL_ORIGIN, RECOGNIZED_ORIGINS } from '../../shared/site-origin.js'
 import { test, expect, type Locator, type Page } from '@playwright/test'
 
@@ -836,8 +837,14 @@ test.describe('site health — the home callout (#532)', () => {
     await expect(callout).toHaveCount(1)
     await expect(callout).toHaveAccessibleName(siteCallout.label)
 
+    // The night's own line when the designer wrote one (stamped as TODAY_LINE),
+    // otherwise one of Doug's fixed lines.
     const line = (await callout.locator('p').first().textContent())?.trim()
-    expect(siteCallout.lines).toContain(line)
+    const stamped = readStampedCalloutLine(
+      await readFile(join(process.cwd(), 'app', 'components', 'SiteCallout.tsx'), 'utf8')
+    )
+    if (stamped) expect(line).toBe(stamped)
+    else expect(siteCallout.lines).toContain(line)
 
     const placed = await page.evaluate(() => {
       const el = document.querySelector('[data-site-callout]') as Element
