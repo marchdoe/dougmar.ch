@@ -1,22 +1,18 @@
-import { css } from '../../../styled-system/css'
 import type { projects } from '../../content/projects'
-import { ClientGrid } from './ClientGrid'
-import { Narrative } from './Narrative'
+import { CaseLinks, CaseMeta, ClientCells, Narrative, StackCells } from './CaseParts'
+import { StockCard, Strip } from './Stock'
 
-type Project = (typeof projects)[number]
+type P = (typeof projects)[number]
 
-export function CaseStudy({ project }: { project: Project }) {
+export function CaseStudy({ project }: { project: P }) {
   return (
-    <div
-      className={css({
-        display: 'grid',
-        gridTemplateColumns: { base: 'minmax(0, 1fr)', xl: 'minmax(0, 60ch) minmax(0, 1fr)' },
-        columnGap: '64px',
-        alignItems: 'start',
-      })}
-    >
+    <StockCard>
+      <Strip left={project.title} right={`${project.type}, ${project.year}`} />
+      <CaseMeta project={project} />
       <Narrative project={project} />
-      <ClientGrid project={project} />
-    </div>
+      <StackCells stack={project.stack ?? []} />
+      <ClientCells clients={project.clients ?? []} />
+      <CaseLinks project={project} />
+    </StockCard>
   )
 }

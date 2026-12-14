@@ -1,0 +1,89 @@
+{
+  "viewports": {
+    "mobile": {
+      "width": 360,
+      "height": 640,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [],
+        "bodyTextSize": {
+          "min": 14,
+          "passing": false
+        },
+        "tapTargetFailures": [],
+        "lineLengthFailures": []
+      },
+      "score": 4
+    },
+    "tablet": {
+      "width": 820,
+      "height": 1180,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [],
+        "bodyTextSize": {
+          "min": 14,
+          "passing": false
+        },
+        "tapTargetFailures": [
+          {
+            "tag": "A",
+            "text": "‹",
+            "w": 32,
+            "h": 44
+          }
+        ],
+        "lineLengthFailures": []
+      },
+      "score": 3
+    },
+    "laptop": {
+      "width": 1024,
+      "height": 768,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [],
+        "bodyTextSize": {
+          "min": 14,
+          "passing": false
+        },
+        "tapTargetFailures": [],
+        "lineLengthFailures": []
+      },
+      "score": 4
+    },
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [
+          {
+            "a": "A.d_flex ai_center jc_space-between min-h_52px px_14px sm:px_20px xl:px_26px ff_display font-style_italic fw_bold fs_20px tt_uppercase td_none c_fieldInk hover:bg_accent hover:c_fieldInk [&:hover_span]:c_fieldInk",
+            "b": "A.d_flex ai_center jc_space-between min-h_52px px_14px sm:px_20px xl:px_26px ff_display font-style_italic fw_bold fs_20px tt_uppercase td_none c_fieldInk hover:bg_accent hover:c_fieldInk [&:hover_span]:c_fieldInk bd-l_1px_solid bd-l-c_textMuted"
+          }
+        ],
+        "bodyTextSize": {
+          "min": 14,
+          "passing": false
+        },
+        "tapTargetFailures": [],
+        "lineLengthFailures": []
+      },
+      "score": 3
+    }
+  },
+  "overallScore": 3,
+  "worstFailure": {
+    "viewport": "tablet",
+    "check": "bodyTextSize",
+    "detail": "body text min 14px (floor 16px)"
+  },
+  "buildId": "1797249178546",
+  "date": "2026-12-14",
+  "archetype": ""
+}

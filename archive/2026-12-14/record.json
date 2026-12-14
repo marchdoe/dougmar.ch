@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-14",
+  "era": "header-declared",
+  "generatedAt": "2026-12-14T11:53:04.188Z",
+  "buildId": "1797249178546",
+  "attempts": 1,
+  "brief": "A Lions trading card for the morning after a 31–24 win: Doug's name, role and statement on a Honolulu-blue front, his seven projects and Sunday's score on the back, both laid on Lions silver.",
+  "rationale": "Monday morning after a Lions win. Detroit beat its opponent 31–24 on Sunday, and that beats the mist and the 49 degrees as the thing that says the most about today. The Pistons lost 108–122 the same afternoon. That result goes on the page at small size under the Lions score, because both games happened.\n\nThe words fit a football card without forcing. The name goes in the banner and the role where a card prints the position. The original mark sits in the corner where a team logo would go, and on Honolulu blue the white disc clears contrast with room to spare. The statement goes in the picture window, which also gives the page its middle type size between the 120px name and the table. The back does what card backs do. It has a date line, last game's line score, a stat table of the seven projects in Doug's order with year and type, and career totals. Every row is a link.\n\nCompared with the last two weeks, the page is an object shown on both sides, not a headline on a colour. The ground is a neutral silver no recent night used. The blue that is Detroit's sits on the card, not behind it.",
+  "filesChanged": [
+    "elements/preset.ts",
+    "app/components/Layout.tsx",
+    "app/components/Sidebar.tsx",
+    "app/components/generated/Stock.tsx",
+    "app/components/generated/CardFront.tsx",
+    "app/components/generated/Headings.tsx",
+    "app/components/generated/Cells.tsx",
+    "app/components/generated/ProjectStats.tsx",
+    "app/components/generated/CardBack.tsx",
+    "app/components/generated/HomeSet.tsx",
+    "app/components/generated/PageTable.tsx",
+    "app/components/generated/AboutFront.tsx",
+    "app/components/generated/TimelineTable.tsx",
+    "app/components/generated/AboutBack.tsx",
+    "app/components/generated/WorkFront.tsx",
+    "app/components/generated/CaseParts.tsx",
+    "app/components/generated/CaseStudy.tsx",
+    "app/components/generated/NotFound.tsx",
+    "app/routes/index.tsx",
+    "app/routes/about.tsx",
+    "app/routes/work.$slug.tsx",
+    "app/routes/og.tsx"
+  ],
+  "legacyArchetype": null,
+  "signals": {
+    "air_quality": {
+      "aqi_index": 1,
+      "uv_index": 0,
+      "air_quality_label": "Good"
+    },
+    "books": {
+      "currently_reading": []
+    },
+    "day_of_week": {
+      "day": "Monday",
+      "is_weekend": false,
+      "day_index": 1
+    },
+    "github": {
+      "repos": [
+        {
+          "name": "heygen-com/hyperframes/stargazers",
+          "description": "",
+          "language": "TypeScript",
+          "stars": null
+        },
+        {
+          "name": "sponsors/mksglu",
+          "description": "",
+          "language": "JavaScript",
+          "stars": null
+        },
+        {
+          "name": "sponsors/abhinavxd",
+          "description": "",
+          "language": "Go",
+          "stars": null
+        },
+        {
+          "name": "horizon-rust/horizon/stargazers",
+          "description": "",
+          "language": "Rust",
+          "stars": null
+        },
+        {
+          "name": "openai/skills/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        }
+      ]
+    },
+    "golf": {
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "status": "Final",
+      "leaders": [
+        {
+          "name": "Rico Hoey",
+          "position": "1",
+          "score": "-14"
+        },
+        {
+          "name": "Adrien Dumont de Chassart",
+          "position": "2",
+          "score": "-13"
+        },
+        {
+          "name": "Matthew Watkins",
+          "position": "3",
+          "score": "-11"
+        },
+        {
+          "name": "Thomas Ponder",
+          "position": "4",
+          "score": "-11"
+        },
+        {
+          "name": "Greyson Sigg",
+          "position": "5",
+          "score": "-11"
+        }
+      ]
+    },
+    "hacker_news": {
+      "stories": [
+        {
+          "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+          "url": "https://vurt.org/articles/leaving-canonical/",
+          "score": 471,
+          "by": "lumpa"
+        },
+        {
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "url": "https://gravitylinux.org/blog/m4-release/",
+          "score": 580,
+          "by": "ADevWithAnIdea"
+        },
+        {
+          "title": "Loading the Dice in SQLite",
+          "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+          "score": 20,
+          "by": "otoolep"
+        },
+        {
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "score": 304,
+          "by": "david927"
+        },
+        {
+          "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+          "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+          "score": 373,
+          "by": "leephillips"
+        }
+      ]
+    },
+    "holidays": {
+      "today": null,
+      "upcoming": []
+    },
+    "lunar": {
+      "phase": "first quarter",
+      "illumination": 0.334,
+      "days_into_cycle": 5.79
+    },
+    "market": {
+      "symbol": "SPY",
+      "price": "705.2900",
+      "change": "1.7900",
+      "change_percent": "0.2544%",
+      "direction": "up"
+    },
+    "music": {
+      "bands": [
+        "Wet Leg",
+        "The War on Drugs",
+        "Tobin Sprout"
+      ],
+      "rotation": true
+    },
+    "news": {
+      "headlines": [
+        {
+          "title": "A nun accused a bishop of rape, questioned her faith — and then found it anew - NPR",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing"
+        },
+        {
+          "title": "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue - The Hollywood Reporter",
+          "source": "Hollywood Reporter",
+          "url": "http://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/"
+        },
+        {
+          "title": "Horoscope for Sunday, December 13, 2026 - Chicago Sun-Times",
+          "source": "Suntimes.com",
+          "url": "https://chicago.suntimes.com/horoscopes/2026/12/13/horoscopes-today-sunday-december-13-2026"
+        },
+        {
+          "title": "Wordle today: The answer and hints for December 13, 2026 - Mashable",
+          "source": "Mashable",
+          "url": "https://mashable.com/entertainment/wordle-today-answer-december-13-2026"
+        },
+        {
+          "title": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335 - ESPN",
+          "source": "ESPN",
+          "url": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335"
+        }
+      ]
+    },
+    "quote": {
+      "text": "A person hears only what they understand.",
+      "author": "Johann Wolfgang von Goethe"
+    },
+    "season": {
+      "season": "winter",
+      "month": 12,
+      "day": 14,
+      "day_of_year": 348,
+      "month_name": "December"
+    },
+    "sidebar": {
+      "links": [
+        {
+          "title": "Everything that hasn’t changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "source": "lethain.com",
+          "description": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed."
+        },
+        {
+          "title": "Look harder",
+          "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+          "source": "tympanus.net",
+          "description": "Tokyo-based designer Anton Sokolov on keeping a journal in 3D, building his own tools, and rebuilding the places he can no longer walk back into."
+        },
+        {
+          "title": "Visualizing code helps a lot",
+          "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+          "source": "robimoller.com",
+          "description": "I’m extremely fatigued by the Text Dumps LLMs throw at me whenever I ask it to explain code."
+        },
+        {
+          "title": "Lost Memories",
+          "url": "https://www.lostmemories.space/",
+          "source": "lostmemories.space",
+          "description": "A collection of photos and film I found traveling the world. What are the stories these photos tell?"
+        },
+        {
+          "title": "AI design process",
+          "url": "https://vanjek.co/bits/design-process",
+          "source": "vanjek.co",
+          "description": "My design process, step by step: from a scribble on paper to a coded prototype with comments on it."
+        }
+      ]
+    },
+    "sports": {
+      "teams": [
+        {
+          "name": "Detroit Lions",
+          "league": "NFL",
+          "last_game": "2026-12-13T18:00Z",
+          "result": "win",
+          "score": "31-24"
+        },
+        {
+          "name": "Detroit Red Wings",
+          "league": "NHL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Pistons",
+          "league": "NBA",
+          "last_game": "2026-12-13T22:00Z",
+          "result": "loss",
+          "score": "108-122"
+        },
+        {
+          "name": "Detroit Tigers",
+          "league": "MLB",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        }
+      ]
+    },
+    "sun": {
+      "sunrise": "07:27",
+      "sunset": "16:44",
+      "daylight_hours": 9.3
+    },
+    "weather": {
+      "location": "Aldie, Virginia",
+      "conditions": "Mist",
+      "temp_f": 49.4,
+      "temp_c": 9.7,
+      "humidity": 97,
+      "wind_mph": 6.9,
+      "wind_dir": "SSE",
+      "feels_like_f": 46.4
+    },
+    "date": "2026-12-14"
+  },
+  "hero": {
+    "copy": "Doug March",
+    "rationale": "The Lions beat their opponent 31–24 on Sunday. A Detroit win wants a football card, and the words already fit one. The name goes on the front banner and the role goes where a card prints the position. The statement fills the picture window. The seven projects become the stat table on the back, with the score printed above them. None of the last fourteen nights used a physical object shown front and back. All of them are either a poster or a grid. The silver ground is new too: past grounds were pink, violet, red, mint, white, yellow, navy, cream, green, purple and orange, and none was a neutral grey.",
+    "source": null
+  },
+  "chassis": "anybody-franklin",
+  "adBrief": {
+    "visualSpecification": "1. Color. Ground is Lions silver #B0B7BC across the hero, with no grain. The card stock and surface are #EEF1F3, the callout band is #E4E8EB, and row hover is #DCE3E8. Ink is #0B1620. Muted ink is #2C3944, faint ink #36434E, and figcaptions #26323C. Hairlines are #A9B2B9 and the card's drop edge is #8D969D. The front panel and accent are Honolulu blue #0069A8, with #FFFFFF ink on it and #DCE8F1 as the muted ink and badge rule. The name banner, the tabs and the footer are #0B1620, carrying #FFFFFF, #C9D3DA for the role and location, #9FC6E2 for the tab arrows, and #2C3944 for the dividers. Accent-coloured text only ever sits on #EEF1F3 or #E4E8EB, never on the silver.\n2. Typography. The chassis is anybody-franklin. The h1 \"DOUG / MARCH\" is Anybody 800 italic in caps on the hero step: 72px at 360, 96px at tablet, 120px at 1440, with line-height 0.86 and tracking −0.015em. The statement is the mid register, Libre Franklin 500 at 16, 20 and 24px with leading around 1.45, and sits in the card's picture window. The score \"31–24\" is Anybody 800 at 46, 76 and 88px in blue. Project names in the stat table are Anybody 800 at 21px, 23px at desktop. The totals figures are Anybody 800 at 28–32px. The tabs are Anybody 800 italic caps at 20px. Body and table text is Libre Franklin at 14–15px, and labels are Libre Franklin 700 at 12px in caps with 0.12em tracking. The role is set at 13px in caps with 0.09em tracking.\n3. Layout. Phone first. At 360 the two cards stack, 12px from the viewport edge, front card first. From 600px each card is up to 600px wide and centred. From 1100px the two cards sit side by side in two equal columns, 64px apart, max width 1200. The front is rotated −1° and the back +0.8°, and both are about 830px tall in the first fold. The front panel runs top to bottom: the mark at top-left with a \"2026\" badge at top-right, then the statement window, then the ink name banner with a diagonal top edge holding the h1 and role, then a two-cell Work | About tab bar. The back runs: an ink strip with the date and weather, the final score block, the stat table (Yr | Project | Type, every row linking to /work/slug), the totals cells, then the client fine print. Each card has a Front/Back caption under it. The callout band comes after the cards and runs full width, about 180px tall at 1440 and 280px at 360. The ink footer comes last.\n4. Component character. The cards have a 6px outer radius (md) and the panels inside a 2px radius (sm). The card's only shadow is a flat 2px #8D969D edge under it, with no blur. The back has a 2px ink frame and a 2px ink rule above and below the table. Stat rows are split by 1px #A9B2B9 hairlines. On hover a row turns #DCE3E8 and the project name turns blue, and a tab fills with #0069A8. There are no gradients and no patterns anywhere.\n5. Signals. The lead signal is the Lions' 31–24 win on Sun 13 Dec. It sets the Honolulu blue and silver palette and the trading-card form, and it is printed on the back as \"LIONS 31–24 W\". The Pistons' 108–122 loss from the same day sits under it at small size. The strip shows \"Mon 14 Dec 2026\" and \"Aldie 49°F Mist\".",
+    "rationale": "Monday morning after a Lions win. Detroit beat its opponent 31–24 on Sunday, and that beats the mist and the 49 degrees as the thing that says the most about today. The Pistons lost 108–122 the same afternoon. That result goes on the page at small size under the Lions score, because both games happened.\n\nThe words fit a football card without forcing. The name goes in the banner and the role where a card prints the position. The original mark sits in the corner where a team logo would go, and on Honolulu blue the white disc clears contrast with room to spare. The statement goes in the picture window, which also gives the page its middle type size between the 120px name and the table. The back does what card backs do. It has a date line, last game's line score, a stat table of the seven projects in Doug's order with year and type, and career totals. Every row is a link.\n\nCompared with the last two weeks, the page is an object shown on both sides, not a headline on a colour. The ground is a neutral silver no recent night used. The blue that is Detroit's sits on the card, not behind it.",
+    "compositionRationale": "A trading card has two sides, and the page uses both: the front is who Doug is and the back is the numbers. Two cards the same size, laid on silver at opposite small tilts, make the first fold an object on a table rather than a headline on a colour. On phone they stack front then back, which is the order you'd turn a card over."
+  },
+  "tokens": {
+    "colors": {
+      "ramps": {
+        "white": "#FFFFFF",
+        "silver": {
+          "50": "#F5F7F8",
+          "100": "#EEF1F3",
+          "200": "#E4E8EB",
+          "300": "#DCE3E8",
+          "400": "#C9D3DA",
+          "500": "#B0B7BC",
+          "600": "#8D969D",
+          "700": "#5E6973",
+          "800": "#36434E",
+          "900": "#26323C"
+        },
+        "ink": {
+          "50": "#A9B2B9",
+          "100": "#8A949C",
+          "200": "#6C7781",
+          "300": "#535F69",
+          "400": "#36434E",
+          "500": "#2C3944",
+          "600": "#26323C",
+          "700": "#1A2630",
+          "800": "#121E28",
+          "900": "#0B1620"
+        },
+        "honolulu": {
+          "50": "#DCE8F1",
+          "100": "#9FC6E2",
+          "200": "#7DB2D9",
+          "300": "#4C96CB",
+          "400": "#1F7FBF",
+          "500": "#0076B6",
+          "600": "#0069A8",
+          "700": "#005A8E",
+          "800": "#004E7E",
+          "900": "#003456"
+        },
+        "brand": {
+          "white": "#FFFFFF",
+          "green": "#7AC042",
+          "blue": "#008ED3",
+          "grey": "#BBBDBF",
+          "rule": "#DADADA"
+        }
+      },
+      "semantic": {
+        "bg": "{colors.silver.500}",
+        "bgAlt": "{colors.silver.200}",
+        "surface": "{colors.silver.100}",
+        "text": "{colors.ink.900}",
+        "textMuted": "{colors.ink.500}",
+        "textFaint": "{colors.ink.400}",
+        "accent": "{colors.honolulu.600}",
+        "accentText": "{colors.white}",
+        "accentAlt": "{colors.honolulu.800}",
+        "border": "{colors.ink.50}",
+        "borderStrong": "{colors.ink.900}",
+        "field": "{colors.honolulu.600}",
+        "fieldInk": "{colors.white}",
+        "fieldInkMuted": "{colors.honolulu.50}",
+        "fieldBorder": "{colors.honolulu.50}"
+      }
+    },
+    "radii": {
+      "none": "0",
+      "sm": "2px",
+      "md": "6px",
+      "lg": "10px",
+      "full": "9999px"
+    }
+  },
+  "colorScheme": {
+    "primary_hue": {
+      "h": 203,
+      "s": 100,
+      "l": 33,
+      "name": "Honolulu blue"
+    },
+    "secondary_accent": null,
+    "neutral_family": {
+      "tinted_toward": "blue-grey",
+      "name": "Lions silver"
+    },
+    "mood_word": "upbeat",
+    "color_story": "Lions silver covers the whole table, the card front is a flat Honolulu blue panel with a near-black name banner, and the back is pale card stock printed in ink and blue."
+  },
+  "shell": {
+    "nav": null,
+    "footer": "full-width",
+    "brand_lockup": "mark-only-md",
+    "brand_color_mode": "original",
+    "ground_strategy": "drench",
+    "ground_material": "none"
+  },
+  "header": {
+    "placement": "folded-into-hero",
+    "height_px": 74,
+    "mark_px": 52,
+    "wordmark_step": "none",
+    "wordmark_weight": 800,
+    "role_line": "present",
+    "nav_step": "md",
+    "nav_case": "upper",
+    "nav_form": "labels",
+    "nav": "Work and About are a two-cell tab bar, Anybody italic caps with arrows, across the bottom of the front card under the name banner; the original-colour mark sits top-left on the card's blue panel."
+  },
+  "verdicts": [
+    {
+      "critic": "mockup-precheck",
+      "round": 0,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1797248142906
+    },
+    {
+      "critic": "surface-gate",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "/ @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/about @360: <dl.d_grid.m_0.bd-t_1px_solid.bd-t-c_border > div.min-w_0.pt_8px.px_10px.pb_9px > dd.m_0.mt_4px.ff_display.fw_bold> holds text wider than its own box: \"Visual Communication and Design...\" needs 163px and the box is 124px, so 39px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/about @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/about @360: <dl.d_grid.m_0.bd-t_1px_solid.bd-t-c_border > div.min-w_0.pt_8px.px_10px.pb_9px > dd.m_0.mt_4px.ff_display.fw_bold> holds text wider than its own box: \"Visual Communication and Design...\" needs 163px and the box is 124px, so 39px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/about @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/about @820: <dl.d_grid.m_0.bd-t_1px_solid.bd-t-c_border > div.min-w_0.pt_8px.px_10px.pb_9px > dd.m_0.mt_4px.ff_display.fw_bold> holds text wider than its own box: \"Visual Communication and Design...\" needs 163px and the box is 152px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @820: <dl.d_grid.m_0.bd-t_1px_solid.bd-t-c_border > div.min-w_0.pt_8px.px_10px.pb_9px > dd.m_0.mt_4px.ff_display.fw_bold> holds text wider than its own box: \"Visual Communication and Design...\" needs 163px and the box is 152px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/experiments @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/experiments @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/experiments @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/experiments @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @360: <dl.d_grid.m_0.bd-t_1px_solid.bd-t-c_border > div.min-w_0.pt_8px.px_10px.pb_9px > dd.m_0.mt_4px.ff_display.fw_bold> holds text wider than its own box: \"In Development...\" needs 138px and the box is 124px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @360: <dl.d_grid.m_0.bd-t_1px_solid.bd-t-c_border > div.min-w_0.pt_8px.px_10px.pb_9px > dd.m_0.mt_4px.ff_display.fw_bold> holds text wider than its own box: \"In Development...\" needs 138px and the box is 124px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/dougmar-ch @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/dougmar-ch @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @1440: em dash in rendered copy: \"...l of data, ritual, and decision-making — and almost none of it has been meaning...\". Use a period or a comma.\n/work/dougmar-ch @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/dougmar-ch @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/twittertale @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/twittertale @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @1440: em dash in rendered copy: \"...ekend with the Character140 collective — a group of DC-area developers and desi...\". Use a period or a comma.\n/work/twittertale @360: 'Work' is a 35x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/twittertale @360: 'About' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/twittertale @1440: em dash in rendered copy: \"...ck keywords across the public timeline — built with Jason Garber and the Charac...\". Use a period or a comma.\n/work/fishsticks @820: <div.pb_6.px_12px.sm:px_18px.xl:px_22px > section > p.m_0.fs_17px.xl:fs_18px.lh_1.55> \"Kids struggle to practice spelling lists\" (x3) sets 88 characters on its longest line (3 lines, median 87) at 17px in a 678px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something. Also on /work/spaceman at 820px, /work/spaceman at 1440px, /work/fishsticks at 1440px and 2 more.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1797248613044
+    },
+    {
+      "critic": "screenshot-critic",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 6 — react-engineer: On `/work/spaceman`'s desktop filmstrip, fold 2 of 3 (the \"Where it started / How the work went / What shipped\" narrative section) sets body copy in a column occupying roughly the left 40–45% of the row, with the remaining ~55–60% left empty gray space for the full height of that fold. This is a dead canvas failure that recurs on other case studies per the measured data (spaceman, fishsticks, and others at both 820px and 1440px); the copy column needs a max-width tuned to line length with something placed beside it (a figure, pull quote, or stat), not an empty rail.\n- Section 10 — react-engineer: On `/about` at both 360px and 820px, a resume-style `dd` field (\"Visual Communication and Design…\") is clipped mid-word because its box (124px/152px) is narrower than the text needs (163px), and nothing wraps or scrolls to compensate. This is a hard cut-off on a shipped page, not a scaling nuance; the field needs to wrap or the type needs to shrink to fit the column.\n- Section 10 — react-engineer: On the homepage filmstrip, the `nav_360` declaration states the Work/About tabs sit \"inside the first fold,\" but the render's fold 1 (0–640px) ends at the role line (\"PRODUCT DESIGNER & DEVELOPER\") and the tabs only begin as a sliver at the very top of fold 2. A visitor on a real 360-wide screen has to scroll before any navigation is visible, contradicting the explicit first-fold spec.\n===END===",
+      "channel": "cli-vision",
+      "ts": 1797248840769
+    },
+    {
+      "critic": "surface-gate",
+      "round": 2,
+      "verdict": "SHIP",
+      "feedback": "app/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1797248971649
+    },
+    {
+      "critic": "screenshot-critic",
+      "round": "final",
+      "verdict": "SHIP",
+      "feedback": "===VERDICT===\nSHIP\n===END===",
+      "channel": "cli-vision",
+      "ts": 1797249176025
+    }
+  ],
+  "composition": {
+    "columns": "two-equal",
+    "axis": "horizontal",
+    "symmetry": "broken",
+    "hero_zone": "lower-third",
+    "density": "dense",
+    "rhythm": "syncopated",
+    "shell_posture": "folded-into-hero",
+    "field_ratio": "balanced",
+    "collapse": "stack",
+    "hero_object": "statement"
+  },
+  "lane": {
+    "laneId": "one-designer",
+    "register": "open"
+  },
+  "cost": {
+    "total_usd": 6.051383,
+    "estimated": false,
+    "partial": false,
+    "calls": 6,
+    "retries": 2,
+    "byAgent": [
+      {
+        "agent": "one-designer",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 48,
+        "output": 69231,
+        "cache_read": 2795109,
+        "cache_write": 166534,
+        "cost_usd": 3.276105800000001,
+        "estimated": false,
+        "ms": 600588,
+        "num_turns": 45
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 47741,
+        "cache_read": 0,
+        "cache_write": 40831,
+        "cost_usd": 1.281476,
+        "estimated": false,
+        "ms": 393923,
+        "num_turns": 1
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "repair",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 2134,
+        "cache_read": 0,
+        "cache_write": 46016,
+        "cost_usd": 0.410816,
+        "estimated": false,
+        "ms": 14380,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "first",
+        "model": "claude-sonnet-5",
+        "source": "cli",
+        "input": 10,
+        "output": 17006,
+        "cache_read": 129710,
+        "cache_write": 44878,
+        "cost_usd": 0.37553400000000003,
+        "estimated": false,
+        "ms": 206585,
+        "num_turns": 13,
+        "channel": "cli-vision"
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 10631,
+        "cache_read": 25460,
+        "cache_write": 23083,
+        "cost_usd": 0.402384,
+        "estimated": false,
+        "ms": 80694,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "rejudge",
+        "model": "claude-sonnet-5",
+        "source": "cli",
+        "input": 8,
+        "output": 15349,
+        "cache_read": 104025,
+        "cache_write": 32689,
+        "cost_usd": 0.30506700000000003,
+        "estimated": false,
+        "ms": 183685,
+        "num_turns": 12,
+        "channel": "cli-vision"
+      }
+    ]
+  },
+  "measurables": {
+    "declared": {
+      "canvas_utilization_min": 70,
+      "hero_scale": "120px",
+      "color_coverage_min": 35
+    },
+    "declaredAt": "2026-12-14T11:52:58.545Z",
+    "measured": {
+      "canvas_utilization": 100,
+      "color_coverage": 74.2,
+      "hero_px": 120
+    },
+    "measuredAt": "2026-12-14T11:53:04.186Z",
+    "method": "Measured at 1440x900 on a 20px grid over the viewport at scroll position zero. canvas_utilization: % of grid cells touched by an element carrying designed content (visible text, an image/SVG/video/canvas, a background colour distinct from the page background and not transparent, or a background image such as a gradient). A background set on html or body counts as painting the page, unless it is opaque white; ::before and ::after boxes count on the same terms. color_coverage: % of grid cells whose sampled background, background-image stops or text colour is chromatic (HSL saturation > 12%, lightness 8-92%). hero_px: the largest computed font-size among first-fold elements that set visible text."
+  },
+  "surfaceGate": {
+    "ran": true,
+    "error": null,
+    "round": null
+  }
+}

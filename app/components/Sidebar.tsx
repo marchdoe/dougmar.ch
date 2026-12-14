@@ -1,49 +1,67 @@
 import { css } from '../../styled-system/css'
 import { identity } from '../content/about'
 
-const footLink = css({
+// The shell's nav is folded into the hero card; this is the ink foot band.
+const foot = css({
+  bg: 'text',
+  color: 'fieldInk',
+  paddingTop: { base: '18px', xl: '14px' },
+  paddingBottom: { base: '22px', xl: '14px' },
+  paddingInline: { base: '16px', sm: '32px', xl: '48px' },
+})
+
+const inner = css({
+  maxWidth: '1180px',
+  marginInline: 'auto',
+  display: 'flex',
+  flexWrap: 'wrap',
+  rowGap: '0',
+  columnGap: '26px',
+  alignItems: 'center',
+  justifyContent: 'space-between',
+})
+
+// #C9D3DA has no token; fieldInkMuted is the nearest light ink on the ink band.
+const place = css({
   display: 'inline-flex',
   alignItems: 'center',
   minHeight: '44px',
-  paddingInline: '2',
-  fontWeight: 'semibold',
-  color: 'text',
-  textDecoration: 'underline',
-  textUnderlineOffset: '3px',
-  textDecorationColor: 'accent',
+  fontSize: '14px',
+  color: 'fieldInkMuted',
+})
+
+const links = css({ display: 'flex', flexWrap: 'wrap', columnGap: '14px' })
+
+const link = css({
+  display: 'inline-flex',
+  alignItems: 'center',
+  justifyContent: 'center',
+  minHeight: '44px',
+  minWidth: '44px',
+  paddingInline: '4px',
+  fontSize: '14px',
+  color: 'fieldInk',
+  textUnderlineOffset: '4px',
+  _hover: { color: 'fieldInkMuted' },
 })
 
 export function Sidebar() {
   return (
-    <footer
-      className={css({
-        display: 'flex',
-        flexWrap: 'wrap',
-        justifyContent: 'space-between',
-        alignItems: 'center',
-        rowGap: '4px',
-        columnGap: '20px',
-        paddingTop: { base: '16px', xl: '22px' },
-        paddingBottom: { base: '24px', xl: '30px' },
-        fontSize: '14px',
-        color: 'textMuted',
-      })}
-    >
-      <span>{identity.name}, Ashburn, Virginia</span>
-      <nav
-        aria-label="Footer"
-        className={css({ display: 'flex', flexWrap: 'wrap', rowGap: '0', columnGap: '10px' })}
-      >
-        <a href={`mailto:${identity.email}`} className={footLink}>
-          {identity.email}
-        </a>
-        <a href="/work" className={footLink}>
-          Work
-        </a>
-        <a href="/about" className={footLink}>
-          About
-        </a>
-      </nav>
+    <footer className={foot}>
+      <div className={inner}>
+        <span className={place}>{identity.name}, Ashburn, Virginia</span>
+        <div className={links}>
+          <a href={`mailto:${identity.email}`} className={link}>
+            {identity.email}
+          </a>
+          <a href="/work" className={link}>
+            Work
+          </a>
+          <a href="/about" className={link}>
+            About
+          </a>
+        </div>
+      </div>
     </footer>
   )
 }
