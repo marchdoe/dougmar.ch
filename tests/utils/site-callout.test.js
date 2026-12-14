@@ -147,7 +147,13 @@ describe('renderSiteCalloutFile', () => {
     expect(date).toBeTruthy()
     expect(ARCHIVE_LINK_INKS).toContain(archiveLinkInk)
     const line = readStampedCalloutLine(generated)
-    expect(generated).toBe(renderSiteCalloutFile({ date, archiveCount, archiveLinkInk, line }))
+    // The nightly's biome --write rewraps and requotes a long stamped line,
+    // so compare with that one statement put back in the renderer's form.
+    const unformatted = generated.replace(
+      /const TODAY_LINE: string \| null =\s*(["'])(?:\\.|(?!\1).)*\1/,
+      () => `const TODAY_LINE: string | null = ${line ? JSON.stringify(line) : 'null'}`
+    )
+    expect(unformatted).toBe(renderSiteCalloutFile({ date, archiveCount, archiveLinkInk, line }))
   })
 
   it("names only colours every night's preset defines", () => {
