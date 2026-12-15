@@ -1,0 +1,136 @@
+{
+  "viewports": {
+    "mobile": {
+      "width": 360,
+      "height": 640,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [
+          {
+            "a": "I.pos_absolute left_50% top_calc(4_*_var(--ft)_-_4px) w_calc(6_*_var(--ft)) h_4px ml_calc(-3_*_var(--ft)) bg_fieldInk",
+            "b": "DIV.pos_absolute left_0 right_0 bottom_14px md:bottom_24px xl:bottom_22px"
+          },
+          {
+            "a": "I.pos_absolute left_50% top_calc(4.35_*_var(--ft)) w_calc(1.8_*_var(--ft)) h_calc(1.8_*_var(--ft)) ml_calc(-0.9_*_var(--ft)) bd_var(--line)_solid bd-c_fieldInk bdr_50%",
+            "b": "I.pos_absolute left_50% top_calc(5.25_*_var(--ft)) w_calc(8_*_var(--ft)) h_calc(4_*_var(--ft)) ml_calc(-4_*_var(--ft)) bd-l_2px_solid bd-l-c_fieldBorder bd-r_2px_solid bd-r-c_fieldBorder bd-b_2px_solid bd-b-c_fieldBorder bdr-bl_calc(4_*_var(--ft)) bdr-br_calc(4_*_var(--ft))"
+          },
+          {
+            "a": "I.pos_absolute left_50% top_calc(4.35_*_var(--ft)) w_calc(1.8_*_var(--ft)) h_calc(1.8_*_var(--ft)) ml_calc(-0.9_*_var(--ft)) bd_var(--line)_solid bd-c_fieldInk bdr_50%",
+            "b": "DIV.pos_absolute left_0 right_0 bottom_14px md:bottom_24px xl:bottom_22px"
+          },
+          {
+            "a": "I.pos_absolute left_50% top_calc(5.25_*_var(--ft)) w_calc(8_*_var(--ft)) h_calc(4_*_var(--ft)) ml_calc(-4_*_var(--ft)) bd-l_2px_solid bd-l-c_fieldBorder bd-r_2px_solid bd-r-c_fieldBorder bd-b_2px_solid bd-b-c_fieldBorder bdr-bl_calc(4_*_var(--ft)) bdr-br_calc(4_*_var(--ft))",
+            "b": "DIV.pos_absolute left_0 right_0 bottom_14px md:bottom_24px xl:bottom_22px"
+          }
+        ],
+        "bodyTextSize": {
+          "min": 15,
+          "passing": false
+        },
+        "tapTargetFailures": [],
+        "lineLengthFailures": []
+      },
+      "score": 3
+    },
+    "tablet": {
+      "width": 820,
+      "height": 1180,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [
+          {
+            "a": "I.pos_absolute left_50% top_calc(4.35_*_var(--ft)) w_calc(1.8_*_var(--ft)) h_calc(1.8_*_var(--ft)) ml_calc(-0.9_*_var(--ft)) bd_var(--line)_solid bd-c_fieldInk bdr_50%",
+            "b": "I.pos_absolute left_50% top_calc(5.25_*_var(--ft)) w_calc(8_*_var(--ft)) h_calc(4_*_var(--ft)) ml_calc(-4_*_var(--ft)) bd-l_2px_solid bd-l-c_fieldBorder bd-r_2px_solid bd-r-c_fieldBorder bd-b_2px_solid bd-b-c_fieldBorder bdr-bl_calc(4_*_var(--ft)) bdr-br_calc(4_*_var(--ft))"
+          },
+          {
+            "a": "I.pos_absolute left_50% top_calc(4.35_*_var(--ft)) w_calc(1.8_*_var(--ft)) h_calc(1.8_*_var(--ft)) ml_calc(-0.9_*_var(--ft)) bd_var(--line)_solid bd-c_fieldInk bdr_50%",
+            "b": "DIV.pos_absolute left_0 right_0 bottom_14px md:bottom_24px xl:bottom_22px"
+          },
+          {
+            "a": "I.pos_absolute left_50% top_calc(5.25_*_var(--ft)) w_calc(8_*_var(--ft)) h_calc(4_*_var(--ft)) ml_calc(-4_*_var(--ft)) bd-l_2px_solid bd-l-c_fieldBorder bd-r_2px_solid bd-r-c_fieldBorder bd-b_2px_solid bd-b-c_fieldBorder bdr-bl_calc(4_*_var(--ft)) bdr-br_calc(4_*_var(--ft))",
+            "b": "DIV.pos_absolute left_0 right_0 bottom_14px md:bottom_24px xl:bottom_22px"
+          }
+        ],
+        "bodyTextSize": {
+          "min": 16,
+          "passing": true
+        },
+        "tapTargetFailures": [
+          {
+            "tag": "A",
+            "text": "‹",
+            "w": 32,
+            "h": 44
+          }
+        ],
+        "lineLengthFailures": []
+      },
+      "score": 3
+    },
+    "laptop": {
+      "width": 1024,
+      "height": 768,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [
+          {
+            "a": "I.pos_absolute left_50% top_calc(4.35_*_var(--ft)) w_calc(1.8_*_var(--ft)) h_calc(1.8_*_var(--ft)) ml_calc(-0.9_*_var(--ft)) bd_var(--line)_solid bd-c_fieldInk bdr_50%",
+            "b": "I.pos_absolute left_50% top_calc(5.25_*_var(--ft)) w_calc(8_*_var(--ft)) h_calc(4_*_var(--ft)) ml_calc(-4_*_var(--ft)) bd-l_2px_solid bd-l-c_fieldBorder bd-r_2px_solid bd-r-c_fieldBorder bd-b_2px_solid bd-b-c_fieldBorder bdr-bl_calc(4_*_var(--ft)) bdr-br_calc(4_*_var(--ft))"
+          },
+          {
+            "a": "I.pos_absolute left_50% top_calc(5.25_*_var(--ft)) w_calc(8_*_var(--ft)) h_calc(4_*_var(--ft)) ml_calc(-4_*_var(--ft)) bd-l_2px_solid bd-l-c_fieldBorder bd-r_2px_solid bd-r-c_fieldBorder bd-b_2px_solid bd-b-c_fieldBorder bdr-bl_calc(4_*_var(--ft)) bdr-br_calc(4_*_var(--ft))",
+            "b": "DIV.pos_absolute left_0 right_0 bottom_14px md:bottom_24px xl:bottom_22px"
+          }
+        ],
+        "bodyTextSize": {
+          "min": 16,
+          "passing": true
+        },
+        "tapTargetFailures": [],
+        "lineLengthFailures": []
+      },
+      "score": 4
+    },
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "checks": {
+        "horizontalScroll": false,
+        "clippedElements": [],
+        "headerOverlap": [
+          {
+            "a": "I.pos_absolute left_50% top_calc(4.35_*_var(--ft)) w_calc(1.8_*_var(--ft)) h_calc(1.8_*_var(--ft)) ml_calc(-0.9_*_var(--ft)) bd_var(--line)_solid bd-c_fieldInk bdr_50%",
+            "b": "I.pos_absolute left_50% top_calc(5.25_*_var(--ft)) w_calc(8_*_var(--ft)) h_calc(4_*_var(--ft)) ml_calc(-4_*_var(--ft)) bd-l_2px_solid bd-l-c_fieldBorder bd-r_2px_solid bd-r-c_fieldBorder bd-b_2px_solid bd-b-c_fieldBorder bdr-bl_calc(4_*_var(--ft)) bdr-br_calc(4_*_var(--ft))"
+          },
+          {
+            "a": "I.pos_absolute left_50% top_calc(4.35_*_var(--ft)) w_calc(1.8_*_var(--ft)) h_calc(1.8_*_var(--ft)) ml_calc(-0.9_*_var(--ft)) bd_var(--line)_solid bd-c_fieldInk bdr_50%",
+            "b": "DIV.pos_absolute left_0 right_0 bottom_14px md:bottom_24px xl:bottom_22px"
+          },
+          {
+            "a": "I.pos_absolute left_50% top_calc(5.25_*_var(--ft)) w_calc(8_*_var(--ft)) h_calc(4_*_var(--ft)) ml_calc(-4_*_var(--ft)) bd-l_2px_solid bd-l-c_fieldBorder bd-r_2px_solid bd-r-c_fieldBorder bd-b_2px_solid bd-b-c_fieldBorder bdr-bl_calc(4_*_var(--ft)) bdr-br_calc(4_*_var(--ft))",
+            "b": "DIV.pos_absolute left_0 right_0 bottom_14px md:bottom_24px xl:bottom_22px"
+          }
+        ],
+        "bodyTextSize": {
+          "min": 16,
+          "passing": true
+        },
+        "tapTargetFailures": [],
+        "lineLengthFailures": []
+      },
+      "score": 4
+    }
+  },
+  "overallScore": 3,
+  "worstFailure": {
+    "viewport": "mobile",
+    "check": "headerOverlap",
+    "detail": "4 overlapping pair(s) in the header"
+  },
+  "buildId": "1797336380353",
+  "date": "2026-12-15",
+  "archetype": ""
+}

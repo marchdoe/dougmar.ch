@@ -1,67 +1,87 @@
-import { css } from '../../styled-system/css'
-import { identity } from '../content/about'
+import { css, cx } from '../../styled-system/css'
+import { BrandLockup } from './BrandLockup'
 
-// The shell's nav is folded into the hero card; this is the ink foot band.
-const foot = css({
-  bg: 'text',
-  color: 'fieldInk',
-  paddingTop: { base: '18px', xl: '14px' },
-  paddingBottom: { base: '22px', xl: '14px' },
-  paddingInline: { base: '16px', sm: '32px', xl: '48px' },
-})
-
-const inner = css({
-  maxWidth: '1180px',
-  marginInline: 'auto',
+// On a page that draws a court, the two links are lettered up the corner strips
+// and the mark sits in the free throw circle. Pages without a court get the
+// same three things as a royal band in normal flow, clear of their content.
+const nav = css({
   display: 'flex',
-  flexWrap: 'wrap',
-  rowGap: '0',
-  columnGap: '26px',
   alignItems: 'center',
   justifyContent: 'space-between',
+  minHeight: '80px',
+  paddingInline: { base: '20px', md: '48px' },
+  bg: 'field',
+  '[data-shell]:has([data-court]) &': {
+    position: 'absolute',
+    top: '0',
+    left: '0',
+    right: '0',
+    zIndex: '2',
+    height: '0',
+    minHeight: '0',
+    paddingInline: '0',
+    bg: 'surface',
+  },
+  // /work carries its own masthead and nav (#561).
+  '[data-shell]:has(nav[aria-label=Primary]) &': { display: 'none' },
 })
 
-// #C9D3DA has no token; fieldInkMuted is the nearest light ink on the ink band.
-const place = css({
-  display: 'inline-flex',
-  alignItems: 'center',
-  minHeight: '44px',
-  fontSize: '14px',
-  color: 'fieldInkMuted',
-})
-
-const links = css({ display: 'flex', flexWrap: 'wrap', columnGap: '14px' })
-
-const link = css({
-  display: 'inline-flex',
+// The line height is the label's box width once it is set vertically, so it
+// has to hold the face's full ascent and descent.
+const strip = css({
+  display: 'flex',
   alignItems: 'center',
   justifyContent: 'center',
   minHeight: '44px',
   minWidth: '44px',
-  paddingInline: '4px',
-  fontSize: '14px',
+  fontFamily: 'display',
+  fontWeight: 'bold',
+  fontSize: '26px',
+  lineHeight: '1.25',
   color: 'fieldInk',
-  textUnderlineOffset: '4px',
-  _hover: { color: 'fieldInkMuted' },
+  '[data-shell]:has([data-court]) &': {
+    position: 'absolute',
+    top: '0',
+    width: 'max(44px, var(--strip-w))',
+    height: 'var(--strip-h)',
+    writingMode: 'vertical-rl',
+    fontSize: { base: '26px', md: '40px', xl: '44px' },
+    color: 'text',
+    _hover: { color: 'accentAlt' },
+  },
+})
+
+const workStrip = css({
+  '[data-shell]:has([data-court]) &': { left: '0', paddingRight: 'var(--strip-pad)' },
+  '[data-shell]:has([data-court][data-page=work]) &': { color: 'accentAlt' },
+})
+
+const aboutStrip = css({
+  '[data-shell]:has([data-court]) &': { right: '0', paddingLeft: 'var(--strip-pad)' },
+  '[data-shell]:has([data-court][data-page=about]) &': { color: 'accentAlt' },
+})
+
+const upward = css({
+  '[data-shell]:has([data-court]) &': { transform: 'rotate(180deg)' },
+})
+
+const bandMark = css({
+  display: 'block',
+  '[data-shell]:has([data-court]) &': { display: 'none' },
 })
 
 export function Sidebar() {
   return (
-    <footer className={foot}>
-      <div className={inner}>
-        <span className={place}>{identity.name}, Ashburn, Virginia</span>
-        <div className={links}>
-          <a href={`mailto:${identity.email}`} className={link}>
-            {identity.email}
-          </a>
-          <a href="/work" className={link}>
-            Work
-          </a>
-          <a href="/about" className={link}>
-            About
-          </a>
-        </div>
-      </div>
-    </footer>
+    <nav aria-label="Main" className={nav}>
+      <a href="/work" className={cx(strip, workStrip)}>
+        <span className={upward}>Work</span>
+      </a>
+      <a href="/" aria-label="Doug March, home" className={bandMark}>
+        <BrandLockup variant="mark-only-md" mode="original" />
+      </a>
+      <a href="/about" className={cx(strip, aboutStrip)}>
+        <span>About</span>
+      </a>
+    </nav>
   )
 }

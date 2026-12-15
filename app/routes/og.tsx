@@ -1,107 +1,104 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { css } from '../../styled-system/css'
 import { BrandLockup } from '../components/BrandLockup'
-import { identity } from '../content/about'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
 
+// The card is pinned to the top of the cover, so its margins hold even when the
+// window is taller than 630px.
 const cover = css({
   position: 'fixed',
   inset: '0',
-  zIndex: 9999,
-  bg: 'bg',
+  zIndex: '9999',
   display: 'flex',
-  alignItems: 'center',
+  alignItems: 'flex-start',
   justifyContent: 'center',
+  bg: 'surface',
 })
 
 const card = css({
+  position: 'relative',
+  flexShrink: '0',
   width: '1200px',
   height: '630px',
-  flexShrink: 0,
+  bg: 'surface',
+})
+
+const key = css({
+  position: 'absolute',
+  top: '0',
+  bottom: '0',
+  left: '150px',
+  width: '900px',
   bg: 'field',
   color: 'fieldInk',
-  display: 'flex',
-  flexDirection: 'column',
-  fontFamily: 'body',
+  textAlign: 'center',
+  borderLeft: '6px solid',
+  borderLeftColor: 'border',
+  borderRight: '6px solid',
+  borderRightColor: 'border',
 })
 
-const top = css({
-  display: 'flex',
-  alignItems: 'flex-start',
-  justifyContent: 'space-between',
-  paddingTop: '56px',
-  paddingInline: '56px',
+const board = css({
+  position: 'absolute',
+  top: '40px',
+  left: '50%',
+  width: '220px',
+  height: '6px',
+  marginLeft: '-110px',
+  bg: 'fieldInk',
 })
 
-const badge = css({
-  fontSize: '18px',
-  fontWeight: 'bold',
-  letterSpacing: '0.12em',
-  textTransform: 'uppercase',
-  color: 'fieldInkMuted',
-  border: '2px solid',
-  borderColor: 'fieldBorder',
-  paddingTop: '8px',
-  paddingInline: '12px',
-  paddingBottom: '7px',
-  lineHeight: '1',
+const rim = css({
+  position: 'absolute',
+  top: '54px',
+  left: '50%',
+  width: '64px',
+  height: '64px',
+  marginLeft: '-32px',
+  border: '6px solid',
+  borderColor: 'fieldInk',
+  borderRadius: '50%',
 })
 
-const banner = css({
-  marginTop: 'auto',
-  bg: 'text',
-  color: 'fieldInk',
-  paddingTop: '84px',
-  paddingInline: '56px',
-  paddingBottom: '52px',
-  clipPath: 'polygon(0 40px,100% 0,100% 100%,0 100%)',
-})
-
-const h1 = css({
-  margin: '0',
+const phrase = css({
+  position: 'absolute',
+  top: '150px',
+  left: '0',
+  right: '0',
   fontFamily: 'display',
-  fontStyle: 'italic',
   fontWeight: 'bold',
-  fontSize: '160px',
-  lineHeight: '0.86',
+  fontSize: '180px',
+  lineHeight: '0.84',
   letterSpacing: '-0.015em',
   textTransform: 'uppercase',
-  color: 'fieldInk',
 })
 
 const word = css({ display: 'block' })
 
-const role = css({
-  marginTop: '18px',
-  fontSize: '22px',
-  fontWeight: 'bold',
-  letterSpacing: '0.09em',
-  textTransform: 'uppercase',
-  color: 'fieldInkMuted',
-  display: 'flex',
-  alignItems: 'center',
-  gap: '14px',
-  _before: { content: '""', width: '36px', height: '6px', bg: 'accent', flex: 'none' },
+// The shift centres the mark's disc under the name, as it sits on the court.
+const ball = css({
+  position: 'absolute',
+  top: '490px',
+  left: '50%',
+  width: 'max-content',
+  transform: 'translateX(-42.1%)',
 })
 
 function OgCard() {
   return (
     <div className={cover}>
       <div className={card}>
-        <div className={top}>
-          <BrandLockup variant="mark-only-md" mode="original" roleLine />
-          <span className={badge}>2026</span>
-        </div>
-        <div className={banner}>
-          <h1 className={h1}>
-            {identity.name.split(' ').map((w) => (
-              <span key={w} className={word}>
-                {w}{' '}
-              </span>
-            ))}
+        <div className={key}>
+          <i aria-hidden="true" className={board} />
+          <i aria-hidden="true" className={rim} />
+          <h1 className={phrase}>
+            <span className={word}>Doug </span>
+            <span className={word}>March</span>
           </h1>
-          <div className={role}>{identity.role}</div>
+          <div className={ball}>
+            <BrandLockup variant="mark-only-md" mode="original" />
+          </div>
         </div>
       </div>
     </div>

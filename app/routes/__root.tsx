@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-12-14'
-const PREV_DATE: string | null = '2026-12-13'
-const ARCHIVE_COUNT = 219
+const DESIGN_DATE = '2026-12-15'
+const PREV_DATE: string | null = '2026-12-14'
+const ARCHIVE_COUNT = 220
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -79,23 +79,23 @@ export const Route = createRootRoute({
       {
         property: 'og:description',
         content:
-          "A Lions trading card for the morning after a 31–24 win: Doug's name, role and statement on a Honolulu-blue front, his seven projects and Sunday's score on the back, both laid on Lions silver.",
+          "A half court drawn to scale on maple tan after the Pistons lost 106–108, with Doug's name painted in the royal key, the mark in the free throw circle, four projects inside the three-point arc and three experiments beyond it.",
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-14.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-15.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
       { property: 'og:type', content: 'website' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: 'Doug March' },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-14.png' },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-15.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Libre+Franklin:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Work+Sans:wght@400;500;700&display=swap',
       },
     ],
     scripts: [{ children: THEME_INIT_SCRIPT }],
@@ -315,7 +315,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 219 designs
+            Archive · 220 designs
           </a>
         )}
         <ScrollRestoration />
