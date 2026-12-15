@@ -1,0 +1,65 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "The mockup's largest text is '106' at 120px; the build sets 'doug' at 120px. Restore the mockup's hierarchy: 'doug' is 120px in the mockup.",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [
+              {
+                "text": "108",
+                "mockupPx": 120
+              }
+            ],
+            "leader": {
+              "text": "106",
+              "mockupPx": 120
+            },
+            "buildLeader": {
+              "text": "doug",
+              "buildPx": 120,
+              "mockupPx": 120
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 661) in the mockup to (180, 685) in the build; crossed the fold"
+        }
+      ],
+      "briefed": []
+    },
+    {
+      "round": 2,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 661) in the mockup to (180, 685) in the build; crossed the fold"
+        }
+      ],
+      "briefed": []
+    }
+  ]
+}

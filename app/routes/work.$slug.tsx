@@ -1,29 +1,22 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { WhitePaper } from '../components/WhitePaper'
 import { CaseStudy } from '../components/generated/CaseStudy'
-import { NotFound } from '../components/generated/NotFound'
-import { PageTable } from '../components/generated/PageTable'
-import { WorkFront } from '../components/generated/WorkFront'
+import { InteriorCourt } from '../components/generated/InteriorCourt'
+import { MissingProject } from '../components/generated/MissingProject'
+import { WhitePaper } from '../components/WhitePaper'
 import { projects } from '../content/projects'
 
-export const Route = createFileRoute('/work/$slug')({ component: WorkPage })
+export const Route = createFileRoute('/work/$slug')({ component: WorkDetailPage })
 
-function WorkPage() {
+function WorkDetailPage() {
   const { slug } = Route.useParams()
-  const project = projects.find((p) => p.slug === slug)
-  if (!project) return <NotFound />
+  const project = projects.find((item) => item.slug === slug)
+
+  if (!project) return <MissingProject />
+
   return (
-    <main>
-      <PageTable>
-        <WorkFront project={project} />
-      </PageTable>
-      {project.slug === 'dougmar-ch' ? (
-        <WhitePaper />
-      ) : (
-        <PageTable>
-          <CaseStudy project={project} />
-        </PageTable>
-      )}
-    </main>
+    <>
+      <InteriorCourt title={project.title} page="work" />
+      {project.slug === 'dougmar-ch' ? <WhitePaper /> : <CaseStudy project={project} />}
+    </>
   )
 }

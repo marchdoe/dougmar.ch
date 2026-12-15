@@ -35,10 +35,10 @@ import { calloutLineFor, siteCallout } from '../content/callout'
  * archived page shows the line it shipped with.
  */
 
-const DESIGN_DATE = '2026-12-14'
+const DESIGN_DATE = '2026-12-15'
 const TODAY_LINE: string | null =
-  'The Lions won 31–24 on Sunday, so the same words went on a football card this morning, Honolulu blue on silver, with the score printed on the back.'
-const ARCHIVE_COUNT = 218
+  'The Pistons came up one basket short last night, 106–108. Half a court seemed right for today, with four projects near the rim and three experiments out past the arc.'
+const ARCHIVE_COUNT = 219
 
 const root = css({
   display: 'block',
