@@ -2,72 +2,77 @@ import { css } from '../../../styled-system/css'
 import type { projects } from '../../content/projects'
 
 type Project = (typeof projects)[number]
+type Link = { label: string; url: string }
 
-const panel = css({
-  bg: 'surface',
-  alignSelf: 'start',
-  padding: { base: '24px', xl: '36px' },
+const h2 = css({
+  fontFamily: 'display',
+  fontWeight: 'bold',
+  textStyle: 'xl',
+  color: 'text',
+  marginTop: '6',
+  marginBottom: '4',
 })
 
-const facts = css({
-  display: 'grid',
-  gridTemplateColumns: { base: 'minmax(0, 1fr)', xl: 'minmax(0, 1fr) minmax(0, 1fr)' },
-  columnGap: '32px',
-  rowGap: '20px',
+const pills = css({ listStyle: 'none', display: 'flex', flexWrap: 'wrap', gap: '8px' })
+
+const pill = css({
+  minHeight: '36px',
+  display: 'inline-flex',
+  alignItems: 'center',
+  paddingInline: '12px',
+  border: '2px solid',
+  borderColor: 'border',
+  fontSize: '14px',
+  fontWeight: 'bold',
+  color: 'text',
 })
 
-const label = css({
-  fontSize: '15px',
-  lineHeight: '1.3',
-  fontWeight: '600',
-  color: 'textMuted',
+const links = css({ display: 'flex', flexWrap: 'wrap', gap: '10px', marginTop: '6' })
+
+const link = css({
+  minHeight: '44px',
+  display: 'inline-flex',
+  alignItems: 'center',
+  paddingInline: '16px',
+  border: '2px solid',
+  borderColor: 'borderStrong',
+  fontSize: '14px',
+  fontWeight: 'bold',
+  color: 'text',
+  _hover: { color: 'accent', borderColor: 'accent' },
 })
 
-const value = css({ marginTop: '2px', fontSize: '18px', lineHeight: '1.4', fontWeight: '500' })
-
-const stackList = css({
-  marginTop: '6px',
-  display: 'grid',
-  gridTemplateColumns: { base: 'minmax(0, 1fr)', xl: 'minmax(0, 1fr) minmax(0, 1fr)' },
-  columnGap: '32px',
-  rowGap: '4px',
-  fontSize: '16px',
-  lineHeight: '1.4',
-})
-
-function StackList({ stack }: { stack: string[] }) {
+function LinkRow({ project }: { project: Project }) {
+  const list = [
+    { label: 'Visit the live site', url: project.liveUrl },
+    { label: 'Source on GitHub', url: project.githubUrl },
+    { label: 'Open the project', url: project.externalUrl },
+  ].filter((l): l is Link => typeof l.url === 'string' && l.url !== '')
+  if (list.length === 0) return null
   return (
-    <div className={css({ marginTop: '28px' })}>
-      <h2 className={label}>Stack</h2>
-      <ul className={stackList}>
-        {stack.map((item) => (
-          <li key={item}>{item}</li>
-        ))}
-      </ul>
+    <div className={links}>
+      {list.map((l) => (
+        <a key={l.label} href={l.url} className={link}>
+          {l.label}
+        </a>
+      ))}
     </div>
   )
 }
 
 export function CaseFacts({ project }: { project: Project }) {
-  const rows = [
-    { name: 'Type', detail: project.type },
-    { name: 'Year', detail: String(project.year) },
-    { name: 'Role', detail: project.role },
-    { name: 'Timeline', detail: project.timeline },
-    { name: 'Status', detail: project.status },
-  ].filter((row) => row.detail)
-
+  const stack = project.stack ?? []
   return (
-    <aside aria-label="Project details" className={panel}>
-      <dl className={facts}>
-        {rows.map((row) => (
-          <div key={row.name}>
-            <dt className={label}>{row.name}</dt>
-            <dd className={value}>{row.detail}</dd>
-          </div>
+    <section>
+      {stack.length > 0 && <h2 className={h2}>Stack</h2>}
+      <ul className={pills}>
+        {stack.map((s) => (
+          <li key={s} className={pill}>
+            {s}
+          </li>
         ))}
-      </dl>
-      {project.stack?.length ? <StackList stack={project.stack} /> : null}
-    </aside>
+      </ul>
+      <LinkRow project={project} />
+    </section>
   )
 }

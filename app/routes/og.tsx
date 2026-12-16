@@ -1,104 +1,173 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { css } from '../../styled-system/css'
 import { BrandLockup } from '../components/BrandLockup'
+import { identity } from '../content/about'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
 
-// The card is pinned to the top of the cover, so its margins hold even when the
-// window is taller than 630px.
-const cover = css({
+const overlay = css({
   position: 'fixed',
   inset: '0',
   zIndex: '9999',
+  bg: 'bg',
   display: 'flex',
-  alignItems: 'flex-start',
+  alignItems: 'center',
   justifyContent: 'center',
-  bg: 'surface',
 })
 
 const card = css({
   position: 'relative',
-  flexShrink: '0',
   width: '1200px',
   height: '630px',
-  bg: 'surface',
+  flex: 'none',
+  bg: 'bg',
+  display: 'flex',
+  alignItems: 'flex-start',
+  paddingLeft: '96px',
+  paddingRight: '80px',
+  paddingTop: '18px',
+  columnGap: '44px',
 })
 
-const key = css({
+// #594F4D bottom rule maps to borderStrong, the nearest semantic token.
+const beam = css({
   position: 'absolute',
   top: '0',
-  bottom: '0',
-  left: '150px',
-  width: '900px',
-  bg: 'field',
-  color: 'fieldInk',
-  textAlign: 'center',
-  borderLeft: '6px solid',
-  borderLeftColor: 'border',
-  borderRight: '6px solid',
-  borderRightColor: 'border',
-})
-
-const board = css({
-  position: 'absolute',
-  top: '40px',
-  left: '50%',
-  width: '220px',
-  height: '6px',
-  marginLeft: '-110px',
-  bg: 'fieldInk',
-})
-
-const rim = css({
-  position: 'absolute',
-  top: '54px',
-  left: '50%',
-  width: '64px',
-  height: '64px',
-  marginLeft: '-32px',
-  border: '6px solid',
-  borderColor: 'fieldInk',
-  borderRadius: '50%',
-})
-
-const phrase = css({
-  position: 'absolute',
-  top: '150px',
   left: '0',
   right: '0',
-  fontFamily: 'display',
-  fontWeight: 'bold',
-  fontSize: '180px',
-  lineHeight: '0.84',
-  letterSpacing: '-0.015em',
-  textTransform: 'uppercase',
+  height: '18px',
+  bg: 'border',
+  borderBottom: '2px solid',
+  borderBottomColor: 'borderStrong',
 })
 
-const word = css({ display: 'block' })
+const hang = css({
+  position: 'relative',
+  width: '560px',
+  flex: 'none',
+  paddingTop: '34px',
+  _before: {
+    content: '""',
+    position: 'absolute',
+    top: '0',
+    left: '14%',
+    width: '2px',
+    height: '34px',
+    bg: 'borderStrong',
+  },
+  _after: {
+    content: '""',
+    position: 'absolute',
+    top: '0',
+    right: '14%',
+    width: '2px',
+    height: '34px',
+    bg: 'borderStrong',
+  },
+})
 
-// The shift centres the mark's disc under the name, as it sits on the court.
-const ball = css({
-  position: 'absolute',
-  top: '490px',
-  left: '50%',
-  width: 'max-content',
-  transform: 'translateX(-42.1%)',
+const pole = css({ height: '6px', bg: 'textFaint', marginInline: '-6px', borderRadius: 'sm' })
+
+const banner = css({
+  height: '520px',
+  bg: 'field',
+  color: 'fieldInk',
+  display: 'flex',
+  flexDirection: 'column',
+  alignItems: 'center',
+  justifyContent: 'center',
+  textAlign: 'center',
+  paddingTop: '40px',
+  paddingInline: '40px',
+  paddingBottom: '92px',
+  clipPath: 'polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 52px), 0 100%)',
+})
+
+const eyebrow = css({
+  fontSize: '16px',
+  fontWeight: 'bold',
+  letterSpacing: 'widest',
+  textTransform: 'uppercase',
+  color: 'fieldInkMuted',
+})
+
+const heading = css({
+  fontFamily: 'display',
+  fontWeight: 'bold',
+  fontSize: '140px',
+  lineHeight: '0.92',
+  letterSpacing: '-0.015em',
+  color: 'fieldInk',
+  marginTop: '14px',
+})
+
+const line = css({ display: 'block' })
+
+const mark = css({ marginTop: '24px', flex: 'none' })
+
+const pennants = css({ flex: '1', display: 'flex', gap: '14px' })
+
+const pennant = css({
+  position: 'relative',
+  flex: '1',
+  paddingTop: '34px',
+  _before: {
+    content: '""',
+    position: 'absolute',
+    top: '0',
+    left: '22%',
+    width: '2px',
+    height: '34px',
+    bg: 'borderStrong',
+  },
+  _after: {
+    content: '""',
+    position: 'absolute',
+    top: '0',
+    right: '22%',
+    width: '2px',
+    height: '34px',
+    bg: 'borderStrong',
+  },
+})
+
+const clothRed = css({
+  height: '380px',
+  bg: 'field',
+  clipPath: 'polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 22px), 0 100%)',
+})
+const clothWhite = css({
+  height: '380px',
+  bg: 'text',
+  clipPath: 'polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 22px), 0 100%)',
 })
 
 function OgCard() {
   return (
-    <div className={cover}>
+    <div className={overlay}>
       <div className={card}>
-        <div className={key}>
-          <i aria-hidden="true" className={board} />
-          <i aria-hidden="true" className={rim} />
-          <h1 className={phrase}>
-            <span className={word}>Doug </span>
-            <span className={word}>March</span>
-          </h1>
-          <div className={ball}>
-            <BrandLockup variant="mark-only-md" mode="original" />
+        <div aria-hidden="true" className={beam} />
+        <div className={hang}>
+          <div className={pole} />
+          <div className={banner}>
+            <div className={eyebrow}>{identity.role}</div>
+            <h1 className={heading}>
+              {identity.name.split(' ').map((word) => (
+                <span key={word} className={line}>
+                  {word}
+                </span>
+              ))}
+            </h1>
+            <BrandLockup variant="mark-only-md" mode="original" className={mark} />
           </div>
+        </div>
+        <div aria-hidden="true" className={pennants}>
+          {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+            <div key={i} className={pennant}>
+              <div className={pole} />
+              <div className={i < 4 ? clothRed : clothWhite} />
+            </div>
+          ))}
         </div>
       </div>
     </div>

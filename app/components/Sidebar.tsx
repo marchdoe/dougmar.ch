@@ -1,87 +1,61 @@
-import { css, cx } from '../../styled-system/css'
-import { BrandLockup } from './BrandLockup'
+import { css } from '../../styled-system/css'
+import { identity } from '../content/about'
 
-// On a page that draws a court, the two links are lettered up the corner strips
-// and the mark sits in the free throw circle. Pages without a court get the
-// same three things as a royal band in normal flow, clear of their content.
-const nav = css({
+const foot = css({
+  paddingTop: '24px',
+  paddingBottom: '40px',
+  paddingInline: { base: '16px', md: '24px', xl: '48px' },
   display: 'flex',
+  flexWrap: 'wrap',
   alignItems: 'center',
-  justifyContent: 'space-between',
-  minHeight: '80px',
-  paddingInline: { base: '20px', md: '48px' },
-  bg: 'field',
-  '[data-shell]:has([data-court]) &': {
-    position: 'absolute',
-    top: '0',
-    left: '0',
-    right: '0',
-    zIndex: '2',
-    height: '0',
-    minHeight: '0',
-    paddingInline: '0',
-    bg: 'surface',
-  },
-  // /work carries its own masthead and nav (#561).
-  '[data-shell]:has(nav[aria-label=Primary]) &': { display: 'none' },
+  rowGap: '0',
+  columnGap: '24px',
+  fontSize: '14px',
+  color: 'textMuted',
+  borderTop: '1px solid',
+  borderTopColor: 'border',
+  bg: 'bg',
 })
 
-// The line height is the label's box width once it is set vertically, so it
-// has to hold the face's full ascent and descent.
-const strip = css({
-  display: 'flex',
+const who = css({
+  minHeight: '44px',
+  display: 'inline-flex',
   alignItems: 'center',
-  justifyContent: 'center',
+  flexWrap: 'wrap',
+  columnGap: '12px',
+  flexBasis: { base: '100%', md: 'auto' },
+  marginRight: { md: 'auto' },
+})
+
+const name = css({ fontFamily: 'display', fontWeight: 'bold', color: 'text' })
+
+const role = css({ color: 'textMuted' })
+
+const link = css({
   minHeight: '44px',
   minWidth: '44px',
-  fontFamily: 'display',
-  fontWeight: 'bold',
-  fontSize: '26px',
-  lineHeight: '1.25',
-  color: 'fieldInk',
-  '[data-shell]:has([data-court]) &': {
-    position: 'absolute',
-    top: '0',
-    width: 'max(44px, var(--strip-w))',
-    height: 'var(--strip-h)',
-    writingMode: 'vertical-rl',
-    fontSize: { base: '26px', md: '40px', xl: '44px' },
-    color: 'text',
-    _hover: { color: 'accentAlt' },
-  },
-})
-
-const workStrip = css({
-  '[data-shell]:has([data-court]) &': { left: '0', paddingRight: 'var(--strip-pad)' },
-  '[data-shell]:has([data-court][data-page=work]) &': { color: 'accentAlt' },
-})
-
-const aboutStrip = css({
-  '[data-shell]:has([data-court]) &': { right: '0', paddingLeft: 'var(--strip-pad)' },
-  '[data-shell]:has([data-court][data-page=about]) &': { color: 'accentAlt' },
-})
-
-const upward = css({
-  '[data-shell]:has([data-court]) &': { transform: 'rotate(180deg)' },
-})
-
-const bandMark = css({
-  display: 'block',
-  '[data-shell]:has([data-court]) &': { display: 'none' },
+  display: 'inline-flex',
+  alignItems: 'center',
+  justifyContent: 'center',
+  _hover: { color: 'accent' },
 })
 
 export function Sidebar() {
   return (
-    <nav aria-label="Main" className={nav}>
-      <a href="/work" className={cx(strip, workStrip)}>
-        <span className={upward}>Work</span>
+    <footer className={foot}>
+      <span className={who}>
+        <span className={name}>{identity.name}</span>
+        <span className={role}>{identity.role}</span>
+      </span>
+      <a href={`mailto:${identity.email}`} className={link}>
+        {identity.email}
       </a>
-      <a href="/" aria-label="Doug March, home" className={bandMark}>
-        <BrandLockup variant="mark-only-md" mode="original" />
+      <a href="/work" className={link}>
+        Work
       </a>
-      <a href="/about" className={cx(strip, aboutStrip)}>
-        <span>About</span>
+      <a href="/about" className={link}>
+        About
       </a>
-    </nav>
+    </footer>
   )
 }
