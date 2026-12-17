@@ -1,10 +1,9 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { AboutIntro } from '../components/generated/AboutIntro'
-import { AboutPanels } from '../components/generated/AboutPanels'
-import { Floor } from '../components/generated/Floor'
-import { NameBanner } from '../components/generated/NameBanner'
-import { Rafters } from '../components/generated/Rafters'
-import { TimelinePennants } from '../components/generated/TimelinePennants'
+import { CapabilitiesSection } from '../components/generated/CapabilitiesSection'
+import { ClosingPlayer } from '../components/generated/ClosingPlayer'
+import { InteriorHead } from '../components/generated/InteriorHead'
+import { RecordSection } from '../components/generated/RecordSection'
+import { TimelineSection } from '../components/generated/TimelineSection'
 import { identity } from '../content/about'
 
 export const Route = createFileRoute('/about')({ component: AboutPage })
@@ -12,14 +11,11 @@ export const Route = createFileRoute('/about')({ component: AboutPage })
 function AboutPage() {
   return (
     <>
-      <Rafters>
-        <NameBanner eyebrow="Ashburn, Virginia" lines={['About']} role={identity.role} />
-        <TimelinePennants />
-      </Rafters>
-      <Floor>
-        <AboutIntro />
-        <AboutPanels />
-      </Floor>
+      <InteriorHead title="Doug March" strip={identity.role} statement={identity.statement} />
+      <TimelineSection />
+      <CapabilitiesSection />
+      <RecordSection />
+      <ClosingPlayer />
     </>
   )
 }

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,400..900;1,400..900&family=Libre+Franklin:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#0E5A60;color:#F2EBDD;font-family:'Libre Franklin',system-ui,sans-serif;font-size:16px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+
+/* ---------- the paused frame ---------- */
+.frame{position:relative;background:#0E5A60;display:flex;flex-direction:column;padding:16px 16px 0}
+
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.bug{display:flex;align-items:stretch;background:#0A2E31;border:1px solid #2E7A7F}
+.bug .team{display:flex;flex-direction:column;justify-content:center;padding:6px 10px}
+.bug .lab{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#C2E2DE;line-height:1.2}
+.bug .pts{font-family:'Anybody',sans-serif;font-weight:800;font-style:italic;font-size:30px;line-height:1;color:#F2EBDD;letter-spacing:-.01em}
+.bug .team+.team{border-left:1px solid #2E7A7F}
+.bug .fin{background:#F7C548;color:#0A2E31;display:flex;flex-direction:column;justify-content:center;padding:6px 10px;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;line-height:1.3}
+.bug .fin b{font-family:'Anybody',sans-serif;font-style:italic;font-weight:800;font-size:16px;letter-spacing:0}
+
+.netbug{display:flex;flex-direction:column;align-items:flex-end;gap:8px;min-width:44px;min-height:44px}
+.netbug svg{height:44px;width:auto;display:block}
+.netbug .meta{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#C2E2DE;text-align:right;line-height:1.4;display:none}
+
+.lower{margin-top:28px;max-width:100%}
+.lower .tab{display:flex;align-items:stretch}
+.lower .tab::before{content:"";width:10px;background:#F7C548;flex:none}
+.lower h1{background:#F2EBDD;color:#0A2E31;font-family:'Anybody',sans-serif;font-style:italic;font-weight:900;text-transform:uppercase;font-size:64px;line-height:.92;letter-spacing:-.015em;padding:14px 16px 12px 14px;flex:1}
+.lower .role{display:inline-block;background:#0A2E31;color:#F2EBDD;margin-left:10px;font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;padding:9px 14px;line-height:1.3}
+
+.cc{margin-top:22px;max-width:60ch}
+.cclab{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;border:1px solid #C2E2DE;color:#C2E2DE;padding:1px 6px;margin-bottom:10px;line-height:1.4}
+.cc p{font-size:15px;line-height:1.75;font-weight:500}
+.cc p span{background:#0A2E31;color:#F2EBDD;padding:3px 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* player chrome */
+.player{margin:28px -16px 0;padding:14px 16px 16px;background:#0A2E31;border-top:1px solid #2E7A7F}
+.chapmarks{display:none}
+.track{position:relative;height:6px;background:#2E7A7F;margin:6px 0 0}
+.track .played{position:absolute;left:0;top:0;bottom:0;width:100%;background:#F7C548}
+.track .tick{position:absolute;top:-4px;width:3px;height:14px;background:#0A2E31}
+.track .head{position:absolute;right:-8px;top:-7px;width:20px;height:20px;border-radius:50%;background:#F7C548;border:3px solid #0A2E31}
+.axis{position:relative;height:18px;font-size:12px;font-weight:600;letter-spacing:.08em;color:#A3CFCB;margin-top:8px}
+.axis span{position:absolute;top:0}
+.axis .a0{left:0}.axis .a1{left:55.56%;transform:translateX(-50%)}.axis .a2{right:0}
+.controls{display:flex;align-items:center;gap:6px;margin-top:12px}
+.play{width:44px;height:44px;display:grid;place-items:center;border:1px solid #F2EBDD;flex:none}
+.play svg{width:16px;height:16px;fill:#F2EBDD}
+.time{font-family:'Anybody',sans-serif;font-weight:700;font-style:italic;font-size:15px;color:#F2EBDD;margin-right:auto;padding-left:4px;white-space:nowrap}
+.time span{color:#A3CFCB}
+.btn{min-height:44px;min-width:44px;display:inline-flex;align-items:center;padding:0 12px;border:1px solid #F2EBDD;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#F2EBDD;flex:none}
+.btn:hover{background:#F7C548;color:#0A2E31;border-color:#F7C548}
+.flag{display:none;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px solid #A3CFCB;color:#A3CFCB;padding:2px 6px}
+
+/* ---------- chapters ---------- */
+.chapters{background:#0E5A60;padding:48px 16px 56px}
+.chead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:2px solid #F2EBDD;padding-bottom:10px;margin-bottom:24px}
+.chead h2{font-family:'Anybody',sans-serif;font-style:italic;font-weight:800;font-size:32px;line-height:1;text-transform:uppercase;letter-spacing:-.01em}
+.chead span{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#C2E2DE;white-space:nowrap}
+.grid{list-style:none;display:grid;grid-template-columns:1fr;gap:20px}
+.card a{display:grid;grid-template-columns:128px 1fr;gap:14px;align-items:center;min-height:44px}
+.thumb{position:relative;aspect-ratio:16/9;background:#0A2E31;border:1px solid #2E7A7F;display:flex;align-items:flex-start;padding:6px 8px}
+.thumb .n{font-family:'Anybody',sans-serif;font-style:italic;font-weight:900;font-size:30px;line-height:1;color:#F7C548}
+.thumb .yr{position:absolute;right:6px;bottom:6px;background:#F2EBDD;color:#0A2E31;font-size:12px;font-weight:700;letter-spacing:.04em;padding:1px 5px;line-height:1.4}
+.thumb.tf,.thumb.ta{border-color:transparent}
+.thumb.tf{background:#F2EBDD}
+.thumb.ta{background:#F7C548}
+.thumb.tf .n,.thumb.ta .n{color:#0A2E31}
+.thumb.tf .yr,.thumb.ta .yr{background:#0A2E31;color:#F2EBDD}
+.card h3{font-family:'Anybody',sans-serif;font-style:italic;font-weight:800;font-size:26px;line-height:1.02;letter-spacing:-.01em}
+.card .ty{display:block;margin-top:6px;font-size:13px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#C2E2DE}
+.card a:hover h3{color:#F7C548}
+.card a:hover .thumb{outline:3px solid #F7C548;outline-offset:3px}
+
+/* ---------- callout ---------- */
+.callout{background:#0A4449;border-top:2px solid #F2EBDD;padding:32px 16px;min-height:280px;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.callout p{font-size:17px;line-height:1.5;max-width:60ch;color:#F2EBDD}
+.callout .links{display:flex;gap:10px;flex-wrap:wrap}
+.callout .links a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid #F2EBDD;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.callout .links a.pri{background:#F7C548;color:#0A2E31;border-color:#F7C548}
+
+/* ---------- footer ---------- */
+footer{background:#0A2E31;padding:28px 16px 32px;display:flex;flex-direction:column;gap:18px}
+footer .fm{display:flex;align-items:center;gap:12px}
+footer .fm svg{height:40px;width:auto}
+footer .fm span{font-family:'Anybody',sans-serif;font-weight:800;font-style:italic;font-size:22px;letter-spacing:-.015em;text-transform:uppercase}
+footer nav{display:flex;gap:4px;flex-wrap:wrap}
+footer nav a{min-height:44px;display:inline-flex;align-items:center;padding:0 12px 0 0;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+footer nav a:hover{color:#F7C548}
+footer small{font-size:13px;color:#A3CFCB}
+
+/* ---------- tablet ---------- */
+@media (min-width:720px){
+  .frame{padding:28px 32px 0}
+  .netbug svg{height:52px}
+  .netbug .meta{display:block}
+  .bug .pts{font-size:40px}
+  .bug .team{padding:8px 16px}
+  .bug .fin{padding:8px 14px}
+  .lower{margin-top:48px}
+  .lower h1{font-size:96px;padding:18px 26px 14px 22px}
+  .lower .tab{display:inline-flex}
+  .lower .role{font-size:15px;padding:10px 18px}
+  .cc{margin-top:40px}
+  .cc p{font-size:18px}
+  .player{margin:40px -32px 0;padding:18px 32px 18px}
+  .controls{gap:8px}
+  .time{font-size:16px}
+  .btn{padding:0 18px}
+  .flag{display:inline-block}
+  .chapters{padding:72px 32px 80px}
+  .grid{grid-template-columns:1fr 1fr;gap:28px 24px}
+  .card a{grid-template-columns:1fr;gap:12px;align-items:start}
+  .card.feat{grid-column:1/-1}
+  .card.feat a{grid-template-columns:1.2fr 1fr;gap:28px;align-items:end}
+  .card.feat .thumb .n{font-size:96px}
+  .card.feat h3{font-size:64px}
+  .thumb{padding:10px 12px}
+  .thumb .n{font-size:48px}
+  .thumb .yr{font-size:13px;right:10px;bottom:10px;padding:2px 7px}
+  .card h3{font-size:32px}
+  .callout{padding:40px 32px;min-height:200px}
+  .callout p{font-size:20px}
+  footer{padding:32px;flex-direction:row;align-items:center;justify-content:space-between}
+}
+
+/* ---------- desktop ---------- */
+@media (min-width:1100px){
+  .frame{min-height:856px;padding:36px 56px 0}
+  .lower{margin-top:auto}
+  .frame .cc{position:absolute;right:56px;top:116px;width:560px;max-width:none;margin:0}
+  .cc p{font-size:19px;line-height:1.72}
+  .lower h1{font-size:160px;padding:20px 40px 14px 30px}
+  .lower .role{font-size:16px;padding:12px 22px}
+  .player{margin:36px -56px 0;padding:0 56px 20px}
+  .chapmarks{display:block;position:relative;height:104px}
+  .mk{position:absolute;bottom:0;display:flex;flex-direction:column;align-items:flex-start}
+  .mk.r{align-items:flex-end;transform:translateX(-100%)}
+  .mk a{display:flex;align-items:baseline;gap:8px;white-space:nowrap;min-height:28px;padding:4px 0 4px 10px;font-family:'Anybody',sans-serif;font-style:italic;font-weight:800;font-size:20px;line-height:1;color:#F2EBDD}
+  .mk.r a{padding:4px 10px 4px 0}
+  .mk a i{font-style:normal;font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:12px;letter-spacing:.08em;color:#F7C548}
+  .mk a:hover{color:#F7C548}
+  .mk .stem{width:2px;background:#C2E2DE}
+  .mk.h1s .stem{height:6px}.mk.h2s .stem{height:36px}.mk.h3s .stem{height:66px}
+  .track{margin-top:0}
+  .controls{margin-top:12px}
+  .chapters{padding:88px 56px 96px}
+  .grid{grid-template-columns:repeat(4,1fr);gap:36px 28px}
+  .card.feat{grid-column:span 2}
+  .card.feat a{grid-template-columns:1fr;gap:12px}
+  .card.feat .thumb{aspect-ratio:3.71/1}
+  .card.feat .thumb .n{font-size:128px}
+  .card.feat h3{font-size:56px}
+  .card h3{font-size:34px}
+  .callout{padding:36px 56px;min-height:180px;flex-direction:row;align-items:center;justify-content:space-between;gap:48px}
+  .callout p{font-size:22px;max-width:56ch}
+  .callout .links{flex:none}
+  footer{padding:32px 56px}
+}
+@media (min-width:1300px){
+  .frame .cc{width:600px}
+}
+</style>
+</head>
+<body>
+
+<header class="frame">
+  <div class="top">
+    <div class="bug" aria-label="Pistons 108, opponent 120, final">
+      <div class="team"><span class="lab">Pistons</span><span class="pts">108</span></div>
+      <div class="team"><span class="lab">Opp</span><span class="pts">120</span></div>
+      <div class="fin"><span>Final</span><b>&minus;12</b></div>
+    </div>
+    <a class="netbug" href="/" aria-label="Doug March, home">
+      <svg width="71" height="59" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg>
+      <span class="meta">Thu 17 Dec<br>Aldie, VA 28°F clear</span>
+    </a>
+  </div>
+
+  <div class="lower">
+    <div class="tab"><h1>Doug March</h1></div>
+    <p class="role">Product Designer &amp; Developer</p>
+  </div>
+
+  <div class="cc">
+    <span class="cclab">CC</span>
+    <p><span>I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</span></p>
+  </div>
+
+  <nav class="player" aria-label="Main">
+    <div class="chapmarks">
+      <div class="mk h3s" style="left:0"><a href="/work/politweets"><i>06</i>Politweets</a><span class="stem"></span></div>
+      <div class="mk h2s" style="left:0"><a href="/work/twittertale"><i>07</i>Twittertale</a><span class="stem"></span></div>
+      <div class="mk h3s" style="left:55.56%"><a href="/work/spaceman"><i>01</i>Spaceman</a><span class="stem"></span></div>
+      <div class="mk h2s" style="left:66.67%"><a href="/work/teeturn"><i>05</i>TeeTurn</a><span class="stem"></span></div>
+      <div class="mk r h1s" style="left:94.44%"><a href="/work/fishsticks"><i>02</i>FishSticks</a><span class="stem"></span></div>
+      <div class="mk r h2s" style="left:94.44%"><a href="/work/15th-club"><i>03</i>15th Club</a><span class="stem"></span></div>
+      <div class="mk r h3s" style="left:100%"><a href="/work/dougmar-ch"><i>04</i>dougmar.ch</a><span class="stem"></span></div>
+    </div>
+    <div class="track" aria-hidden="true">
+      <span class="played"></span>
+      <span class="tick" style="left:55.56%"></span>
+      <span class="tick" style="left:66.67%"></span>
+      <span class="tick" style="left:94.44%"></span>
+      <span class="head"></span>
+    </div>
+    <div class="axis" aria-hidden="true"><span class="a0">2008</span><span class="a1">2018</span><span class="a2">2026</span></div>
+    <div class="controls">
+      <span class="play" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg></span>
+      <span class="time">2026 <span>/ 2008</span></span>
+      <span class="flag">Replay</span>
+      <a class="btn" href="/work">Work</a>
+      <a class="btn" href="/about">About</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="chapters" aria-labelledby="ch">
+    <div class="chead"><h2 id="ch">Chapters</h2><span>7 projects</span></div>
+    <ol class="grid">
+      <li class="card feat"><a href="/work/spaceman"><span class="thumb tf"><span class="n">01</span><span class="yr">2018</span></span><span><h3>Spaceman</h3><span class="ty">Founder</span></span></a></li>
+      <li class="card"><a href="/work/fishsticks"><span class="thumb ta"><span class="n">02</span><span class="yr">2025</span></span><span><h3>FishSticks</h3><span class="ty">SaaS</span></span></a></li>
+      <li class="card"><a href="/work/15th-club"><span class="thumb ta"><span class="n">03</span><span class="yr">2025</span></span><span><h3>15th Club</h3><span class="ty">AI</span></span></a></li>
+      <li class="card"><a href="/work/dougmar-ch"><span class="thumb ta"><span class="n">04</span><span class="yr">2026</span></span><span><h3>dougmar.ch</h3><span class="ty">AI</span></span></a></li>
+      <li class="card"><a href="/work/teeturn"><span class="thumb"><span class="n">05</span><span class="yr">2020</span></span><span><h3>TeeTurn</h3><span class="ty">Experiment</span></span></a></li>
+      <li class="card"><a href="/work/politweets"><span class="thumb"><span class="n">06</span><span class="yr">2008</span></span><span><h3>Politweets</h3><span class="ty">Experiment</span></span></a></li>
+      <li class="card"><a href="/work/twittertale"><span class="thumb"><span class="n">07</span><span class="yr">2008</span></span><span><h3>Twittertale</h3><span class="ty">Experiment</span></span></a></li>
+    </ol>
+  </section>
+
+  <section class="callout" aria-label="Callout">
+    <p>The Pistons lost 108–120 last night. This morning the same words sit in a paused broadcast, my name in the lower third and my work as chapters on the scrub bar.</p>
+    <div class="links"><a class="pri" href="/work/dougmar-ch">Read the white paper</a><a href="/archive">Archive</a></div>
+  </section>
+</main>
+
+<footer>
+  <div class="fm">
+    <svg width="71" height="59" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg>
+    <span>Doug March</span>
+  </div>
+  <nav aria-label="Footer"><a href="/work">Work</a><a href="/about">About</a><a href="mailto:hello@dougmar.ch">hello@dougmar.ch</a></nav>
+  <small>Ashburn, Virginia</small>
+</footer>
+
+</body>
+</html>
