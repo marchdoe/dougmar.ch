@@ -1,0 +1,3345 @@
+{
+  "date": "2026-12-18",
+  "startedAt": "2026-12-18T11:16:18.374Z",
+  "completedAt": "2026-12-18T11:46:29.838Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 0,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Friday",
+          "is_weekend": false,
+          "day_index": 5
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "sponsors/mattpocock",
+              "description": "",
+              "language": "Shell",
+              "stars": null
+            },
+            {
+              "name": "sponsors/Leonxlnx",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            },
+            {
+              "name": "openai/plugins/stargazers",
+              "description": "",
+              "language": "JavaScript",
+              "stars": null
+            },
+            {
+              "name": "php/php-src/stargazers",
+              "description": "",
+              "language": "C",
+              "stars": null
+            },
+            {
+              "name": "google-gemini/gemini-skills/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "PGA Tour Q-School presented by Korn Ferry",
+          "status": "Final",
+          "leaders": [
+            {
+              "name": "Rico Hoey",
+              "position": "1",
+              "score": "-14"
+            },
+            {
+              "name": "Adrien Dumont de Chassart",
+              "position": "2",
+              "score": "-13"
+            },
+            {
+              "name": "Matthew Watkins",
+              "position": "3",
+              "score": "-11"
+            },
+            {
+              "name": "Thomas Ponder",
+              "position": "4",
+              "score": "-11"
+            },
+            {
+              "name": "Greyson Sigg",
+              "position": "5",
+              "score": "-11"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "The Hacker News community in your city",
+              "url": "https://meet.hn",
+              "score": 447,
+              "by": "so-cal-schemer"
+            },
+            {
+              "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+              "url": "https://github.com/jonathanmuller/NoModem",
+              "score": 275,
+              "by": "goodburb"
+            },
+            {
+              "title": "Lies, Damned Lies, and AI Benchmarks",
+              "url": "https://hamel.dev/blog/posts/benchmarks/",
+              "score": 67,
+              "by": "matt_d"
+            },
+            {
+              "title": "Mistral 5 Nano and Flash",
+              "url": "https://mistral.ai/news/mistral-5/",
+              "score": 1412,
+              "by": "terramex"
+            },
+            {
+              "title": "Bill C-22's passage is a generational mistake",
+              "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+              "score": 1517,
+              "by": "laurex"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": [
+            {
+              "name": "Christmas",
+              "date": "2026-12-25",
+              "days_away": 7
+            }
+          ]
+        },
+        "lunar": {
+          "phase": "waxing gibbous",
+          "illumination": 0.744,
+          "days_into_cycle": 9.78
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "719.1400",
+          "change": "22.9900",
+          "change_percent": "3.3024%",
+          "direction": "up"
+        },
+        "music": {
+          "bands": [
+            "Tobin Sprout",
+            "Radiohead",
+            "Guided by Voices"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck - Yahoo Finance",
+              "source": "Yahoo Entertainment",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+            },
+            {
+              "title": "Nuggets trade Aaron Gordon and picks to Clippers for three players - NBA.com",
+              "source": "Heat.com",
+              "url": "https://www.nba.com/news/nuggets-clippers-aaron-gordon-trade"
+            },
+            {
+              "title": "US House rejects $1.15 trillion defence bill for third time - Al Jazeera",
+              "source": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time"
+            },
+            {
+              "title": "APOD: 2026 December 17 - Geminids Between Winter Walnut Trees - NASA Science (.gov)",
+              "source": "NASA",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+            },
+            {
+              "title": "Second ‘Narnia’ Trailer Sparks Backlash Over Meryl Streep’s Aslan - The Hollywood Reporter",
+              "source": "Hollywood Reporter",
+              "url": "http://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990/"
+            }
+          ]
+        },
+        "quote": {
+          "text": "I am not what happened to me, I am what I choose to become.",
+          "author": "Carl Jung"
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 18,
+          "day_of_year": 352,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "How to lose a streak of loyal users",
+              "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
+              "source": "uxdesign.cc",
+              "description": "What Duolingo reveals about the seductive promise of doing more with AI."
+            },
+            {
+              "title": "26 lists that explain 2026",
+              "url": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html",
+              "source": "nytimes.com",
+              "description": "NYTimes has gathered columnists, contributors and friends to give them their own takes on the year in list form."
+            },
+            {
+              "title": "Yesterpedia",
+              "url": "https://yesterpedia.puntofisso.net/",
+              "source": "yesterpedia.puntofisso.net",
+              "description": "A daily puzzle: what were yesterday’s most-read articles on English Wikipedia? Pick the top five, in order."
+            },
+            {
+              "title": "Nospeaker",
+              "url": "https://github.com/os6/nospeaker",
+              "source": "github.com",
+              "description": "Make your macbook’s trackpad talk using its haptic motor."
+            },
+            {
+              "title": "Does accessibility reduce the cost of AI?",
+              "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+              "source": "karlgroves.com",
+              "description": "Accessibility as a cost saving for AI sounds like a win. The numbers behind the claim tell a shakier story."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": "2026-12-18T00:00Z",
+              "result": "win",
+              "score": "4-1"
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:29",
+          "sunset": "16:45",
+          "daylight_hours": 9.3
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Clear",
+          "temp_f": 30.9,
+          "temp_c": -0.6,
+          "humidity": 86,
+          "wind_mph": 2.9,
+          "wind_dir": "W",
+          "feels_like_f": 25
+        },
+        "date": "2026-12-18"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-18T11:16:18.402Z"
+    },
+    {
+      "name": "one-designer",
+      "phase": 1,
+      "input": {
+        "revisions": 1
+      },
+      "output": {
+        "hero_copy": "Doug March",
+        "composition": {
+          "columns": "two-asymmetric",
+          "axis": "vertical",
+          "symmetry": "right-weighted",
+          "hero_zone": "upper-left",
+          "density": "measured",
+          "rhythm": "interrupted",
+          "shell_posture": "folded-into-hero",
+          "field_ratio": "field-dominant",
+          "collapse": "reorder",
+          "hero_object": "statement"
+        },
+        "chassisId": "dm-serif-public",
+        "specLength": 3683,
+        "mockupLength": 16714,
+        "problems": "Doug's fixed statement contains an em dash (\"design and engineering — not as a generalist\"), but the copy check rejects every em dash on the built site. The mockup carries the statement whole as instructed, so the copy check may flag it unless that string is exempt.\n\nThe previous pass failed because the mark sat directly above the h1, which read as a wordmark under a mark-only lockup. The mark now sits alone at the top-right of the ticket, across from the date line, and the h1 is sized to its own text width so the name is not under the mark.",
+        "form": {
+          "name": "a strip of admission tickets",
+          "idea": "The name, role, statement and links are printed on one admit-one ticket with last night's 4–1 on its tear-off stub, and each project is its own numbered ticket in a perforated strip, year on the stub and title on the body."
+        }
+      },
+      "durationMs": 887366,
+      "timestamp": "2026-12-18T11:31:05.780Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 3739,
+        "briefLength": 6224,
+        "mockupLength": 16714
+      },
+      "output": {
+        "files": [
+          "app/components/generated/styles.tsx",
+          "app/components/generated/text.tsx",
+          "app/components/generated/order.tsx",
+          "app/components/generated/Stub.tsx",
+          "app/components/generated/TicketTop.tsx",
+          "app/components/generated/Gates.tsx",
+          "app/components/generated/TornEdge.tsx",
+          "app/components/generated/StripHead.tsx",
+          "app/components/generated/HomeStub.tsx",
+          "app/components/generated/HomeTicket.tsx",
+          "app/components/generated/HomeStrip.tsx",
+          "app/components/generated/InteriorTicket.tsx",
+          "app/components/generated/AboutFacts.tsx",
+          "app/components/generated/Capabilities.tsx",
+          "app/components/generated/AboutTicket.tsx",
+          "app/components/generated/TimelineStrip.tsx",
+          "app/components/generated/ProjectTicket.tsx",
+          "app/components/generated/NarrativeSection.tsx",
+          "app/components/generated/ClientRow.tsx",
+          "app/components/generated/ProjectLinks.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ProjectGates.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/Layout.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 392689,
+      "timestamp": "2026-12-18T11:37:38.591Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutFacts.tsx",
+          "app/components/generated/AboutTicket.tsx",
+          "app/components/generated/Capabilities.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientRow.tsx",
+          "app/components/generated/Gates.tsx",
+          "app/components/generated/HomeStrip.tsx",
+          "app/components/generated/HomeStub.tsx",
+          "app/components/generated/HomeTicket.tsx",
+          "app/components/generated/InteriorTicket.tsx",
+          "app/components/generated/NarrativeSection.tsx",
+          "app/components/generated/ProjectGates.tsx",
+          "app/components/generated/ProjectLinks.tsx",
+          "app/components/generated/ProjectTicket.tsx",
+          "app/components/generated/StripHead.tsx",
+          "app/components/generated/Stub.tsx",
+          "app/components/generated/TicketTop.tsx",
+          "app/components/generated/TimelineStrip.tsx",
+          "app/components/generated/TornEdge.tsx",
+          "app/components/generated/order.tsx",
+          "app/components/generated/styles.tsx",
+          "app/components/generated/text.tsx"
+        ],
+        "removed": [
+          "app/components/generated/CapabilitiesSection.tsx",
+          "app/components/generated/Caption.tsx",
+          "app/components/generated/CaseClients.tsx",
+          "app/components/generated/CaseMeta.tsx",
+          "app/components/generated/CaseNarrative.tsx",
+          "app/components/generated/CaseStack.tsx",
+          "app/components/generated/ChapterCards.tsx",
+          "app/components/generated/ChapterGrid.tsx",
+          "app/components/generated/ClosingPlayer.tsx",
+          "app/components/generated/Controls.tsx",
+          "app/components/generated/HeroFrame.tsx",
+          "app/components/generated/HomePlayer.tsx",
+          "app/components/generated/InteriorHead.tsx",
+          "app/components/generated/RecordSection.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/StatPanel.tsx",
+          "app/components/generated/TimelineSection.tsx",
+          "app/components/generated/Track.tsx",
+          "app/components/generated/chapters.tsx"
+        ]
+      },
+      "durationMs": 9,
+      "timestamp": "2026-12-18T11:37:38.600Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-18T11:37:51.461Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 234,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneFri 18 Dec 2026 · Aldie, VA · 31°F clearD...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneFri 18 Dec 2026 · Aldie, VA · 31°F clearD...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneFri 18 Dec 2026 · Aldie, VA · 31°F clearD...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneFri 18 Dec 2026 · Aldie, VA · 31°F clearD...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneFri 18 Dec 2026 · Aldie, VA · 31°F clearD...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperAbo...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperAbo...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneFri 18 Dec 2026 · Aldie, VA · 31°F clearD...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/about",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperAbo...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/about",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperAbo...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperAbo...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperAbo...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/elements",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/elements",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/elements",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/elements",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/elements",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperSpa...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"RoleFounderTimeline2018 — PresentProblemIndependen...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/elements",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperSpa...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"RoleFounderTimeline2018 — PresentProblemIndependen...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperSpa...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"RoleFounderTimeline2018 — PresentProblemIndependen...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousTwittertale →Gate B, nextFishStick...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperSpa...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"RoleFounderTimeline2018 — PresentProblemIndependen...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousTwittertale →Gate B, nextFishStick...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperSpa...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"RoleFounderTimeline2018 — PresentProblemIndependen...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousTwittertale →Gate B, nextFishStick...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperFis...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemKids st...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperFis...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemKids st...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperSpa...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"RoleFounderTimeline2018 — PresentProblemIndependen...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousTwittertale →Gate B, nextFishStick...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperFis...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemKids st...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousSpaceman →Gate B, next15th Club →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperFis...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemKids st...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousSpaceman →Gate B, next15th Club →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperFis...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemKids st...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousSpaceman →Gate B, next15th Club →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & Developer15t...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemGolf is...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperFis...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemKids st...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousSpaceman →Gate B, next15th Club →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & Developer15t...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemGolf is...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & Developer15t...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemGolf is...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousFishSticks →Gate B, nextdougmar.ch...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & Developer15t...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemGolf is...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousFishSticks →Gate B, nextdougmar.ch...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & Developer15t...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemGolf is...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousFishSticks →Gate B, nextdougmar.ch...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 52px wider than the 360px viewport (scrollWidth 412)"
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & Developerdou...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Gate A, previous15th Club →Gate B, nextTeeTurn →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & Developer15t...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"RoleFounder & BuilderTimelineOngoingProblemGolf is...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousFishSticks →Gate B, nextdougmar.ch...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 52px wider than the 360px viewport (scrollWidth 412)"
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & Developerdou...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Gate A, previous15th Club →Gate B, nextTeeTurn →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & Developerdou...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previous15th Club →Gate B, nextTeeTurn →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & Developerdou...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previous15th Club →Gate B, nextTeeTurn →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & Developerdou...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previous15th Club →Gate B, nextTeeTurn →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTee...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"The experimentA mobile-first cross-platform golf a...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & Developerdou...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previous15th Club →Gate B, nextTeeTurn →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTee...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"The experimentA mobile-first cross-platform golf a...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTee...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"The experimentA mobile-first cross-platform golf a...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousdougmar.ch →Gate B, nextPolitweets...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTee...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"The experimentA mobile-first cross-platform golf a...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousdougmar.ch →Gate B, nextPolitweets...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTee...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"The experimentA mobile-first cross-platform golf a...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousdougmar.ch →Gate B, nextPolitweets...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperPol...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"The experimentBuilt over a weekend with the Charac...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperPol...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"The experimentBuilt over a weekend with the Charac...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTee...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"The experimentA mobile-first cross-platform golf a...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousdougmar.ch →Gate B, nextPolitweets...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperPol...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"The experimentBuilt over a weekend with the Charac...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousTeeTurn →Gate B, nextTwittertale →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperPol...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"The experimentBuilt over a weekend with the Charac...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousTeeTurn →Gate B, nextTwittertale →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperPol...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"The experimentBuilt over a weekend with the Charac...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousTeeTurn →Gate B, nextTwittertale →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTwi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"The experimentOne of the earliest experiments usin...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperPol...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"The experimentBuilt over a weekend with the Charac...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousTeeTurn →Gate B, nextTwittertale →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 40px wider than the 360px viewport (scrollWidth 400)"
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > footer.w_100%.max-w_1440px.mx_auto.pt_28px> is cut off: its right edge lands at 400px, 40px past the 360px viewport, severing \"Doug Marchhello@dougmar.chWorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTwi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 384px, 24px past the 360px viewport, severing \"The experimentOne of the earliest experiments usin...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTwi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"The experimentOne of the earliest experiments usin...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousPolitweets →Gate B, nextSpaceman →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 64px wider than the 820px viewport (scrollWidth 884)"
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTwi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"The experimentOne of the earliest experiments usin...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 884px, 64px past the 820px viewport, severing \"Gate A, previousPolitweets →Gate B, nextSpaceman →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTwi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"The experimentOne of the earliest experiments usin...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousPolitweets →Gate B, nextSpaceman →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 96px wider than the 1440px viewport (scrollWidth 1536)"
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Admit oneDoug MarchProduct Designer & DeveloperTwi...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"The experimentOne of the earliest experiments usin...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.bg_bg.c_text.ff_body.min-h_100vh > main.flex_1.min-w_0 > div.px_12px.md:px_32px.xl:px_48px.max-w_1440px> is cut off: its right edge lands at 1536px, 96px past the 1440px viewport, severing \"Gate A, previousPolitweets →Gate B, nextSpaceman →...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'spaceman' moved from (449, 797) in the mockup to (489, 913) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'fishsticks' moved from (442, 927) in the mockup to (482, 1043) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'2018' moved from (133, 813) in the mockup to (173, 929) in the build; crossed the fold"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 43417,
+      "timestamp": "2026-12-18T11:38:34.902Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5 — react-engineer: On every page (/, /about, /work, /experiments, every case study) at every viewport (360, 820, 1440), the document is consistently wider than the viewport by 40–96px and `overflow:hidden` silently severs real content rather than scrolling it. At 1440 this clips the right edge of the ticket header row (\"Admit one / Fri 18 Dec 2026 · Aldie, VA · 31°F clear\") and the footer (\"Doug March / hello@dougmar.ch / Work / About\") on literally e"
+      },
+      "durationMs": 82902,
+      "timestamp": "2026-12-18T11:39:57.806Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutFacts.tsx",
+          "app/components/generated/AboutTicket.tsx",
+          "app/components/generated/Capabilities.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientRow.tsx",
+          "app/components/generated/Gates.tsx",
+          "app/components/generated/HomeStrip.tsx",
+          "app/components/generated/HomeStub.tsx",
+          "app/components/generated/HomeTicket.tsx",
+          "app/components/generated/InteriorTicket.tsx",
+          "app/components/generated/NarrativeSection.tsx",
+          "app/components/generated/ProjectGates.tsx",
+          "app/components/generated/ProjectLinks.tsx",
+          "app/components/generated/ProjectTicket.tsx",
+          "app/components/generated/StripHead.tsx",
+          "app/components/generated/Stub.tsx",
+          "app/components/generated/TicketTop.tsx",
+          "app/components/generated/TimelineStrip.tsx",
+          "app/components/generated/TornEdge.tsx",
+          "app/components/generated/order.tsx",
+          "app/components/generated/styles.tsx",
+          "app/components/generated/text.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 4,
+      "timestamp": "2026-12-18T11:40:14.159Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 204,
+        "feedback": "**Issues:**\n- Section 5 — react-engineer: On every page (/, /about, /work, /experiments, every case study) at every viewport (360, 820, 1440), the document is consistently wider than the viewport by 40–96px and `overflow:hidden` silently severs real content rather than scrolling it. At 1440 this clips the right edge of the ticket header row (\"Admit one / Fri 18 Dec 2026 · Aldie, VA · 31°F clear\") and the footer (\"Doug March / hello@dougmar.ch / Work / About\") on literally every route measured. T"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 3,
+        "written": 3,
+        "deleted": 0,
+        "merged": 28
+      },
+      "durationMs": 26876,
+      "timestamp": "2026-12-18T11:40:24.683Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 46,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<a.d_grid.min-h_96px.xl:min-h_128px > span.min-w_0.py_14px.md:py_20px.xl:py_22px > span.ff_display.fs_36px.md:fs_48px.xl:fs_72px> holds text wider than its own box: \"dougmar.ch...\" needs 186px and the box is 180px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<a.d_grid.min-h_96px.xl:min-h_128px > span.min-w_0.py_14px.md:py_20px.xl:py_22px > span.ff_display.fs_36px.md:fs_48px.xl:fs_72px> holds text wider than its own box: \"dougmar.ch...\" needs 186px and the box is 180px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 3px wider than the 360px viewport (scrollWidth 363)"
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Spaceman...\" needs 331px and the box is 296px, so 35px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"Twittertale →...\" needs 140px and the box is 136px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"FishSticks →...\" needs 124px and the box is 121px, so 3px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 3px wider than the 360px viewport (scrollWidth 363)"
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Spaceman...\" needs 331px and the box is 296px, so 35px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"Twittertale →...\" needs 140px and the box is 136px, so 4px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"FishSticks →...\" needs 124px and the box is 121px, so 3px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Spaceman...\" needs 495px and the box is 436px, so 59px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Spaceman...\" needs 495px and the box is 436px, so 59px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"FishSticks...\" needs 319px and the box is 296px, so 23px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"FishSticks...\" needs 319px and the box is 296px, so 23px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"FishSticks...\" needs 486px and the box is 436px, so 50px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"FishSticks...\" needs 486px and the box is 436px, so 50px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"dougmar.ch →...\" needs 146px and the box is 121px, so 25px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"dougmar.ch →...\" needs 146px and the box is 121px, so 25px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 52px wider than the 360px viewport (scrollWidth 412)"
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"dougmar.ch...\" needs 380px and the box is 296px, so 84px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 52px wider than the 360px viewport (scrollWidth 412)"
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"dougmar.ch...\" needs 380px and the box is 296px, so 84px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"dougmar.ch...\" needs 574px and the box is 436px, so 138px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"dougmar.ch...\" needs 574px and the box is 436px, so 138px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"dougmar.ch →...\" needs 146px and the box is 136px, so 10px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"Politweets →...\" needs 127px and the box is 121px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"dougmar.ch →...\" needs 146px and the box is 136px, so 10px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"Politweets →...\" needs 127px and the box is 121px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 4px wider than the 360px viewport (scrollWidth 364)"
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Politweets...\" needs 332px and the box is 296px, so 36px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"Twittertale →...\" needs 140px and the box is 121px, so 19px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 4px wider than the 360px viewport (scrollWidth 364)"
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Politweets...\" needs 332px and the box is 296px, so 36px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"Twittertale →...\" needs 140px and the box is 121px, so 19px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Politweets...\" needs 501px and the box is 436px, so 65px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Politweets...\" needs 501px and the box is 436px, so 65px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 33px wider than the 360px viewport (scrollWidth 393)"
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Twittertale...\" needs 361px and the box is 296px, so 65px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"Spaceman →...\" needs 129px and the box is 121px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 33px wider than the 360px viewport (scrollWidth 393)"
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Twittertale...\" needs 361px and the box is 296px, so 65px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<nav.d_grid.bd-t-w_2px.border-top-style_solid.bd-t-c_fieldInk > a.d_flex.flex-d_column.jc_space-between.min-h_64px > span.ff_display.fs_28px.xl:fs_40px.lh_1> holds text wider than its own box: \"Spaceman →...\" needs 129px and the box is 121px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Twittertale...\" needs 542px and the box is 436px, so 106px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<article.pos_relative.d_grid.c_fieldInk > div.bg_field.c_fieldInk.pos_relative.min-w_0 > h1.ff_display.textStyle_5xl.fw_normal.c_fieldInk> holds text wider than its own box: \"Twittertale...\" needs 542px and the box is 436px, so 106px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/og",
+            "viewport": "og",
+            "width": 1200,
+            "scheme": "light",
+            "kind": "og-fit",
+            "severity": "error",
+            "detail": "og: <span> line 1 'Product Designer & Developer' ends 26px from the card's bottom edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text."
+          },
+          {
+            "surface": "/og",
+            "viewport": "og",
+            "width": 1200,
+            "scheme": "light",
+            "kind": "og-fit",
+            "severity": "error",
+            "detail": "og: <span> line 1 '4–1' ends 28px from the card's bottom edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'spaceman' moved from (449, 797) in the mockup to (489, 913) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'fishsticks' moved from (442, 927) in the mockup to (482, 1043) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'2018' moved from (133, 813) in the mockup to (173, 929) in the build; crossed the fold"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 42983,
+      "timestamp": "2026-12-18T11:41:07.666Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutFacts.tsx",
+          "app/components/generated/AboutTicket.tsx",
+          "app/components/generated/Capabilities.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientRow.tsx",
+          "app/components/generated/Gates.tsx",
+          "app/components/generated/HomeStrip.tsx",
+          "app/components/generated/HomeStub.tsx",
+          "app/components/generated/HomeTicket.tsx",
+          "app/components/generated/InteriorTicket.tsx",
+          "app/components/generated/NarrativeSection.tsx",
+          "app/components/generated/ProjectGates.tsx",
+          "app/components/generated/ProjectLinks.tsx",
+          "app/components/generated/ProjectTicket.tsx",
+          "app/components/generated/StripHead.tsx",
+          "app/components/generated/Stub.tsx",
+          "app/components/generated/TicketTop.tsx",
+          "app/components/generated/TimelineStrip.tsx",
+          "app/components/generated/TornEdge.tsx",
+          "app/components/generated/order.tsx",
+          "app/components/generated/styles.tsx",
+          "app/components/generated/text.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 2,
+      "timestamp": "2026-12-18T11:42:21.780Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 2,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 204,
+        "feedback": "## Measured layout faults\n\nThese are measurements taken from the live render, not observations from the images below.\nThey are exact. Do not re-litigate them against the screenshots, and do not count one fault\ntwice because it appears at more than one viewport.\n\n- [error] / at 360px (both schemes): <a.d_grid.min-h_96px.xl:min-h_128px > span.min-w_0.py_14px.md:py_20px.xl:py_22px > span.ff_display.fs_36px.md:fs_48px.xl:fs_72px> holds text wider than its own box: \"dougmar.ch...\" needs 186px and the"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 4,
+        "written": 4,
+        "deleted": 0,
+        "merged": 28
+      },
+      "durationMs": 84732,
+      "timestamp": "2026-12-18T11:42:32.404Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 3
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 3,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'spaceman' moved from (449, 797) in the mockup to (489, 913) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'fishsticks' moved from (442, 927) in the mockup to (482, 1043) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'2018' moved from (133, 813) in the mockup to (173, 929) in the build; crossed the fold"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 43041,
+      "timestamp": "2026-12-18T11:43:15.445Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 6 — react-engineer: On the `/work/spaceman` case study (desktop filmstrip, fold 1 of 3 and fold 2 of 3), the masthead and ticket header are full-width, but the body copy under \"Problem,\" \"Approach,\" and the first half of fold 2 (\"The work spans...,\" \"Outcome\" paragraph) sits in a left column occupying roughly 60–65% of the 1440 viewport, leaving a plain, textureless plum rail empty down the right side of those folds. This repeats across two consecutive",
+        "channel": "sdk-vision"
+      },
+      "durationMs": 184291,
+      "timestamp": "2026-12-18T11:46:19.741Z"
+    }
+  ]
+}

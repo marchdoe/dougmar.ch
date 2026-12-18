@@ -1,21 +1,16 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { CapabilitiesSection } from '../components/generated/CapabilitiesSection'
-import { ClosingPlayer } from '../components/generated/ClosingPlayer'
-import { InteriorHead } from '../components/generated/InteriorHead'
-import { RecordSection } from '../components/generated/RecordSection'
-import { TimelineSection } from '../components/generated/TimelineSection'
-import { identity } from '../content/about'
+import { cx } from '../../styled-system/css'
+import { AboutTicket } from '../components/generated/AboutTicket'
+import { shell, shellFoot, shellTop } from '../components/generated/styles'
+import { TimelineStrip } from '../components/generated/TimelineStrip'
 
 export const Route = createFileRoute('/about')({ component: AboutPage })
 
 function AboutPage() {
   return (
-    <>
-      <InteriorHead title="Doug March" strip={identity.role} statement={identity.statement} />
-      <TimelineSection />
-      <CapabilitiesSection />
-      <RecordSection />
-      <ClosingPlayer />
-    </>
+    <div className={cx(shell, shellTop, shellFoot)}>
+      <AboutTicket />
+      <TimelineStrip />
+    </div>
   )
 }

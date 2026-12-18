@@ -1,9 +1,55 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { css } from '../../styled-system/css'
+import { css, cx } from '../../styled-system/css'
 import { BrandLockup } from '../components/BrandLockup'
+import { lbl } from '../components/generated/styles'
 import { identity } from '../content/about'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
+
+function OgStub() {
+  return (
+    <div
+      className={css({
+        boxSizing: 'border-box',
+        minHeight: '0',
+        borderLeftWidth: '2px',
+        borderLeftStyle: 'dashed',
+        borderLeftColor: 'fieldBorder',
+        paddingBlock: '40px',
+        paddingInline: '32px',
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+      })}
+    >
+      <span className={cx(lbl, css({ color: 'fieldInkMuted' }))}>Thu 17 Dec, Final, NHL</span>
+      <span className={css({ display: 'flex', flexDirection: 'column', gap: '4px' })}>
+        <span
+          className={css({
+            fontFamily: 'display',
+            fontSize: '28px',
+            lineHeight: '1',
+            color: 'fieldInk',
+          })}
+        >
+          Red Wings
+        </span>
+        <span className={cx(lbl, css({ color: 'accentAlt' }))}>Win</span>
+        <span
+          className={css({
+            fontFamily: 'display',
+            fontSize: '88px',
+            lineHeight: '0.9',
+            color: 'accentAlt',
+            marginTop: '8px',
+          })}
+        >
+          4–1
+        </span>
+      </span>
+    </div>
+  )
+}
 
 function OgCard() {
   return (
@@ -20,74 +66,67 @@ function OgCard() {
     >
       <div
         className={css({
-          position: 'relative',
+          boxSizing: 'border-box',
           width: '1200px',
           height: '630px',
           flex: 'none',
           bg: 'bg',
-          color: 'text',
+          padding: '48px',
         })}
       >
-        <div className={css({ position: 'absolute', top: '72px', right: '80px' })}>
-          <BrandLockup variant="mark-only-md" mode="original" />
-        </div>
         <div
           className={css({
-            position: 'absolute',
-            left: '72px',
-            right: '72px',
-            bottom: '72px',
-            display: 'flex',
-            flexDirection: 'column',
-            alignItems: 'flex-start',
+            boxSizing: 'border-box',
+            height: '100%',
+            bg: 'field',
+            color: 'fieldInk',
+            display: 'grid',
+            gridTemplateColumns: 'minmax(0, 1fr) 280px',
+            gridTemplateRows: 'minmax(0, 1fr)',
           })}
         >
-          <h1
-            className={css({
-              display: 'inline-block',
-              bg: 'field',
-              color: 'fieldInk',
-              fontFamily: 'display',
-              fontStyle: 'italic',
-              fontWeight: 'bold',
-              textTransform: 'uppercase',
-              fontSize: '120px',
-              lineHeight: '0.92',
-              letterSpacing: '-0.015em',
-              borderLeft: '10px solid',
-              borderLeftColor: 'accent',
-              paddingTop: '18px',
-              paddingBottom: '12px',
-              paddingLeft: '36px',
-              paddingRight: '40px',
-            })}
-          >
-            Doug March
-          </h1>
           <div
             className={css({
-              bg: 'surface',
-              color: 'text',
-              marginLeft: '10px',
-              fontSize: '22px',
-              fontWeight: 'bold',
-              letterSpacing: '0.09em',
-              textTransform: 'uppercase',
-              paddingBlock: '12px',
-              paddingInline: '36px',
-              lineHeight: '1.3',
+              boxSizing: 'border-box',
+              minHeight: '0',
+              paddingTop: '36px',
+              paddingBottom: '40px',
+              paddingInline: '44px',
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'space-between',
             })}
           >
-            {identity.role}
+            <div
+              className={css({
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'flex-start',
+                gap: '16px',
+              })}
+            >
+              <span className={cx(lbl, css({ color: 'accentAlt' }))}>Admit one</span>
+              <BrandLockup variant="mark-only-md" mode="original" />
+            </div>
+            <h1
+              className={css({
+                fontFamily: 'display',
+                fontWeight: 'normal',
+                fontSize: '104px',
+                lineHeight: '0.9',
+                letterSpacing: '-0.015em',
+                color: 'fieldInk',
+                width: 'fit-content',
+                maxWidth: '100%',
+              })}
+            >
+              {identity.name}
+            </h1>
+            <span className={cx(lbl, css({ color: 'accentAlt', fontSize: '16px' }))}>
+              {identity.role}
+            </span>
           </div>
-          <div
-            className={css({
-              alignSelf: 'stretch',
-              height: '6px',
-              bg: 'accent',
-              marginTop: '40px',
-            })}
-          />
+          <OgStub />
         </div>
       </div>
     </div>

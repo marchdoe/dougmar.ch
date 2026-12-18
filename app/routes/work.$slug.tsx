@@ -1,35 +1,55 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { CaseStudy } from '../components/generated/CaseStudy'
-import { type ProjectRecord, chapterNumber } from '../components/generated/chapters'
-import { ClosingPlayer } from '../components/generated/ClosingPlayer'
-import { InteriorHead } from '../components/generated/InteriorHead'
+import { css, cx } from '../../styled-system/css'
 import { WhitePaper } from '../components/WhitePaper'
-import { projects } from '../content/projects'
+import { CaseStudy } from '../components/generated/CaseStudy'
+import { ticketList } from '../components/generated/order'
+import { ProjectGates } from '../components/generated/ProjectGates'
+import { ProjectTicket } from '../components/generated/ProjectTicket'
+import { shell, shellFoot, shellTop } from '../components/generated/styles'
 
-export const Route = createFileRoute('/work/$slug')({ component: WorkPage })
+export const Route = createFileRoute('/work/$slug')({ component: CaseStudyPage })
 
-function WorkPage() {
-  const { slug } = Route.useParams()
-  const project = projects.find((p) => p.slug === slug)
-  return project ? <ProjectPage project={project} /> : <MissingPage />
-}
-
-function ProjectPage({ project }: { project: ProjectRecord }) {
-  const strip = [String(project.type), String(project.year)].filter(Boolean).join(' · ')
+function NotFound() {
   return (
-    <>
-      <InteriorHead title={project.title} strip={strip} chapter={chapterNumber(project.slug)} />
-      {project.slug === 'dougmar-ch' ? <WhitePaper /> : <CaseStudy project={project} />}
-      <ClosingPlayer />
-    </>
+    <div className={cx(shell, shellTop, shellFoot)}>
+      <h1 className={css({ fontFamily: 'display', textStyle: '4xl', color: 'text' })}>
+        No ticket here
+      </h1>
+      <a
+        href="/work"
+        className={css({
+          display: 'inline-flex',
+          minHeight: '44px',
+          alignItems: 'center',
+          color: 'accent',
+        })}
+      >
+        See all work →
+      </a>
+    </div>
   )
 }
 
-function MissingPage() {
+function CaseStudyPage() {
+  const { slug } = Route.useParams()
+  const index = ticketList.findIndex((p) => p.slug === slug)
+  const project = ticketList[index]
+  if (!project) return <NotFound />
   return (
     <>
-      <InteriorHead title="Not found" strip="No chapter at this address" />
-      <ClosingPlayer />
+      <div className={cx(shell, shellTop)}>
+        <ProjectTicket project={project} n={index + 1} />
+      </div>
+      {project.slug === 'dougmar-ch' ? (
+        <WhitePaper />
+      ) : (
+        <div className={shell}>
+          <CaseStudy project={project} />
+        </div>
+      )}
+      <div className={cx(shell, shellFoot)}>
+        <ProjectGates index={index} />
+      </div>
     </>
   )
 }

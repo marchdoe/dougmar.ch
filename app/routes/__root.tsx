@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-12-17'
-const PREV_DATE: string | null = '2026-12-16'
-const ARCHIVE_COUNT = 222
+const DESIGN_DATE = '2026-12-18'
+const PREV_DATE: string | null = '2026-12-17'
+const ARCHIVE_COUNT = 223
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -79,23 +79,23 @@ export const Route = createRootRoute({
       {
         property: 'og:description',
         content:
-          'The morning after a 108–120 Pistons loss, the words as a paused broadcast on throwback teal: the name in the lower third, the statement as closed captions, and seven projects as chapter markers on a scrub bar drawn to scale.',
+          "After the Red Wings' 4–1 win, Doug's name, statement and links are printed on a cream admit-one ticket with the score on a torn stub, and his seven projects follow as a perforated strip of numbered tickets on a plum ground.",
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-17.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-18.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
       { property: 'og:type', content: 'website' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: 'Doug March' },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-17.png' },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-18.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Libre+Franklin:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital,wght@0,400;1,400&family=Public+Sans:wght@400;500;700&display=swap',
       },
     ],
     scripts: [{ children: THEME_INIT_SCRIPT }],
@@ -315,7 +315,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 222 designs
+            Archive · 223 designs
           </a>
         )}
         <ScrollRestoration />

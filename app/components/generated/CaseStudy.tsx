@@ -1,33 +1,40 @@
 import { css } from '../../../styled-system/css'
-import type { ProjectRecord } from './chapters'
-import { CaseClients } from './CaseClients'
-import { CaseMeta } from './CaseMeta'
-import { CaseNarrative } from './CaseNarrative'
-import { CaseLinks, CaseStack } from './CaseStack'
+import { ClientRow } from './ClientRow'
+import { NarrativeSection } from './NarrativeSection'
+import type { ticketList } from './order'
+import { ProjectLinks, ProjectMeta } from './ProjectLinks'
 
-export function CaseStudy({ project }: { project: ProjectRecord }) {
+type Project = (typeof ticketList)[number]
+
+export function CaseStudy({ project }: { project: Project }) {
+  const sections =
+    project.depth === 'full'
+      ? [
+          { label: 'Problem', text: project.problem ?? '' },
+          { label: 'Approach', text: project.approach ?? '' },
+          { label: 'Outcome', text: project.outcome ?? '' },
+        ]
+      : [{ label: 'The experiment', text: project.description ?? '' }]
   return (
-    <section
+    <div
       className={css({
-        bg: 'bg',
-        color: 'text',
-        display: 'grid',
-        gridTemplateColumns: {
-          base: 'minmax(0, 1fr)',
-          md: '280px minmax(0, 1fr)',
-          lg: '300px minmax(0, 1fr)',
-        },
-        columnGap: { md: '32px', lg: '48px' },
-        rowGap: '24px',
-        paddingInline: { base: '16px', md: '32px', xl: '56px' },
-        paddingBottom: { base: '48px', md: '72px' },
+        bg: 'field',
+        color: 'fieldInk',
+        borderTopWidth: '2px',
+        borderTopStyle: 'dashed',
+        borderTopColor: 'fieldBorder',
+        paddingInline: { base: '20px', md: '40px', xl: '56px' },
+        paddingBottom: '40px',
       })}
     >
-      <CaseMeta project={project} />
-      <CaseNarrative project={project} />
-      <CaseClients clients={project.clients ?? []} />
-      <CaseStack stack={project.stack ?? []} />
-      <CaseLinks project={project} />
-    </section>
+      <ProjectMeta project={project} />
+      {sections
+        .filter((section) => section.text)
+        .map((section) => (
+          <NarrativeSection key={section.label} label={section.label} text={section.text} />
+        ))}
+      <ClientRow project={project} />
+      <ProjectLinks project={project} />
+    </div>
   )
 }

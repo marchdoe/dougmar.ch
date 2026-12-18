@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react'
 import { css } from '../../styled-system/css'
-import { SiteFooter } from './generated/SiteFooter'
 import { Sidebar } from './Sidebar'
 
 export function Layout({ children }: { children: ReactNode }) {
@@ -13,11 +12,12 @@ export function Layout({ children }: { children: ReactNode }) {
         minHeight: '100vh',
         display: 'flex',
         flexDirection: 'column',
+        maxWidth: '100%',
+        '& *, & *::before, & *::after': { boxSizing: 'border-box' },
       })}
     >
-      <Sidebar />
       <main className={css({ flex: '1', minWidth: '0' })}>{children}</main>
-      <SiteFooter />
+      <Sidebar />
     </div>
   )
 }
