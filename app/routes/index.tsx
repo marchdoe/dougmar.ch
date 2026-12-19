@@ -1,19 +1,15 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { cx } from '../../styled-system/css'
 import { SiteCallout } from '../components/SiteCallout'
-import { HomeStrip } from '../components/generated/HomeStrip'
-import { HomeTicket } from '../components/generated/HomeTicket'
-import { shell, shellFoot, shellTop } from '../components/generated/styles'
+import { SideA } from '../components/generated/SideA'
+import { SideB } from '../components/generated/SideB'
 
 export const Route = createFileRoute('/')({ component: HomePage })
 
 function HomePage() {
   return (
     <>
-      <div className={cx(shell, shellTop, shellFoot)}>
-        <HomeTicket />
-        <HomeStrip />
-      </div>
+      <SideA />
+      <SideB />
       <SiteCallout />
     </>
   )

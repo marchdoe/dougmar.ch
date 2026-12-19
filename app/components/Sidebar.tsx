@@ -1,60 +1,63 @@
 import { css } from '../../styled-system/css'
 import { identity } from '../content/about'
+import { DOT } from './generated/cap'
 
-const linkClass = css({
-  minHeight: '44px',
-  minWidth: '44px',
-  paddingInline: '2px',
+const footLink = css({
   display: 'inline-flex',
   alignItems: 'center',
-  color: 'textMuted',
-  overflowWrap: 'anywhere',
-  _hover: { color: 'text' },
+  justifyContent: 'center',
+  minHeight: '44px',
+  minWidth: '44px',
+  paddingInline: '4px',
+  fontSize: '16px',
+  fontWeight: '600',
+  _hover: { color: 'accentAlt' },
 })
 
 export function Sidebar() {
   return (
     <footer
       className={css({
-        boxSizing: 'border-box',
-        width: '100%',
-        maxWidth: '1440px',
-        marginInline: 'auto',
-        paddingTop: '28px',
-        paddingBottom: { base: '36px', md: '40px' },
-        paddingInline: { base: '20px', md: '32px', xl: '48px' },
+        bg: 'field',
+        color: 'fieldInk',
+        paddingInline: { base: '16px', md: '32px', xl: '64px' },
+        paddingTop: { base: '24px', xl: '28px' },
+        paddingBottom: { base: '32px', md: '24px', xl: '28px' },
         display: 'flex',
         flexWrap: 'wrap',
-        rowGap: '6px',
-        columnGap: '28px',
+        justifyContent: 'space-between',
         alignItems: 'center',
-        color: 'textMuted',
-        fontSize: '14px',
-        borderTopWidth: '1px',
-        borderTopStyle: 'solid',
-        borderTopColor: 'border',
+        rowGap: '8px',
+        columnGap: '16px',
       })}
     >
-      <span
+      <div
         className={css({
-          fontFamily: 'display',
-          fontSize: '22px',
-          color: 'text',
-          marginRight: 'auto',
-          width: { base: '100%', md: 'auto' },
+          fontFamily: 'body',
+          fontSize: '13px',
+          fontWeight: '700',
+          letterSpacing: '0.09em',
+          textTransform: 'uppercase',
+          lineHeight: '1.3',
+          color: 'fieldInkMuted',
         })}
       >
-        {identity.name}
-      </span>
-      <a href={`mailto:${identity.email}`} className={linkClass}>
-        {identity.email}
-      </a>
-      <a href="/work" className={linkClass}>
-        Work
-      </a>
-      <a href="/about" className={linkClass}>
-        About
-      </a>
+        {`${identity.name}${DOT}${identity.role}${DOT}Ashburn,\u00A0Virginia`}
+      </div>
+      <nav
+        aria-label="Footer"
+        className={css({ display: 'flex', flexWrap: 'wrap', columnGap: '16px' })}
+      >
+        <a href={`mailto:${identity.email}`} className={footLink}>
+          {identity.email}
+        </a>
+        <a href="/work" className={footLink}>
+          Work
+        </a>
+        <a href="/about" className={footLink}>
+          About
+        </a>
+      </nav>
     </footer>
   )
 }

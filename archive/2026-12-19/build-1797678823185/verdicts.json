@@ -1,0 +1,53 @@
+[
+  {
+    "critic": "mockup-precheck",
+    "round": 0,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1797677622098
+  },
+  {
+    "critic": "surface-gate",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "/ @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/ @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/about @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/about @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/experiments @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/experiments @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/spaceman @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/fishsticks @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/15th-club @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/dougmar-ch @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/dougmar-ch @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/teeturn @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/politweets @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/twittertale @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/work/twittertale @360: 'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box.\n/og @1200: og: <div> line 1 'Pistons 118–109 · Red Wings 2–5' is cut 25px at its bottom edge by <div.bg_bg.c_text.ff_body.fs_16px > main.flex_1.min-w_0.ov-x_clip> (overflow: visible). Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1797678337594
+  },
+  {
+    "critic": "screenshot-critic",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5 — react-engineer: The measured faults confirm the `/og` share-card at 1200px clips \"Pistons 118–109 · Red Wings 2–5\" 25px at the bottom edge via `overflow: visible` on the containing div. This is a real, measured text-cutoff bug (not a screenshot artifact) that will show on every social share of the page; the headline needs to be fitted inside the 1200×630 safe margin with a type-size step-down for the longer phrase, not relying on container overflow.\n- Section 10 — react-engineer: The \"Work\" nav link measures only 40×44px across every route at 360px (home, /about, /work and every case study), below the 44×44 thumb target. Add padding or increase the line box so the tap target meets minimum size everywhere the nav appears at 360.\n===END===",
+    "channel": "sdk-vision",
+    "ts": 1797678466003
+  },
+  {
+    "critic": "surface-gate",
+    "round": 2,
+    "verdict": "REVISE",
+    "feedback": "/og @1200: og: <div> line 1 'Pistons 118–109 · Red Wings 2–5' ends 36px below the card's bottom edge. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1797678551970
+  },
+  {
+    "critic": "surface-gate",
+    "round": 3,
+    "verdict": "REVISE",
+    "feedback": "/og @1200: og: <div> line 1 'Pistons 118–109 · Red Wings 2–5' is cut 17px at its bottom edge by <div.bg_bg.c_text.ff_body.fs_16px > main.flex_1.min-w_0.ov-x_clip> (overflow: visible). Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1797678627935
+  },
+  {
+    "critic": "surface-gate",
+    "round": 4,
+    "verdict": "SHIP",
+    "feedback": "app/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1797678706604
+  },
+  {
+    "critic": "screenshot-critic",
+    "round": "final",
+    "verdict": "SHIP",
+    "feedback": "===VERDICT===\nSHIP\n===END===",
+    "channel": "sdk-vision",
+    "ts": 1797678820462
+  }
+]

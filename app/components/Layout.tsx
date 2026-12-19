@@ -9,14 +9,14 @@ export function Layout({ children }: { children: ReactNode }) {
         bg: 'bg',
         color: 'text',
         fontFamily: 'body',
+        fontSize: '16px',
+        lineHeight: '1.55',
         minHeight: '100vh',
         display: 'flex',
         flexDirection: 'column',
-        maxWidth: '100%',
-        '& *, & *::before, & *::after': { boxSizing: 'border-box' },
       })}
     >
-      <main className={css({ flex: '1', minWidth: '0' })}>{children}</main>
+      <main className={css({ flex: '1', minWidth: '0', overflowX: 'clip' })}>{children}</main>
       <Sidebar />
     </div>
   )

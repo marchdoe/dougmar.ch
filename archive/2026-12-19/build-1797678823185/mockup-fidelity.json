@@ -1,0 +1,456 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'twittertale' (48px in the mockup) is present but not rendered (opacity/clipped/offscreen) in the build",
+          "facts": {
+            "text": "twittertale",
+            "mockupPx": 48,
+            "hidden": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'a1-a4 2018-2026' (28px in the mockup) has no match in the build",
+          "facts": {
+            "text": "a1-a4 2018-2026",
+            "mockupPx": 28,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'b1-b3 2008-2020' (28px in the mockup) has no match in the build",
+          "facts": {
+            "text": "b1-b3 2008-2020",
+            "mockupPx": 28,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'b3' shows 0% of itself in the build",
+          "facts": {
+            "text": "b3",
+            "buildPx": 16,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'twittertale' shows 0% of itself in the build",
+          "facts": {
+            "text": "twittertale",
+            "buildPx": 48,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'experiment 2008' shows 0% of itself in the build",
+          "facts": {
+            "text": "experiment 2008",
+            "buildPx": 16,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 660) in the mockup to (180, 666) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: The mockup sets 'twittertale' at 48px; the build has it but does not show it (opacity near 0, clipped, or off the page). Make it visible.",
+        "- / at 1440px: The mockup sets 'a1-a4 2018-2026' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'b1-b3 2008-2020' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: 'b3' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+        "- / at 1440px: 'twittertale' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+        "- / at 1440px: 'experiment 2008' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room."
+      ]
+    },
+    {
+      "round": 2,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'twittertale' (48px in the mockup) is present but not rendered (opacity/clipped/offscreen) in the build",
+          "facts": {
+            "text": "twittertale",
+            "mockupPx": 48,
+            "hidden": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'a1-a4 2018-2026' (28px in the mockup) has no match in the build",
+          "facts": {
+            "text": "a1-a4 2018-2026",
+            "mockupPx": 28,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'b1-b3 2008-2020' (28px in the mockup) has no match in the build",
+          "facts": {
+            "text": "b1-b3 2008-2020",
+            "mockupPx": 28,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'b3' shows 0% of itself in the build",
+          "facts": {
+            "text": "b3",
+            "buildPx": 16,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'twittertale' shows 0% of itself in the build",
+          "facts": {
+            "text": "twittertale",
+            "buildPx": 48,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'experiment 2008' shows 0% of itself in the build",
+          "facts": {
+            "text": "experiment 2008",
+            "buildPx": 16,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 660) in the mockup to (180, 666) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: The mockup sets 'twittertale' at 48px; the build has it but does not show it (opacity near 0, clipped, or off the page). Make it visible.",
+        "- / at 1440px: The mockup sets 'a1-a4 2018-2026' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'b1-b3 2008-2020' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: 'b3' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+        "- / at 1440px: 'twittertale' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+        "- / at 1440px: 'experiment 2008' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room."
+      ]
+    },
+    {
+      "round": 3,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'twittertale' (48px in the mockup) is present but not rendered (opacity/clipped/offscreen) in the build",
+          "facts": {
+            "text": "twittertale",
+            "mockupPx": 48,
+            "hidden": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'a1-a4 2018-2026' (28px in the mockup) has no match in the build",
+          "facts": {
+            "text": "a1-a4 2018-2026",
+            "mockupPx": 28,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'b1-b3 2008-2020' (28px in the mockup) has no match in the build",
+          "facts": {
+            "text": "b1-b3 2008-2020",
+            "mockupPx": 28,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'b3' shows 0% of itself in the build",
+          "facts": {
+            "text": "b3",
+            "buildPx": 16,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'twittertale' shows 0% of itself in the build",
+          "facts": {
+            "text": "twittertale",
+            "buildPx": 48,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'experiment 2008' shows 0% of itself in the build",
+          "facts": {
+            "text": "experiment 2008",
+            "buildPx": 16,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 660) in the mockup to (180, 666) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: The mockup sets 'twittertale' at 48px; the build has it but does not show it (opacity near 0, clipped, or off the page). Make it visible.",
+        "- / at 1440px: The mockup sets 'a1-a4 2018-2026' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'b1-b3 2008-2020' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: 'b3' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+        "- / at 1440px: 'twittertale' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+        "- / at 1440px: 'experiment 2008' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room."
+      ]
+    },
+    {
+      "round": 4,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'twittertale' (48px in the mockup) is present but not rendered (opacity/clipped/offscreen) in the build",
+          "facts": {
+            "text": "twittertale",
+            "mockupPx": 48,
+            "hidden": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'a1-a4 2018-2026' (28px in the mockup) has no match in the build",
+          "facts": {
+            "text": "a1-a4 2018-2026",
+            "mockupPx": 28,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'b1-b3 2008-2020' (28px in the mockup) has no match in the build",
+          "facts": {
+            "text": "b1-b3 2008-2020",
+            "mockupPx": 28,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'b3' shows 0% of itself in the build",
+          "facts": {
+            "text": "b3",
+            "buildPx": 16,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'twittertale' shows 0% of itself in the build",
+          "facts": {
+            "text": "twittertale",
+            "buildPx": 48,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "text-cut",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'experiment 2008' shows 0% of itself in the build",
+          "facts": {
+            "text": "experiment 2008",
+            "buildPx": 16,
+            "visiblePct": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 660) in the mockup to (180, 666) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: The mockup sets 'twittertale' at 48px; the build has it but does not show it (opacity near 0, clipped, or off the page). Make it visible.",
+        "- / at 1440px: The mockup sets 'a1-a4 2018-2026' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: The mockup sets 'b1-b3 2008-2020' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 1440px: 'b3' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+        "- / at 1440px: 'twittertale' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+        "- / at 1440px: 'experiment 2008' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room."
+      ]
+    }
+  ]
+}

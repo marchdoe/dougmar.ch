@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#F26A21}
+body{background:#F26A21;color:#161210;font-family:'Manrope',system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.cap{font-family:'Manrope',sans-serif;font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;line-height:1.3}
+
+/* ---------- SIDE A (first fold) ---------- */
+.sideA{display:grid;grid-template-areas:"top" "disc" "notes"}
+.top{grid-area:top;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 0 16px;gap:12px}
+.top .when{color:#3F1B0A}
+.nav{display:flex}
+.nav a{display:flex;align-items:center;min-height:44px;min-width:44px;padding:0 10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.015em}
+.nav a:hover{color:#FBF5EC}
+.discwrap{grid-area:disc;position:relative;height:456px;overflow:hidden}
+.disc{position:absolute;border-radius:50%;background:#161210;width:448px;height:448px;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center}
+.disc::before{content:"";position:absolute;inset:calc(50% - 184px);border-radius:50%;border:2px solid #342A23}
+
+.label{--h:72px;--mid:26px;position:relative;width:340px;height:340px;border-radius:50%;display:grid;grid-template-rows:1fr var(--mid) 1fr;grid-template-columns:100%;text-align:center}
+.label > *{grid-column:1}
+.label.a{background:#1F3FB8;color:#FBF5EC}
+.label .upper{grid-row:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:calc(var(--h) * .86 + 6px)}
+.label .lower{grid-row:3;display:flex;flex-direction:column;align-items:center;padding-top:calc(var(--h) * .86 + 8px)}
+.label .mid{grid-row:2;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px}
+.mid .l{text-align:right}
+.mid .r{text-align:left}
+.hole{width:16px;height:16px;border-radius:50%;background:#F26A21}
+h1{grid-row:1 / 4;display:grid;grid-template-rows:1fr var(--mid) 1fr;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:var(--h);line-height:.86;letter-spacing:-.035em;font-variation-settings:"opsz" 96}
+h1 span{display:block}
+h1 .w1{grid-row:1;align-self:end}
+h1 .w2{grid-row:3;align-self:start}
+.mark{display:block;height:44px;width:auto}
+.label.a .cap{color:#B9C5F5}
+.label.a .role{color:#FBF5EC;max-width:220px}
+.score{margin-top:6px;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:24px;line-height:1;letter-spacing:-.01em}
+.score small{font-family:'Manrope',sans-serif;font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#B9C5F5;margin-right:6px;vertical-align:3px}
+
+.contents{display:none}
+.notes{grid-area:notes;padding:22px 16px 40px}
+.notes .cap{color:#3F1B0A;margin-bottom:10px}
+.notes p.st{font-size:16px;line-height:1.6;max-width:36em}
+
+/* ---------- SLEEVE BACK + SIDE B ---------- */
+.sideB{display:grid;grid-template-areas:"tracks" "discb";border-top:3px solid #161210}
+.tracks{grid-area:tracks;padding:28px 16px 12px}
+.side{margin-bottom:32px}
+.sidehead{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:8px;border-bottom:3px solid #161210;gap:12px}
+.sidehead h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:36px;line-height:1;letter-spacing:-.025em}
+.sidehead .res{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;line-height:1.05;text-align:right}
+.sidehead .res small{display:block;font-family:'Manrope',sans-serif;font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#3F1B0A;margin-bottom:2px}
+.tracks ol{list-style:none}
+.tracks li{border-bottom:1px solid #161210;font-size:16px}
+.track{display:grid;grid-template-columns:34px 1fr auto;align-items:baseline;gap:8px;padding:12px 0 10px;min-height:44px}
+.track .no{font-weight:700;font-size:14px;color:#3F1B0A}
+.track .t{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:28px;line-height:1.05;letter-spacing:-.02em}
+.track .m{font-size:14px;font-weight:600;color:#3F1B0A;text-align:right;white-space:nowrap}
+.track:hover .t{color:#FBF5EC}
+
+.discbwrap{grid-area:discb;position:relative;height:456px;overflow:hidden}
+.label.b{background:#E9DCCB;color:#161210}
+.label.b .cap{color:#3F1B0A}
+.label.b .upper{padding-bottom:12px}
+.label.b .lower{padding-top:12px}
+.label.b .who{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:34px;line-height:.95;letter-spacing:-.03em}
+.label.b .kind{margin-top:6px}
+.label.b .score{font-size:40px;margin-top:4px}
+.label.b .score small{color:#3F1B0A}
+
+/* ---------- CALLOUT ---------- */
+.callout{background:#F8EEDF;color:#161210;border-top:3px solid #161210;min-height:280px;padding:32px 16px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.callout .cap{color:#3F1B0A}
+.callout p.line{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:20px;line-height:1.35;letter-spacing:-.01em;max-width:34em}
+.callout .links{display:flex;flex-wrap:wrap;gap:0 22px}
+.callout .links a{display:inline-flex;align-items:center;min-height:44px;color:#1F3FB8;font-weight:700;font-size:16px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+
+/* ---------- FOOTER ---------- */
+footer{background:#161210;color:#F8EEDF;padding:24px 16px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px}
+footer .cap{color:#CDBBA6}
+footer nav{display:flex;flex-wrap:wrap;gap:0 20px}
+footer a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600}
+footer a:hover{color:#B9C5F5}
+
+/* ---------- TABLET ---------- */
+@media (min-width:768px){
+  .top{padding:24px 24px 0 32px}
+  .nav a{font-size:28px;padding:0 14px}
+  .discwrap{height:660px}
+  .disc{width:760px;height:760px}
+  .disc::before{inset:calc(50% - 290px)}
+  .label{--h:120px;--mid:36px;width:548px;height:548px}
+  .mark{height:52px}
+  .hole{width:22px;height:22px}
+  .label.a .role{max-width:none}
+  .score{font-size:40px;margin-top:10px}
+  .notes{padding:36px 32px 64px;display:grid;grid-template-columns:180px 1fr;gap:24px}
+  .notes p.st{font-size:18px}
+  .tracks{padding:56px 32px 8px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .track .t{font-size:32px}
+  .discbwrap{height:640px}
+  .discbwrap .disc{width:700px;height:700px}
+  .discbwrap .disc::before{inset:calc(50% - 266px)}
+  .label.b{width:500px;height:500px}
+  .label.b .who{font-size:56px}
+  .label.b .score{font-size:56px}
+  .callout{min-height:200px;padding:36px 32px}
+  .callout p.line{font-size:24px}
+  footer{padding:24px 32px}
+}
+
+/* ---------- DESKTOP ---------- */
+@media (min-width:1200px){
+  .sideA{display:block;position:relative;height:900px;overflow:hidden}
+  .top{position:absolute;left:64px;top:60px;width:360px;padding:0;flex-direction:column;align-items:flex-start;gap:20px;z-index:2}
+  .nav{flex-direction:column;margin-left:-3px}
+  .nav a{font-size:64px;line-height:1;padding:0;min-height:72px;letter-spacing:-.03em}
+  .discwrap{position:absolute;inset:0;height:auto;overflow:visible}
+  .disc{width:1000px;height:1000px;left:440px;top:-50px;transform:none}
+  .disc::before{inset:calc(50% - 340px)}
+  .label{--h:160px;--mid:44px;width:648px;height:648px}
+  .mark{height:56px}
+  .hole{width:28px;height:28px}
+  .label .mid{gap:18px}
+  .score{font-size:48px;margin-top:12px}
+  .contents{display:flex;flex-direction:column;gap:24px;position:absolute;left:64px;top:300px;width:340px;z-index:2}
+  .contents div{border-top:3px solid #161210;padding-top:10px}
+  .contents dt{color:#3F1B0A;margin-bottom:4px}
+  .contents dd{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:28px;line-height:1.1;letter-spacing:-.015em}
+  .contents dd.w{font-family:'Manrope',sans-serif;font-size:16px;font-weight:600;letter-spacing:0;margin-top:4px}
+  .notes{position:absolute;left:64px;bottom:64px;width:340px;padding:0;display:block;z-index:2}
+  .notes p.st{font-size:17px}
+  .sideB{display:block;position:relative;height:980px;overflow:hidden}
+  .tracks{position:absolute;right:64px;top:96px;width:580px;padding:0;display:block}
+  .side{margin-bottom:56px}
+  .sidehead h2{font-size:56px}
+  .sidehead .res{font-size:32px}
+  .track{grid-template-columns:56px 1fr auto;padding:16px 0 12px}
+  .track .no{font-size:16px}
+  .track .t{font-size:48px}
+  .track .m{font-size:16px}
+  .discbwrap{position:absolute;inset:0;height:auto;overflow:visible}
+  .discbwrap .disc{width:920px;height:920px;left:-130px;top:30px}
+  .discbwrap .disc::before{inset:calc(50% - 312px)}
+  .label.b{width:584px;height:584px}
+  .label.b .who{font-size:80px}
+  .label.b .score{font-size:80px}
+  .callout{min-height:180px;padding:32px 64px;flex-direction:row;align-items:center;gap:56px}
+  .callout .cap{flex:0 0 140px}
+  .callout p.line{flex:1;font-size:26px;max-width:none}
+  .callout .links{flex:0 0 auto;flex-direction:column;gap:0}
+  footer{padding:28px 64px}
+}
+</style>
+</head>
+<body>
+<main>
+  <section class="sideA">
+    <div class="top">
+      <p class="cap when">Sat 19 Dec 2026</p>
+      <nav class="nav" aria-label="Primary">
+        <a href="/work">Work</a>
+        <a href="/about">About</a>
+      </nav>
+    </div>
+
+    <div class="discwrap">
+      <div class="disc">
+        <div class="label a">
+          <div class="upper">
+            <svg class="mark" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg>
+          </div>
+          <h1><span class="w1">Doug</span> <span class="w2">March</span></h1>
+          <div class="mid">
+            <span class="cap l">Side A</span>
+            <span class="hole" aria-hidden="true"></span>
+            <span class="cap r">45 rpm</span>
+          </div>
+          <div class="lower">
+            <p class="cap role">Product Designer &amp; Developer</p>
+            <p class="score"><small>Pistons</small>118–109</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <dl class="contents">
+      <div><dt class="cap">Side A</dt><dd>A1–A4, 2018–2026</dd><dd class="w">Pistons W 118–109</dd></div>
+      <div><dt class="cap">Side B</dt><dd>B1–B3, 2008–2020</dd><dd class="w">Red Wings L 2–5</dd></div>
+    </dl>
+
+    <div class="notes">
+      <p class="cap">Liner notes</p>
+      <p class="st">I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</p>
+    </div>
+  </section>
+
+  <section class="sideB">
+    <div class="tracks">
+      <div class="side">
+        <div class="sidehead">
+          <h2>Side A</h2>
+          <p class="res"><small>Pistons, Fri 18 Dec</small>W 118–109</p>
+        </div>
+        <ol>
+          <li><a class="track" href="/work/spaceman"><span class="no">A1</span><span class="t">Spaceman</span><span class="m">Founder · 2018</span></a></li>
+          <li><a class="track" href="/work/fishsticks"><span class="no">A2</span><span class="t">FishSticks</span><span class="m">SaaS · 2025</span></a></li>
+          <li><a class="track" href="/work/15th-club"><span class="no">A3</span><span class="t">15th Club</span><span class="m">AI · 2025</span></a></li>
+          <li><a class="track" href="/work/dougmar-ch"><span class="no">A4</span><span class="t">dougmar.ch</span><span class="m">AI · 2026</span></a></li>
+        </ol>
+      </div>
+      <div class="side">
+        <div class="sidehead">
+          <h2>Side B</h2>
+          <p class="res"><small>Red Wings, Fri 18 Dec</small>L 2–5</p>
+        </div>
+        <ol>
+          <li><a class="track" href="/work/teeturn"><span class="no">B1</span><span class="t">TeeTurn</span><span class="m">Experiment · 2020</span></a></li>
+          <li><a class="track" href="/work/politweets"><span class="no">B2</span><span class="t">Politweets</span><span class="m">Experiment · 2008</span></a></li>
+          <li><a class="track" href="/work/twittertale"><span class="no">B3</span><span class="t">Twittertale</span><span class="m">Experiment · 2008</span></a></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="discbwrap">
+      <div class="disc">
+        <div class="label b">
+          <div class="upper">
+            <p class="who">Doug<br>March</p>
+            <p class="cap kind">B1–B3 · Experiments</p>
+          </div>
+          <div class="mid">
+            <span class="cap l">Side B</span>
+            <span class="hole" aria-hidden="true"></span>
+            <span class="cap r">45 rpm</span>
+          </div>
+          <div class="lower">
+            <p class="score"><small>Red Wings</small>2–5</p>
+            <p class="cap kind">Final · 2008–2020</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="callout" aria-label="Today">
+    <p class="cap">Sat 19 Dec</p>
+    <p class="line">The Pistons won 118–109 last night and the Red Wings lost 2–5, so this morning the same words are pressed on a 45, the win on a blue A-side and the loss on a plain B-side.</p>
+    <div class="links">
+      <a href="/work/dougmar-ch">Read the white paper</a>
+      <a href="/archive">Browse the archive</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <p class="cap">Doug March · Ashburn, Virginia</p>
+  <nav aria-label="Footer">
+    <a href="mailto:hello@dougmar.ch">hello@dougmar.ch</a>
+    <a href="/work">Work</a>
+    <a href="/about">About</a>
+  </nav>
+</footer>
+</body>
+</html>

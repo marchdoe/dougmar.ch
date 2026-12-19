@@ -1,0 +1,1512 @@
+{
+  "date": "2026-12-19",
+  "startedAt": "2026-12-19T10:44:33.983Z",
+  "completedAt": "2026-12-19T11:13:50.381Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 0,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Saturday",
+          "is_weekend": true,
+          "day_index": 6
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "google/GNM/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "sponsors/Leonxlnx",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            },
+            {
+              "name": "sponsors/sickn33",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "sponsors/HiveForensics-AI",
+              "description": "",
+              "language": "JavaScript",
+              "stars": null
+            },
+            {
+              "name": "sponsors/mattpocock",
+              "description": "",
+              "language": "Shell",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "PGA Tour Q-School presented by Korn Ferry",
+          "status": "Final",
+          "leaders": [
+            {
+              "name": "Rico Hoey",
+              "position": "1",
+              "score": "-14"
+            },
+            {
+              "name": "Adrien Dumont de Chassart",
+              "position": "2",
+              "score": "-13"
+            },
+            {
+              "name": "Matthew Watkins",
+              "position": "3",
+              "score": "-11"
+            },
+            {
+              "name": "Thomas Ponder",
+              "position": "4",
+              "score": "-11"
+            },
+            {
+              "name": "Greyson Sigg",
+              "position": "5",
+              "score": "-11"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "Anna's Archive Torrent Swarm Triage",
+              "url": "https://project-elyx.github.io/ATor/",
+              "score": 1181,
+              "by": "rendx"
+            },
+            {
+              "title": "Muse Glimmer 1.5",
+              "url": "https://dev.meta.ai/models/muse-glimmer",
+              "score": 551,
+              "by": "giancarlostoro"
+            },
+            {
+              "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+              "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+              "score": 248,
+              "by": "cwaffles"
+            },
+            {
+              "title": "The Missing IBM Slides",
+              "url": "https://mylesmarino.com/posts/ibm",
+              "score": 44,
+              "by": "tjwds"
+            },
+            {
+              "title": "Gemini Helium",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+              "score": 705,
+              "by": "_hmj"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": [
+            {
+              "name": "Christmas",
+              "date": "2026-12-25",
+              "days_away": 6
+            }
+          ]
+        },
+        "lunar": {
+          "phase": "waxing gibbous",
+          "illumination": 0.829,
+          "days_into_cycle": 10.76
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "727.3900",
+          "change": "10.5526",
+          "change_percent": "1.4721%",
+          "direction": "up"
+        },
+        "music": {
+          "bands": [
+            "Radiohead",
+            "Tobin Sprout"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
+              "source": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people"
+            },
+            {
+              "title": "Global News Podcast | Intelligence failures not to blame for Bondi Beach shootings - BBC",
+              "source": "BBC News",
+              "url": "https://www.bbc.com/audio/play/p0ptxtrv"
+            },
+            {
+              "title": "Elizabeth Holmes Vows “Now You Can See Everything” In Latest Bid To Repeal Fraud Conviction - Deadline",
+              "source": "Deadline",
+              "url": "http://deadline.com/2026/12/elizabeth-holmes-fraud-filing-you-can-see-everything-film-1237254061/"
+            },
+            {
+              "title": "Justin Timberlake says he experienced abuse as a toddler - NBC News",
+              "source": "NBC News",
+              "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/justin-timberlake-says-experienced-abuse-toddler-rcna615282"
+            },
+            {
+              "title": "Horoscope for Friday, December 18, 2026 - Chicago Sun-Times",
+              "source": "Suntimes.com",
+              "url": "https://chicago.suntimes.com/horoscopes/2026/12/18/horoscopes-today-friday-december-18-2026"
+            }
+          ]
+        },
+        "quote": {
+          "text": "Success is about doing the right thing, not about doing everything right.",
+          "author": "Gary Keller"
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 19,
+          "day_of_year": 353,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "How to lose a streak of loyal users",
+              "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
+              "source": "uxdesign.cc",
+              "description": "What Duolingo reveals about the seductive promise of doing more with AI."
+            },
+            {
+              "title": "26 lists that explain 2026",
+              "url": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html",
+              "source": "nytimes.com",
+              "description": "NYTimes has gathered columnists, contributors and friends to give them their own takes on the year in list form."
+            },
+            {
+              "title": "Yesterpedia",
+              "url": "https://yesterpedia.puntofisso.net/",
+              "source": "yesterpedia.puntofisso.net",
+              "description": "A daily puzzle: what were yesterday’s most-read articles on English Wikipedia? Pick the top five, in order."
+            },
+            {
+              "title": "Nospeaker",
+              "url": "https://github.com/os6/nospeaker",
+              "source": "github.com",
+              "description": "Make your macbook’s trackpad talk using its haptic motor."
+            },
+            {
+              "title": "Does accessibility reduce the cost of AI?",
+              "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+              "source": "karlgroves.com",
+              "description": "Accessibility as a cost saving for AI sounds like a win. The numbers behind the claim tell a shakier story."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": "2026-12-19T00:00Z",
+              "result": "loss",
+              "score": "2-5"
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": "2026-12-19T00:30Z",
+              "result": "win",
+              "score": "118-109"
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:30",
+          "sunset": "16:45",
+          "daylight_hours": 9.3
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Cloudy",
+          "temp_f": 29.9,
+          "temp_c": -1.2,
+          "humidity": 80,
+          "wind_mph": 4.3,
+          "wind_dir": "NW",
+          "feels_like_f": 25.3
+        },
+        "date": "2026-12-19"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-19T10:44:34.012Z"
+    },
+    {
+      "name": "one-designer",
+      "phase": 1,
+      "input": {
+        "revisions": 0
+      },
+      "output": {
+        "hero_copy": "Doug March",
+        "composition": {
+          "columns": "two-asymmetric",
+          "axis": "radial",
+          "symmetry": "mirrored",
+          "hero_zone": "edge-bound",
+          "density": "measured",
+          "rhythm": "syncopated",
+          "shell_posture": "folded-into-hero",
+          "field_ratio": "field-dominant",
+          "collapse": "stack",
+          "hero_object": "statement"
+        },
+        "chassisId": "bricolage-manrope",
+        "specLength": 2934,
+        "mockupLength": 17134,
+        "problems": "Doug's statement in app/content/about.ts contains an em dash (\"design and engineering — not as a generalist\"), and the copy check rejects em dashes on visible lines. The statement has to be carried whole, so the mockup renders it as written. Someone should decide whether the check exempts identity.statement or the content file changes. The sports signal lists both Detroit games with only a last_game timestamp and no opponent, so the page names no opponent. I couldn't use inline file edits (sed and perl were blocked), so each revision rewrote mockup.html in full. The render itself worked.",
+        "form": {
+          "name": "a 45 rpm single",
+          "idea": "Doug's name, role and the Pistons score are printed on the A-side label of a 7-inch record, the statement is the liner notes, and the projects are the A-side and B-side tracks, with the Red Wings loss on the B-side label."
+        }
+      },
+      "durationMs": 548076,
+      "timestamp": "2026-12-19T10:53:42.098Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 3060,
+        "briefLength": 5257,
+        "mockupLength": 17134
+      },
+      "output": {
+        "files": [
+          "app/components/generated/cap.tsx",
+          "app/components/generated/tracks.tsx",
+          "app/components/generated/TopBar.tsx",
+          "app/components/generated/Discs.tsx",
+          "app/components/generated/Spindle.tsx",
+          "app/components/generated/Score.tsx",
+          "app/components/generated/LabelA.tsx",
+          "app/components/generated/LabelB.tsx",
+          "app/components/generated/HomeRail.tsx",
+          "app/components/generated/SideA.tsx",
+          "app/components/generated/Tracklist.tsx",
+          "app/components/generated/SideB.tsx",
+          "app/components/generated/InteriorHero.tsx",
+          "app/components/generated/RailList.tsx",
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/TrackLabel.tsx",
+          "app/components/generated/CaseRail.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/OtherTracks.tsx",
+          "app/components/generated/ClientBand.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/MissingTrack.tsx",
+          "app/components/generated/OgCard.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/Layout.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 658956,
+      "timestamp": "2026-12-19T11:04:41.159Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/CaseRail.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientBand.tsx",
+          "app/components/generated/Discs.tsx",
+          "app/components/generated/HomeRail.tsx",
+          "app/components/generated/InteriorHero.tsx",
+          "app/components/generated/LabelA.tsx",
+          "app/components/generated/LabelB.tsx",
+          "app/components/generated/MissingTrack.tsx",
+          "app/components/generated/OgCard.tsx",
+          "app/components/generated/OtherTracks.tsx",
+          "app/components/generated/RailList.tsx",
+          "app/components/generated/Score.tsx",
+          "app/components/generated/SideA.tsx",
+          "app/components/generated/SideB.tsx",
+          "app/components/generated/Spindle.tsx",
+          "app/components/generated/TopBar.tsx",
+          "app/components/generated/TrackLabel.tsx",
+          "app/components/generated/Tracklist.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/cap.tsx",
+          "app/components/generated/tracks.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutFacts.tsx",
+          "app/components/generated/AboutTicket.tsx",
+          "app/components/generated/Capabilities.tsx",
+          "app/components/generated/ClientRow.tsx",
+          "app/components/generated/Gates.tsx",
+          "app/components/generated/HomeStrip.tsx",
+          "app/components/generated/HomeStub.tsx",
+          "app/components/generated/HomeTicket.tsx",
+          "app/components/generated/InteriorTicket.tsx",
+          "app/components/generated/NarrativeSection.tsx",
+          "app/components/generated/ProjectGates.tsx",
+          "app/components/generated/ProjectLinks.tsx",
+          "app/components/generated/ProjectTicket.tsx",
+          "app/components/generated/StripHead.tsx",
+          "app/components/generated/Stub.tsx",
+          "app/components/generated/TicketTop.tsx",
+          "app/components/generated/TimelineStrip.tsx",
+          "app/components/generated/TornEdge.tsx",
+          "app/components/generated/order.tsx",
+          "app/components/generated/styles.tsx",
+          "app/components/generated/text.tsx"
+        ]
+      },
+      "durationMs": 10,
+      "timestamp": "2026-12-19T11:04:41.169Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-19T11:04:54.689Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 1,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/spaceman",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/fishsticks",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/15th-club",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/teeturn",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "tap-target",
+            "severity": "warning",
+            "detail": "'Work' is a 40x44px target; a thumb needs 44x44. Give it padding or a taller line box."
+          },
+          {
+            "surface": "/og",
+            "viewport": "og",
+            "width": 1200,
+            "scheme": "light",
+            "kind": "og-fit",
+            "severity": "error",
+            "detail": "og: <div> line 1 'Pistons 118–109 · Red Wings 2–5' is cut 25px at its bottom edge by <div.bg_bg.c_text.ff_body.fs_16px > main.flex_1.min-w_0.ov-x_clip> (overflow: visible). Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'twittertale' (48px in the mockup) is present but not rendered (opacity/clipped/offscreen) in the build",
+              "facts": {
+                "text": "twittertale",
+                "mockupPx": 48,
+                "hidden": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'a1-a4 2018-2026' (28px in the mockup) has no match in the build",
+              "facts": {
+                "text": "a1-a4 2018-2026",
+                "mockupPx": 28,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'b1-b3 2008-2020' (28px in the mockup) has no match in the build",
+              "facts": {
+                "text": "b1-b3 2008-2020",
+                "mockupPx": 28,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'b3' shows 0% of itself in the build",
+              "facts": {
+                "text": "b3",
+                "buildPx": 16,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'twittertale' shows 0% of itself in the build",
+              "facts": {
+                "text": "twittertale",
+                "buildPx": 48,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'experiment 2008' shows 0% of itself in the build",
+              "facts": {
+                "text": "experiment 2008",
+                "buildPx": 16,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 660) in the mockup to (180, 666) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: The mockup sets 'twittertale' at 48px; the build has it but does not show it (opacity near 0, clipped, or off the page). Make it visible.",
+            "- / at 1440px: The mockup sets 'a1-a4 2018-2026' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'b1-b3 2008-2020' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: 'b3' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+            "- / at 1440px: 'twittertale' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+            "- / at 1440px: 'experiment 2008' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room."
+          ]
+        }
+      },
+      "durationMs": 42880,
+      "timestamp": "2026-12-19T11:05:37.594Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5 — react-engineer: The measured faults confirm the `/og` share-card at 1200px clips \"Pistons 118–109 · Red Wings 2–5\" 25px at the bottom edge via `overflow: visible` on the containing div. This is a real, measured text-cutoff bug (not a screenshot artifact) that will show on every social share of the page; the headline needs to be fitted inside the 1200×630 safe margin with a type-size step-down for the longer phrase, not relying on container overflow"
+      },
+      "durationMs": 128408,
+      "timestamp": "2026-12-19T11:07:46.003Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/CaseRail.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientBand.tsx",
+          "app/components/generated/Discs.tsx",
+          "app/components/generated/HomeRail.tsx",
+          "app/components/generated/InteriorHero.tsx",
+          "app/components/generated/LabelA.tsx",
+          "app/components/generated/LabelB.tsx",
+          "app/components/generated/MissingTrack.tsx",
+          "app/components/generated/OgCard.tsx",
+          "app/components/generated/OtherTracks.tsx",
+          "app/components/generated/RailList.tsx",
+          "app/components/generated/Score.tsx",
+          "app/components/generated/SideA.tsx",
+          "app/components/generated/SideB.tsx",
+          "app/components/generated/Spindle.tsx",
+          "app/components/generated/TopBar.tsx",
+          "app/components/generated/TrackLabel.tsx",
+          "app/components/generated/Tracklist.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/cap.tsx",
+          "app/components/generated/tracks.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 3,
+      "timestamp": "2026-12-19T11:08:18.451Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 1,
+        "feedback": "**Issues:**\n- Section 5 — react-engineer: The measured faults confirm the `/og` share-card at 1200px clips \"Pistons 118–109 · Red Wings 2–5\" 25px at the bottom edge via `overflow: visible` on the containing div. This is a real, measured text-cutoff bug (not a screenshot artifact) that will show on every social share of the page; the headline needs to be fitted inside the 1200×630 safe margin with a type-size step-down for the longer phrase, not relying on container overflow.\n- Section 10 — react"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 2,
+        "written": 2,
+        "deleted": 0,
+        "merged": 30
+      },
+      "durationMs": 43076,
+      "timestamp": "2026-12-19T11:08:29.080Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 1,
+        "findings": [
+          {
+            "surface": "/og",
+            "viewport": "og",
+            "width": 1200,
+            "scheme": "light",
+            "kind": "og-fit",
+            "severity": "error",
+            "detail": "og: <div> line 1 'Pistons 118–109 · Red Wings 2–5' ends 36px below the card's bottom edge. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'twittertale' (48px in the mockup) is present but not rendered (opacity/clipped/offscreen) in the build",
+              "facts": {
+                "text": "twittertale",
+                "mockupPx": 48,
+                "hidden": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'a1-a4 2018-2026' (28px in the mockup) has no match in the build",
+              "facts": {
+                "text": "a1-a4 2018-2026",
+                "mockupPx": 28,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'b1-b3 2008-2020' (28px in the mockup) has no match in the build",
+              "facts": {
+                "text": "b1-b3 2008-2020",
+                "mockupPx": 28,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'b3' shows 0% of itself in the build",
+              "facts": {
+                "text": "b3",
+                "buildPx": 16,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'twittertale' shows 0% of itself in the build",
+              "facts": {
+                "text": "twittertale",
+                "buildPx": 48,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'experiment 2008' shows 0% of itself in the build",
+              "facts": {
+                "text": "experiment 2008",
+                "buildPx": 16,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 660) in the mockup to (180, 666) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: The mockup sets 'twittertale' at 48px; the build has it but does not show it (opacity near 0, clipped, or off the page). Make it visible.",
+            "- / at 1440px: The mockup sets 'a1-a4 2018-2026' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'b1-b3 2008-2020' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: 'b3' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+            "- / at 1440px: 'twittertale' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+            "- / at 1440px: 'experiment 2008' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room."
+          ]
+        }
+      },
+      "durationMs": 42890,
+      "timestamp": "2026-12-19T11:09:11.970Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/CaseRail.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientBand.tsx",
+          "app/components/generated/Discs.tsx",
+          "app/components/generated/HomeRail.tsx",
+          "app/components/generated/InteriorHero.tsx",
+          "app/components/generated/LabelA.tsx",
+          "app/components/generated/LabelB.tsx",
+          "app/components/generated/MissingTrack.tsx",
+          "app/components/generated/OgCard.tsx",
+          "app/components/generated/OtherTracks.tsx",
+          "app/components/generated/RailList.tsx",
+          "app/components/generated/Score.tsx",
+          "app/components/generated/SideA.tsx",
+          "app/components/generated/SideB.tsx",
+          "app/components/generated/Spindle.tsx",
+          "app/components/generated/TopBar.tsx",
+          "app/components/generated/TrackLabel.tsx",
+          "app/components/generated/Tracklist.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/cap.tsx",
+          "app/components/generated/tracks.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 3,
+      "timestamp": "2026-12-19T11:09:35.298Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 2,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 1,
+        "feedback": "## Measured layout faults\n\nThese are measurements taken from the live render, not observations from the images below.\nThey are exact. Do not re-litigate them against the screenshots, and do not count one fault\ntwice because it appears at more than one viewport.\n\n- [error] /og at 1200px (light): og: <div> line 1 'Pistons 118–109 · Red Wings 2–5' ends 36px below the card's bottom edge. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; ke"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 1,
+        "written": 1,
+        "deleted": 0,
+        "merged": 30
+      },
+      "durationMs": 33167,
+      "timestamp": "2026-12-19T11:09:45.143Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 3
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 1,
+        "findings": [
+          {
+            "surface": "/og",
+            "viewport": "og",
+            "width": 1200,
+            "scheme": "light",
+            "kind": "og-fit",
+            "severity": "error",
+            "detail": "og: <div> line 1 'Pistons 118–109 · Red Wings 2–5' is cut 17px at its bottom edge by <div.bg_bg.c_text.ff_body.fs_16px > main.flex_1.min-w_0.ov-x_clip> (overflow: visible). Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 3,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'twittertale' (48px in the mockup) is present but not rendered (opacity/clipped/offscreen) in the build",
+              "facts": {
+                "text": "twittertale",
+                "mockupPx": 48,
+                "hidden": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'a1-a4 2018-2026' (28px in the mockup) has no match in the build",
+              "facts": {
+                "text": "a1-a4 2018-2026",
+                "mockupPx": 28,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'b1-b3 2008-2020' (28px in the mockup) has no match in the build",
+              "facts": {
+                "text": "b1-b3 2008-2020",
+                "mockupPx": 28,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'b3' shows 0% of itself in the build",
+              "facts": {
+                "text": "b3",
+                "buildPx": 16,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'twittertale' shows 0% of itself in the build",
+              "facts": {
+                "text": "twittertale",
+                "buildPx": 48,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'experiment 2008' shows 0% of itself in the build",
+              "facts": {
+                "text": "experiment 2008",
+                "buildPx": 16,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 660) in the mockup to (180, 666) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: The mockup sets 'twittertale' at 48px; the build has it but does not show it (opacity near 0, clipped, or off the page). Make it visible.",
+            "- / at 1440px: The mockup sets 'a1-a4 2018-2026' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'b1-b3 2008-2020' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: 'b3' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+            "- / at 1440px: 'twittertale' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+            "- / at 1440px: 'experiment 2008' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room."
+          ]
+        }
+      },
+      "durationMs": 42791,
+      "timestamp": "2026-12-19T11:10:27.934Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/CaseRail.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientBand.tsx",
+          "app/components/generated/Discs.tsx",
+          "app/components/generated/HomeRail.tsx",
+          "app/components/generated/InteriorHero.tsx",
+          "app/components/generated/LabelA.tsx",
+          "app/components/generated/LabelB.tsx",
+          "app/components/generated/MissingTrack.tsx",
+          "app/components/generated/OgCard.tsx",
+          "app/components/generated/OtherTracks.tsx",
+          "app/components/generated/RailList.tsx",
+          "app/components/generated/Score.tsx",
+          "app/components/generated/SideA.tsx",
+          "app/components/generated/SideB.tsx",
+          "app/components/generated/Spindle.tsx",
+          "app/components/generated/TopBar.tsx",
+          "app/components/generated/TrackLabel.tsx",
+          "app/components/generated/Tracklist.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/cap.tsx",
+          "app/components/generated/tracks.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 2,
+      "timestamp": "2026-12-19T11:10:53.486Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 3,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 1,
+        "feedback": "## Measured layout faults\n\nThese are measurements taken from the live render, not observations from the images below.\nThey are exact. Do not re-litigate them against the screenshots, and do not count one fault\ntwice because it appears at more than one viewport.\n\n- [error] /og at 1200px (light): og: <div> line 1 'Pistons 118–109 · Red Wings 2–5' is cut 17px at its bottom edge by <div.bg_bg.c_text.ff_body.fs_16px > main.flex_1.min-w_0.ov-x_clip> (overflow: visible). Fit the headline to the 1200x63"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 1,
+        "written": 1,
+        "deleted": 0,
+        "merged": 30
+      },
+      "durationMs": 35913,
+      "timestamp": "2026-12-19T11:11:03.853Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 4
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 4,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'twittertale' (48px in the mockup) is present but not rendered (opacity/clipped/offscreen) in the build",
+              "facts": {
+                "text": "twittertale",
+                "mockupPx": 48,
+                "hidden": true
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'a1-a4 2018-2026' (28px in the mockup) has no match in the build",
+              "facts": {
+                "text": "a1-a4 2018-2026",
+                "mockupPx": 28,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'b1-b3 2008-2020' (28px in the mockup) has no match in the build",
+              "facts": {
+                "text": "b1-b3 2008-2020",
+                "mockupPx": 28,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'b3' shows 0% of itself in the build",
+              "facts": {
+                "text": "b3",
+                "buildPx": 16,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'twittertale' shows 0% of itself in the build",
+              "facts": {
+                "text": "twittertale",
+                "buildPx": 48,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "text-cut",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'experiment 2008' shows 0% of itself in the build",
+              "facts": {
+                "text": "experiment 2008",
+                "buildPx": 16,
+                "visiblePct": 0
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (180, 660) in the mockup to (180, 666) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: The mockup sets 'twittertale' at 48px; the build has it but does not show it (opacity near 0, clipped, or off the page). Make it visible.",
+            "- / at 1440px: The mockup sets 'a1-a4 2018-2026' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets 'b1-b3 2008-2020' at 28px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: 'b3' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+            "- / at 1440px: 'twittertale' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room.",
+            "- / at 1440px: 'experiment 2008' shows 0% of itself; its box cuts the rest off. Let it wrap or give its box the room."
+          ]
+        }
+      },
+      "durationMs": 42751,
+      "timestamp": "2026-12-19T11:11:46.604Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "SHIP",
+        "feedback": "===VERDICT===\nSHIP\n===END===",
+        "channel": "sdk-vision"
+      },
+      "durationMs": 113853,
+      "timestamp": "2026-12-19T11:13:40.462Z"
+    }
+  ]
+}
