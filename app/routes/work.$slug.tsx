@@ -1,21 +1,20 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { WhitePaper } from '../components/WhitePaper'
-import { CaseStudy } from '../components/generated/CaseStudy'
-import { MissingTrack } from '../components/generated/MissingTrack'
-import { WorkHero } from '../components/generated/WorkHero'
-import { findTrack } from '../components/generated/tracks'
+import { CaseBody } from '../components/generated/CaseBody'
+import { CaseHeader } from '../components/generated/CaseHeader'
+import { CaseMissing } from '../components/generated/CaseMissing'
+import { projects } from '../content/projects'
 
 export const Route = createFileRoute('/work/$slug')({ component: WorkPage })
 
 function WorkPage() {
   const { slug } = Route.useParams()
-  const track = findTrack(slug)
-  if (!track) return <MissingTrack />
-  const project = track.project
+  const project = projects.find((p) => p.slug === slug)
+  if (!project) return <CaseMissing />
   return (
     <>
-      <WorkHero track={track} />
-      {project.slug === 'dougmar-ch' ? <WhitePaper /> : <CaseStudy track={track} />}
+      <CaseHeader project={project} />
+      {project.slug === 'dougmar-ch' ? <WhitePaper /> : <CaseBody project={project} />}
     </>
   )
 }

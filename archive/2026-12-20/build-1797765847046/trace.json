@@ -1,0 +1,699 @@
+{
+  "date": "2026-12-20",
+  "startedAt": "2026-12-20T10:47:29.253Z",
+  "completedAt": "2026-12-20T11:24:13.935Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 0,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Sunday",
+          "is_weekend": true,
+          "day_index": 0
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "google/GNM/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "sponsors/Leonxlnx",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            },
+            {
+              "name": "sponsors/sickn33",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "sponsors/HiveForensics-AI",
+              "description": "",
+              "language": "JavaScript",
+              "stars": null
+            },
+            {
+              "name": "sponsors/mattpocock",
+              "description": "",
+              "language": "Shell",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "PGA Tour Q-School presented by Korn Ferry",
+          "status": "Final",
+          "leaders": [
+            {
+              "name": "Rico Hoey",
+              "position": "1",
+              "score": "-14"
+            },
+            {
+              "name": "Adrien Dumont de Chassart",
+              "position": "2",
+              "score": "-13"
+            },
+            {
+              "name": "Matthew Watkins",
+              "position": "3",
+              "score": "-11"
+            },
+            {
+              "name": "Thomas Ponder",
+              "position": "4",
+              "score": "-11"
+            },
+            {
+              "name": "Greyson Sigg",
+              "position": "5",
+              "score": "-11"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "TypeScript's new Content Mapper API is a big deal",
+              "url": "https://colinhacks.com/essays/typescript-content-mappers",
+              "score": 148,
+              "by": "colinmcd"
+            },
+            {
+              "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+              "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+              "score": 422,
+              "by": "ethicsNotFound"
+            },
+            {
+              "title": "The reconstructed Simula 1986 standard is now available",
+              "score": 72,
+              "by": "Rochus"
+            },
+            {
+              "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+              "score": 1494,
+              "by": "f6v"
+            },
+            {
+              "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+              "url": "https://github.com/jordanful/supergif",
+              "score": 28,
+              "by": "jordanf"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": [
+            {
+              "name": "Christmas",
+              "date": "2026-12-25",
+              "days_away": 5
+            }
+          ]
+        },
+        "lunar": {
+          "phase": "waxing gibbous",
+          "illumination": 0.901,
+          "days_into_cycle": 11.76
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "727.3900",
+          "change": "10.5526",
+          "change_percent": "1.4721%",
+          "direction": "up"
+        },
+        "music": {
+          "bands": [
+            "The War on Drugs",
+            "Guided by Voices"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "Curt Cignetti rues goal-line disaster that sank Indiana's CFP hopes against BYU - ESPN",
+              "source": "ESPN",
+              "url": "https://www.espn.com/college-football/story/_/id/50824999/indiana-curt-cignetti-rues-goal-line-disaster-cfp-loss-byu"
+            },
+            {
+              "title": "3 takeaways from BYU’s win over Indiana in the College Football Playoff - Deseret News",
+              "source": "Deseret News",
+              "url": "https://www.deseret.com/sports/2026/12/18/byu-defeats-indiana-college-football-playoff-3-takeaways/"
+            },
+            {
+              "title": "Enrique Iglesias Shares Promise He Made Anna Kournikova When They Started Dating - E! News",
+              "source": "Eonline.com",
+              "url": "https://www.eonline.com/news/1438957/enrique-iglesias-details-anna-kournikova-relationship-over-25-years"
+            },
+            {
+              "title": "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series - The Hollywood Reporter",
+              "source": "Hollywood Reporter",
+              "url": "http://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/"
+            },
+            {
+              "title": "SFPD releases new details in off-duty federal officer’s fatal shooting of Olivia Kim Quinn - San Francisco Chronicle",
+              "source": "San Francisco Chronicle",
+              "url": "https://www.sfchronicle.com/sf/article/sfpd-town-hall-22586848.php"
+            }
+          ]
+        },
+        "quote": {
+          "text": "Giving back involves a certain amount of giving up.",
+          "author": "Colin Powell"
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 20,
+          "day_of_year": 354,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "How to lose a streak of loyal users",
+              "url": "https://sidebar.io/out/50259",
+              "source": "sidebar.io",
+              "description": "What Duolingo reveals about the seductive promise of doing more with AI."
+            },
+            {
+              "title": "26 lists that explain 2026",
+              "url": "https://sidebar.io/out/50258",
+              "source": "sidebar.io",
+              "description": "NYTimes has gathered columnists, contributors and friends to give them their own takes on the year in list form."
+            },
+            {
+              "title": "Yesterpedia",
+              "url": "https://sidebar.io/out/50257",
+              "source": "sidebar.io",
+              "description": "A daily puzzle: what were yesterday’s most-read articles on English Wikipedia? Pick the top five, in order."
+            },
+            {
+              "title": "Nospeaker",
+              "url": "https://sidebar.io/out/50256",
+              "source": "sidebar.io",
+              "description": "Make your macbook’s trackpad talk using its haptic motor."
+            },
+            {
+              "title": "Does accessibility reduce the cost of AI?",
+              "url": "https://sidebar.io/out/50255",
+              "source": "sidebar.io",
+              "description": "Accessibility as a cost saving for AI sounds like a win. The numbers behind the claim tell a shakier story."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:30",
+          "sunset": "16:46",
+          "daylight_hours": 9.3
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Partly Cloudy",
+          "temp_f": 27.2,
+          "temp_c": -2.7,
+          "humidity": 77,
+          "wind_mph": 3.8,
+          "wind_dir": "SW",
+          "feels_like_f": 22.8
+        },
+        "date": "2026-12-20"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-20T10:47:29.274Z"
+    },
+    {
+      "name": "one-designer",
+      "phase": 1,
+      "input": {
+        "revisions": 1
+      },
+      "output": {
+        "hero_copy": "Doug March",
+        "composition": {
+          "columns": "irregular-twelve",
+          "axis": "horizontal",
+          "symmetry": "left-weighted",
+          "hero_zone": "upper-left",
+          "density": "measured",
+          "rhythm": "interrupted",
+          "shell_posture": "marginal",
+          "field_ratio": "balanced",
+          "collapse": "reorder",
+          "hero_object": "statement"
+        },
+        "chassisId": "fraunces-karla",
+        "specLength": 3346,
+        "mockupLength": 22512,
+        "problems": "Doug's statement contains an em dash (\"engineering — not as a generalist\"), and the copy check bans em dashes. The brief says to carry the statement whole, so I kept it as written. If the copy check doesn't exempt content from app/content/about.ts, it will flag that line. Inline perl edits were blocked in this environment, so I rewrote the mockup file in full instead. That cost some time but changed nothing in the output.",
+        "form": {
+          "name": "a thermometer, read twice",
+          "idea": "Doug's name is the maker's stamp on a full-width thermometer whose mercury stops at this morning's 27.2°F, and below it the work is the instrument's lower plate, read on a year scale from 2008 to 2026."
+        }
+      },
+      "durationMs": 1104001,
+      "timestamp": "2026-12-20T11:05:53.283Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 3183,
+        "briefLength": 6135,
+        "mockupLength": 22512
+      },
+      "output": {
+        "files": [
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/ThermoTube.tsx",
+          "app/components/generated/ThermoSide.tsx",
+          "app/components/generated/Conditions.tsx",
+          "app/components/generated/HeroNav.tsx",
+          "app/components/generated/HeroBelow.tsx",
+          "app/components/generated/ThermoLevel.tsx",
+          "app/components/generated/ThermoLevelScale.tsx",
+          "app/components/generated/YearScale.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WorkRow.tsx",
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/TimelineSection.tsx",
+          "app/components/generated/TimelineRow.tsx",
+          "app/components/generated/CapabilitiesPlate.tsx",
+          "app/components/generated/PersonalList.tsx",
+          "app/components/generated/CaseHeader.tsx",
+          "app/components/generated/CaseMeta.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseSection.tsx",
+          "app/components/generated/ClientGrid.tsx",
+          "app/components/generated/CaseStack.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 418796,
+      "timestamp": "2026-12-20T11:12:52.166Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/CapabilitiesPlate.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseHeader.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/CaseMeta.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/CaseSection.tsx",
+          "app/components/generated/CaseStack.tsx",
+          "app/components/generated/ClientGrid.tsx",
+          "app/components/generated/Conditions.tsx",
+          "app/components/generated/HeroBelow.tsx",
+          "app/components/generated/HeroNav.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/PersonalList.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/ThermoLevel.tsx",
+          "app/components/generated/ThermoLevelScale.tsx",
+          "app/components/generated/ThermoSide.tsx",
+          "app/components/generated/ThermoTube.tsx",
+          "app/components/generated/TimelineRow.tsx",
+          "app/components/generated/TimelineSection.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WorkRow.tsx",
+          "app/components/generated/YearScale.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/AboutHero.tsx",
+          "app/components/generated/CaseRail.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientBand.tsx",
+          "app/components/generated/Discs.tsx",
+          "app/components/generated/HomeRail.tsx",
+          "app/components/generated/InteriorHero.tsx",
+          "app/components/generated/LabelA.tsx",
+          "app/components/generated/LabelB.tsx",
+          "app/components/generated/MissingTrack.tsx",
+          "app/components/generated/OgCard.tsx",
+          "app/components/generated/OtherTracks.tsx",
+          "app/components/generated/RailList.tsx",
+          "app/components/generated/Score.tsx",
+          "app/components/generated/SideA.tsx",
+          "app/components/generated/SideB.tsx",
+          "app/components/generated/Spindle.tsx",
+          "app/components/generated/TopBar.tsx",
+          "app/components/generated/TrackLabel.tsx",
+          "app/components/generated/Tracklist.tsx",
+          "app/components/generated/WorkHero.tsx",
+          "app/components/generated/cap.tsx",
+          "app/components/generated/tracks.tsx"
+        ]
+      },
+      "durationMs": 9,
+      "timestamp": "2026-12-20T11:12:52.176Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-20T11:13:02.132Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 2,
+        "findings": [
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.min-w_0 > section.bg_bg.c_text.px_20px.sm:px_40px > h1.ff_display.textStyle_4xl.fw_light.mt_36px> holds text wider than its own box: \"dougmar.ch...\" needs 328px and the box is 320px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<main.flex_1.min-w_0 > section.bg_bg.c_text.px_20px.sm:px_40px > h1.ff_display.textStyle_4xl.fw_light.mt_36px> holds text wider than its own box: \"dougmar.ch...\" needs 328px and the box is 320px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'about' moved from (1133, 894) in the mockup to (1135, 963) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'-2.7°c' moved from (201, 610) in the mockup to (201, 657) in the build; crossed the fold"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 42264,
+      "timestamp": "2026-12-20T11:13:44.416Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 (phone) — react-engineer: Measured fault confirms `/work/dougmar-ch` at 360px: the h1 \"dougmar.ch\" is 328px wide inside a 320px box, so the last 8px (the end of the word) is permanently clipped with no scroll and no reflow. Set the project-title clamp so it fits the 360px column, or allow it to wrap to a second line.\n- Section 10 (home, phone) — react-engineer: The mobile declaration's `first_fold` lists sky, feels-like, humidity, wind, the freezing"
+      },
+      "durationMs": 150032,
+      "timestamp": "2026-12-20T11:16:14.448Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/CapabilitiesPlate.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseHeader.tsx",
+          "app/components/generated/CaseLinks.tsx",
+          "app/components/generated/CaseMeta.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/CaseSection.tsx",
+          "app/components/generated/CaseStack.tsx",
+          "app/components/generated/ClientGrid.tsx",
+          "app/components/generated/Conditions.tsx",
+          "app/components/generated/HeroBelow.tsx",
+          "app/components/generated/HeroNav.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/PersonalList.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/ThermoLevel.tsx",
+          "app/components/generated/ThermoLevelScale.tsx",
+          "app/components/generated/ThermoSide.tsx",
+          "app/components/generated/ThermoTube.tsx",
+          "app/components/generated/TimelineRow.tsx",
+          "app/components/generated/TimelineSection.tsx",
+          "app/components/generated/WorkIndex.tsx",
+          "app/components/generated/WorkRow.tsx",
+          "app/components/generated/YearScale.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 3,
+      "timestamp": "2026-12-20T11:17:17.398Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 2,
+        "feedback": "**Issues:**\n- Section 10 (phone) — react-engineer: Measured fault confirms `/work/dougmar-ch` at 360px: the h1 \"dougmar.ch\" is 328px wide inside a 320px box, so the last 8px (the end of the word) is permanently clipped with no scroll and no reflow. Set the project-title clamp so it fits the 360px column, or allow it to wrap to a second line.\n- Section 10 (home, phone) — react-engineer: The mobile declaration's `first_fold` lists sky, feels-like, humidity, wind, the freezing mark and the 27.2°F r"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 4,
+        "written": 4,
+        "deleted": 0,
+        "merged": 31
+      },
+      "durationMs": 71464,
+      "timestamp": "2026-12-20T11:17:25.912Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'about' moved from (1133, 894) in the mockup to (1135, 963) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'22.8°f' moved from (182, 394) in the mockup to (317, 373) in the build"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'sw 3.8 mph' moved from (202, 490) in the mockup to (311, 459) in the build"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 42329,
+      "timestamp": "2026-12-20T11:18:08.241Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: The mobile `first_fold` declaration calls for the place/date, mark, \"Doug March,\" role line, and the top of the thermometer \"with sky, feels like, humidity, wind, the freezing mark and the 27.2°F reading\" all within the first 640px screen. In the filmstrip, fold 1 of 5 only delivers the place/date, mark, name and role line plus the bare top of the scale; the sky/feels-like/humidity/wind, the freezing mark, and the 27.2°F reading it",
+        "channel": "sdk-vision"
+      },
+      "durationMs": 356101,
+      "timestamp": "2026-12-20T11:24:04.347Z"
+    }
+  ]
+}

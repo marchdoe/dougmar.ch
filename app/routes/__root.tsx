@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-12-19'
-const PREV_DATE: string | null = '2026-12-18'
-const ARCHIVE_COUNT = 224
+const DESIGN_DATE = '2026-12-20'
+const PREV_DATE: string | null = '2026-12-19'
+const ARCHIVE_COUNT = 225
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -79,23 +79,23 @@ export const Route = createRootRoute({
       {
         property: 'og:description',
         content:
-          "A 7-inch single for a split night in Detroit, with Doug March on the blue A-side label over the Pistons' 118–109, the Red Wings' 2–5 on the cream B-side, and seven projects as the tracks.",
+          "A cold Sunday at 27.2°F drawn as a thermometer, with Doug's name stamped above the glass, the mercury stopped short of freezing on fir green, and his work on the instrument's lower plate.",
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-19.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-20.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
       { property: 'og:type', content: 'website' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: 'Doug March' },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-19.png' },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-20.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;0,900;1,300;1,400;1,600;1,900&family=Karla:wght@400;500;700&display=swap',
       },
     ],
     scripts: [{ children: THEME_INIT_SCRIPT }],
@@ -315,7 +315,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 224 designs
+            Archive · 225 designs
           </a>
         )}
         <ScrollRestoration />

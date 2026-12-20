@@ -1,0 +1,59 @@
+[
+  {
+    "critic": "mockup-precheck",
+    "round": 0,
+    "verdict": "REVISE",
+    "feedback": "[check 4] The lockup is declared mark-only-md (mark only), but \"Doug March\" is set under the mark. Remove the name from the lockup.",
+    "findings": [
+      {
+        "check": 4,
+        "key": "lockup",
+        "gap": 1
+      }
+    ],
+    "ts": 1797764513181
+  },
+  {
+    "critic": "mockup-precheck",
+    "round": 1,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1797764753283
+  },
+  {
+    "critic": "surface-gate",
+    "round": 1,
+    "verdict": "REVISE",
+    "feedback": "/work/dougmar-ch @360: <main.flex_1.min-w_0 > section.bg_bg.c_text.px_20px.sm:px_40px > h1.ff_display.textStyle_4xl.fw_light.mt_36px> holds text wider than its own box: \"dougmar.ch...\" needs 328px and the box is 320px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @360: <main.flex_1.min-w_0 > section.bg_bg.c_text.px_20px.sm:px_40px > h1.ff_display.textStyle_4xl.fw_light.mt_36px> holds text wider than its own box: \"dougmar.ch...\" needs 328px and the box is 320px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1797765224416
+  },
+  {
+    "critic": "screenshot-critic",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 (phone) — react-engineer: Measured fault confirms `/work/dougmar-ch` at 360px: the h1 \"dougmar.ch\" is 328px wide inside a 320px box, so the last 8px (the end of the word) is permanently clipped with no scroll and no reflow. Set the project-title clamp so it fits the 360px column, or allow it to wrap to a second line.\n- Section 10 (home, phone) — react-engineer: The mobile declaration's `first_fold` lists sky, feels-like, humidity, wind, the freezing mark and the 27.2°F reading as part of the first fold, but in the filmstrip none of these appear until fold 2 of 5 — fold 1 ends on the role line and the bare top of the thermometer scale. The instrument needs to be sized so the reading and conditions clear the first screen alongside the name, or the hero name/role block needs to leave more room above it.\n\nBAR: n/a\n===END===",
+    "channel": "sdk-vision",
+    "ts": 1797765374448
+  },
+  {
+    "critic": "surface-gate",
+    "round": 2,
+    "verdict": "SHIP",
+    "feedback": "app/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1797765488241
+  },
+  {
+    "critic": "screenshot-critic",
+    "round": "final",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: The mobile `first_fold` declaration calls for the place/date, mark, \"Doug March,\" role line, and the top of the thermometer \"with sky, feels like, humidity, wind, the freezing mark and the 27.2°F reading\" all within the first 640px screen. In the filmstrip, fold 1 of 5 only delivers the place/date, mark, name and role line plus the bare top of the scale; the sky/feels-like/humidity/wind, the freezing mark, and the 27.2°F reading itself don't appear until fold 2. A phone visitor's first screen misses the day's central measurement entirely.\n- Section 12 — react-engineer: The motion strip shows the thermometer diagram and the \"27.2°F / -2.7°C\" reading already fully rendered at 0ms, while \"Doug March\" hasn't appeared yet (it arrives by 200ms) and the role line is still fading in as late as 1000ms. That spreads the hero block's arrival well past the declared ≤240ms stagger and leaves the figure outside the entrance altogether rather than rising together with the h1 and role line.\n===END===",
+    "channel": "sdk-vision",
+    "ts": 1797765844346
+  },
+  {
+    "critic": "ship-gate",
+    "verdict": "SHIPPED-WITH-FAULTS",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: The mobile `first_fold` declaration calls for the place/date, mark, \"Doug March,\" role line, and the top of the thermometer \"with sky, feels like, humidity, wind, the freezing mark and the 27.2°F reading\" all within the first 640px screen. In the filmstrip, fold 1 of 5 only delivers the place/date, mark, name and role line plus the bare top of the scale; the sky/feels-like/humidity/wind, the freezing mark, and the 27.2°F reading itself don't appear until fold 2. A phone visitor's first screen misses the day's central measurement entirely.\n- Section 12 — react-engineer: The motion strip shows the thermometer diagram and the \"27.2°F / -2.7°C\" reading already fully rendered at 0ms, while \"Doug March\" hasn't appeared yet (it arrives by 200ms) and the role line is still fading in as late as 1000ms. That spreads the hero block's arrival well past the declared ≤240ms stagger and leaves the figure outside the entrance altogether rather than rising together with the h1 and role line.\n===END===",
+    "ts": 1797765844346
+  }
+]

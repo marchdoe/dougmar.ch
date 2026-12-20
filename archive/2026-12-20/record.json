@@ -1,0 +1,612 @@
+{
+  "date": "2026-12-20",
+  "era": "header-declared",
+  "generatedAt": "2026-12-20T11:24:13.095Z",
+  "buildId": "1797765847046",
+  "attempts": 1,
+  "brief": "A cold Sunday at 27.2°F drawn as a thermometer, with Doug's name stamped above the glass, the mercury stopped short of freezing on fir green, and his work on the instrument's lower plate.",
+  "rationale": "This morning in Aldie it is 27.2°F, partly cloudy, with almost no wind. That is the day's news. All four Detroit teams have no game in today's signals, Christmas is still five days off, and a reading below freezing is the most concrete thing the signals hold. So the page is a thermometer, and the reading is drawn to scale: the mercury stops 4.8 degrees short of the 32°F line, and you can see the gap.\n\nThe name is set in Fraunces 300 at full hero scale, like a maker's stamp above the glass. The instrument carries everything else. The Fahrenheit scale above and the Celsius scale below give the page a clear range of type sizes: the big reading, 30px scale numerals and small tracked labels. The statement, conditions and nav sit in a 12-column row under the tube. On phone the thermometer stands upright and the same data hangs off it.\n\nThe work is the light lower plate of the same instrument, with a year scale and coral marks at 2008, 2018, 2020, 2025 and 2026. The seven projects are large Fraunces rows on it. The ground is a dark fir green with one coral line of mercury. Neither appears in the last two weeks of grounds, which ran orange, purple, teal, black, tan, grey-blue, pink, lavender, red, white, sea green, yellow and navy.",
+  "filesChanged": [
+    "elements/preset.ts",
+    "app/components/Layout.tsx",
+    "app/components/Sidebar.tsx",
+    "app/components/generated/SiteFooter.tsx",
+    "app/components/generated/HomeHero.tsx",
+    "app/components/generated/ThermoTube.tsx",
+    "app/components/generated/ThermoSide.tsx",
+    "app/components/generated/Conditions.tsx",
+    "app/components/generated/HeroNav.tsx",
+    "app/components/generated/HeroBelow.tsx",
+    "app/components/generated/ThermoLevel.tsx",
+    "app/components/generated/ThermoLevelScale.tsx",
+    "app/components/generated/YearScale.tsx",
+    "app/components/generated/WorkIndex.tsx",
+    "app/components/generated/WorkRow.tsx",
+    "app/components/generated/AboutIntro.tsx",
+    "app/components/generated/TimelineSection.tsx",
+    "app/components/generated/TimelineRow.tsx",
+    "app/components/generated/CapabilitiesPlate.tsx",
+    "app/components/generated/PersonalList.tsx",
+    "app/components/generated/CaseHeader.tsx",
+    "app/components/generated/CaseMeta.tsx",
+    "app/components/generated/CaseBody.tsx",
+    "app/components/generated/CaseSection.tsx",
+    "app/components/generated/ClientGrid.tsx",
+    "app/components/generated/CaseStack.tsx",
+    "app/components/generated/CaseLinks.tsx",
+    "app/components/generated/CaseMissing.tsx",
+    "app/routes/index.tsx",
+    "app/routes/about.tsx",
+    "app/routes/work.$slug.tsx",
+    "app/routes/og.tsx"
+  ],
+  "legacyArchetype": null,
+  "signals": {
+    "air_quality": {
+      "aqi_index": 1,
+      "uv_index": 0,
+      "air_quality_label": "Good"
+    },
+    "books": {
+      "currently_reading": []
+    },
+    "day_of_week": {
+      "day": "Sunday",
+      "is_weekend": true,
+      "day_index": 0
+    },
+    "github": {
+      "repos": [
+        {
+          "name": "google/GNM/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "sponsors/Leonxlnx",
+          "description": "",
+          "language": "TypeScript",
+          "stars": null
+        },
+        {
+          "name": "sponsors/sickn33",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "sponsors/HiveForensics-AI",
+          "description": "",
+          "language": "JavaScript",
+          "stars": null
+        },
+        {
+          "name": "sponsors/mattpocock",
+          "description": "",
+          "language": "Shell",
+          "stars": null
+        }
+      ]
+    },
+    "golf": {
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "status": "Final",
+      "leaders": [
+        {
+          "name": "Rico Hoey",
+          "position": "1",
+          "score": "-14"
+        },
+        {
+          "name": "Adrien Dumont de Chassart",
+          "position": "2",
+          "score": "-13"
+        },
+        {
+          "name": "Matthew Watkins",
+          "position": "3",
+          "score": "-11"
+        },
+        {
+          "name": "Thomas Ponder",
+          "position": "4",
+          "score": "-11"
+        },
+        {
+          "name": "Greyson Sigg",
+          "position": "5",
+          "score": "-11"
+        }
+      ]
+    },
+    "hacker_news": {
+      "stories": [
+        {
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "url": "https://colinhacks.com/essays/typescript-content-mappers",
+          "score": 148,
+          "by": "colinmcd"
+        },
+        {
+          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "score": 422,
+          "by": "ethicsNotFound"
+        },
+        {
+          "title": "The reconstructed Simula 1986 standard is now available",
+          "score": 72,
+          "by": "Rochus"
+        },
+        {
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "score": 1494,
+          "by": "f6v"
+        },
+        {
+          "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+          "url": "https://github.com/jordanful/supergif",
+          "score": 28,
+          "by": "jordanf"
+        }
+      ]
+    },
+    "holidays": {
+      "today": null,
+      "upcoming": [
+        {
+          "name": "Christmas",
+          "date": "2026-12-25",
+          "days_away": 5
+        }
+      ]
+    },
+    "lunar": {
+      "phase": "waxing gibbous",
+      "illumination": 0.901,
+      "days_into_cycle": 11.76
+    },
+    "market": {
+      "symbol": "SPY",
+      "price": "727.3900",
+      "change": "10.5526",
+      "change_percent": "1.4721%",
+      "direction": "up"
+    },
+    "music": {
+      "bands": [
+        "The War on Drugs",
+        "Guided by Voices"
+      ],
+      "rotation": true
+    },
+    "news": {
+      "headlines": [
+        {
+          "title": "Curt Cignetti rues goal-line disaster that sank Indiana's CFP hopes against BYU - ESPN",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50824999/indiana-curt-cignetti-rues-goal-line-disaster-cfp-loss-byu"
+        },
+        {
+          "title": "3 takeaways from BYU’s win over Indiana in the College Football Playoff - Deseret News",
+          "source": "Deseret News",
+          "url": "https://www.deseret.com/sports/2026/12/18/byu-defeats-indiana-college-football-playoff-3-takeaways/"
+        },
+        {
+          "title": "Enrique Iglesias Shares Promise He Made Anna Kournikova When They Started Dating - E! News",
+          "source": "Eonline.com",
+          "url": "https://www.eonline.com/news/1438957/enrique-iglesias-details-anna-kournikova-relationship-over-25-years"
+        },
+        {
+          "title": "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series - The Hollywood Reporter",
+          "source": "Hollywood Reporter",
+          "url": "http://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/"
+        },
+        {
+          "title": "SFPD releases new details in off-duty federal officer’s fatal shooting of Olivia Kim Quinn - San Francisco Chronicle",
+          "source": "San Francisco Chronicle",
+          "url": "https://www.sfchronicle.com/sf/article/sfpd-town-hall-22586848.php"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Giving back involves a certain amount of giving up.",
+      "author": "Colin Powell"
+    },
+    "season": {
+      "season": "winter",
+      "month": 12,
+      "day": 20,
+      "day_of_year": 354,
+      "month_name": "December"
+    },
+    "sidebar": {
+      "links": [
+        {
+          "title": "How to lose a streak of loyal users",
+          "url": "https://sidebar.io/out/50259",
+          "source": "sidebar.io",
+          "description": "What Duolingo reveals about the seductive promise of doing more with AI."
+        },
+        {
+          "title": "26 lists that explain 2026",
+          "url": "https://sidebar.io/out/50258",
+          "source": "sidebar.io",
+          "description": "NYTimes has gathered columnists, contributors and friends to give them their own takes on the year in list form."
+        },
+        {
+          "title": "Yesterpedia",
+          "url": "https://sidebar.io/out/50257",
+          "source": "sidebar.io",
+          "description": "A daily puzzle: what were yesterday’s most-read articles on English Wikipedia? Pick the top five, in order."
+        },
+        {
+          "title": "Nospeaker",
+          "url": "https://sidebar.io/out/50256",
+          "source": "sidebar.io",
+          "description": "Make your macbook’s trackpad talk using its haptic motor."
+        },
+        {
+          "title": "Does accessibility reduce the cost of AI?",
+          "url": "https://sidebar.io/out/50255",
+          "source": "sidebar.io",
+          "description": "Accessibility as a cost saving for AI sounds like a win. The numbers behind the claim tell a shakier story."
+        }
+      ]
+    },
+    "sports": {
+      "teams": [
+        {
+          "name": "Detroit Lions",
+          "league": "NFL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Red Wings",
+          "league": "NHL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Pistons",
+          "league": "NBA",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Tigers",
+          "league": "MLB",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        }
+      ]
+    },
+    "sun": {
+      "sunrise": "07:30",
+      "sunset": "16:46",
+      "daylight_hours": 9.3
+    },
+    "weather": {
+      "location": "Aldie, Virginia",
+      "conditions": "Partly Cloudy",
+      "temp_f": 27.2,
+      "temp_c": -2.7,
+      "humidity": 77,
+      "wind_mph": 3.8,
+      "wind_dir": "SW",
+      "feels_like_f": 22.8
+    },
+    "date": "2026-12-20"
+  },
+  "hero": {
+    "copy": "Doug March",
+    "rationale": "No Detroit team played and no holiday falls today, so the lead signal is the weather. It was 27.2°F in Aldie, under freezing, and that reading is the clearest fact about the morning. The page is built as a thermometer: Fahrenheit is printed above the tube and Celsius below it, the mercury stops at 27.2 just short of the 32°F line, and the name sits above it like the maker's stamp on the instrument. The last two weeks were record labels, tickets, banners, broadcasts and cards on orange, purple, teal, red and pink grounds. Tonight is a measuring instrument on a dark fir green, and in its first fold a full-width scale runs across the page instead of a poster block.",
+    "source": null
+  },
+  "chassis": "fraunces-karla",
+  "adBrief": {
+    "visualSpecification": "1. Color. bg #172a10 (fir.900) for the hero and footer. bgAlt #1f3716 for the callout. surface #29461d. text #f3f5ee, textMuted #cdd6c3, textFaint #aab7a0. accent #ff7357 is the mercury, the bulb, the reading's lead line, the nav arrows and the year marks. accentAlt #ff9580 is the freezing line, its label and the Celsius reading. border #355a27 is the empty bore of the tube and the nav hairlines. borderStrong #aab7a0 is the glass outline of the tube and bulb. The work plate is field #f3f5ee, with fieldInk #172a10, fieldInkMuted #2f4f22 and fieldBorder #8fb27f for the row rules. accentText #172a10.\n2. Typography. Fraunces (display) and Karla (body). The h1 is the hero step at weight 300, opsz 144, tracking -0.025em, line-height 0.88: about 160px at 1440 and 81px at 360. The 27.2°F reading uses the 4xl/5xl register: 112px at 1440 and 52px at 360. The Fahrenheit numerals are 30px Fraunces 400 and the Celsius numerals 22px Fraunces 300. The Work and About nav links are Fraunces at 44px (40px tablet, 30px phone). The \"Work\" section head is Fraunces 300 at 88px (56px phone). Project titles are Fraunces 400 at 64px (40px tablet, 34px phone). Years are Fraunces 300 at 40px. The statement is Karla at 20px (18px phone), max 31em. Labels are Karla 600, 12–14px uppercase, tracked 0.08–0.12em.\n3. Layout. Phone first, with breakpoints at 640 and 1000. Hero:\n   - **Top row:** place and date top left; the mark alone in the top-right corner.\n   - **Name:** the h1 is upper left, with the role line under it.\n   - **1440:** the thermometer lies horizontally across the full content width. The bulb is on the left, the Fahrenheit scale above the tube (-40 to 120) and the Celsius scale below (-40 to 40). A coral column of mercury runs to 27.2. A coral lead line rises from it to the big reading. A thin accentAlt line marks 32°F / 0°C, labelled \"Freezing, 32°F\".\n   - **Below the thermometer:** a 12-column row with the statement in columns 1–6, a conditions list (sky, feels like, humidity, wind, sunrise, sunset) in columns 7–9 and the Work/About nav as large ruled rows in columns 10–12.\n   - **Phone and tablet:** the thermometer stands upright in a 128px column (160px at tablet). The conditions sit beside it, the reading hangs off the mercury top, and the nav rows sit at the foot of the column level with the bulb. The statement follows.\n   - **Work plate:** a full-bleed light field with \"Work\" and \"2008–2026\", then a year scale with coral marks at the project years, then seven ruled rows. At 640 and up each row has number, title, type and year columns. On phone each row is the title, the year on the right, and the type underneath.\n   - **Callout:** a bgAlt band below the work, about 180px tall at 1440 and 280px at 360, full width. Then the footer.\n4. Component character. Radius none except the thermometer's glass, a full pill tube and a circular bulb. 1px hairlines, a 2px glass outline, no shadows. Hover: nav labels shift to accentAlt and project titles get a 2px underline.\n5. Signals. Lead: the weather. 27.2°F / -2.7°C, partly cloudy, in Aldie. It sets the cold fir ground, the form itself and the mercury position, measured against the freezing line. Also shown: feels like 22.8°F, humidity 77%, wind SW 3.8 mph, sunrise 07:30 and sunset 16:46 (sunrise and sunset at 1440 only). The date is Sunday 20 December 2026.",
+    "rationale": "This morning in Aldie it is 27.2°F, partly cloudy, with almost no wind. That is the day's news. All four Detroit teams have no game in today's signals, Christmas is still five days off, and a reading below freezing is the most concrete thing the signals hold. So the page is a thermometer, and the reading is drawn to scale: the mercury stops 4.8 degrees short of the 32°F line, and you can see the gap.\n\nThe name is set in Fraunces 300 at full hero scale, like a maker's stamp above the glass. The instrument carries everything else. The Fahrenheit scale above and the Celsius scale below give the page a clear range of type sizes: the big reading, 30px scale numerals and small tracked labels. The statement, conditions and nav sit in a 12-column row under the tube. On phone the thermometer stands upright and the same data hangs off it.\n\nThe work is the light lower plate of the same instrument, with a year scale and coral marks at 2008, 2018, 2020, 2025 and 2026. The seven projects are large Fraunces rows on it. The ground is a dark fir green with one coral line of mercury. Neither appears in the last two weeks of grounds, which ran orange, purple, teal, black, tan, grey-blue, pink, lavender, red, white, sea green, yellow and navy.",
+    "compositionRationale": "At 1440 the scale runs across the whole page, so the first fold is a measurement more than a poster, and the reading is placed exactly where the mercury stops. On phone the same instrument stands upright, which is how a thermometer hangs on a wall, and the conditions and nav take the column beside it. The work is the light lower plate of the same instrument, and its year scale reads in the same way as the temperature scale above it."
+  },
+  "tokens": {
+    "colors": {
+      "ramps": {
+        "fir": {
+          "50": "#eef3ea",
+          "100": "#d6e3cd",
+          "200": "#8fb27f",
+          "300": "#6a9157",
+          "400": "#4a7238",
+          "500": "#355a27",
+          "600": "#2f4f22",
+          "700": "#29461d",
+          "800": "#1f3716",
+          "900": "#172a10"
+        },
+        "coral": {
+          "50": "#fff1ed",
+          "100": "#ffd9d0",
+          "200": "#ffb8a8",
+          "300": "#ff9580",
+          "400": "#ff7357",
+          "500": "#f2553a",
+          "600": "#d43f27",
+          "700": "#a8301e",
+          "800": "#7a2316",
+          "900": "#4d160e"
+        },
+        "frost": {
+          "50": "#f3f5ee",
+          "100": "#e4e9dc",
+          "200": "#cdd6c3",
+          "300": "#aab7a0",
+          "400": "#879779",
+          "500": "#65765a",
+          "600": "#4a5a40",
+          "700": "#36432f",
+          "800": "#242d1f",
+          "900": "#151b12"
+        }
+      },
+      "semantic": {
+        "bg": "{colors.fir.900}",
+        "bgAlt": "{colors.fir.800}",
+        "surface": "{colors.fir.700}",
+        "text": "{colors.frost.50}",
+        "textMuted": "{colors.frost.200}",
+        "textFaint": "{colors.frost.300}",
+        "accent": "{colors.coral.400}",
+        "accentText": "{colors.fir.900}",
+        "accentAlt": "{colors.coral.300}",
+        "border": "{colors.fir.500}",
+        "borderStrong": "{colors.frost.300}",
+        "field": "{colors.frost.50}",
+        "fieldInk": "{colors.fir.900}",
+        "fieldInkMuted": "{colors.fir.600}",
+        "fieldBorder": "{colors.fir.200}"
+      }
+    },
+    "radii": {
+      "none": "0",
+      "sm": "2px",
+      "md": "4px",
+      "lg": "8px",
+      "full": "9999px"
+    }
+  },
+  "colorScheme": {
+    "primary_hue": {
+      "h": 104,
+      "s": 45,
+      "l": 11,
+      "name": "fir"
+    },
+    "secondary_accent": {
+      "h": 10,
+      "s": 100,
+      "l": 67,
+      "name": "mercury coral"
+    },
+    "neutral_family": {
+      "tinted_toward": "green",
+      "name": "frost"
+    },
+    "mood_word": "cold",
+    "color_story": "A dark fir-green ground for a below-freezing December morning, with one coral-red line of mercury that stops short of 32."
+  },
+  "shell": {
+    "nav": null,
+    "footer": "fir-ground strip with the name line, role and town on the left, then the email and the Work/About links, Karla 14px in textMuted",
+    "brand_lockup": "mark-only-md",
+    "brand_color_mode": "original",
+    "ground_strategy": "drench",
+    "ground_material": "none"
+  },
+  "header": {
+    "placement": "corner",
+    "height_px": 48,
+    "mark_px": 48,
+    "wordmark_step": "none",
+    "wordmark_weight": 300,
+    "role_line": "absent",
+    "nav_step": "2xl",
+    "nav_case": "title",
+    "nav_form": "word",
+    "nav": "The mark sits alone in the top-right corner, opposite the place and date. Work and About are large Fraunces word links in ruled rows in the hero: beside the upright thermometer's bulb on phone, and in the right-hand columns under the horizontal thermometer at 1440."
+  },
+  "verdicts": [
+    {
+      "critic": "mockup-precheck",
+      "round": 0,
+      "verdict": "REVISE",
+      "feedback": "[check 4] The lockup is declared mark-only-md (mark only), but \"Doug March\" is set under the mark. Remove the name from the lockup.",
+      "findings": [
+        {
+          "check": 4,
+          "key": "lockup",
+          "gap": 1
+        }
+      ],
+      "ts": 1797764513181
+    },
+    {
+      "critic": "mockup-precheck",
+      "round": 1,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1797764753283
+    },
+    {
+      "critic": "surface-gate",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "/work/dougmar-ch @360: <main.flex_1.min-w_0 > section.bg_bg.c_text.px_20px.sm:px_40px > h1.ff_display.textStyle_4xl.fw_light.mt_36px> holds text wider than its own box: \"dougmar.ch...\" needs 328px and the box is 320px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @360: <main.flex_1.min-w_0 > section.bg_bg.c_text.px_20px.sm:px_40px > h1.ff_display.textStyle_4xl.fw_light.mt_36px> holds text wider than its own box: \"dougmar.ch...\" needs 328px and the box is 320px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1797765224416
+    },
+    {
+      "critic": "screenshot-critic",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 (phone) — react-engineer: Measured fault confirms `/work/dougmar-ch` at 360px: the h1 \"dougmar.ch\" is 328px wide inside a 320px box, so the last 8px (the end of the word) is permanently clipped with no scroll and no reflow. Set the project-title clamp so it fits the 360px column, or allow it to wrap to a second line.\n- Section 10 (home, phone) — react-engineer: The mobile declaration's `first_fold` lists sky, feels-like, humidity, wind, the freezing mark and the 27.2°F reading as part of the first fold, but in the filmstrip none of these appear until fold 2 of 5 — fold 1 ends on the role line and the bare top of the thermometer scale. The instrument needs to be sized so the reading and conditions clear the first screen alongside the name, or the hero name/role block needs to leave more room above it.\n\nBAR: n/a\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1797765374448
+    },
+    {
+      "critic": "surface-gate",
+      "round": 2,
+      "verdict": "SHIP",
+      "feedback": "app/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1797765488241
+    },
+    {
+      "critic": "screenshot-critic",
+      "round": "final",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: The mobile `first_fold` declaration calls for the place/date, mark, \"Doug March,\" role line, and the top of the thermometer \"with sky, feels like, humidity, wind, the freezing mark and the 27.2°F reading\" all within the first 640px screen. In the filmstrip, fold 1 of 5 only delivers the place/date, mark, name and role line plus the bare top of the scale; the sky/feels-like/humidity/wind, the freezing mark, and the 27.2°F reading itself don't appear until fold 2. A phone visitor's first screen misses the day's central measurement entirely.\n- Section 12 — react-engineer: The motion strip shows the thermometer diagram and the \"27.2°F / -2.7°C\" reading already fully rendered at 0ms, while \"Doug March\" hasn't appeared yet (it arrives by 200ms) and the role line is still fading in as late as 1000ms. That spreads the hero block's arrival well past the declared ≤240ms stagger and leaves the figure outside the entrance altogether rather than rising together with the h1 and role line.\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1797765844346
+    },
+    {
+      "critic": "ship-gate",
+      "verdict": "SHIPPED-WITH-FAULTS",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: The mobile `first_fold` declaration calls for the place/date, mark, \"Doug March,\" role line, and the top of the thermometer \"with sky, feels like, humidity, wind, the freezing mark and the 27.2°F reading\" all within the first 640px screen. In the filmstrip, fold 1 of 5 only delivers the place/date, mark, name and role line plus the bare top of the scale; the sky/feels-like/humidity/wind, the freezing mark, and the 27.2°F reading itself don't appear until fold 2. A phone visitor's first screen misses the day's central measurement entirely.\n- Section 12 — react-engineer: The motion strip shows the thermometer diagram and the \"27.2°F / -2.7°C\" reading already fully rendered at 0ms, while \"Doug March\" hasn't appeared yet (it arrives by 200ms) and the role line is still fading in as late as 1000ms. That spreads the hero block's arrival well past the declared ≤240ms stagger and leaves the figure outside the entrance altogether rather than rising together with the h1 and role line.\n===END===",
+      "ts": 1797765844346
+    }
+  ],
+  "composition": {
+    "columns": "irregular-twelve",
+    "axis": "horizontal",
+    "symmetry": "left-weighted",
+    "hero_zone": "upper-left",
+    "density": "measured",
+    "rhythm": "interrupted",
+    "shell_posture": "marginal",
+    "field_ratio": "balanced",
+    "collapse": "reorder",
+    "hero_object": "statement"
+  },
+  "lane": {
+    "laneId": "one-designer",
+    "register": "open"
+  },
+  "cost": {
+    "total_usd": 7.334761,
+    "estimated": true,
+    "partial": false,
+    "calls": 6,
+    "retries": 2,
+    "byAgent": [
+      {
+        "agent": "one-designer",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 40,
+        "output": 93648,
+        "cache_read": 2541704,
+        "cache_write": 283916,
+        "cost_usd": 3.8010407999999996,
+        "estimated": false,
+        "ms": 852958,
+        "num_turns": 46
+      },
+      {
+        "agent": "one-designer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 30,
+        "output": 27732,
+        "cache_read": 1099476,
+        "cache_write": 120546,
+        "cost_usd": 1.3773851999999998,
+        "estimated": false,
+        "ms": 229492,
+        "num_turns": 34
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 52493,
+        "cache_read": 0,
+        "cache_write": 43158,
+        "cost_usd": 1.265658,
+        "estimated": false,
+        "ms": 418156,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "first",
+        "model": "claude-sonnet-5",
+        "source": "sdk",
+        "input": 14620,
+        "output": 11225,
+        "cache_read": 0,
+        "cache_write": 10926,
+        "cost_usd": 0.168805,
+        "estimated": true,
+        "ms": 129298,
+        "num_turns": null
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 7678,
+        "cache_read": 0,
+        "cache_write": 49909,
+        "cost_usd": 0.40311300000000005,
+        "estimated": false,
+        "ms": 62411,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "rejudge",
+        "model": "claude-sonnet-5",
+        "source": "sdk",
+        "input": 14502,
+        "output": 28757,
+        "cache_read": 10926,
+        "cache_write": 0,
+        "cost_usd": 0.31875919999999996,
+        "estimated": true,
+        "ms": 335323,
+        "num_turns": null
+      }
+    ]
+  },
+  "measurables": {
+    "declared": {
+      "canvas_utilization_min": 82,
+      "hero_scale": "clamp(81px, 54.67px + 7.315vw, 160px)",
+      "color_coverage_min": 90
+    },
+    "declaredAt": "2026-12-20T11:24:07.045Z",
+    "measured": {
+      "canvas_utilization": 100,
+      "color_coverage": 100,
+      "hero_px": 160
+    },
+    "measuredAt": "2026-12-20T11:24:13.094Z",
+    "method": "Measured at 1440x900 on a 20px grid over the viewport at scroll position zero. canvas_utilization: % of grid cells touched by an element carrying designed content (visible text, an image/SVG/video/canvas, a background colour distinct from the page background and not transparent, or a background image such as a gradient). A background set on html or body counts as painting the page, unless it is opaque white; ::before and ::after boxes count on the same terms. color_coverage: % of grid cells whose sampled background, background-image stops or text colour is chromatic (HSL saturation > 12%, lightness 8-92%). hero_px: the largest computed font-size among first-fold elements that set visible text."
+  },
+  "surfaceGate": {
+    "ran": true,
+    "error": null,
+    "round": null
+  }
+}
