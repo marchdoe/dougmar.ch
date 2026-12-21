@@ -1,35 +1,56 @@
 import { css } from '../../styled-system/css'
-import { BrandLockup } from './BrandLockup'
+import { identity } from '../content/about'
+
+// The mockup's footer band is #3A2216, which is the borderStrong token used here as a ground.
+const foot = css({
+  bg: 'borderStrong',
+  color: 'fieldInk',
+  paddingBlock: '28px',
+  paddingInline: { base: '16px', md: '32px', xl: '48px' },
+  display: 'flex',
+  flexWrap: 'wrap',
+  rowGap: '8px',
+  columnGap: '28px',
+  alignItems: 'center',
+  justifyContent: 'space-between',
+  fontSize: '14px',
+})
+
+const who = css({ color: 'fieldInkMuted' })
+
+const links = css({ display: 'flex', flexWrap: 'wrap', rowGap: '8px', columnGap: '24px' })
+
+const link = css({
+  minHeight: '44px',
+  minWidth: '44px',
+  paddingInline: '4px',
+  display: 'inline-flex',
+  alignItems: 'center',
+  justifyContent: 'center',
+  fontWeight: '600',
+  color: 'fieldInk',
+  borderBottom: '2px solid',
+  borderBottomColor: 'fieldInkMuted',
+  _hover: { borderBottomColor: 'fieldInk' },
+})
 
 export function Sidebar() {
   return (
-    <header
-      className={css({
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'space-between',
-        gap: '14px',
-        bg: 'bg',
-        color: 'text',
-        paddingTop: { base: '20px', sm: '32px', lg: '40px' },
-        paddingInline: { base: '20px', sm: '40px', lg: '64px' },
-      })}
-    >
-      <div
-        className={css({
-          fontSize: '13px',
-          lineHeight: '1.35',
-          letterSpacing: '0.08em',
-          textTransform: 'uppercase',
-          color: 'textMuted',
-          fontWeight: '500',
-        })}
-      >
-        Aldie, Virginia
-        <br />
-        Sunday 20 December 2026
+    <footer className={foot}>
+      <span className={who}>
+        {identity.name}, {identity.role}, Ashburn, Virginia
+      </span>
+      <div className={links}>
+        <a href="/work" className={link}>
+          Work
+        </a>
+        <a href="/about" className={link}>
+          About
+        </a>
+        <a href={`mailto:${identity.email}`} className={link}>
+          {identity.email}
+        </a>
       </div>
-      <BrandLockup variant="mark-only-md" mode="original" />
-    </header>
+    </footer>
   )
 }

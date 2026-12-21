@@ -1,47 +1,59 @@
 import { css } from '../../../styled-system/css'
-import type { projects } from '../../content/projects'
+import { type Project, field } from './caseFields'
 
-type Project = (typeof projects)[number]
+const grid = css({
+  display: 'grid',
+  gridTemplateColumns: { base: 'minmax(0, 1fr)', sm: 'repeat(2, minmax(0, 1fr))' },
+  rowGap: '16px',
+  columnGap: '24px',
+})
 
-function field(source: unknown, key: string): string {
-  if (typeof source !== 'object' || source === null) return ''
-  const value = (source as Record<string, unknown>)[key]
-  return typeof value === 'string' ? value : ''
-}
+// Mockup #D6E6F2 has no token; accentText is the nearest ink on the accent plaque.
+const term = css({
+  fontSize: '12px',
+  fontWeight: '600',
+  letterSpacing: '0.12em',
+  textTransform: 'uppercase',
+  color: 'accentText',
+})
+const value = css({ fontSize: '17px', lineHeight: '1.4', marginTop: '4px' })
+const link = css({
+  display: 'inline-flex',
+  alignItems: 'center',
+  minHeight: '44px',
+  marginTop: '16px',
+  fontSize: '15px',
+  fontWeight: '700',
+  color: 'accentText',
+  borderBottom: '2px solid',
+  borderBottomColor: 'accentText',
+})
 
 export function CaseMeta({ project }: { project: Project }) {
-  const rows = [
-    { k: 'Role', v: field(project, 'role') },
-    { k: 'Timeline', v: field(project, 'timeline') },
-    { k: 'Status', v: field(project, 'status') },
-  ].filter((r) => r.v !== '')
+  const cells: [string, string][] = [
+    ['Type', project.type],
+    ['Role', project.role ?? ''],
+    ['Timeline', field(project, 'timeline')],
+    ['Status', field(project, 'status')],
+  ]
+  const live = project.liveUrl ?? project.externalUrl
   return (
-    <dl
-      className={css({
-        display: 'grid',
-        gridTemplateColumns: { base: '1fr', sm: 'repeat(3, minmax(0, 1fr))' },
-        rowGap: '14px',
-        columnGap: '24px',
-        marginTop: { base: '28px', lg: '40px' },
-        maxWidth: '960px',
-      })}
-    >
-      {rows.map((r) => (
-        <div key={r.k}>
-          <dt
-            className={css({
-              fontSize: '12px',
-              letterSpacing: '0.1em',
-              textTransform: 'uppercase',
-              color: 'textFaint',
-              fontWeight: '600',
-            })}
-          >
-            {r.k}
-          </dt>
-          <dd className={css({ fontSize: '16px', lineHeight: '1.4', color: 'text' })}>{r.v}</dd>
-        </div>
-      ))}
-    </dl>
+    <div>
+      <dl className={grid}>
+        {cells
+          .filter(([, v]) => v !== '')
+          .map(([k, v]) => (
+            <div key={k}>
+              <dt className={term}>{k}</dt>
+              <dd className={value}>{v}</dd>
+            </div>
+          ))}
+      </dl>
+      {live ? (
+        <a href={live} className={link}>
+          Visit the live project
+        </a>
+      ) : null}
+    </div>
   )
 }

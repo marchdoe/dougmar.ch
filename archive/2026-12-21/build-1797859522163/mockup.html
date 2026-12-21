@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#F0EBE1;color:#21170F;font-family:"Inter Tight",system-ui,sans-serif;font-size:16px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+
+/* ---------- hero: the game ball ---------- */
+.hero{position:relative;padding:18px 12px 0}
+
+.tag{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#4F3D30;padding:0 4px 12px}
+.tag b{color:#005B8F;font-weight:700}
+
+.stage{display:grid;gap:0;justify-items:center}
+.ballwrap{width:100%;display:flex;flex-direction:column;align-items:center}
+
+.ball{position:relative;width:100%;max-width:340px;aspect-ratio:340/600}
+.ball svg.shape{position:absolute;inset:0;width:100%;height:100%;display:block}
+.shape--h{display:none !important}
+
+.paint{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#FBF7F0;padding:0 46px 0 20px}
+.paint .mark{width:58px;height:48px;display:block;margin-bottom:24px}
+.paint .mark svg{width:100%;height:100%;display:block}
+.others{display:none}
+.score{font-family:Anton,Impact,sans-serif;font-size:34px;line-height:1;letter-spacing:.02em;text-transform:uppercase;color:#FBF7F0;white-space:nowrap}
+.score small{display:block;font-family:"Inter Tight",sans-serif;font-size:12px;font-weight:600;letter-spacing:.14em;color:#E9CDB0;margin-bottom:8px}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(81px,calc(54.7px + 7.31vw),160px);line-height:.9;letter-spacing:-.005em;text-transform:uppercase;margin:14px 0 14px;color:#FBF7F0}
+h1 span{display:block}
+.role{font-size:14px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;line-height:1.35;color:#E9CDB0;max-width:15em}
+.date{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#E9CDB0;margin-top:8px}
+.ballnav{display:flex;gap:18px;margin-top:14px}
+.ballnav a{font-family:Anton,Impact,sans-serif;font-size:24px;line-height:44px;min-height:44px;min-width:64px;padding:0 4px;text-transform:uppercase;letter-spacing:.04em;color:#FBF7F0;border-bottom:3px solid #E9CDB0}
+.ballnav a:hover{border-bottom-color:#FBF7F0}
+
+/* cradle and plaque */
+.cradle{width:150px;height:30px;background:#0076B6;clip-path:polygon(0 0,100% 0,82% 100%,18% 100%);margin-top:-10px}
+.plaque{background:#005B8F;color:#FFFFFF;width:100%;max-width:640px;margin:0 auto;padding:10px}
+.plaque-in{border:1px solid #0076B6;padding:22px 18px}
+.plaque h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;line-height:1.05;letter-spacing:.02em;text-transform:uppercase;margin-bottom:14px}
+.plaque h2 small{display:block;font-family:"Inter Tight",sans-serif;font-size:12px;font-weight:600;letter-spacing:.14em;color:#D6E6F2;margin-bottom:6px}
+.plaque p{font-size:17px;line-height:1.55;max-width:36em}
+.plaque .eng{margin-top:16px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#D6E6F2}
+
+/* ---------- the case ---------- */
+.case{padding:64px 12px 56px}
+.case-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;padding:0 4px 18px;border-bottom:3px solid #3A2216}
+.case-head h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(56px,calc(44px + 3.4vw),96px);line-height:.95;text-transform:uppercase;letter-spacing:.01em}
+.case-head p{font-size:14px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#4F3D30}
+.cabinet{background:#E9E1D2;border:3px solid #3A2216;border-top:0;padding:28px 16px 12px}
+.shelf{display:grid;grid-template-columns:1fr;gap:14px 24px;padding-bottom:20px}
+.shelf + .shelf{border-top:12px solid #3A2216;padding-top:28px}
+.shelf-label{grid-column:1/-1;font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#6B594A}
+.item{display:flex;flex-direction:column;align-items:center}
+.item a{display:block;width:100%;max-width:300px}
+.mini{position:relative;width:100%;aspect-ratio:300/150}
+.mini svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.mini .lbl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-top:18px;color:#FBF7F0;text-align:center}
+.mini .t{font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1.05;letter-spacing:.01em}
+.mini .m{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#E9CDB0;margin-top:4px}
+.item a:hover .t{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.tee{width:64px;height:14px;background:#0076B6;clip-path:polygon(0 0,100% 0,80% 100%,20% 100%);margin-top:-4px}
+
+/* ---------- callout ---------- */
+.callout{background:#E3DACA;border-top:3px solid #3A2216;min-height:280px;padding:36px 16px;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.callout p{font-size:18px;line-height:1.5;max-width:40em;color:#21170F}
+.callout .links{display:flex;flex-wrap:wrap;gap:8px 28px}
+.callout .links a{font-size:15px;font-weight:700;color:#005B8F;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid #005B8F}
+
+/* ---------- footer ---------- */
+footer{background:#3A2216;color:#FBF7F0;padding:28px 16px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between;font-size:14px}
+footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:600;border-bottom:2px solid #E9CDB0}
+footer span{color:#E9CDB0}
+
+/* ---------- tablet: the ball stands beside its plaque ---------- */
+@media (min-width:720px){
+  .hero{padding:28px 32px 0}
+  .tag{padding:0 0 16px}
+  .stage{grid-template-columns:340px 1fr;align-items:center;gap:0 40px;justify-items:stretch}
+  .plaque{max-width:none}
+  .case{padding:80px 32px 64px}
+  .cabinet{padding:32px 28px 12px}
+  .shelf{grid-template-columns:1fr 1fr}
+  .callout{min-height:220px;padding:40px 32px}
+  footer{padding:28px 32px}
+}
+
+/* ---------- desktop: the ball lies on its side ---------- */
+@media (min-width:1080px){
+  .hero{padding:24px 48px 0}
+  .tag{padding:0 0 10px}
+  .tag .tscore{display:none}
+  .stage{display:flex;flex-direction:column;align-items:center}
+  .ball{max-width:1344px;aspect-ratio:1344/600}
+  .shape--v{display:none !important}
+  .shape--h{display:block !important}
+  .paint{padding:44px 0 0}
+  .paint .mark{width:68px;height:56px;margin-bottom:18px}
+  .others{display:flex;flex-direction:column;gap:8px;position:absolute;left:7.4%;top:50%;transform:translateY(-50%);text-align:left;align-items:flex-start}
+  .others small{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#E9CDB0}
+  .others span{font-family:Anton,Impact,sans-serif;font-size:22px;line-height:1.1;letter-spacing:.02em;text-transform:uppercase;color:#FBF7F0;white-space:nowrap}
+  .others span em{font-style:normal;color:#E9CDB0;margin-left:7px}
+  .score{font-size:clamp(48px,4vw,64px)}
+  .score small{font-size:13px;margin-bottom:10px}
+  h1{margin:14px 0 16px}
+  h1 span{display:inline}
+  .role{font-size:16px;max-width:none}
+  .date{font-size:13px}
+  .ballnav{position:absolute;right:6.6%;top:50%;transform:translateY(-50%);flex-direction:column;gap:6px;margin:0;align-items:flex-start}
+  .ballnav a{font-size:28px}
+  .cradle{width:260px;height:44px;margin-top:-18px}
+  .plaque{max-width:840px;margin-top:0;padding:12px}
+  .plaque-in{display:grid;grid-template-columns:210px 1fr;gap:28px;padding:28px 30px}
+  .plaque h2{font-size:36px}
+  .plaque p{font-size:19px}
+  .case{padding:112px 48px 80px}
+  .cabinet{padding:40px 40px 16px}
+  .shelf{grid-template-columns:repeat(4,1fr)}
+  .callout{min-height:180px;padding:32px 48px;flex-direction:row;align-items:center;justify-content:space-between;gap:48px}
+  .callout p{font-size:20px;max-width:36em}
+  .callout .links{flex-direction:column;gap:4px;flex:none}
+  footer{padding:28px 48px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="tag">
+    <span><b>Game ball</b> &nbsp;Monday, Dec. 21, 2026</span>
+    <span class="tscore">Red Wings 4–1 W &nbsp;·&nbsp; Pistons 115–118 L</span>
+  </div>
+
+  <div class="stage">
+    <div class="ballwrap">
+      <div class="ball">
+        <!-- standing ball, phone and tablet -->
+        <svg class="shape shape--v" viewBox="0 0 340 600" aria-hidden="true">
+          <path d="M170 0 C 381 108, 381 492, 170 600 C -41 492, -41 108, 170 0 Z" fill="#6E3520"/>
+          <path d="M190 22 C 330 130, 330 470, 190 578" fill="none" stroke="#4A2214" stroke-width="3"/>
+          <rect x="286" y="228" width="8" height="144" rx="4" fill="#FBF7F0"/>
+          <g fill="#FBF7F0">
+            <rect x="276" y="236" width="28" height="6" rx="3"/><rect x="276" y="254" width="28" height="6" rx="3"/>
+            <rect x="276" y="272" width="28" height="6" rx="3"/><rect x="276" y="290" width="28" height="6" rx="3"/>
+            <rect x="276" y="308" width="28" height="6" rx="3"/><rect x="276" y="326" width="28" height="6" rx="3"/>
+            <rect x="276" y="344" width="28" height="6" rx="3"/><rect x="276" y="362" width="28" height="6" rx="3"/>
+          </g>
+        </svg>
+        <!-- ball on its side, desktop -->
+        <svg class="shape shape--h" viewBox="0 0 1344 600" aria-hidden="true">
+          <path d="M0 300 C 242 -72, 1102 -72, 1344 300 C 1102 672, 242 672, 0 300 Z" fill="#6E3520"/>
+          <path d="M40 268 C 300 20, 1044 20, 1304 268" fill="none" stroke="#4A2214" stroke-width="3"/>
+          <rect x="560" y="80" width="224" height="9" rx="4.5" fill="#FBF7F0"/>
+          <g fill="#FBF7F0">
+            <rect x="568" y="70" width="7" height="30" rx="3.5"/><rect x="596" y="70" width="7" height="30" rx="3.5"/>
+            <rect x="624" y="70" width="7" height="30" rx="3.5"/><rect x="652" y="70" width="7" height="30" rx="3.5"/>
+            <rect x="680" y="70" width="7" height="30" rx="3.5"/><rect x="708" y="70" width="7" height="30" rx="3.5"/>
+            <rect x="736" y="70" width="7" height="30" rx="3.5"/><rect x="764" y="70" width="7" height="30" rx="3.5"/>
+          </g>
+        </svg>
+
+        <div class="paint">
+          <a class="mark" href="/" aria-label="Home">
+<svg width="71" height="59" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg>
+          </a>
+          <div class="others"><small>Also Sunday</small><span>Red Wings 4–1<em>W</em></span><span>Pistons 115–118<em>L</em></span></div>
+          <div class="score"><small>Final</small>Lions 27–24</div>
+          <h1><span>Doug</span> <span>March</span></h1>
+          <p class="role">Product Designer &amp; Developer</p>
+          <div class="date">Dec. 20, 2026</div>
+          <nav class="ballnav" aria-label="Main">
+            <a href="/work">Work</a>
+            <a href="/about">About</a>
+          </nav>
+        </div>
+      </div>
+      <div class="cradle" aria-hidden="true"></div>
+    </div>
+
+    <section class="plaque" aria-label="Statement">
+      <div class="plaque-in">
+        <h2><small>Presented to</small>Doug March</h2>
+        <div>
+          <p>I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</p>
+          <div class="eng">Ashburn, Virginia</div>
+        </div>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main>
+  <section class="case" aria-labelledby="work-h">
+    <div class="case-head">
+      <h2 id="work-h">Work</h2>
+      <p>7 balls, 2008–2026</p>
+    </div>
+    <div class="cabinet">
+      <ul class="shelf shelf--a">
+        <li class="shelf-label">Top shelf</li>
+        <li class="item"><a href="/work/spaceman"><div class="mini">
+          <svg viewBox="0 0 300 150" aria-hidden="true"><path d="M0 75 C 54 -18, 246 -18, 300 75 C 246 168, 54 168, 0 75 Z" fill="#6E3520"/><rect x="122" y="18" width="56" height="5" rx="2.5" fill="#FBF7F0"/><g fill="#FBF7F0"><rect x="126" y="13" width="4" height="15" rx="2"/><rect x="138" y="13" width="4" height="15" rx="2"/><rect x="150" y="13" width="4" height="15" rx="2"/><rect x="162" y="13" width="4" height="15" rx="2"/><rect x="172" y="13" width="4" height="15" rx="2"/></g></svg>
+          <div class="lbl"><span class="t">Spaceman</span><span class="m">Founder · 2018</span></div></div></a><div class="tee"></div></li>
+        <li class="item"><a href="/work/fishsticks"><div class="mini">
+          <svg viewBox="0 0 300 150" aria-hidden="true"><path d="M0 75 C 54 -18, 246 -18, 300 75 C 246 168, 54 168, 0 75 Z" fill="#6E3520"/><rect x="122" y="18" width="56" height="5" rx="2.5" fill="#FBF7F0"/><g fill="#FBF7F0"><rect x="126" y="13" width="4" height="15" rx="2"/><rect x="138" y="13" width="4" height="15" rx="2"/><rect x="150" y="13" width="4" height="15" rx="2"/><rect x="162" y="13" width="4" height="15" rx="2"/><rect x="172" y="13" width="4" height="15" rx="2"/></g></svg>
+          <div class="lbl"><span class="t">FishSticks</span><span class="m">SaaS · 2025</span></div></div></a><div class="tee"></div></li>
+        <li class="item"><a href="/work/15th-club"><div class="mini">
+          <svg viewBox="0 0 300 150" aria-hidden="true"><path d="M0 75 C 54 -18, 246 -18, 300 75 C 246 168, 54 168, 0 75 Z" fill="#6E3520"/><rect x="122" y="18" width="56" height="5" rx="2.5" fill="#FBF7F0"/><g fill="#FBF7F0"><rect x="126" y="13" width="4" height="15" rx="2"/><rect x="138" y="13" width="4" height="15" rx="2"/><rect x="150" y="13" width="4" height="15" rx="2"/><rect x="162" y="13" width="4" height="15" rx="2"/><rect x="172" y="13" width="4" height="15" rx="2"/></g></svg>
+          <div class="lbl"><span class="t">15th Club</span><span class="m">AI · 2025</span></div></div></a><div class="tee"></div></li>
+        <li class="item"><a href="/work/dougmar-ch"><div class="mini">
+          <svg viewBox="0 0 300 150" aria-hidden="true"><path d="M0 75 C 54 -18, 246 -18, 300 75 C 246 168, 54 168, 0 75 Z" fill="#6E3520"/><rect x="122" y="18" width="56" height="5" rx="2.5" fill="#FBF7F0"/><g fill="#FBF7F0"><rect x="126" y="13" width="4" height="15" rx="2"/><rect x="138" y="13" width="4" height="15" rx="2"/><rect x="150" y="13" width="4" height="15" rx="2"/><rect x="162" y="13" width="4" height="15" rx="2"/><rect x="172" y="13" width="4" height="15" rx="2"/></g></svg>
+          <div class="lbl"><span class="t">dougmar.ch</span><span class="m">AI · 2026</span></div></div></a><div class="tee"></div></li>
+      </ul>
+      <ul class="shelf shelf--b">
+        <li class="shelf-label">Experiments</li>
+        <li class="item"><a href="/work/teeturn"><div class="mini">
+          <svg viewBox="0 0 300 150" aria-hidden="true"><path d="M0 75 C 54 -18, 246 -18, 300 75 C 246 168, 54 168, 0 75 Z" fill="#6E3520"/><rect x="122" y="18" width="56" height="5" rx="2.5" fill="#FBF7F0"/><g fill="#FBF7F0"><rect x="126" y="13" width="4" height="15" rx="2"/><rect x="138" y="13" width="4" height="15" rx="2"/><rect x="150" y="13" width="4" height="15" rx="2"/><rect x="162" y="13" width="4" height="15" rx="2"/><rect x="172" y="13" width="4" height="15" rx="2"/></g></svg>
+          <div class="lbl"><span class="t">TeeTurn</span><span class="m">Experiment · 2020</span></div></div></a><div class="tee"></div></li>
+        <li class="item"><a href="/work/politweets"><div class="mini">
+          <svg viewBox="0 0 300 150" aria-hidden="true"><path d="M0 75 C 54 -18, 246 -18, 300 75 C 246 168, 54 168, 0 75 Z" fill="#6E3520"/><rect x="122" y="18" width="56" height="5" rx="2.5" fill="#FBF7F0"/><g fill="#FBF7F0"><rect x="126" y="13" width="4" height="15" rx="2"/><rect x="138" y="13" width="4" height="15" rx="2"/><rect x="150" y="13" width="4" height="15" rx="2"/><rect x="162" y="13" width="4" height="15" rx="2"/><rect x="172" y="13" width="4" height="15" rx="2"/></g></svg>
+          <div class="lbl"><span class="t">Politweets</span><span class="m">Experiment · 2008</span></div></div></a><div class="tee"></div></li>
+        <li class="item"><a href="/work/twittertale"><div class="mini">
+          <svg viewBox="0 0 300 150" aria-hidden="true"><path d="M0 75 C 54 -18, 246 -18, 300 75 C 246 168, 54 168, 0 75 Z" fill="#6E3520"/><rect x="122" y="18" width="56" height="5" rx="2.5" fill="#FBF7F0"/><g fill="#FBF7F0"><rect x="126" y="13" width="4" height="15" rx="2"/><rect x="138" y="13" width="4" height="15" rx="2"/><rect x="150" y="13" width="4" height="15" rx="2"/><rect x="162" y="13" width="4" height="15" rx="2"/><rect x="172" y="13" width="4" height="15" rx="2"/></g></svg>
+          <div class="lbl"><span class="t">Twittertale</span><span class="m">Experiment · 2008</span></div></div></a><div class="tee"></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="callout" aria-label="Callout">
+    <p>Lions 27–24 on Sunday night. A win earns a game ball, so this morning my name is painted on one in white, and my seven projects sit on the shelf behind it.</p>
+    <div class="links">
+      <a href="/work/dougmar-ch">Read the white paper</a>
+      <a href="/archive">See the archive</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>Doug March, Ashburn, Virginia</span>
+  <a href="mailto:hello@dougmar.ch">hello@dougmar.ch</a>
+</footer>
+
+</body>
+</html>
