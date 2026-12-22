@@ -1,56 +1,88 @@
 import { css } from '../../styled-system/css'
-import { identity } from '../content/about'
+import { BrandLockup } from './BrandLockup'
 
-// The mockup's footer band is #3A2216, which is the borderStrong token used here as a ground.
-const foot = css({
-  bg: 'borderStrong',
-  color: 'fieldInk',
-  paddingBlock: '28px',
-  paddingInline: { base: '16px', md: '32px', xl: '48px' },
+const header = css({
   display: 'flex',
-  flexWrap: 'wrap',
-  rowGap: '8px',
-  columnGap: '28px',
-  alignItems: 'center',
-  justifyContent: 'space-between',
-  fontSize: '14px',
+  alignItems: 'flex-start',
+  justifyContent: { base: 'space-between', xl: 'flex-end' },
+  gap: '12px',
+  paddingTop: { base: '20px', md: '32px', xl: '24px' },
+  paddingBottom: { base: '0', xl: '8px' },
+  paddingInline: { base: '16px', md: '32px', xl: '48px' },
 })
 
-const who = css({ color: 'fieldInkMuted' })
+const label = css({
+  display: { base: 'block', xl: 'none' },
+  paddingTop: '6px',
+  fontSize: '13px',
+  lineHeight: '1.35',
+  fontWeight: 'bold',
+  letterSpacing: '0.08em',
+  textTransform: 'uppercase',
+  color: 'textMuted',
+})
 
-const links = css({ display: 'flex', flexWrap: 'wrap', rowGap: '8px', columnGap: '24px' })
-
-const link = css({
-  minHeight: '44px',
-  minWidth: '44px',
-  paddingInline: '4px',
+const navBtn = css({
   display: 'inline-flex',
   alignItems: 'center',
-  justifyContent: 'center',
-  fontWeight: '600',
-  color: 'fieldInk',
-  borderBottom: '2px solid',
-  borderBottomColor: 'fieldInkMuted',
-  _hover: { borderBottomColor: 'fieldInk' },
+  minHeight: '44px',
+  paddingInline: '16px',
+  fontFamily: 'display',
+  fontWeight: 'bold',
+  fontSize: '20px',
+  color: 'text',
+  border: '1px solid',
+  borderColor: 'border',
+  _hover: { bg: 'accent', color: 'accentText', borderColor: 'accent', textDecoration: 'none' },
+})
+
+const navBtnFilled = css({
+  display: 'inline-flex',
+  alignItems: 'center',
+  minHeight: '44px',
+  paddingInline: '16px',
+  fontFamily: 'display',
+  fontWeight: 'bold',
+  fontSize: '20px',
+  bg: 'text',
+  color: 'bgAlt',
+  border: '1px solid',
+  borderColor: 'text',
+  _hover: { bg: 'accent', color: 'accentText', borderColor: 'accent', textDecoration: 'none' },
 })
 
 export function Sidebar() {
   return (
-    <footer className={foot}>
-      <span className={who}>
-        {identity.name}, {identity.role}, Ashburn, Virginia
-      </span>
-      <div className={links}>
-        <a href="/work" className={link}>
-          Work
-        </a>
-        <a href="/about" className={link}>
-          About
-        </a>
-        <a href={`mailto:${identity.email}`} className={link}>
-          {identity.email}
+    <header className={header}>
+      <div className={label}>
+        <b className={css({ display: 'block', color: 'text' })}>Depth chart</b>
+        Tue 22 Dec 2026
+      </div>
+      <div className={css({ display: 'flex', alignItems: 'center', gap: '24px' })}>
+        <nav
+          aria-label="Primary desktop"
+          className={css({ display: { base: 'none', xl: 'flex' }, gap: '8px' })}
+        >
+          <a href="/work" className={navBtn}>
+            Work
+          </a>
+          <a href="/about" className={navBtnFilled}>
+            About
+          </a>
+        </nav>
+        <a
+          href="/"
+          aria-label="Home"
+          className={css({
+            display: 'inline-flex',
+            alignItems: 'center',
+            minHeight: '44px',
+            minWidth: '44px',
+          })}
+        >
+          <BrandLockup variant="mark-only-md" mode="original" />
         </a>
       </div>
-    </footer>
+    </header>
   )
 }

@@ -1,0 +1,607 @@
+{
+  "date": "2026-12-22",
+  "era": "header-declared",
+  "generatedAt": "2026-12-22T13:11:58.216Z",
+  "buildId": "1797945111302",
+  "attempts": 1,
+  "brief": "A Honolulu-blue depth chart for the morning after a Lions 27–24 win: seven projects as players at four positions, the name down the rail, and the score in the empty slots.",
+  "rationale": "Today's news for Doug is the Lions. They beat the opposition 27–24 on Sunday night, and Tuesday is when a winning team's chart goes up for the next week. A depth chart is a real document with its own grammar: positions down the side, strings across the top, starters set bigger than backups. Doug's work already has that structure. Spaceman is the one founder. FishSticks is the one SaaS. 15th Club starts at AI with dougmar.ch behind it, and TeeTurn leads three experiments, with Politweets and Twittertale on the third string from 2008.\n\nThe page is a flat blue drench in Honolulu blue with silver rules, no texture. The name runs down the left rail in heavy Anybody, and the chart fills the rest. The score is the biggest thing on the page: a silver card holding \"W Lions 27–24\", set into the empty depth slots that Founder and SaaS leave open. So the data and the day share one grid. On a phone the rail folds into a top band and the chart stacks by position, with the score leading.",
+  "filesChanged": [
+    "elements/preset.ts",
+    "app/components/Layout.tsx",
+    "app/components/Sidebar.tsx",
+    "app/components/generated/PhoneNav.tsx",
+    "app/components/generated/HomeSpine.tsx",
+    "app/components/generated/positions.tsx",
+    "app/components/generated/ScoreCard.tsx",
+    "app/components/generated/ChartPosition.tsx",
+    "app/components/generated/DepthChart.tsx",
+    "app/components/generated/NotesSection.tsx",
+    "app/components/generated/InteriorSheet.tsx",
+    "app/components/generated/AboutLead.tsx",
+    "app/components/generated/RosterTable.tsx",
+    "app/components/generated/PositionsPlayed.tsx",
+    "app/components/generated/FactCard.tsx",
+    "app/components/generated/CaseStandfirst.tsx",
+    "app/components/generated/ClientGrid.tsx",
+    "app/components/generated/StackCard.tsx",
+    "app/components/generated/CaseBody.tsx",
+    "app/components/generated/MissingCase.tsx",
+    "app/routes/index.tsx",
+    "app/routes/about.tsx",
+    "app/routes/work.$slug.tsx",
+    "app/routes/og.tsx"
+  ],
+  "legacyArchetype": null,
+  "signals": {
+    "air_quality": {
+      "aqi_index": 2,
+      "uv_index": 0,
+      "air_quality_label": "Moderate"
+    },
+    "books": {
+      "currently_reading": []
+    },
+    "day_of_week": {
+      "day": "Tuesday",
+      "is_weekend": false,
+      "day_index": 2
+    },
+    "github": {
+      "repos": [
+        {
+          "name": "NVIDIA/NOCA/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "google/GNM/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "deepseek-ai/3FS/stargazers",
+          "description": "",
+          "language": "C++",
+          "stars": null
+        },
+        {
+          "name": "kalil0321/reverse-api-engineer/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "google/skills/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        }
+      ]
+    },
+    "golf": {
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "status": "Final",
+      "leaders": [
+        {
+          "name": "Rico Hoey",
+          "position": "1",
+          "score": "-14"
+        },
+        {
+          "name": "Adrien Dumont de Chassart",
+          "position": "2",
+          "score": "-13"
+        },
+        {
+          "name": "Matthew Watkins",
+          "position": "3",
+          "score": "-11"
+        },
+        {
+          "name": "Thomas Ponder",
+          "position": "4",
+          "score": "-11"
+        },
+        {
+          "name": "Greyson Sigg",
+          "position": "5",
+          "score": "-11"
+        }
+      ]
+    },
+    "hacker_news": {
+      "stories": [
+        {
+          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "score": 859,
+          "by": "hoodied"
+        },
+        {
+          "title": "\"I can't give you that tokenizer\"",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "score": 2311,
+          "by": "ubutler"
+        },
+        {
+          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+          "score": 415,
+          "by": "pif"
+        },
+        {
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "score": 797,
+          "by": "0xbadcafebee"
+        },
+        {
+          "title": "Ask HN: Where did you move to from Claude Code",
+          "score": 509,
+          "by": "fnoef"
+        }
+      ]
+    },
+    "holidays": {
+      "today": null,
+      "upcoming": [
+        {
+          "name": "Christmas",
+          "date": "2026-12-25",
+          "days_away": 3
+        }
+      ]
+    },
+    "lunar": {
+      "phase": "full moon",
+      "illumination": 0.99,
+      "days_into_cycle": 13.84
+    },
+    "market": {
+      "symbol": "SPY",
+      "price": "731.4800",
+      "change": "4.0900",
+      "change_percent": "0.5623%",
+      "direction": "up"
+    },
+    "music": {
+      "bands": [
+        "Wet Leg",
+        "Tobin Sprout"
+      ],
+      "rotation": true
+    },
+    "news": {
+      "headlines": [
+        {
+          "title": "World shares advance after US stocks rallied to their best 3-day stretch since April 2025 - AP News",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2"
+        },
+        {
+          "title": "Snow, ice trigger hundreds of flight cancelations for Seattle-Tacoma International Airport - KOMO",
+          "source": "KOMO News",
+          "url": "https://komonews.com/news/local/snow-and-ice-trigger-ground-stop-at-seattle-tacoma-international-airport-travel-airplane-departure-arrival-delta-american-airlines-luggage-connection-flight"
+        },
+        {
+          "title": "Kirk Cousins shoulders blame for interception on Vikings' final offensive play - ESPN",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50846041/cousins-shoulders-blame-vikings-final-offensive-play"
+        },
+        {
+          "title": "APOD: 2026 December 21 - NGC 1365: The Great Barred Spiral Galaxy - NASA Science (.gov)",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+        },
+        {
+          "title": "A Dutch train platform reveals the physics of waiting - Phys.org",
+          "source": "Phys.Org",
+          "url": "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Some of your greatest lessons come from your darkest moments.",
+      "author": "Roger Lee"
+    },
+    "season": {
+      "season": "winter",
+      "month": 12,
+      "day": 22,
+      "day_of_year": 356,
+      "month_name": "December"
+    },
+    "sidebar": {
+      "links": [
+        {
+          "title": "How to innovate?",
+          "url": "https://sidebar.io/out/50265",
+          "source": "sidebar.io",
+          "description": "Thoughts on innovation and how to do it."
+        },
+        {
+          "title": "AI can’t see (yet)",
+          "url": "https://sidebar.io/out/50267",
+          "source": "sidebar.io",
+          "description": "LLMs can describe an image, but that’s not the same as actually seeing it. The difference explains why AI can solve advanced math problems, but still can’t design."
+        },
+        {
+          "title": "Microinteraction examples in CSS & JS",
+          "url": "https://sidebar.io/out/50266",
+          "source": "sidebar.io",
+          "description": "Explore interactive UI microinteractions with live demos, timing notes, accessibility considerations, and copyable HTML, CSS, and JavaScript."
+        },
+        {
+          "title": "The collapse of insects",
+          "url": "https://sidebar.io/out/50268",
+          "source": "sidebar.io",
+          "description": "The most diverse group of organisms on the planet are in trouble and the consequences could be dire."
+        },
+        {
+          "title": "Compressing the world",
+          "url": "https://sidebar.io/out/50269",
+          "source": "sidebar.io",
+          "description": "How pre-training moves from language to code and scientific data, with Claude models learning protein sequences and 3D structure."
+        }
+      ]
+    },
+    "sports": {
+      "teams": [
+        {
+          "name": "Detroit Lions",
+          "league": "NFL",
+          "last_game": "2026-12-21T01:20Z",
+          "result": "win",
+          "score": "27-24"
+        },
+        {
+          "name": "Detroit Red Wings",
+          "league": "NHL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Pistons",
+          "league": "NBA",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Tigers",
+          "league": "MLB",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        }
+      ]
+    },
+    "sun": {
+      "sunrise": "07:31",
+      "sunset": "16:47",
+      "daylight_hours": 9.3
+    },
+    "weather": {
+      "location": "Aldie, Virginia",
+      "conditions": "Partly Cloudy",
+      "temp_f": 34.7,
+      "temp_c": 1.5,
+      "humidity": 65,
+      "wind_mph": 2.2,
+      "wind_dir": "E",
+      "feels_like_f": 29.3
+    },
+    "date": "2026-12-22"
+  },
+  "hero": {
+    "copy": "Doug March",
+    "rationale": "The Lions won 27–24 on Sunday, and a team that wins on Sunday publishes Tuesday's depth chart. Doug's seven projects already fall into positions: one Founder, one SaaS, two AI, three Experiments. So the work list becomes a depth chart with starters, second string and third string, and the final score fills the empty depth slots. The recent nights were all objects: a ball, a thermometer, a record, tickets, banners, a card. This one is a working chart on a flat Honolulu-blue ground, with the name running down a vertical rail instead of set as a poster.",
+    "source": null
+  },
+  "chassis": "anybody-franklin",
+  "adBrief": {
+    "visualSpecification": "1. Color. Ground bg #006BA8 floods the whole page. bgAlt #004470 is the callout band. Text #F5F7F8. textMuted and textFaint #D4E8F4 (4.5:1 on #006BA8) carry labels, years and column heads. The accent #CDD4D9 is Lions silver. It draws the 3px rules (the column-head rule, the spine rule, the bottom of the chart), sets the 2nd- and 3rd-string names (30px and up, large text) and the callout links. border #4398CC is the hairline between rows. The score card is the field: #E6EAED ground, fieldInk #002E4C for \"Lions\" and \"27–24\", fieldInkMuted #586067 for its label and footnote, fieldBorder #B0B7BC for its inner rule. The W chip is #006BA8 with #F5F7F8 ink. On the desktop nav, About is filled #F5F7F8 with #004470 ink and Work is outlined in #4398CC.\n2. Typography. anybody-franklin. Anybody 800 for display, Libre Franklin for body and labels. h1 \"Doug March\" is the hero step: 72px at 360, 104px at tablet, and at 1200px and up it is set vertically (writing-mode vertical-rl) at clamp(72px, 7vw, 100px) in the left spine. The score \"27–24\" is the largest element, 5xl, clamp(96px, 10vw, 144px), 88px at 360. Starters (1st string) are 3xl, clamp(40px, 4.4vw, 64px). 2nd string is 2xl, clamp(30px, 2.9vw, 44px). 3rd string is xl, clamp(24px, 2.15vw, 32px). Position heads (Founder, SaaS, AI, Experiment) are Anybody 700 at 20–24px. Labels are Libre Franklin 600, 13–14px, uppercase, 0.08em tracking. The statement is 19px at 360, 22px at tablet and 28px at 1440, leading 1.45–1.5, max 30em.\n3. Layout. Phone first. At 360: a top row with the date label left and the mark right, then the h1, the role in caps, and a two-cell Work / About nav under a 3px silver rule. The score card bleeds full width under that, followed by four position blocks, each a head with \"n deep\" and then its players as rows. At 700px and up the score card spans two columns and the positions go into a 2-column grid. At 1200px and up the sheet is a 120px spine plus the chart. The spine has the vertical h1 and a 3px silver rule on its right. The chart is a 4-column grid (200/420/320/244fr) with rows of 56px (title: Depth chart and date, role, nav), 44px (column heads Position / 1st / 2nd / 3rd over a 3px rule), then four 170px rows, one per position. The silver score card fills columns 3–4 of rows 1–2, the Founder and SaaS rows, which have no depth. The mark sits absolutely in the top-right corner (36px from the top, 48px from the right), clear of the h1. Below the chart, the Notes section has its label in the spine column and the statement at x=208. The callout band (#004470, 180px at 1440 and 280px at 360, 3px silver top rule) holds the line left and the two links stacked right, then the footer.\n4. Component character. Radius 0 everywhere. No shadows. Rules are hairline #4398CC between rows and 3px silver #CDD4D9 for section edges. On hover, project names take a 3px underline at a 6px offset, and nav buttons fill silver with #002E4C ink.\n5. Signals. Lead: Lions 27–24 win, Sunday 20 December, final. It sets the Honolulu blue and silver palette and the depth-chart form, and it appears as the \"W Lions 27–24\" card with \"Last game · Sun 20 Dec · Final\". Secondary: the weather \"Aldie, 34.7°F, partly cloudy\" is the card's footnote, and the date \"Tue 22 Dec 2026\" is in the sheet label.",
+    "rationale": "Today's news for Doug is the Lions. They beat the opposition 27–24 on Sunday night, and Tuesday is when a winning team's chart goes up for the next week. A depth chart is a real document with its own grammar: positions down the side, strings across the top, starters set bigger than backups. Doug's work already has that structure. Spaceman is the one founder. FishSticks is the one SaaS. 15th Club starts at AI with dougmar.ch behind it, and TeeTurn leads three experiments, with Politweets and Twittertale on the third string from 2008.\n\nThe page is a flat blue drench in Honolulu blue with silver rules, no texture. The name runs down the left rail in heavy Anybody, and the chart fills the rest. The score is the biggest thing on the page: a silver card holding \"W Lions 27–24\", set into the empty depth slots that Founder and SaaS leave open. So the data and the day share one grid. On a phone the rail folds into a top band and the chart stacks by position, with the score leading.",
+    "compositionRationale": "A depth chart reads across. Each row is a position and each column is a string, so the grid itself does the work and the type size steps down from starter to third string. The name runs down the left rail like a team name on a printed chart. The silver score card fills the slots that Founder and SaaS leave empty, so the figure takes space the data doesn't need. At 360 the rail becomes the top band and the chart stacks by position."
+  },
+  "tokens": {
+    "colors": {
+      "ramps": {
+        "blue": {
+          "50": "#EAF4FA",
+          "100": "#D4E8F4",
+          "200": "#A9D1EA",
+          "300": "#74B4DC",
+          "400": "#4398CC",
+          "500": "#1580BD",
+          "600": "#006BA8",
+          "700": "#005A8E",
+          "800": "#004470",
+          "900": "#002E4C"
+        },
+        "silver": {
+          "50": "#F5F7F8",
+          "100": "#E6EAED",
+          "200": "#CDD4D9",
+          "300": "#B0B7BC",
+          "400": "#8E969C",
+          "500": "#737B81",
+          "600": "#586067",
+          "700": "#42494F",
+          "800": "#2D3338",
+          "900": "#1A1E22"
+        }
+      },
+      "semantic": {
+        "bg": "{colors.blue.600}",
+        "bgAlt": "{colors.blue.800}",
+        "surface": "{colors.blue.700}",
+        "text": "{colors.silver.50}",
+        "textMuted": "{colors.blue.100}",
+        "textFaint": "{colors.blue.100}",
+        "accent": "{colors.silver.200}",
+        "accentText": "{colors.blue.900}",
+        "accentAlt": "{colors.silver.100}",
+        "border": "{colors.blue.400}",
+        "borderStrong": "{colors.silver.200}",
+        "field": "{colors.silver.100}",
+        "fieldInk": "{colors.blue.900}",
+        "fieldInkMuted": "{colors.silver.600}",
+        "fieldBorder": "{colors.silver.300}"
+      }
+    },
+    "radii": {
+      "none": "0",
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "full": "9999px"
+    }
+  },
+  "colorScheme": {
+    "primary_hue": {
+      "h": 202,
+      "s": 100,
+      "l": 33,
+      "name": "Honolulu blue"
+    },
+    "secondary_accent": {
+      "h": 206,
+      "s": 9,
+      "l": 83,
+      "name": "Lions silver"
+    },
+    "neutral_family": {
+      "tinted_toward": "blue-grey",
+      "name": "silver"
+    },
+    "mood_word": "game-week",
+    "color_story": "The page is flooded in Lions Honolulu blue with silver rules and a silver score card, the two colours of Sunday's winner."
+  },
+  "shell": {
+    "nav": null,
+    "footer": "plain row on the blue ground, hello@dougmar.ch, Work and About in Libre Franklin 600 14px, aligned to the chart's left edge at 1440",
+    "brand_lockup": "mark-only-md",
+    "brand_color_mode": "original",
+    "ground_strategy": "drench",
+    "ground_material": "none"
+  },
+  "header": {
+    "placement": "corner",
+    "height_px": 80,
+    "mark_px": 52,
+    "wordmark_step": "none",
+    "wordmark_weight": 800,
+    "role_line": "absent",
+    "nav_step": "md",
+    "nav_case": "title",
+    "nav_form": "labels",
+    "nav": "The mark sits alone in the top-right corner (52px at 1440, 48px at 360). At 1440 the Work (outlined) and About (filled silver) buttons sit just left of it in the chart's title row. At 360 Work and About are two full-width cells under the h1 and role."
+  },
+  "verdicts": [
+    {
+      "critic": "mockup-precheck",
+      "round": 0,
+      "verdict": "REVISE",
+      "feedback": "[check 4] The lockup is declared mark-only-md (mark only), but \"Doug March\" is set under the mark. Remove the name from the lockup.",
+      "findings": [
+        {
+          "check": 4,
+          "key": "lockup",
+          "gap": 1
+        }
+      ],
+      "ts": 1797943915033
+    },
+    {
+      "critic": "mockup-precheck",
+      "round": 1,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1797944094566
+    },
+    {
+      "critic": "surface-gate",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "/ @1440: <div.pos_relative.px_16px.md:px_32px.xl:px_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_hero.fs_72px> holds text wider than its own box: \"Doug March...\" needs 95px and the box is 86px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.pos_relative.px_16px.md:px_32px.xl:px_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_hero.fs_72px> holds text wider than its own box: \"Doug March...\" needs 95px and the box is 86px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"About...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"About...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"Spaceman...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"Spaceman...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"FishSticks...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"FishSticks...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"15th Club...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"15th Club...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"dougmar.ch...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"dougmar.ch...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"TeeTurn...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"TeeTurn...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"Politweets...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"Politweets...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"Twittertale...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/og @1200: og: <div> line 1 'Depth chart, Tue 22 Dec 2026' starts 60px above the card's top edge. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\n/work/twittertale @1440: <div.px_16px.md:px_32px.xl:px_48px.pb_48px > div.d_block.xl:d_flex.xl:flex-d_column.xl:ai_flex-start > h1.ff_display.fw_bold.textStyle_4xl.fs_40px> holds text wider than its own box: \"Twittertale...\" needs 67px and the box is 62px, so 5px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @820: <div > section > p.fs_18px.lh_1.55.max-w_60ch.c_text> \"Kids struggle to practice spelling lists\" (x3) sets 88 characters on its longest line (3 lines, median 87) at 18px in a 720px box, over the 80 limit. Cap the block with max-width so its lines stay under 80 characters. ch overshoots in a narrow face, so 45 to 50ch is the working number. A narrower column is no reason to leave the rest of the row empty: set the copy beside something. Also on /work/spaceman at 820px, /work/spaceman at 1440px, /work/fishsticks at 1440px and 8 more.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1797944525525
+    },
+    {
+      "critic": "screenshot-critic",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 5 — react-engineer: The h1 is clipped across the entire site: \"Doug March\" loses its last 9px at 1440 on the home page, and every case-study title (\"Spaceman,\" \"FishSticks,\" \"15th Club,\" \"dougmar.ch,\" \"TeeTurn,\" \"Politweets,\" \"Twittertale\") plus \"About\" lose 5px the same way, with no scroll or wrap to compensate. Size the h1 to fit its box at this breakpoint, or let it wrap, rather than silently cutting the last letter on every page.\n- Section 5/2 — react-engineer: On the desktop home render, the silver score card's footnote (\"Aldie, 34.7°F, partly cloudy\") spills out of the card and overlaps the AI row's \"dougmar.ch\" heading below it, producing illegible double-exposed text. The card must stay confined to its declared grid cells (columns 3–4, rows 1–2) and not bleed into the chart rows beneath it.\n- Section 6 — react-engineer: On /work/spaceman (desktop filmstrip, fold 1 of 2) the Problem/Approach copy sits in a narrow left column while roughly half the fold's width is empty blue, which does not honor the dense composition's canvas commitment. Widen the copy measure or place supporting content beside it instead of leaving that half dead.\n- Section 3/6 — react-engineer: Case-study body paragraphs (e.g. /work/spaceman at 820px and 1440px, repeated across ~10 instances) run up to 88 characters per line in a narrow column with blank space beside it, over the 80-character readability cap. Cap the measure at roughly 45–50ch and use the freed width rather than leaving it empty.\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1797944693276
+    },
+    {
+      "critic": "surface-gate",
+      "round": 2,
+      "verdict": "REVISE",
+      "feedback": "/og @1200: og: <div> line 1 'Product Designer & Developer' ends 15px from the card's bottom edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1797944817283
+    },
+    {
+      "critic": "surface-gate",
+      "round": 3,
+      "verdict": "SHIP",
+      "feedback": "app/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1797944893279
+    },
+    {
+      "critic": "screenshot-critic",
+      "round": "final",
+      "verdict": "SHIP",
+      "feedback": "===VERDICT===\nSHIP\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1797945108282
+    }
+  ],
+  "composition": {
+    "columns": "two-asymmetric",
+    "axis": "horizontal",
+    "symmetry": "left-weighted",
+    "hero_zone": "edge-bound",
+    "density": "dense",
+    "rhythm": "syncopated",
+    "shell_posture": "marginal",
+    "field_ratio": "drenched",
+    "collapse": "rail-to-band",
+    "hero_object": "figure"
+  },
+  "lane": {
+    "laneId": "one-designer",
+    "register": "open"
+  },
+  "cost": {
+    "total_usd": 6.071634,
+    "estimated": true,
+    "partial": false,
+    "calls": 7,
+    "retries": 3,
+    "byAgent": [
+      {
+        "agent": "one-designer",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 38,
+        "output": 81073,
+        "cache_read": 2286066,
+        "cache_write": 180402,
+        "cost_usd": 2.9808352,
+        "estimated": false,
+        "ms": 720988,
+        "num_turns": 40
+      },
+      {
+        "agent": "one-designer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 24,
+        "output": 20133,
+        "cache_read": 829998,
+        "cache_write": 93444,
+        "cost_usd": 1.0359756000000002,
+        "estimated": false,
+        "ms": 168573,
+        "num_turns": 20
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "first",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 45450,
+        "cache_read": 0,
+        "cache_write": 37463,
+        "cost_usd": 1.096323,
+        "estimated": false,
+        "ms": 371888,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "first",
+        "model": "claude-sonnet-5",
+        "source": "sdk",
+        "input": 16455,
+        "output": 12372,
+        "cache_read": 0,
+        "cache_write": 10926,
+        "cost_usd": 0.183945,
+        "estimated": true,
+        "ms": 145803,
+        "num_turns": null
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 8700,
+        "cache_read": 0,
+        "cache_write": 47219,
+        "cost_usd": 0.410103,
+        "estimated": false,
+        "ms": 67080,
+        "num_turns": 1
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-5",
+        "source": "cli",
+        "input": 2,
+        "output": 2338,
+        "cache_read": 25460,
+        "cache_write": 19229,
+        "cost_usd": 0.148005,
+        "estimated": false,
+        "ms": 20486,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "rejudge",
+        "model": "claude-sonnet-5",
+        "source": "sdk",
+        "input": 14046,
+        "output": 16104,
+        "cache_read": 0,
+        "cache_write": 10926,
+        "cost_usd": 0.21644700000000003,
+        "estimated": true,
+        "ms": 193004,
+        "num_turns": null
+      }
+    ]
+  },
+  "measurables": {
+    "declared": {
+      "canvas_utilization_min": 85,
+      "hero_scale": "clamp(96px, 10vw, 144px)",
+      "color_coverage_min": 95
+    },
+    "declaredAt": "2026-12-22T13:11:51.301Z",
+    "measured": {
+      "canvas_utilization": 100,
+      "color_coverage": 100,
+      "hero_px": 109
+    },
+    "measuredAt": "2026-12-22T13:11:58.214Z",
+    "method": "Measured at 1440x900 on a 20px grid over the viewport at scroll position zero. canvas_utilization: % of grid cells touched by an element carrying designed content (visible text, an image/SVG/video/canvas, a background colour distinct from the page background and not transparent, or a background image such as a gradient). A background set on html or body counts as painting the page, unless it is opaque white; ::before and ::after boxes count on the same terms. color_coverage: % of grid cells whose sampled background, background-image stops or text colour is chromatic (HSL saturation > 12%, lightness 8-92%). hero_px: the largest computed font-size among first-fold elements that set visible text."
+  },
+  "surfaceGate": {
+    "ran": true,
+    "error": null,
+    "round": null
+  }
+}

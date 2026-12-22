@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-12-21'
-const PREV_DATE: string | null = '2026-12-20'
-const ARCHIVE_COUNT = 226
+const DESIGN_DATE = '2026-12-22'
+const PREV_DATE: string | null = '2026-12-21'
+const ARCHIVE_COUNT = 227
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -79,23 +79,23 @@ export const Route = createRootRoute({
       {
         property: 'og:description',
         content:
-          "After the Lions' 27–24 win, Doug's name is painted on a game ball above a plaque with his statement, and his seven projects sit as smaller balls in a trophy case.",
+          'A Honolulu-blue depth chart for the morning after a Lions 27–24 win: seven projects as players at four positions, the name down the rail, and the score in the empty slots.',
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-21.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-22.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
       { property: 'og:type', content: 'website' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: 'Doug March' },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-21.png' },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-22.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Anton:wght@400&family=Inter+Tight:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Libre+Franklin:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
       },
     ],
     scripts: [{ children: THEME_INIT_SCRIPT }],
@@ -315,7 +315,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 226 designs
+            Archive · 227 designs
           </a>
         )}
         <ScrollRestoration />

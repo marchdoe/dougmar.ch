@@ -1,0 +1,35 @@
+{
+  "rounds": [
+    {
+      "round": 0,
+      "measured": {
+        "canvas_utilization": 100,
+        "color_coverage": 100,
+        "hero_px": 144
+      },
+      "measuredAt": "2026-12-22T12:51:55.033Z",
+      "precheck": [
+        {
+          "check": 4,
+          "key": "lockup",
+          "gap": 1
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "measured": {
+        "canvas_utilization": 100,
+        "color_coverage": 100,
+        "hero_px": 144
+      },
+      "measuredAt": "2026-12-22T12:54:54.566Z",
+      "precheck": []
+    }
+  ],
+  "declared": {
+    "canvas_utilization_min": 85,
+    "hero_scale": "clamp(96px, 10vw, 144px)",
+    "color_coverage_min": 95
+  }
+}

@@ -1,13 +1,23 @@
-import { BallTitle } from './BallTitle'
-import { GameBall } from './GameBall'
-import { HeroStage } from './HeroStage'
+import { css } from '../../../styled-system/css'
+import { InteriorSheet } from './InteriorSheet'
 
 export function MissingCase() {
   return (
-    <HeroStage>
-      <GameBall short>
-        <BallTitle eyebrow="Case file" title="Not found" />
-      </GameBall>
-    </HeroStage>
+    <InteriorSheet title="Not found">
+      <p className={css({ fontSize: '18px', maxWidth: '46ch' })}>
+        No player at that position.{' '}
+        <a
+          href="/work"
+          className={css({
+            fontWeight: 'bold',
+            textDecoration: 'underline',
+            textUnderlineOffset: '4px',
+          })}
+        >
+          See the full depth chart
+        </a>
+        .
+      </p>
+    </InteriorSheet>
   )
 }

@@ -5,87 +5,123 @@ import { identity } from '../content/about'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
 
-const screen = css({
-  position: 'fixed',
-  inset: '0',
-  zIndex: '9999',
-  bg: 'bg',
-  display: 'flex',
-  alignItems: 'center',
-  justifyContent: 'center',
-})
-
-const card = css({
-  position: 'relative',
-  boxSizing: 'border-box',
-  width: '1200px',
-  height: '630px',
-  flexShrink: '0',
-  bg: 'field',
-  color: 'fieldInk',
-  paddingBlock: '80px',
-  paddingInline: '80px',
-  display: 'flex',
-  flexDirection: 'column',
-  justifyContent: 'center',
-  alignItems: 'center',
-  rowGap: '28px',
-  textAlign: 'center',
-})
-
-const top = css({ display: 'flex', alignItems: 'center', gap: '20px' })
-const label = css({
-  fontFamily: 'body',
-  fontSize: '16px',
-  lineHeight: '1.2',
-  fontWeight: '600',
-  letterSpacing: '0.14em',
-  textTransform: 'uppercase',
-  color: 'fieldInkMuted',
-})
-const middle = css({ display: 'flex', flexDirection: 'column', alignItems: 'center' })
-const final = css({
-  fontFamily: 'display',
-  fontSize: '32px',
-  lineHeight: '1',
-  letterSpacing: '0.02em',
-  textTransform: 'uppercase',
-  color: 'fieldInk',
-})
-const title = css({
-  fontFamily: 'display',
-  fontWeight: 'normal',
-  fontSize: '128px',
-  lineHeight: '0.9',
-  letterSpacing: '-0.005em',
-  textTransform: 'uppercase',
-  whiteSpace: 'nowrap',
-  color: 'fieldInk',
-  marginTop: '12px',
-})
-const role = css({
-  fontFamily: 'body',
-  fontSize: '18px',
-  lineHeight: '1.2',
-  fontWeight: '600',
-  letterSpacing: '0.09em',
-  textTransform: 'uppercase',
-  color: 'fieldInkMuted',
-})
+const word = css({ display: 'block' })
 
 function OgCard() {
   return (
-    <div className={screen}>
-      <div className={card}>
-        <div className={top}>
+    <div
+      className={css({
+        position: 'fixed',
+        inset: '0',
+        zIndex: 9999,
+        bg: 'bg',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+      })}
+    >
+      <div
+        className={css({
+          position: 'relative',
+          width: '1200px',
+          height: '630px',
+          flexShrink: '0',
+          bg: 'bg',
+          color: 'text',
+          fontFamily: 'body',
+        })}
+      >
+        <div className={css({ position: 'absolute', top: '56px', right: '64px' })}>
           <BrandLockup variant="mark-only-md" mode="original" />
-          <span className={label}>Game ball, Dec. 21, 2026</span>
         </div>
-        <div className={middle}>
-          <div className={final}>Lions 27–24</div>
-          <h1 className={title}>{identity.name}</h1>
+        <div
+          className={css({
+            position: 'absolute',
+            left: '72px',
+            top: '64px',
+            bottom: '72px',
+            width: '620px',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+            gap: '16px',
+          })}
+        >
+          <div
+            className={css({
+              fontSize: '18px',
+              lineHeight: '1.3',
+              fontWeight: 'bold',
+              letterSpacing: '0.08em',
+              textTransform: 'uppercase',
+              color: 'textMuted',
+            })}
+          >
+            Depth chart, Tue 22 Dec 2026
+          </div>
+          <h1
+            className={css({
+              fontFamily: 'display',
+              fontWeight: 'bold',
+              fontSize: '112px',
+              lineHeight: '0.92',
+              letterSpacing: '-0.015em',
+              color: 'text',
+            })}
+          >
+            <span className={word}>Doug</span>
+            <span className={word}>March</span>
+          </h1>
+          <div
+            className={css({
+              fontSize: '18px',
+              lineHeight: '1.3',
+              fontWeight: 'bold',
+              letterSpacing: '0.08em',
+              textTransform: 'uppercase',
+              color: 'textMuted',
+            })}
+          >
+            {identity.role}
+          </div>
         </div>
-        <p className={role}>{identity.role}</p>
+        <div
+          className={css({
+            position: 'absolute',
+            right: '64px',
+            bottom: '64px',
+            bg: 'field',
+            color: 'fieldInk',
+            paddingTop: '22px',
+            paddingBottom: '22px',
+            paddingInline: '28px',
+          })}
+        >
+          <div
+            className={css({
+              fontSize: '18px',
+              fontWeight: 'bold',
+              letterSpacing: '0.08em',
+              textTransform: 'uppercase',
+              color: 'fieldInkMuted',
+            })}
+          >
+            Lions, final
+          </div>
+          <div
+            className={css({
+              fontFamily: 'display',
+              fontWeight: 'bold',
+              fontSize: '96px',
+              lineHeight: '0.95',
+              letterSpacing: '-0.03em',
+              whiteSpace: 'nowrap',
+              marginTop: '8px',
+            })}
+          >
+            27–24
+          </div>
+        </div>
       </div>
     </div>
   )
