@@ -1,0 +1,743 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'doug march' (38px in the mockup) has no match in the build",
+          "facts": {
+            "text": "doug march",
+            "mockupPx": 38,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "The mockup's largest text is 'doug march' at 160px; the build sets '6-3' at 160px. Restore the mockup's hierarchy: '6-3' is 120px in the mockup.",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [
+              {
+                "text": "doug march",
+                "mockupPx": 160
+              }
+            ],
+            "leader": {
+              "text": "doug march",
+              "mockupPx": 160
+            },
+            "buildLeader": {
+              "text": "6-3",
+              "buildPx": 160,
+              "mockupPx": 120
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'doug march' is 160px in the mockup and 54px in the build (0.34x). Set it back to 160px.",
+          "facts": {
+            "text": "doug march",
+            "mockupPx": 160,
+            "buildPx": 54,
+            "ratio": 0.34,
+            "mockupRank": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'doug march' moved from (720, 199) in the mockup to (207, 2831) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'6-3' moved from (134, 586) in the mockup to (187, 851) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'127-117' moved from (607, 586) in the mockup to (725, 851) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'late final' moved from (109, 212) in the mockup to (165, 491) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'red wings' moved from (164, 503) in the mockup to (218, 741) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'pistons' moved from (516, 503) in the mockup to (555, 741) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'the work' moved from (96, 886) in the mockup to (127, 1216) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'ashburn virginia' moved from (1063, 473) in the mockup to (1078, 724) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (1191, 608) in the mockup to (1191, 872) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'1' moved from (43, 752) in the mockup to (44, 1047) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'rico hoey' moved from (102, 752) in the mockup to (108, 1047) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'-14' moved from (898, 752) in the mockup to (895, 1047) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "mockup's largest ('doug march', 81px) leads its runner-up ('6-3', 56px) by 1.4x; in the build the same two lead by only 0.7x",
+          "facts": {
+            "shape": "flattened",
+            "leader": {
+              "text": "doug march",
+              "mockupPx": 81,
+              "buildPx": 41
+            },
+            "runnerUp": {
+              "text": "6-3",
+              "mockupPx": 56,
+              "buildPx": 63
+            },
+            "mockupGap": 1.4,
+            "buildGap": 0.7,
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'doug march' is 81px in the mockup and 41px in the build (0.51x)",
+          "facts": {
+            "text": "doug march",
+            "mockupPx": 81,
+            "buildPx": 41,
+            "ratio": 0.51,
+            "mockupRank": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'doug march' moved from (180, 197) in the mockup to (146, 3851) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'6-3' moved from (61, 524) in the mockup to (76, 697) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'127-117' moved from (107, 662) in the mockup to (139, 859) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'red wings' moved from (114, 479) in the mockup to (163, 641) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'pistons' moved from (96, 617) in the mockup to (131, 802) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 360px: The mockup sets 'doug march' at 81px over '6-3' at 56px, a 1.4x lead; the build sets them at 41px and 63px. Restore the mockup's sizes so 'doug march' leads.",
+        "- / at 1440px: The mockup sets 'doug march' at 38px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 360px: 'doug march' is 81px in the mockup and 41px in the build (0.51x). Set it back to 81px."
+      ]
+    },
+    {
+      "round": 2,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-missing",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'doug march' (38px in the mockup) has no match in the build",
+          "facts": {
+            "text": "doug march",
+            "mockupPx": 38,
+            "hidden": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "The mockup's largest text is 'doug march' at 160px; the build sets 'doug' at 160px. Restore the mockup's hierarchy: 'doug march' should be the largest text on the page.",
+          "facts": {
+            "shape": "replaced",
+            "dropped": [
+              {
+                "text": "doug march",
+                "mockupPx": 160
+              },
+              {
+                "text": "spaceman",
+                "mockupPx": 150
+              }
+            ],
+            "leader": {
+              "text": "doug march",
+              "mockupPx": 160
+            },
+            "buildLeader": {
+              "text": "doug",
+              "buildPx": 160,
+              "mockupPx": null
+            },
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "error",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'doug march' is 160px in the mockup and 54px in the build (0.34x). Set it back to 160px.",
+          "facts": {
+            "text": "doug march",
+            "mockupPx": 160,
+            "buildPx": 54,
+            "ratio": 0.34,
+            "mockupRank": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'doug march' moved from (720, 199) in the mockup to (207, 2793) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'6-3' moved from (134, 586) in the mockup to (150, 832) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'127-117' moved from (607, 586) in the mockup to (649, 832) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'late final' moved from (109, 212) in the mockup to (165, 491) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'red wings' moved from (164, 503) in the mockup to (218, 741) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'pistons' moved from (516, 503) in the mockup to (555, 741) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'the work' moved from (96, 886) in the mockup to (127, 1178) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'ashburn virginia' moved from (1063, 473) in the mockup to (1078, 724) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (1191, 608) in the mockup to (1191, 872) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'1' moved from (43, 752) in the mockup to (44, 1009) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'rico hoey' moved from (102, 752) in the mockup to (108, 1009) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'-14' moved from (898, 752) in the mockup to (895, 1009) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "mockup's largest ('doug march', 81px) leads its runner-up ('6-3', 56px) by 1.4x; in the build the same two lead by only 0.7x",
+          "facts": {
+            "shape": "flattened",
+            "leader": {
+              "text": "doug march",
+              "mockupPx": 81,
+              "buildPx": 41
+            },
+            "runnerUp": {
+              "text": "6-3",
+              "mockupPx": 56,
+              "buildPx": 56
+            },
+            "mockupGap": 1.4,
+            "buildGap": 0.7,
+            "leaderLost": true
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-scale",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'doug march' is 81px in the mockup and 41px in the build (0.51x)",
+          "facts": {
+            "text": "doug march",
+            "mockupPx": 81,
+            "buildPx": 41,
+            "ratio": 0.51,
+            "mockupRank": 0
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'doug march' moved from (180, 197) in the mockup to (146, 3806) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'6-3' moved from (61, 524) in the mockup to (70, 666) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'127-117' moved from (107, 662) in the mockup to (126, 817) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'pistons' moved from (96, 617) in the mockup to (131, 764) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 360px: The mockup sets 'doug march' at 81px over '6-3' at 56px, a 1.4x lead; the build sets them at 41px and 56px. Restore the mockup's sizes so 'doug march' leads.",
+        "- / at 1440px: The mockup sets 'doug march' at 38px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+        "- / at 360px: 'doug march' is 81px in the mockup and 41px in the build (0.51x). Set it back to 81px."
+      ]
+    },
+    {
+      "round": 3,
+      "findings": [
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-hierarchy",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "largest text in mockup is 'doug march' (160px); in build it is 'doug march' (160px)",
+          "facts": {
+            "shape": "reordered",
+            "dropped": [
+              {
+                "text": "spaceman",
+                "mockupPx": 150
+              }
+            ],
+            "leader": {
+              "text": "doug march",
+              "mockupPx": 160
+            },
+            "buildLeader": {
+              "text": "doug march",
+              "buildPx": 160,
+              "mockupPx": 160
+            },
+            "leaderLost": false
+          }
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'6-3' moved from (134, 586) in the mockup to (150, 832) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'127-117' moved from (607, 586) in the mockup to (649, 832) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'late final' moved from (109, 212) in the mockup to (165, 491) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'red wings' moved from (164, 503) in the mockup to (218, 741) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'pistons' moved from (516, 503) in the mockup to (555, 741) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'the work' moved from (96, 886) in the mockup to (127, 1178) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'ashburn virginia' moved from (1063, 473) in the mockup to (1078, 724) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (1191, 608) in the mockup to (1191, 872) in the build"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'1' moved from (43, 752) in the mockup to (44, 1009) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'rico hoey' moved from (102, 752) in the mockup to (108, 1009) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "desktop",
+          "width": 1440,
+          "detail": "'-14' moved from (898, 752) in the mockup to (895, 1009) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'6-3' moved from (61, 524) in the mockup to (70, 666) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'127-117' moved from (107, 662) in the mockup to (126, 817) in the build; crossed the fold"
+        },
+        {
+          "surface": "/",
+          "scheme": "light",
+          "kind": "mockup-shift",
+          "severity": "warning",
+          "route": "/",
+          "viewport": "phone",
+          "width": 360,
+          "detail": "'pistons' moved from (96, 617) in the mockup to (131, 764) in the build; crossed the fold"
+        }
+      ],
+      "briefed": [
+        "- / at 1440px: 'doug march' still leads, but the mockup's 'spaceman' (150px) fell out of the build's three largest texts. Restore the mockup's sizes."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Karla:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #F4E06A;
+  --bgAlt: #FDF4B8;
+  --surface: #FFFBE0;
+  --text: #17150F;
+  --textMuted: #3A3522;
+  --textFaint: #4F4930;
+  --accent: #A8151F;
+  --accentText: #FFFBE0;
+  --accentAlt: #6A0D13;
+  --border: #6A6244;
+  --borderStrong: #17150F;
+  --field: #17150F;
+  --fieldInk: #F4E06A;
+  --fieldInkMuted: #D9BC1E;
+  --fieldBorder: #6A6244;
+
+  --display: 'Fraunces', Georgia, serif;
+  --body: 'Karla', 'Helvetica Neue', Arial, sans-serif;
+
+  --hero: clamp(81px, 54.7px + 7.31vw, 160px);
+  --s5xl: clamp(72px, 42.7px + 8.15vw, 160px);
+  --s4xl: clamp(56px, 34.7px + 5.93vw, 120px);
+  --s3xl: clamp(44px, 29.3px + 4.07vw, 88px);
+  --s2xl: clamp(34px, 26px + 2.22vw, 58px);
+  --sxl: clamp(26px, 22px + 1.11vw, 38px);
+  --slg: 24px;
+  --smd: 20px;
+  --slede: 18px;
+  --sbase: 16px;
+  --ssm: 14px;
+  --sxs: 13px;
+
+  --pad: 18px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--bg); }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--body);
+  font-size: var(--sbase);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+
+.paper { max-width: 1440px; margin: 0 auto; padding: 0 var(--pad); }
+
+.label {
+  font-family: var(--body);
+  font-size: var(--sxs);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--textFaint);
+  line-height: 1.3;
+}
+.label.red { color: var(--accent); }
+
+/* ---------- masthead ---------- */
+.topline {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 12px;
+  padding: 12px 0 10px;
+  border-bottom: 1px solid var(--borderStrong);
+}
+.topline .mid { display: none; }
+
+.nameplate {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  padding: 16px 0 14px;
+  gap: 10px;
+}
+.ear { border: 1px solid var(--borderStrong); background: var(--surface); }
+.ear-l {
+  display: flex; flex-direction: row; align-items: center; justify-content: center;
+  gap: 12px; padding: 8px 14px;
+}
+.ear-l .edition { display: none; }
+.mark { display: block; height: 44px; width: auto; flex: none; }
+.role {
+  font-family: var(--body); font-size: var(--sxs); font-weight: 700;
+  letter-spacing: 0.09em; text-transform: uppercase; color: var(--text);
+  text-align: left; line-height: 1.3;
+}
+h1 {
+  font-family: var(--display);
+  font-size: var(--hero);
+  font-weight: 900;
+  font-variation-settings: 'opsz' 144;
+  line-height: 0.86;
+  letter-spacing: -0.025em;
+  color: var(--text);
+  padding-bottom: 6px;
+}
+.ear-r {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center;
+  gap: 2px 10px;
+  border: 0; background: none;
+}
+.ear-r .temp {
+  font-family: var(--display); font-weight: 700; font-size: var(--sxl);
+  font-variation-settings: 'opsz' 72; line-height: 1;
+  font-feature-settings: 'lnum' 1;
+}
+.ear-r .c { font-family: var(--display); font-size: var(--smd); font-weight: 600; color: var(--textMuted); }
+.ear-r .wx { font-size: var(--ssm); color: var(--textMuted); line-height: 1.35; }
+.ear-r .wx-more { display: none; }
+
+.folio {
+  display: flex; align-items: stretch;
+  border-top: 4px solid var(--borderStrong);
+  border-bottom: 1px solid var(--borderStrong);
+  margin-top: 2px;
+  position: relative;
+}
+.folio::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 3px;
+  border-top: 1px solid var(--borderStrong);
+}
+.folio a {
+  display: flex; align-items: center;
+  min-height: 48px; padding: 8px 18px 6px 0;
+  font-family: var(--display); font-weight: 700; font-size: var(--smd);
+  font-variation-settings: 'opsz' 36;
+}
+.folio a + a { padding-left: 18px; border-left: 1px solid var(--border); }
+.folio a:hover { color: var(--accent); }
+.folio .xmas { display: none; }
+
+/* ---------- front ---------- */
+.front { display: grid; grid-template-columns: 1fr; }
+
+.lead { padding: 22px 0 28px; border-bottom: 1px solid var(--borderStrong); }
+.lead .kick { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-bottom: 14px; }
+.result { padding: 12px 0 14px; border-top: 1px solid var(--border); }
+.result:first-of-type { border-top: 0; }
+.result .who { display: flex; align-items: center; gap: 10px; }
+.result .team {
+  font-family: var(--display); font-weight: 600; font-style: italic;
+  font-size: var(--sxl); line-height: 1.1;
+  font-variation-settings: 'opsz' 72;
+}
+.w {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 26px; height: 26px; flex: none;
+  background: var(--accent); color: var(--accentText);
+  font-family: var(--body); font-weight: 700; font-size: var(--sxs);
+}
+.result .score {
+  display: block;
+  font-family: var(--display); font-weight: 900;
+  font-size: var(--s4xl); line-height: 0.95;
+  font-variation-settings: 'opsz' 144;
+  letter-spacing: -0.03em;
+  font-feature-settings: 'lnum' 1, 'tnum' 1;
+  color: var(--accent);
+  margin-top: 4px;
+}
+.result .lg { margin-top: 8px; display: block; }
+
+.agate { margin-top: 18px; border-top: 2px solid var(--borderStrong); padding-top: 10px; }
+.agate h3 {
+  font-family: var(--body); font-size: var(--sxs); font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--text);
+  margin-bottom: 6px;
+}
+.agate table { width: 100%; border-collapse: collapse; font-size: var(--ssm); }
+.agate td { padding: 4px 0; border-bottom: 1px solid var(--border); color: var(--textMuted); }
+.agate td:first-child { width: 2.2em; color: var(--textFaint); font-weight: 700; }
+.agate td:last-child { text-align: right; font-weight: 700; color: var(--text); font-feature-settings: 'tnum' 1; }
+
+.column { padding: 26px 0 34px; border-bottom: 1px solid var(--borderStrong); }
+.column .label { margin-bottom: 4px; }
+.column .byline {
+  font-family: var(--display); font-style: italic; font-weight: 500;
+  font-size: var(--smd); line-height: 1.25; margin-bottom: 14px;
+  font-variation-settings: 'opsz' 36;
+}
+.column p.statement {
+  font-size: 17px; line-height: 1.55;
+  text-align: justify; hyphens: auto; -webkit-hyphens: auto;
+  max-width: 62ch;
+}
+.statement::first-letter {
+  font-family: var(--display); font-weight: 900;
+  font-variation-settings: 'opsz' 144;
+  float: left; font-size: 78px; line-height: 0.8;
+  padding: 6px 8px 0 0; color: var(--accent);
+}
+
+/* ---------- the work ---------- */
+.work { padding: 0 0 40px; }
+.sechead {
+  display: flex; justify-content: space-between; align-items: baseline;
+  gap: 12px;
+  border-top: 4px solid var(--borderStrong);
+  border-bottom: 1px solid var(--borderStrong);
+  padding: 10px 0 8px; margin-top: 26px;
+}
+.sechead h2 {
+  font-family: var(--display); font-weight: 800; font-size: var(--slg);
+  font-variation-settings: 'opsz' 48; line-height: 1.1;
+}
+.stories { display: grid; grid-template-columns: 1fr; }
+.story { display: block; padding: 18px 0 20px; border-bottom: 1px solid var(--border); }
+.story .label { margin-bottom: 6px; }
+.story h3 {
+  font-family: var(--display); font-weight: 800; line-height: 0.98;
+  letter-spacing: -0.02em;
+  font-variation-settings: 'opsz' 144;
+}
+.story:hover h3 { color: var(--accent); }
+.s-lead h3 { font-size: var(--s3xl); font-weight: 900; }
+.s-mid h3 { font-size: var(--s2xl); }
+.s-brief h3 { font-size: var(--slg); font-weight: 700; font-variation-settings: 'opsz' 36; }
+.s-lead .clients { margin-top: 22px; border-top: 2px solid var(--borderStrong); padding-top: 8px; }
+.s-lead .clients ul {
+  list-style: none; margin-top: 6px;
+  columns: 2; column-gap: 24px;
+}
+.s-lead .clients li {
+  font-size: var(--ssm); color: var(--textMuted); line-height: 1.3;
+  padding: 5px 0; border-bottom: 1px solid var(--border);
+  break-inside: avoid;
+}
+.s-lead .more {
+  display: inline-flex; align-items: center; min-height: 44px; margin-top: 10px;
+  font-weight: 700; font-size: var(--ssm); border-bottom: 2px solid var(--accent);
+}
+.briefs-head { padding: 16px 0 0; }
+
+/* ---------- callout ---------- */
+.callout {
+  background: var(--bgAlt);
+  border-top: 4px solid var(--borderStrong);
+  border-bottom: 1px solid var(--borderStrong);
+  min-height: 280px;
+  padding: 26px var(--pad) 26px;
+  margin: 0 calc(var(--pad) * -1);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+}
+.callout p {
+  font-family: var(--display); font-weight: 500; font-size: var(--smd);
+  line-height: 1.35; max-width: 56ch;
+  font-variation-settings: 'opsz' 36;
+  color: var(--text);
+}
+.callout .links { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.callout .links a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  font-weight: 700; color: var(--accent); font-size: var(--ssm);
+  border-bottom: 2px solid var(--accent);
+}
+
+/* ---------- footer ---------- */
+footer {
+  background: var(--field); color: var(--fieldInk);
+  margin: 0 calc(var(--pad) * -1);
+  padding: 28px var(--pad) 32px;
+  display: grid; gap: 16px;
+}
+footer .fname {
+  font-family: var(--display); font-weight: 900; font-size: var(--sxl);
+  font-variation-settings: 'opsz' 72; line-height: 1;
+}
+footer .fmeta { color: var(--fieldInkMuted); font-size: var(--ssm); }
+footer nav { display: flex; gap: 22px; flex-wrap: wrap; }
+footer nav a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  font-weight: 700; border-bottom: 1px solid var(--fieldBorder);
+}
+
+/* ---------- tablet ---------- */
+@media (min-width: 700px) {
+  :root { --pad: 32px; }
+  .topline .mid { display: inline; }
+  .front { grid-template-columns: 1fr 1fr; }
+  .lead { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
+  .lead .kick { grid-column: 1 / -1; }
+  .result { border-top: 0; }
+  .result + .result { border-left: 1px solid var(--border); padding-left: 32px; }
+  .agate { grid-column: 1 / -1; }
+  .column { grid-column: 1 / -1; }
+  .column p.statement { font-size: 18px; columns: 2; column-gap: 32px; max-width: none; }
+  .stories { grid-template-columns: 1fr 1fr; column-gap: 32px; }
+  .s-lead { grid-column: 1 / -1; }
+  .s-lead .clients ul { columns: 3; }
+  .briefs-head { grid-column: 1 / -1; }
+  .folio .xmas { display: flex; align-items: center; margin-left: auto; }
+  footer { grid-template-columns: 1fr auto; align-items: end; }
+}
+
+/* ---------- desktop ---------- */
+@media (min-width: 1100px) {
+  :root { --pad: 40px; }
+  .nameplate {
+    grid-template-columns: 250px 1fr 250px;
+    align-items: stretch;
+    padding: 22px 0 16px;
+  }
+  h1 { align-self: center; padding: 0 20px 8px; }
+  .ear-r { border: 1px solid var(--borderStrong); background: var(--surface); }
+  .ear-l, .ear-r { padding: 16px 18px; }
+  .ear-l { flex-direction: column; align-items: flex-start; justify-content: space-between; text-align: left; gap: 8px; }
+  .ear-l .mark { height: 52px; }
+  .ear-l .edition {
+    display: block;
+    font-family: var(--display); font-style: italic; font-weight: 800;
+    font-size: 40px; line-height: 0.95; color: var(--accent);
+    font-variation-settings: 'opsz' 72;
+  }
+  .ear-r { flex-direction: column; flex-wrap: nowrap; align-items: stretch; justify-content: space-between; text-align: left; gap: 0; }
+  .ear-r .temp { font-size: 52px; letter-spacing: -0.02em; }
+  .ear-r .wx-more { display: block; }
+  .ear-r .wx-more div {
+    display: flex; justify-content: space-between; gap: 8px;
+    font-size: var(--ssm); color: var(--textMuted);
+    border-top: 1px solid var(--border); padding: 4px 0;
+  }
+  .ear-r .wx-more b { color: var(--text); font-weight: 700; }
+  .ear-r .wx { display: none; }
+  .topline .edition-top { visibility: hidden; }
+
+  .front { grid-template-columns: repeat(12, 1fr); }
+  .lead {
+    grid-column: 1 / span 8;
+    border-bottom: 0;
+    padding: 24px 36px 30px 0;
+    border-right: 1px solid var(--borderStrong);
+    grid-template-columns: 1fr 1.55fr;
+    column-gap: 0;
+  }
+  .result + .result { padding-left: 36px; }
+  .result:first-of-type { padding-right: 36px; }
+  .column {
+    grid-column: 9 / span 4;
+    border-bottom: 0;
+    padding: 24px 0 30px 36px;
+  }
+  .column p.statement { font-size: 19px; line-height: 1.55; columns: 1; }
+  .statement::first-letter { font-size: 92px; }
+
+  .work { padding-bottom: 56px; }
+  .sechead { margin-top: 0; }
+  .stories { grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+  .story { padding: 22px 0 26px; }
+  .s-lead { grid-column: 1 / span 6; grid-row: span 3; border-right: 1px solid var(--borderStrong); padding-right: 36px; border-bottom: 0; }
+  .s-lead h3 { font-size: 150px; line-height: 0.92; }
+  .s-lead .clients { margin-top: 44px; }
+  .s-mid { grid-column: 7 / span 6; padding-left: 36px; }
+  .briefs-head { grid-column: 1 / -1; border-top: 1px solid var(--borderStrong); padding-top: 12px; }
+  .s-brief { grid-column: span 4; border-bottom: 0; padding-right: 36px; }
+  .s-brief + .s-brief { border-left: 1px solid var(--border); padding-left: 36px; }
+  .s-brief h3 { font-size: 30px; }
+
+  .callout {
+    min-height: 180px;
+    flex-direction: row; align-items: flex-end; justify-content: space-between;
+    padding: 30px var(--pad);
+  }
+  .callout p { font-size: var(--slg); max-width: 52ch; }
+}
+</style>
+</head>
+<body>
+<div class="paper">
+
+  <header>
+    <div class="topline">
+      <span class="label">Wed., December 23, 2026</span>
+      <span class="label mid">No. 357 &middot; Aldie, Virginia</span>
+      <span class="label red edition-top">Late Final</span>
+    </div>
+
+    <div class="nameplate">
+      <div class="ear ear-l">
+        <svg class="mark" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="" role="img" aria-label="Doug March logo">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg>
+        <span class="edition">Late<br>Final</span>
+        <span class="role">Product Designer &amp; Developer</span>
+      </div>
+
+      <h1>Doug March</h1>
+
+      <div class="ear ear-r">
+        <span class="temp">43.8&deg;F <span class="c">6.5&deg;C</span></span>
+        <span class="wx">Patchy rain, humidity 93%. Sunset 4:47.</span>
+        <div class="wx-more">
+          <div><span>Patchy rain</span><b>Aldie</b></div>
+          <div><span>Humidity</span><b>93%</b></div>
+          <div><span>Wind ESE</span><b>3.1 mph</b></div>
+          <div><span>Sun</span><b>7:32&ndash;4:47</b></div>
+          <div><span>Moon</span><b>Full</b></div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="folio" aria-label="Sections">
+      <a href="/work">Work</a>
+      <a href="/about">About</a>
+      <span class="label xmas">Christmas in 2 days</span>
+    </nav>
+  </header>
+
+  <main>
+    <div class="front">
+      <section class="lead" aria-label="Last night">
+        <div class="kick">
+          <span class="label red">Sports</span>
+          <span class="label">Tuesday night, final</span>
+        </div>
+
+        <div class="result">
+          <div class="who"><span class="w">W</span><span class="team">Red Wings</span></div>
+          <span class="score">6&ndash;3</span>
+          <span class="label lg">NHL</span>
+        </div>
+
+        <div class="result">
+          <div class="who"><span class="w">W</span><span class="team">Pistons</span></div>
+          <span class="score">127&ndash;117</span>
+          <span class="label lg">NBA</span>
+        </div>
+
+        <div class="agate">
+          <h3>Golf &middot; PGA Tour Q-School, final</h3>
+          <table>
+            <tr><td>1</td><td>Rico Hoey</td><td>&minus;14</td></tr>
+            <tr><td>2</td><td>Adrien Dumont de Chassart</td><td>&minus;13</td></tr>
+            <tr><td>3</td><td>Matthew Watkins</td><td>&minus;11</td></tr>
+          </table>
+        </div>
+      </section>
+
+      <aside class="column" aria-label="Statement">
+        <p class="label red">Column</p>
+        <p class="byline">Ashburn, Virginia</p>
+        <p class="statement">I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</p>
+      </aside>
+    </div>
+
+    <section class="work" aria-label="Work">
+      <div class="sechead">
+        <h2>The work</h2>
+        <span class="label">7 projects, 2008&ndash;2026</span>
+      </div>
+
+      <div class="stories">
+        <a class="story s-lead" href="/work/spaceman">
+          <p class="label red">Founder &middot; 2018</p>
+          <h3>Spaceman</h3>
+          <div class="clients">
+            <p class="label">Clients</p>
+            <ul>
+              <li>Jeffrey Zeldman</li>
+              <li>Rolex</li>
+              <li>The Nature Conservancy</li>
+              <li>Sapient Razorfish</li>
+              <li>bswift</li>
+              <li>RTIC Coolers</li>
+              <li>Framebridge</li>
+              <li>Intuit</li>
+              <li>LastPass</li>
+              <li>WorkAround</li>
+            </ul>
+          </div>
+          <span class="more">Read the case</span>
+        </a>
+
+        <a class="story s-mid" href="/work/fishsticks">
+          <p class="label">SaaS &middot; 2025</p>
+          <h3>FishSticks</h3>
+        </a>
+        <a class="story s-mid" href="/work/15th-club">
+          <p class="label">AI &middot; 2025</p>
+          <h3>15th Club</h3>
+        </a>
+        <a class="story s-mid" href="/work/dougmar-ch">
+          <p class="label">AI &middot; 2026</p>
+          <h3>dougmar.ch</h3>
+        </a>
+
+        <div class="briefs-head"><span class="label red">Briefs</span></div>
+
+        <a class="story s-brief" href="/work/teeturn">
+          <p class="label">Experiment &middot; 2020</p>
+          <h3>TeeTurn</h3>
+        </a>
+        <a class="story s-brief" href="/work/politweets">
+          <p class="label">Experiment &middot; 2008</p>
+          <h3>Politweets</h3>
+        </a>
+        <a class="story s-brief" href="/work/twittertale">
+          <p class="label">Experiment &middot; 2008</p>
+          <h3>Twittertale</h3>
+        </a>
+      </div>
+    </section>
+
+    <section class="callout" aria-label="Callout">
+      <p>The Red Wings won 6–3 and the Pistons won 127–117 last night, so this morning my page came out as a late final on canary paper, both scores across the top.</p>
+      <div class="links">
+        <a href="/work/dougmar-ch">Read the white paper</a>
+        <a href="/archive">Browse the archive</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <p class="fname">Doug March</p>
+      <p class="fmeta">Ashburn, Virginia &middot; hello@dougmar.ch</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/work">Work</a>
+      <a href="/about">About</a>
+      <a href="mailto:hello@dougmar.ch">Email</a>
+    </nav>
+  </footer>
+
+</div>
+</body>
+</html>

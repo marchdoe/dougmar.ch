@@ -8,6 +8,7 @@ export const Route = createFileRoute('/og')({ component: OgCard })
 const word = css({ display: 'block' })
 
 function OgCard() {
+  const words = identity.name.split(' ')
   return (
     <div
       className={css({
@@ -22,105 +23,92 @@ function OgCard() {
     >
       <div
         className={css({
-          position: 'relative',
           width: '1200px',
           height: '630px',
-          flexShrink: '0',
+          flexShrink: 0,
           bg: 'bg',
           color: 'text',
-          fontFamily: 'body',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          paddingBlock: '56px',
+          paddingInline: '64px',
+          boxSizing: 'border-box',
         })}
       >
-        <div className={css({ position: 'absolute', top: '56px', right: '64px' })}>
-          <BrandLockup variant="mark-only-md" mode="original" />
-        </div>
         <div
           className={css({
-            position: 'absolute',
-            left: '72px',
-            top: '64px',
-            bottom: '72px',
-            width: '620px',
             display: 'flex',
-            flexDirection: 'column',
             justifyContent: 'space-between',
-            gap: '16px',
+            alignItems: 'flex-start',
+            gap: '24px',
           })}
         >
           <div
             className={css({
-              fontSize: '18px',
-              lineHeight: '1.3',
-              fontWeight: 'bold',
-              letterSpacing: '0.08em',
-              textTransform: 'uppercase',
-              color: 'textMuted',
+              bg: 'surface',
+              border: '1px solid',
+              borderColor: 'borderStrong',
+              paddingBlock: '12px',
+              paddingInline: '16px',
+              color: 'text',
             })}
           >
-            Depth chart, Tue 22 Dec 2026
+            <BrandLockup variant="mark-only-md" mode="original" roleLine />
           </div>
+          <div className={css({ textAlign: 'right' })}>
+            <span
+              className={css({
+                display: 'block',
+                fontFamily: 'body',
+                fontSize: '18px',
+                fontWeight: 'bold',
+                letterSpacing: 'wider',
+                textTransform: 'uppercase',
+                color: 'accent',
+              })}
+            >
+              Late Final
+            </span>
+            <span
+              className={css({
+                display: 'block',
+                fontFamily: 'body',
+                fontSize: '16px',
+                fontWeight: 'bold',
+                letterSpacing: 'wider',
+                textTransform: 'uppercase',
+                color: 'textFaint',
+                marginTop: '6px',
+              })}
+            >
+              Wed., December 23, 2026
+            </span>
+          </div>
+        </div>
+        <div
+          className={css({
+            borderTop: '4px solid',
+            borderTopColor: 'borderStrong',
+            paddingTop: '18px',
+          })}
+        >
           <h1
             className={css({
               fontFamily: 'display',
               fontWeight: 'bold',
-              fontSize: '112px',
-              lineHeight: '0.92',
-              letterSpacing: '-0.015em',
+              fontSize: '140px',
+              lineHeight: '0.86',
+              letterSpacing: 'tight',
               color: 'text',
             })}
           >
-            <span className={word}>Doug</span>
-            <span className={word}>March</span>
+            {words.map((w) => (
+              <span key={w} className={word}>
+                {w}
+              </span>
+            ))}
           </h1>
-          <div
-            className={css({
-              fontSize: '18px',
-              lineHeight: '1.3',
-              fontWeight: 'bold',
-              letterSpacing: '0.08em',
-              textTransform: 'uppercase',
-              color: 'textMuted',
-            })}
-          >
-            {identity.role}
-          </div>
-        </div>
-        <div
-          className={css({
-            position: 'absolute',
-            right: '64px',
-            bottom: '64px',
-            bg: 'field',
-            color: 'fieldInk',
-            paddingTop: '22px',
-            paddingBottom: '22px',
-            paddingInline: '28px',
-          })}
-        >
-          <div
-            className={css({
-              fontSize: '18px',
-              fontWeight: 'bold',
-              letterSpacing: '0.08em',
-              textTransform: 'uppercase',
-              color: 'fieldInkMuted',
-            })}
-          >
-            Lions, final
-          </div>
-          <div
-            className={css({
-              fontFamily: 'display',
-              fontWeight: 'bold',
-              fontSize: '96px',
-              lineHeight: '0.95',
-              letterSpacing: '-0.03em',
-              whiteSpace: 'nowrap',
-              marginTop: '8px',
-            })}
-          >
-            27–24
-          </div>
         </div>
       </div>
     </div>

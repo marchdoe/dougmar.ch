@@ -1,24 +1,30 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { WhitePaper } from '../components/WhitePaper'
 import { CaseBody } from '../components/generated/CaseBody'
-import { CaseStandfirst } from '../components/generated/CaseStandfirst'
-import { InteriorSheet } from '../components/generated/InteriorSheet'
-import { MissingCase } from '../components/generated/MissingCase'
+import { CaseHead } from '../components/generated/CaseHead'
+import { InteriorMasthead } from '../components/generated/InteriorMasthead'
+import { NotFoundStory } from '../components/generated/NotFoundStory'
+import type { CaseItem } from '../components/generated/shared'
+import { WhitePaper } from '../components/WhitePaper'
 import { projects } from '../content/projects'
 
-export const Route = createFileRoute('/work/$slug')({ component: CaseStudyPage })
+export const Route = createFileRoute('/work/$slug')({ component: WorkPage })
 
-function CaseStudyPage() {
-  const { slug } = Route.useParams()
-  const project = projects.find((p) => p.slug === slug)
-  if (!project) return <MissingCase />
+function CaseView({ project }: { project: CaseItem }) {
   return (
     <>
-      <InteriorSheet title={project.title}>
-        <CaseStandfirst project={project} />
-        {project.slug === 'dougmar-ch' ? null : <CaseBody project={project} />}
-      </InteriorSheet>
-      {project.slug === 'dougmar-ch' ? <WhitePaper /> : null}
+      <CaseHead project={project} />
+      {project.slug === 'dougmar-ch' ? <WhitePaper /> : <CaseBody project={project} />}
+    </>
+  )
+}
+
+function WorkPage() {
+  const { slug } = Route.useParams()
+  const project = projects.find((p) => p.slug === slug)
+  return (
+    <>
+      <InteriorMasthead page="Work" />
+      {project ? <CaseView project={project} /> : <NotFoundStory />}
     </>
   )
 }

@@ -1,19 +1,29 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { AboutLead } from '../components/generated/AboutLead'
-import { FactCard } from '../components/generated/FactCard'
-import { InteriorSheet } from '../components/generated/InteriorSheet'
-import { PositionsPlayed } from '../components/generated/PositionsPlayed'
-import { RosterTable } from '../components/generated/RosterTable'
+import { AboutCapabilities } from '../components/generated/AboutCapabilities'
+import { AboutFacts } from '../components/generated/AboutFacts'
+import { AboutHead } from '../components/generated/AboutHead'
+import { AboutTimeline } from '../components/generated/AboutTimeline'
+import { InteriorMasthead } from '../components/generated/InteriorMasthead'
+import { SplitGrid } from '../components/generated/SplitGrid'
+import { identity, personal } from '../content/about'
+import { capabilities, education, timeline } from '../content/timeline'
 
 export const Route = createFileRoute('/about')({ component: AboutPage })
 
 function AboutPage() {
   return (
-    <InteriorSheet title="About">
-      <AboutLead />
-      <RosterTable />
-      <PositionsPlayed />
-      <FactCard />
-    </InteriorSheet>
+    <>
+      <InteriorMasthead page="About" />
+      <AboutHead statement={identity.statement} />
+      <SplitGrid
+        main={
+          <>
+            <AboutTimeline entries={timeline} />
+            <AboutCapabilities items={capabilities} />
+          </>
+        }
+        aside={<AboutFacts personal={personal} education={education} />}
+      />
+    </>
   )
 }
