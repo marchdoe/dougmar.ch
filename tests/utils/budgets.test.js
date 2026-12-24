@@ -42,10 +42,12 @@ describe('AGENT_BUDGETS', () => {
 
   // 2026-09-22: one-week Opus 5.5 trial for react-engineer (see models.js).
   // effort is the CLI's `--effort` lever, plumbed through callAgent() in
-  // design-agents.js. Plan 14's one designer runs at the same level; it must
-  // stay off every other agent's budget.
-  it('sets effort only on react-engineer and the one designer', () => {
-    const withEffort = ['react-engineer', 'one-designer']
+  // design-agents.js. Plan 14's one designer runs at the same level, and the
+  // screenshot critic since Sonnet 5.6 (2026-12-24), which defaults to
+  // `medium` where Sonnet 5 ran at `high`. It must stay off every other
+  // agent's budget.
+  it('sets effort only on react-engineer, the one designer and the screenshot critic', () => {
+    const withEffort = ['react-engineer', 'one-designer', 'screenshot-critic']
     for (const agent of withEffort) expect(budgetFor(agent).effort, agent).toBe('high')
     for (const agent of Object.keys(AGENT_BUDGETS).filter((a) => !withEffort.includes(a))) {
       expect(budgetFor(agent), agent).not.toHaveProperty('effort')
@@ -70,6 +72,7 @@ describe('AGENT_BUDGETS', () => {
       timeoutMs: 600_000,
       stallTimeoutMs: 300_000,
       maxTokens: 32_000,
+      effort: 'high',
     })
     expect(budgetFor('react-engineer')).not.toHaveProperty('maxTokens')
   })

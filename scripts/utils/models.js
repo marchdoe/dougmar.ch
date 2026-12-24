@@ -7,11 +7,15 @@
  * one-week trial) Opus 5.5 at effort `high` for the react engineer: a local
  * A/B on the 2026-09-21 tape had the Sonnet 5 engineer start at 37 gate
  * errors and lose the mockup's hero hierarchy, against Opus 5.5 starting at
- * 4 and matching the mockup in about half the wall time. `opus-5-5` is its
- * own tier, separate from `opus`, so this does not touch the art director or
- * mockup designer. Revert: change PROD_MODELS['react-engineer'] back to
- * 'opus'. The mockup critic moved to the same tier with spec 11's 1d, when it
- * became a taste judge rather than a floors check. Dev caps every agent at
+ * 4 and matching the mockup in about half the wall time. `opus-5-6` (then
+ * `opus-5-5`) is its own tier, separate from `opus`, so this does not touch
+ * the art director or mockup designer. Revert: change
+ * PROD_MODELS['react-engineer'] back to 'opus'. The mockup critic moved to the
+ * same tier with spec 11's 1d, when it
+ * became a taste judge rather than a floors check, and the one designer took
+ * it from the start (plan 14). On 2026-12-24 the tier moved from Opus 5.5 to
+ * Opus 5.6 and `sonnet` from Sonnet 5 to Sonnet 5.6, both released
+ * 2026-12-21 at the prices of the models they replace. Dev caps every agent at
  * DEV_CEILING (Sonnet) so local runs stay off the Max-plan Opus budget: on a subscription, Opus usage is weighted
  * heavily against the rolling rate limit, so a single Opus call burns far
  * more allowance than the same work on Sonnet. Removing it is what lets a
@@ -47,18 +51,22 @@
  */
 export const MODEL_CATALOG = {
   'claude-haiku-4-5': { pricing: { input: 1, output: 5 }, adaptiveThinking: false },
-  'claude-sonnet-5': { pricing: { input: 2, output: 10 }, adaptiveThinking: true },
+  'claude-sonnet-5-6': { pricing: { input: 2, output: 10 }, adaptiveThinking: true },
   'claude-opus-4-8': { pricing: { input: 5, output: 25 }, adaptiveThinking: true },
   'claude-opus-5-5': { pricing: { input: 4, output: 20 }, adaptiveThinking: true },
+  'claude-opus-5-6': { pricing: { input: 4, output: 20 }, adaptiveThinking: true },
 }
 
 export const MODEL_IDS = {
   haiku: 'claude-haiku-4-5',
-  sonnet: 'claude-sonnet-5',
+  sonnet: 'claude-sonnet-5-6',
   opus: 'claude-opus-4-8',
-  // react-engineer's trial tier, and the mockup critic's since spec 11 1d (see
-  // the header comment). Kept apart from `opus` so art-director and
-  // mockup-designer are untouched.
+  // The one designer's, react-engineer's and mockup critic's tier (see the
+  // header comment). Kept apart from `opus` so art-director and
+  // mockup-designer are untouched. Opus 5.5 until 2026-12-24.
+  'opus-5-6': 'claude-opus-5-6',
+  // No agent's default since 2026-12-24. Kept so a replay or MODEL_OVERRIDE
+  // can run the same night on Opus 5.5 beside 5.6.
   'opus-5-5': 'claude-opus-5-5',
 }
 
@@ -70,18 +78,18 @@ export const PROD_MODELS = {
   // and the header, footer and ground declarations. The floors it used to
   // check on Haiku are measured in code now (mockup-precheck.js, #671). On 2026-09-28 Haiku approved a hero below
   // the 1440 fold and an invented FishSticks description. About $0.10 a round.
-  'mockup-critic': 'opus-5-5',
-  'react-engineer': 'opus-5-5',
+  'mockup-critic': 'opus-5-6',
+  'react-engineer': 'opus-5-6',
   'screenshot-critic': 'sonnet',
   // Plan 14: one agent designs the page and looks at its own render, in
   // place of the Art Director and the mockup loop, when ONE_DESIGNER=1 (the nightly from 2026-12-12).
-  'one-designer': 'opus-5-5',
+  'one-designer': 'opus-5-6',
 }
 
-// opus-5-5 ranks above opus so the dev-tier cap below still lands react-
+// opus-5-6 ranks above opus so the dev-tier cap below still lands react-
 // engineer and the mockup critic on Sonnet locally, same as every other agent
 // above DEV_CEILING.
-const TIER_RANK = { haiku: 0, sonnet: 1, opus: 2, 'opus-5-5': 3 }
+const TIER_RANK = { haiku: 0, sonnet: 1, opus: 2, 'opus-5-5': 3, 'opus-5-6': 3 }
 const DEV_CEILING = 'sonnet'
 
 export function isDevModelTier() {
@@ -96,7 +104,7 @@ export function isDevModelTier() {
 /**
  * Read `MODEL_OVERRIDE`, a per-run replacement for PROD_MODELS entries
  * (spec 11, 1e): `agent=tier` pairs separated by commas, e.g.
- * `art-director=opus-5-5,mockup-designer=opus-5-5`. The Phase 2 taste test
+ * `art-director=opus-5-6,mockup-designer=opus-5-6`. The Phase 2 taste test
  * runs the same night on two models, and editing PROD_MODELS in a commit
  * before each run (how the 2026-09-23 arms ran) is the thing this replaces.
  * An agent PROD_MODELS does not name, a tier MODEL_IDS does not name, or a

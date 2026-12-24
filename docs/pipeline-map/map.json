@@ -226,9 +226,9 @@
    "id": "models-tiers",
    "label": "Model tiers",
    "kind": "script",
-   "what": "Resolves each agent to an explicit model ID. Prod: the one designer and the React Engineer on `claude-opus-5-5`; Screenshot Critic on `claude-sonnet-5`. The version 1 entries (Art Director and Mockup Designer on `claude-opus-4-8`, Mockup Critic on `claude-opus-5-5`) stay in the table but are not called.",
+   "what": "Resolves each agent to an explicit model ID. Prod: the one designer and the React Engineer on `claude-opus-5-6`; Screenshot Critic on `claude-sonnet-5-6`. The version 1 entries (Art Director and Mockup Designer on `claude-opus-4-8`, Mockup Critic on `claude-opus-5-6`) stay in the table but are not called.",
    "when": "Every model call. `PIPELINE_TIER=dev|prod` overrides; with no override an `ANTHROPIC_API_KEY` means prod and no key means dev.",
-   "how": "Dev caps every agent at `claude-sonnet-5` to spare the Max-plan Opus budget. `MODEL_OVERRIDE=agent=tier,...` swaps one agent for a run; [[replay-tool]] sets it. Per-agent limits in `budgets.js`: one designer 40 min, effort `high`, 60 turns (its prompt asks for about 25 minutes); engineer 30 min; critics 10 min.",
+   "how": "Dev caps every agent at `claude-sonnet-5-6` to spare the Max-plan Opus budget. `MODEL_OVERRIDE=agent=tier,...` swaps one agent for a run; [[replay-tool]] sets it. Per-agent limits in `budgets.js`: one designer 40 min, effort `high`, 60 turns (its prompt asks for about 25 minutes); engineer 30 min; critics 10 min.",
    "source": [
     "scripts/utils/models.js",
     "scripts/utils/budgets.js"
@@ -330,7 +330,7 @@
    "sublabel": "Opus 5.5",
    "what": "Translates the one designer's settled mockup into the production TSX files (Layout, Sidebar, routes, components) using Panda CSS and the day's tokens.",
    "when": "Phase 3, after the mockup settles.",
-   "how": "Model `claude-opus-5-5`, effort `high`. Reads the mockup HTML as its fidelity target and the designer's interior notes for About and Work. Live: `PROD_MODELS` still maps it to the `opus-5-5` tier. The `models.js` header calls it a one-week trial from 2026-09-22, after Sonnet 5 started at 37 gate errors against 4; reverting means setting it back to `opus`. One retry on a stall. A reply that is incomplete or breaks the declared shell posture is repaired by a patch, not asked for again in full. Unused generated components are swept.",
+   "how": "Model `claude-opus-5-6`, effort `high`. Reads the mockup HTML as its fidelity target and the designer's interior notes for About and Work. Live: `PROD_MODELS` still maps it to the `opus-5-6` tier. The `models.js` header calls it a one-week trial from 2026-09-22, after Sonnet 5 started at 37 gate errors against 4; reverting means setting it back to `opus`. One retry on a stall. A reply that is incomplete or breaks the declared shell posture is repaired by a patch, not asked for again in full. Unused generated components are swept.",
    "source": [
     "scripts/pipeline/phase-engineer.js",
     "scripts/prompts/react-engineer.md",
@@ -370,7 +370,7 @@
    "sublabel": "Sonnet 5",
    "what": "A vision judge over the built site: mockup, 1440 light and dark, phone and tablet stills, header crops, filmstrips of /about and a case study, and a calibration reference. Up to 9 images.",
    "when": "Once on the first passing build and once more after the revisions (purpose `rejudge`).",
-   "how": "Model `claude-sonnet-5`. Verdict SHIP or REVISE; UNVERIFIED when the reply was truncated, text-only or the call failed, which gets no vote. Any REVISE routes to the React Engineer whatever agent it names. Non-blocking if it cannot run.",
+   "how": "Model `claude-sonnet-5-6`. Verdict SHIP or REVISE; UNVERIFIED when the reply was truncated, text-only or the call failed, which gets no vote. Any REVISE routes to the React Engineer whatever agent it names. Non-blocking if it cannot run.",
    "source": [
     "scripts/agents/screenshot-critic.js",
     "scripts/pipeline/screenshot-judge.js",
@@ -755,7 +755,7 @@
    "sublabel": "Opus 5.5",
    "what": "One agent decides tonight's page from the day's lead signal (a holiday, a game result, the weather, the season) and builds it: it writes `mockup.html`, renders it with the [[render-tool]], looks at the screenshots and revises, then describes what it built. Replaces version 1's Art Director, Mockup Designer and Mockup Critic.",
    "when": "Phase 2 of the swarm when `ONE_DESIGNER=1` (the nightly from 2026-12-12), after [[context-phase]]. Asked again by [[mockup-precheck]] faults, up to two revisions.",
-   "how": "Model `claude-opus-5-5`, effort `high`, in its [[designer-folder]]. The reply uses the Art Director's blocks (hero copy, chassis, colour scheme, visual spec, measurables, shell, header, type treatment, mobile, motion, composition, `elements/preset.ts`) plus `INTERIOR_NOTES`, [[form-json]]'s `FORM`, [[callout-txt]]'s `CALLOUT` and `PROBLEMS`, and is checked by the Art Director's validators minus the self-check. `HERO_COPY` must be Doug's name from the [[word-list]]; any other line is asked again. A rejected block is asked for alone up to three times, then the whole reply once with the reason. There is no hero repeat check: the words repeat every night and the form must not.",
+   "how": "Model `claude-opus-5-6`, effort `high`, in its [[designer-folder]]. The reply uses the Art Director's blocks (hero copy, chassis, colour scheme, visual spec, measurables, shell, header, type treatment, mobile, motion, composition, `elements/preset.ts`) plus `INTERIOR_NOTES`, [[form-json]]'s `FORM`, [[callout-txt]]'s `CALLOUT` and `PROBLEMS`, and is checked by the Art Director's validators minus the self-check. `HERO_COPY` must be Doug's name from the [[word-list]]; any other line is asked again. A rejected block is asked for alone up to three times, then the whole reply once with the reason. There is no hero repeat check: the words repeat every night and the form must not.",
    "source": [
     "scripts/agents/one-designer.js",
     "scripts/pipeline/phase-one-designer.js",
@@ -2203,7 +2203,7 @@
  "notes": [
   "This map is version 2 of the nightly pipeline, the default from 2026-12-12 (`ONE_DESIGNER=1` in daily-redesign.yml). Version 1, with the Art Director, Mockup Designer and Mockup Critic, is frozen at /pipeline-map/v1/.",
   "Rewritten 2026-12-11 against 92bf2684 by reading scripts/design-agents.js, scripts/pipeline/phase-one-designer.js, scripts/agents/one-designer.js, scripts/render-mockup.js, scripts/utils/page-form.js, scripts/check-designer-tools.js, scripts/replay-mockup.js and the two workflows. The first build (2026-10-17, from e362a4f0) covered the rest. Nothing was run and no model was called.",
-  "Models are from scripts/utils/models.js PROD_MODELS: the one designer and the React Engineer claude-opus-5-5; Screenshot Critic claude-sonnet-5. The react-engineer entry is live on this commit; the source comment still calls it a one-week trial from 2026-09-22. Dev tier caps all at claude-sonnet-5. Version 1's agents keep their entries but are not called.",
+  "Models are from scripts/utils/models.js PROD_MODELS: the one designer and the React Engineer claude-opus-5-6; Screenshot Critic claude-sonnet-5-6. The react-engineer entry is live on this commit; the source comment still calls it a one-week trial from 2026-09-22. Dev tier caps all at claude-sonnet-5-6. Version 1's agents keep their entries but are not called.",
   "Round counts: designer revisions for measured faults 2, block retries 3 then one whole retry, build repairs 3, critic-driven engineer revisions 3 with a fourth when earned, hard cap 4.",
   "The workflow sets SHIP_GATE=lenient, so faults other than legibility ship with a SHIPPED-WITH-FAULTS verdict. PIPELINE_TIER is not set in the workflow; the API key selects prod."
  ],

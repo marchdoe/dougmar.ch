@@ -68,10 +68,10 @@ const traceWith = (signals) =>
 describe('parseReplayArgs', () => {
   it('reads the three flags and --keep', () => {
     expect(
-      parseReplayArgs(['--date', NIGHT, '--model', 'opus-5-5', '--out', 'x', '--keep'])
+      parseReplayArgs(['--date', NIGHT, '--model', 'opus-5-6', '--out', 'x', '--keep'])
     ).toEqual({
       date: NIGHT,
-      model: 'opus-5-5',
+      model: 'opus-5-6',
       arm: 'art-director',
       out: 'x',
       priors: [],
@@ -81,13 +81,13 @@ describe('parseReplayArgs', () => {
   })
 
   it('reads every --prior, and refuses one with no directory', () => {
-    const args = ['--date', NIGHT, '--model', 'opus-5-5', '--out', 'x']
+    const args = ['--date', NIGHT, '--model', 'opus-5-6', '--out', 'x']
     expect(parseReplayArgs([...args, '--prior', 'a', '--prior', 'b']).priors).toEqual(['a', 'b'])
     expect(() => parseReplayArgs([...args, '--prior', '--keep'])).toThrow(/--prior/)
   })
 
   it('reads --arm, and refuses an arm it does not know', () => {
-    const args = ['--date', NIGHT, '--model', 'opus-5-5', '--out', 'x']
+    const args = ['--date', NIGHT, '--model', 'opus-5-6', '--out', 'x']
     expect(parseReplayArgs([...args, '--arm', 'one-designer']).arm).toBe('one-designer')
     expect(() => parseReplayArgs([...args, '--arm', 'lane'])).toThrow(
       /--arm must be one of art-director, one-designer/
@@ -99,7 +99,7 @@ describe('parseReplayArgs', () => {
       parseReplayArgs(['--date', '2026-1-2', '--model', 'opus-4-8', '--out', 'x'])
     ).toThrow(/--date/)
     expect(() => parseReplayArgs(['--date', NIGHT, '--model', 'opus', '--out', 'x'])).toThrow(
-      /--model must be one of opus-4-8, opus-5-5/
+      /--model must be one of opus-4-8, opus-5-5, opus-5-6/
     )
     expect(() => parseReplayArgs(['--date', NIGHT, '--model', 'opus-4-8'])).toThrow(/--out/)
   })
@@ -107,7 +107,7 @@ describe('parseReplayArgs', () => {
 
 describe('the model override', () => {
   it('moves only the art director and the mockup designer', () => {
-    expect(modelOverrideFor('opus-5-5')).toBe('art-director=opus-5-5,mockup-designer=opus-5-5')
+    expect(modelOverrideFor('opus-5-6')).toBe('art-director=opus-5-6,mockup-designer=opus-5-6')
     expect(modelOverrideFor('opus-4-8')).toBe('art-director=opus,mockup-designer=opus')
     expect(() => modelOverrideFor('sonnet')).toThrow(/unknown replay model/)
   })
@@ -120,10 +120,10 @@ describe('the model override', () => {
         RESUME_HANDOFF: 'h.json',
         PIPELINE_TIER: 'dev',
       },
-      { model: 'opus-5-5', weights: { signals: 5, inspiration: 5, ratings: 5, risk: 10 } }
+      { model: 'opus-5-6', weights: { signals: 5, inspiration: 5, ratings: 5, risk: 10 } }
     )
     expect(env.PIPELINE_TIER).toBe('prod')
-    expect(env.MODEL_OVERRIDE).toBe('art-director=opus-5-5,mockup-designer=opus-5-5')
+    expect(env.MODEL_OVERRIDE).toBe('art-director=opus-5-6,mockup-designer=opus-5-6')
     expect(env.WEIGHT_RISK).toBe('10')
     expect(env.RUN_BUDGET_MINUTES).toBe('60')
     expect(env.PATH).toBe('/bin')
@@ -132,16 +132,16 @@ describe('the model override', () => {
   })
 
   it('moves only the one designer on that arm', () => {
-    expect(modelOverrideFor('opus-5-5', 'one-designer')).toBe('one-designer=opus-5-5')
+    expect(modelOverrideFor('opus-5-6', 'one-designer')).toBe('one-designer=opus-5-6')
   })
 
   it('switches the one designer on for its arm and off for the other', () => {
-    const night = { model: 'opus-5-5', weights: null }
+    const night = { model: 'opus-5-6', weights: null }
     const stray = { PATH: '/bin', ONE_DESIGNER: '1' }
     expect(replayEnv(stray, night)).not.toHaveProperty('ONE_DESIGNER')
     const arm = replayEnv({ PATH: '/bin' }, { ...night, arm: 'one-designer' })
     expect(arm.ONE_DESIGNER).toBe('1')
-    expect(arm.MODEL_OVERRIDE).toBe('one-designer=opus-5-5')
+    expect(arm.MODEL_OVERRIDE).toBe('one-designer=opus-5-6')
   })
 
   it('leaves a weight the night did not record unset', () => {

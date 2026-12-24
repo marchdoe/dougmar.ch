@@ -270,6 +270,7 @@ async function createWithRetries(client, params, { agentName, retries, deadline 
  * @param {number} [opts.timeoutMs=600000] - hard cap for ALL attempts together
  * @param {number} [opts.retries=2] - extra attempts on a transient failure
  * @param {object|null} [opts.thinking] - null disables; defaults to adaptive where supported
+ * @param {string} [opts.effort] - `output_config.effort`; the model's default when omitted
  * @param {string} [opts.purpose] - why the call is made, for the ledger (`PURPOSES` in cost-ledger.js)
  * @param {object} [opts.client] - injectable Anthropic client (tests)
  * @returns {Promise<string>} concatenated assistant text blocks
@@ -312,6 +313,7 @@ export async function callClaudeSDK(agentName, systemPrompt, contentBlocks, opts
     system: [{ type: 'text', text: systemPrompt, cache_control: { type: 'ephemeral' } }],
     messages: [{ role: 'user', content: contentBlocks }],
     ...(thinking ? { thinking } : {}),
+    ...(opts.effort ? { output_config: { effort: opts.effort } } : {}),
   }
 
   const started = Date.now()

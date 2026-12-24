@@ -43,8 +43,11 @@
  * at 16000.
  *
  * `output_config.effort` would be the lever for bounding thinking on these
- * models (`budget_tokens` is rejected on Sonnet 5), and it is an owner call on
- * judgment quality, so it is not set here.
+ * models (`budget_tokens` is rejected since Sonnet 5), and it is an owner call
+ * on judgment quality. The screenshot critic sets it only to keep the level it
+ * had: Sonnet 5 ran at `high` by default, and Sonnet 5.6 (2026-12-24) defaults
+ * to `medium`. callVisionAgent sends it as `output_config.effort` on the SDK
+ * path and `--effort` on the CLI path.
  *
  * react-engineer instead carries `effort` (2026-09-22, one-week Opus 5.5
  * trial — see models.js). It does not reach callVisionAgent: the engineer
@@ -60,7 +63,14 @@ export const AGENT_BUDGETS = {
   'mockup-designer': { timeoutMs: 1_800_000, stallTimeoutMs: 480_000 },
   'react-engineer': { timeoutMs: 1_800_000, stallTimeoutMs: 480_000, effort: 'high' },
   'mockup-critic': { timeoutMs: 600_000, stallTimeoutMs: 300_000, maxTokens: 16_000 },
-  'screenshot-critic': { timeoutMs: 600_000, stallTimeoutMs: 300_000, maxTokens: 32_000 },
+  // Effort `high` since Sonnet 5.6 (2026-12-24), which defaults to `medium`
+  // where Sonnet 5 defaulted to `high`.
+  'screenshot-critic': {
+    timeoutMs: 600_000,
+    stallTimeoutMs: 300_000,
+    maxTokens: 32_000,
+    effort: 'high',
+  },
   // Plan 14's one designer does the Art Director's and the mockup loop's work
   // in one call: it writes the page, renders it, looks and revises. Its prompt
   // asks for about 25 minutes (ONE_DESIGNER_WORK_MIN in agents/one-designer.js);

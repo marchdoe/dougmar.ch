@@ -96,11 +96,11 @@ describe('ONE_DESIGNER=1', () => {
     ])
   })
 
-  it('calls the designer on Opus 5.5 in its own folder with the render tool', async () => {
+  it('calls the designer on Opus 5.6 in its own folder with the render tool', async () => {
     const run = await runOneDesigner({ agents: { 'one-designer': [designerTurn(0)] } })
 
     const [call] = run.callsFor('one-designer')
-    expect(call.model).toBe('claude-opus-5-5')
+    expect(call.model).toBe('claude-opus-5-6')
     expect(call.options).toMatchObject({
       effort: 'high',
       maxTurns: 60,

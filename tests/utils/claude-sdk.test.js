@@ -105,7 +105,7 @@ describe('callClaudeSDK', () => {
   it('resolves the model from modelFor(agentName)', async () => {
     const { client, create } = stubClient(OK)
     await callClaudeSDK('screenshot-critic', 'sys', [textBlock('x')], { client })
-    expect(create.mock.calls[0][0].model).toBe('claude-sonnet-5')
+    expect(create.mock.calls[0][0].model).toBe('claude-sonnet-5-6')
   })
 
   it('accepts an explicit model and max_tokens override', async () => {
@@ -126,8 +126,8 @@ describe('callClaudeSDK', () => {
     expect(create.mock.calls[0][0].thinking).toEqual({ type: 'adaptive' })
   })
 
-  it('requests adaptive thinking for claude-opus-5-5, never disables it', async () => {
-    // Opus 5.5 (react-engineer's one-week trial model, models.js) rejects an
+  it('requests adaptive thinking for claude-opus-5-6, never disables it', async () => {
+    // Opus 5.6 (react-engineer's one-week trial model, models.js) rejects an
     // explicit thinking:null/disabled with a 400 at every effort. react-
     // engineer itself never calls the SDK path — it goes through the CLI's
     // `--effort` flag (claude-cli.js) — but any SDK caller that resolves to
@@ -135,15 +135,23 @@ describe('callClaudeSDK', () => {
     const { client, create } = stubClient(OK)
     await callClaudeSDK('mockup-critic', 'sys', [textBlock('x')], {
       client,
-      model: 'claude-opus-5-5',
+      model: 'claude-opus-5-6',
     })
     expect(create.mock.calls[0][0].thinking).toEqual({ type: 'adaptive' })
   })
 
-  it('requests adaptive thinking on mockup-critic (opus-5-5 tier since spec 11 1d) without an override', async () => {
+  it('requests adaptive thinking on mockup-critic (opus-5-6 tier since spec 11 1d) without an override', async () => {
     const { client, create } = stubClient(OK)
     await callClaudeSDK('mockup-critic', 'sys', [textBlock('x')], { client })
     expect(create.mock.calls[0][0].thinking).toEqual({ type: 'adaptive' })
+  })
+
+  it('sends effort as output_config.effort, and nothing when none is given', async () => {
+    const { client, create } = stubClient(OK)
+    await callClaudeSDK('screenshot-critic', 'sys', [textBlock('x')], { client, effort: 'high' })
+    await callClaudeSDK('screenshot-critic', 'sys', [textBlock('x')], { client })
+    expect(create.mock.calls[0][0].output_config).toEqual({ effort: 'high' })
+    expect(create.mock.calls[1][0]).not.toHaveProperty('output_config')
   })
 
   it('omits thinking on haiku, which rejects adaptive', async () => {
@@ -458,12 +466,12 @@ describe('callClaudeSDK', () => {
       expect(rest).toHaveLength(0)
       expect(record.agent).toBe('mockup-critic')
       expect(record.source).toBe('sdk')
-      expect(record.model).toBe('claude-opus-5-5')
+      expect(record.model).toBe('claude-opus-5-6')
       expect(record.input).toBe(5000)
       expect(record.output).toBe(400)
       // No price comes back from the API, so the ledger prices it itself.
       expect(record.estimated).toBe(true)
-      // Opus 5.5 list price: $4 in, $20 out per million.
+      // Opus 5.6 list price: $4 in, $20 out per million.
       expect(record.cost_usd).toBeCloseTo((5000 * 4) / 1e6 + (400 * 20) / 1e6, 9)
     })
 
