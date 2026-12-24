@@ -1,58 +1,64 @@
 import { css } from '../../../styled-system/css'
-import { Label } from './Label'
-import { joinParts } from './shared'
+import { personal } from '../../content/about'
+import { capabilities, education } from '../../content/timeline'
+import { SectionHead } from './SectionHead'
+import { SpecList } from './SpecList'
 
-type Personal = { holesInOne: number; sport: string; teams: string[]; currentFocus: string }
-type Education = { school: string; degree: string; concentration: string; years: string }
+const facts = [
+  { label: 'School', value: education.school },
+  { label: 'Degree', value: education.degree },
+  { label: 'Concentration', value: education.concentration },
+  { label: 'Years', value: education.years },
+  { label: 'Holes in one', value: String(personal.holesInOne) },
+  { label: 'Sport', value: personal.sport },
+  { label: 'Teams', value: personal.teams.join(', ') },
+  { label: 'Focus', value: personal.currentFocus },
+].filter((r) => r.value !== '')
 
-export function AboutFacts({ personal, education }: { personal: Personal; education: Education }) {
-  const rows: Array<[string, string]> = [
-    ['Sport', personal.sport],
-    ['Teams', personal.teams.join(', ')],
-    ['Current focus', personal.currentFocus],
-    ['School', education.school],
-    ['Degree', joinParts([education.degree, education.concentration], ', ')],
-    ['Years', education.years],
-  ]
+export function AboutFacts() {
   return (
-    <aside aria-label="Figures">
-      <div
-        className={css({ borderTop: '4px solid', borderTopColor: 'borderStrong', paddingTop: '3' })}
-      >
-        <div
+    <section
+      className={css({
+        marginTop: { base: '56px', xl: '72px' },
+        display: 'grid',
+        gridTemplateColumns: { base: '1fr', xl: 'repeat(12, minmax(0, 1fr))' },
+        gap: { base: '56px', xl: '24px' },
+        alignItems: 'start',
+      })}
+    >
+      <div className={css({ gridColumn: { xl: '1 / span 7' } })}>
+        <SectionHead id="cap-h" title="Capabilities" note={`${capabilities.length} listed`} />
+        <ul
           className={css({
-            fontFamily: 'display',
-            fontWeight: 'bold',
-            textStyle: '5xl',
-            lineHeight: '0.9',
-            color: 'accent',
+            listStyle: 'none',
+            margin: '0px',
+            padding: '0px',
+            display: 'grid',
+            gridTemplateColumns: { base: '1fr', sm: '1fr 1fr' },
+            columnGap: '24px',
           })}
         >
-          {String(personal.holesInOne)}
-        </div>
-        <Label block className={css({ marginTop: '2' })}>
-          Holes in one
-        </Label>
-      </div>
-      <dl className={css({ marginTop: '5' })}>
-        {rows
-          .filter((r) => r[1])
-          .map((r) => (
-            <div
-              key={r[0]}
+          {capabilities.map((c) => (
+            <li
+              key={c}
               className={css({
-                borderTop: '1px solid',
-                borderTopColor: 'border',
-                paddingBlock: '3',
+                paddingBlock: '9px',
+                borderBottom: '1px solid',
+                borderBottomColor: 'border',
+                fontSize: '15px',
               })}
             >
-              <dt>
-                <Label>{r[0]}</Label>
-              </dt>
-              <dd className={css({ textStyle: 'base', color: 'text', marginTop: '1' })}>{r[1]}</dd>
-            </div>
+              {c}
+            </li>
           ))}
-      </dl>
-    </aside>
+        </ul>
+      </div>
+      <div className={css({ gridColumn: { xl: '9 / span 4' } })}>
+        <div className={css({ marginBottom: '3' })}>
+          <SectionHead id="facts-h" title="Facts" />
+        </div>
+        <SpecList rows={facts} />
+      </div>
+    </section>
   )
 }

@@ -1,0 +1,93 @@
+{
+  "total_usd": 4.531139,
+  "estimated": true,
+  "partial": false,
+  "retries": 2,
+  "calls": 6,
+  "byAgent": [
+    {
+      "agent": "one-designer",
+      "purpose": "first",
+      "model": "claude-opus-5-5",
+      "source": "cli",
+      "input": 36,
+      "output": 68052,
+      "cache_read": 2045819,
+      "cache_write": 162596,
+      "cost_usd": 2.5833277999999997,
+      "estimated": false,
+      "ms": 598196,
+      "num_turns": 41
+    },
+    {
+      "agent": "react-engineer",
+      "purpose": "first",
+      "model": "claude-opus-5-5",
+      "source": "cli",
+      "input": 2,
+      "output": 46412,
+      "cache_read": 0,
+      "cache_write": 39288,
+      "cost_usd": 1.1246880000000001,
+      "estimated": false,
+      "ms": 366877,
+      "num_turns": 1
+    },
+    {
+      "agent": "screenshot-critic",
+      "purpose": "first",
+      "model": "claude-sonnet-5",
+      "source": "sdk",
+      "input": 22757,
+      "output": 5909,
+      "cache_read": 0,
+      "cache_write": 10926,
+      "cost_usd": 0.131919,
+      "estimated": true,
+      "ms": 67201,
+      "num_turns": null
+    },
+    {
+      "agent": "react-engineer",
+      "purpose": "revision",
+      "model": "claude-opus-5-5",
+      "source": "cli",
+      "input": 2,
+      "output": 7756,
+      "cache_read": 0,
+      "cache_write": 54434,
+      "cost_usd": 0.42729800000000007,
+      "estimated": false,
+      "ms": 58110,
+      "num_turns": 1
+    },
+    {
+      "agent": "react-engineer",
+      "purpose": "revision",
+      "model": "claude-opus-5-5",
+      "source": "cli",
+      "input": 2,
+      "output": 1574,
+      "cache_read": 25460,
+      "cache_write": 22487,
+      "cost_usd": 0.149015,
+      "estimated": false,
+      "ms": 14743,
+      "num_turns": 1
+    },
+    {
+      "agent": "screenshot-critic",
+      "purpose": "rejudge",
+      "model": "claude-sonnet-5",
+      "source": "sdk",
+      "input": 15138,
+      "output": 8243,
+      "cache_read": 10926,
+      "cache_write": 0,
+      "cost_usd": 0.1148912,
+      "estimated": true,
+      "ms": 93018,
+      "num_turns": null
+    }
+  ]
+}

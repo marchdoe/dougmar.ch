@@ -1,36 +1,47 @@
 import { css } from '../../../styled-system/css'
-import { type CaseItem, plain } from './shared'
+import type { projects } from '../../content/projects'
 
-const head = css({
-  fontFamily: 'display',
-  fontWeight: 'bold',
-  textStyle: 'lg',
-  lineHeight: '1.1',
-  borderTop: '2px solid',
-  borderTopColor: 'borderStrong',
-  paddingTop: '2',
-  marginTop: '6',
-  marginBottom: '4',
-})
+type Project = (typeof projects)[number]
+type Part = { label: string; body: string }
 
-export function CaseNarrative({ project }: { project: CaseItem }) {
-  const parts: Array<[string, string | undefined]> = [
-    ['Problem', project.problem],
-    ['Approach', project.approach],
-    ['Outcome', project.outcome],
-  ]
+export function CaseNarrative({ project }: { project: Project }) {
+  const parts = [
+    { label: 'Summary', body: project.description },
+    { label: 'Problem', body: project.problem },
+    { label: 'Approach', body: project.approach },
+    { label: 'Outcome', body: project.outcome },
+  ].filter((p): p is Part => typeof p.body === 'string' && p.body !== '')
   return (
-    <article>
-      {parts
-        .filter((p): p is [string, string] => Boolean(p[1]))
-        .map((p) => (
-          <div key={p[0]}>
-            <h2 className={head}>{p[0]}</h2>
-            <p className={css({ textStyle: 'lede', lineHeight: '1.55', maxWidth: '46ch' })}>
-              {plain(p[1])}
-            </p>
-          </div>
-        ))}
-    </article>
+    <div>
+      {parts.map((p) => (
+        <section key={p.label}>
+          <h2
+            className={css({
+              marginTop: '48px',
+              marginBottom: '16px',
+              fontFamily: 'display',
+              fontSize: '13px',
+              fontWeight: 'normal',
+              letterSpacing: '0.06em',
+              textTransform: 'uppercase',
+              color: 'textMuted',
+              _first: { marginTop: '0px' },
+            })}
+          >
+            {p.label}
+          </h2>
+          <p
+            className={css({
+              margin: '0px',
+              fontSize: { base: '18px', xl: '20px' },
+              lineHeight: '1.55',
+              maxWidth: '60ch',
+            })}
+          >
+            {p.body}
+          </p>
+        </section>
+      ))}
+    </div>
   )
 }

@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: #D2D9BF;
+    color: #1F2216;
+    font-family: 'Archivo', system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .sheet { padding: 20px 20px 0; max-width: 1440px; margin: 0 auto; }
+
+  /* phone: one column, name before the score note */
+  .proof { position: relative; padding-top: 6px; display: flex; flex-direction: column; }
+  .top { display: contents; }
+  .ticket { order: 1; }
+  .name { order: 2; }
+  .note { order: 3; }
+  .body { order: 4; }
+  .work { order: 5; }
+  .stamp-row { order: 6; }
+
+  /* crop marks at the four corners of the proof */
+  .crop { position: absolute; width: 12px; height: 12px; border: 0 solid #1F2216; }
+  .crop.tl { top: -12px; left: -12px; border-top-width: 1.5px; border-left-width: 1.5px; }
+  .crop.tr { top: -12px; right: -12px; border-top-width: 1.5px; border-right-width: 1.5px; }
+  .crop.bl { bottom: -12px; left: -12px; border-bottom-width: 1.5px; border-left-width: 1.5px; }
+  .crop.br { bottom: -12px; right: -12px; border-bottom-width: 1.5px; border-right-width: 1.5px; }
+
+  /* red pencil labels */
+  .rl {
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+    line-height: 1.3;
+    letter-spacing: 0.04em;
+    color: #A8261B;
+  }
+  .lab {
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+    line-height: 1.35;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #45493A;
+  }
+
+  /* ---------- job ticket (header) ---------- */
+  .ticket {
+    background: #F1F3E8;
+    border: 1px solid #1F2216;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 14px;
+    row-gap: 12px;
+    padding: 14px;
+  }
+  .ticket .mark { width: 58px; height: 48px; display: block; }
+  .ticket .meta { align-self: center; }
+  .ticket .meta .lab { display: block; }
+  .ticket .meta .lab + .lab { color: #565B47; }
+  .ticket nav { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid #1F2216; margin: 0 -14px -14px; }
+  .ticket nav a {
+    display: flex; align-items: center; justify-content: space-between;
+    min-height: 52px; padding: 0 14px;
+    font-family: 'Space Mono', monospace; font-weight: 700; font-size: 20px;
+    text-decoration: none;
+  }
+  .ticket nav a + a { border-left: 1px solid #1F2216; }
+  .ticket nav a span { font-weight: 400; font-size: 16px; color: #A8261B; }
+  .ticket nav a:hover { background: #A8261B; color: #FFFFFF; }
+  .ticket nav a:hover span { color: #FFFFFF; }
+
+  /* ---------- score note (red pencil) ---------- */
+  .note {
+    border: 2px solid #A8261B;
+    color: #A8261B;
+    padding: 14px 16px 16px;
+    transform: rotate(-1.6deg);
+    margin: 30px 6px 0;
+  }
+  .note .head { display: flex; justify-content: space-between; gap: 12px; }
+  .note .score {
+    font-family: 'Space Mono', monospace; font-weight: 700;
+    font-size: clamp(52px, 6.4vw, 92px);
+    line-height: 1; letter-spacing: -0.05em;
+    margin: 8px 0 6px;
+    white-space: nowrap;
+  }
+  .note .teams { display: flex; justify-content: space-between; font-family: 'Space Mono', monospace; font-size: 14px; }
+  .note .foot { margin-top: 10px; padding-top: 8px; border-top: 1.5px solid #A8261B; display: flex; justify-content: space-between; align-items: baseline; }
+  .note .big-l { font-family: 'Space Mono', monospace; font-weight: 700; font-size: 26px; line-height: 1; }
+
+  /* ---------- name with dimension line ---------- */
+  .name { margin-top: 28px; }
+  .name-row { display: flex; align-items: flex-end; gap: 24px; }
+  .name-wrap { display: inline-block; min-width: 0; }
+  .dim {
+    position: relative;
+    height: 22px;
+    margin-bottom: 6px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .dim::before {
+    content: ''; position: absolute; left: 0; right: 0; top: 50%;
+    border-top: 1.5px solid #A8261B;
+  }
+  .dim::after {
+    content: ''; position: absolute; left: 0; right: 0; top: 2px; bottom: 2px;
+    border-left: 1.5px solid #A8261B; border-right: 1.5px solid #A8261B;
+  }
+  .dim .rl { position: relative; z-index: 1; background: #D2D9BF; padding: 0 10px; white-space: nowrap; }
+  h1 {
+    margin: 0;
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: clamp(81px, 11.1vw, 160px);
+    line-height: 0.92;
+    letter-spacing: -0.04em;
+    color: #1F2216;
+  }
+  .bigok { display: none; }
+  .role {
+    margin: 26px 0 0;
+    font-size: 15px; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+    color: #1F2216;
+  }
+
+  /* ---------- statement + day spec ---------- */
+  .body { margin-top: 40px; display: grid; grid-template-columns: 1fr; gap: 32px; }
+  .stmt { position: relative; padding-left: 22px; }
+  .stmt::before {
+    content: ''; position: absolute; left: 0; top: 6px; bottom: 6px; width: 8px;
+    border: 1.5px solid #A8261B; border-right: 0;
+  }
+  .stmt p { margin: 0; font-size: 19px; line-height: 1.55; max-width: 60ch; }
+  .stmt .rl { display: block; margin-top: 10px; }
+  .stet { font-style: italic; font-weight: 700; }
+
+  .spec { border-top: 2px solid #1F2216; }
+  .spec dl { margin: 0; display: grid; grid-template-columns: auto 1fr; }
+  .spec dt, .spec dd { margin: 0; padding: 9px 0; border-bottom: 1px solid #9CA484; }
+  .spec dt { font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #45493A; padding-right: 16px; }
+  .spec dd { font-size: 15px; text-align: right; font-variant-numeric: tabular-nums; }
+  .spec dd.red { color: #A8261B; font-family: 'Space Mono', monospace; font-weight: 700; }
+
+  /* ---------- work index ---------- */
+  .work { margin-top: 56px; }
+  .work-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #1F2216; padding-bottom: 8px; }
+  .work-head h2 { margin: 0; font-family: 'Space Mono', monospace; font-size: 28px; line-height: 1.1; font-weight: 700; letter-spacing: -0.02em; }
+  .work ol { list-style: none; margin: 0; padding: 0; }
+  .work li { border-bottom: 1px solid #9CA484; }
+  .work li a {
+    display: grid;
+    grid-template-columns: 30px 1fr 48px;
+    grid-template-areas: 'n t ok' 'n m ok';
+    column-gap: 10px;
+    align-items: center;
+    padding: 14px 0;
+    text-decoration: none;
+    min-height: 60px;
+  }
+  .work .n { grid-area: n; align-self: start; padding-top: 6px; font-family: 'Space Mono', monospace; font-size: 13px; color: #565B47; }
+  .work .t { grid-area: t; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 28px; line-height: 1.1; letter-spacing: -0.03em; }
+  .work .m { grid-area: m; font-size: 15px; color: #45493A; }
+  .work .ok {
+    grid-area: ok; justify-self: end;
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 1.5px solid #A8261B; color: #A8261B;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Space Mono', monospace; font-weight: 700; font-size: 13px; letter-spacing: 0.02em;
+    transform: rotate(-8deg);
+  }
+  .work li:nth-child(2n) .ok { transform: rotate(6deg); }
+  .work li:nth-child(3n) .ok { transform: rotate(-3deg); }
+  .work li a:hover .t { color: #A8261B; }
+  .work li a:hover .ok { background: #A8261B; color: #FFFFFF; }
+  .work .yr { display: none; }
+
+  .stamp-row { display: flex; justify-content: flex-end; margin: 36px 0 44px; }
+  .stamp {
+    border: 2px solid #A8261B; color: #A8261B;
+    padding: 10px 16px; transform: rotate(-4deg);
+    font-family: 'Space Mono', monospace; text-transform: uppercase;
+    text-align: center;
+  }
+  .stamp b { display: block; font-size: 22px; letter-spacing: 0.08em; line-height: 1.1; }
+  .stamp span { display: block; font-size: 13px; letter-spacing: 0.06em; margin-top: 4px; }
+
+  /* ---------- callout band ---------- */
+  .callout {
+    background: #E6EBD6;
+    border-top: 2px solid #1F2216;
+    margin: 32px -20px 0;
+    padding: 28px 20px;
+    min-height: 280px;
+    display: flex; flex-direction: column; justify-content: center; gap: 20px;
+  }
+  .callout p { margin: 0; font-size: 19px; line-height: 1.5; max-width: 60ch; color: #1F2216; }
+  .callout .links { display: flex; flex-wrap: wrap; gap: 12px; }
+  .callout .links a {
+    min-height: 44px; display: inline-flex; align-items: center; padding: 0 16px;
+    border: 1.5px solid #1F2216; text-decoration: none; font-weight: 600; font-size: 15px;
+  }
+  .callout .links a.a { background: #A8261B; border-color: #A8261B; color: #FFFFFF; }
+
+  /* ---------- footer ---------- */
+  footer {
+    background: #2F3320; color: #E6EAD8;
+    margin: 0 -20px; padding: 28px 20px 32px;
+    display: grid; gap: 14px;
+  }
+  footer .fl { font-family: 'Space Mono', monospace; font-weight: 700; font-size: 22px; }
+  footer p { margin: 0; font-size: 15px; color: #B7BC9F; }
+  footer nav { display: flex; gap: 8px; flex-wrap: wrap; }
+  footer nav a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; border: 1px solid #6A6E4F; text-decoration: none; font-size: 15px; }
+  footer nav a:hover { background: #E6EAD8; color: #2F3320; }
+
+  /* ================= tablet ================= */
+  @media (min-width: 720px) {
+    .sheet { padding: 40px 40px 0; }
+    .proof { display: block; }
+    .top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 40px; }
+    .note { margin: 0; }
+    .name { margin-top: 32px; }
+    .body { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: start; }
+    .stmt p { font-size: 20px; }
+    .work .t { font-size: 36px; }
+    .work li a { grid-template-columns: 48px 1fr 150px 70px 56px; grid-template-areas: 'n t m yr ok'; }
+    .work .n { align-self: center; padding-top: 0; }
+    .work .yr { display: block; grid-area: yr; font-family: 'Space Mono', monospace; font-size: 15px; }
+    .work .m .y { display: none; }
+    .callout { margin: 40px -40px 0; padding: 32px 40px; min-height: 220px; }
+    footer { margin: 0 -40px; padding: 32px 40px; grid-template-columns: 1fr auto; align-items: center; }
+    .crop.tl, .crop.tr { top: -20px; }
+    .crop.tl, .crop.bl { left: -22px; }
+    .crop.tr, .crop.br { right: -22px; }
+    .crop.bl, .crop.br { bottom: -16px; }
+  }
+
+  /* ================= desktop ================= */
+  @media (min-width: 1100px) {
+    .sheet { padding: 44px 48px 0; }
+    .top { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
+    .ticket { grid-column: 1 / span 4; }
+    .note { grid-column: 9 / span 4; margin-top: -8px; }
+    .name { margin-top: 8px; }
+    .bigok {
+      display: flex; align-items: center; justify-content: center; flex: none;
+      width: 148px; height: 148px; margin: 0 6px 4px auto;
+      border: 3px solid #A8261B; border-radius: 50%; color: #A8261B;
+      font-family: 'Space Mono', monospace; font-weight: 700; font-size: 54px; letter-spacing: -0.02em;
+      transform: rotate(-10deg);
+    }
+    .body { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; margin-top: 36px; }
+    .stmt { grid-column: 1 / span 7; }
+    .stmt p { font-size: 22px; line-height: 1.5; }
+    .spec { grid-column: 9 / span 4; }
+    .work { margin-top: 72px; }
+    .work-head h2 { font-size: 36px; }
+    .work .t { font-size: 48px; }
+    .work li a { grid-template-columns: 64px 1fr 200px 90px 64px; padding: 16px 0; }
+    .work .ok { width: 52px; height: 52px; font-size: 14px; }
+    .callout { margin: 44px -48px 0; padding: 0 48px; min-height: 180px; flex-direction: row; align-items: center; justify-content: space-between; gap: 48px; }
+    .callout p { font-size: 20px; }
+    .callout .links { flex-wrap: nowrap; }
+    footer { margin: 0 -48px; padding: 36px 48px; }
+    .crop.tl, .crop.tr { top: -24px; }
+    .crop.tl, .crop.bl { left: -26px; }
+    .crop.tr, .crop.br { right: -26px; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="proof">
+  <span class="crop tl"></span><span class="crop tr"></span><span class="crop bl"></span><span class="crop br"></span>
+
+  <div class="top">
+    <header class="ticket">
+      <svg class="mark" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="" role="img" aria-label="Doug March logo">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg>
+      <div class="meta">
+        <span class="lab">Proof 1, for review</span>
+        <span class="lab">Thu 24 Dec 2026</span>
+      </div>
+      <nav aria-label="Primary">
+        <a href="/work">Work <span>&rarr;</span></a>
+        <a href="/about">About <span>&rarr;</span></a>
+      </nav>
+    </header>
+
+    <aside class="note" aria-label="Last night">
+      <div class="head"><span class="rl">Pistons, final</span><span class="rl">Wed 23 Dec</span></div>
+      <div class="score">102&ndash;129</div>
+      <div class="teams"><span>Detroit</span><span>Opponent</span></div>
+      <div class="foot"><span class="rl">Lost by 27</span><span class="big-l">L</span></div>
+    </aside>
+  </div>
+
+  <section class="name">
+    <div class="name-row">
+      <div class="name-wrap">
+        <div class="dim"><span class="rl">h1, Space Mono Bold</span></div>
+        <h1>Doug March</h1>
+      </div>
+      <span class="bigok" aria-hidden="true">OK</span>
+    </div>
+    <p class="role">Product Designer &amp; Developer</p>
+  </section>
+
+  <section class="body">
+    <div class="stmt">
+      <p>I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</p>
+      <span class="rl"><span class="stet">stet.</span> Measure 60ch, as drawn</span>
+    </div>
+    <div class="spec">
+      <dl>
+        <dt>Proof</dt><dd>Thursday, 24 December</dd>
+        <dt>Place</dt><dd>Aldie, Virginia</dd>
+        <dt>Air</dt><dd>62.3°F, light drizzle</dd>
+        <dt>Humidity</dt><dd>99%</dd>
+        <dt>Daylight</dt><dd>07:32&ndash;16:48</dd>
+        <dt>Christmas</dt><dd>Tomorrow</dd>
+        <dt>Pistons</dt><dd class="red">L 102&ndash;129</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="work" aria-labelledby="work-h">
+    <div class="work-head">
+      <h2 id="work-h">Work</h2>
+      <span class="lab">7 checked, 2008&ndash;2026</span>
+    </div>
+    <ol>
+      <li><a href="/work/spaceman"><span class="n">01</span><span class="t">Spaceman</span><span class="m">Founder<span class="y">, 2018</span></span><span class="yr">2018</span><span class="ok">OK</span></a></li>
+      <li><a href="/work/fishsticks"><span class="n">02</span><span class="t">FishSticks</span><span class="m">SaaS<span class="y">, 2025</span></span><span class="yr">2025</span><span class="ok">OK</span></a></li>
+      <li><a href="/work/15th-club"><span class="n">03</span><span class="t">15th Club</span><span class="m">AI<span class="y">, 2025</span></span><span class="yr">2025</span><span class="ok">OK</span></a></li>
+      <li><a href="/work/dougmar-ch"><span class="n">04</span><span class="t">dougmar.ch</span><span class="m">AI<span class="y">, 2026</span></span><span class="yr">2026</span><span class="ok">OK</span></a></li>
+      <li><a href="/work/teeturn"><span class="n">05</span><span class="t">TeeTurn</span><span class="m">Experiment<span class="y">, 2020</span></span><span class="yr">2020</span><span class="ok">OK</span></a></li>
+      <li><a href="/work/politweets"><span class="n">06</span><span class="t">Politweets</span><span class="m">Experiment<span class="y">, 2008</span></span><span class="yr">2008</span><span class="ok">OK</span></a></li>
+      <li><a href="/work/twittertale"><span class="n">07</span><span class="t">Twittertale</span><span class="m">Experiment<span class="y">, 2008</span></span><span class="yr">2008</span><span class="ok">OK</span></a></li>
+    </ol>
+  </section>
+
+  <div class="stamp-row">
+    <div class="stamp"><b>OK to ship</b><span>DM, 24 Dec 2026</span></div>
+  </div>
+</div>
+
+  <section class="callout" aria-label="Today">
+    <p>The Pistons lost 102–129 last night. So this morning my page came out as a proof in red pencil, every row checked OK and the 27 points written in the corner.</p>
+    <div class="links"><a class="a" href="/work/dougmar-ch">Read the white paper</a><a href="/archive">Browse the archive</a></div>
+  </section>
+
+  <footer>
+    <div>
+      <div class="fl">Doug March</div>
+      <p>Ashburn, Virginia. hello@dougmar.ch</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/work">Work</a><a href="/about">About</a><a href="mailto:hello@dougmar.ch">Email</a>
+    </nav>
+  </footer>
+
+</div>
+</body>
+</html>

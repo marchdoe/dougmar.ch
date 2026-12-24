@@ -1,25 +1,23 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { FrontPage } from '../components/generated/FrontPage'
-import { HomeMasthead } from '../components/generated/HomeMasthead'
-import { WorkSection } from '../components/generated/WorkSection'
+import { css } from '../../styled-system/css'
+import { HomeBody } from '../components/generated/HomeBody'
+import { HomeTop } from '../components/generated/HomeTop'
+import { ProofEnd } from '../components/generated/ProofEnd'
+import { WorkIndex } from '../components/generated/WorkIndex'
 import { SiteCallout } from '../components/SiteCallout'
-import { identity } from '../content/about'
-import { experiments, featuredProject, projects, selectedWork } from '../content/projects'
 
 export const Route = createFileRoute('/')({ component: HomePage })
 
 function HomePage() {
   return (
     <>
-      <HomeMasthead />
-      <FrontPage statement={identity.statement} />
-      <WorkSection
-        all={projects}
-        featured={featuredProject}
-        selected={selectedWork}
-        briefs={experiments}
-      />
-      <SiteCallout />
+      <HomeTop />
+      <HomeBody />
+      <WorkIndex />
+      <ProofEnd />
+      <div className={css({ marginInline: { base: '-20px', md: '-40px', xl: '-48px' } })}>
+        <SiteCallout />
+      </div>
     </>
   )
 }

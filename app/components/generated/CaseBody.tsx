@@ -1,52 +1,37 @@
 import { css } from '../../../styled-system/css'
+import type { projects } from '../../content/projects'
 import { CaseNarrative } from './CaseNarrative'
-import { ClientRoll } from './ClientRoll'
-import { FactBox } from './FactBox'
-import { type CaseItem, plain } from './shared'
-import { SplitGrid } from './SplitGrid'
+import { CaseSpec } from './CaseSpec'
 
-function BriefBody({ project }: { project: CaseItem }) {
-  const link = project.externalUrl ?? project.liveUrl
+type Project = (typeof projects)[number]
+
+export function CaseBody({ project }: { project: Project }) {
   return (
-    <section className={css({ paddingTop: '6', paddingBottom: '7' })}>
-      {project.description ? (
-        <p className={css({ textStyle: 'lede', lineHeight: '1.55', maxWidth: '48ch' })}>
-          {plain(project.description)}
-        </p>
-      ) : null}
-      {link ? (
-        <a
-          href={link}
-          className={css({
-            display: 'inline-flex',
-            alignItems: 'center',
-            minHeight: '44px',
-            marginTop: '4',
-            fontWeight: 'bold',
-            color: 'accent',
-            textStyle: 'sm',
-            borderBottom: '2px solid',
-            borderBottomColor: 'accent',
-          })}
-        >
-          See the project
-        </a>
-      ) : null}
+    <section
+      className={css({
+        marginTop: { base: '40px', xl: '48px' },
+        display: 'grid',
+        gridTemplateColumns: {
+          base: '1fr',
+          md: 'minmax(0, 7fr) minmax(0, 5fr)',
+          xl: 'repeat(12, minmax(0, 1fr))',
+        },
+        gap: { base: '40px', md: '48px', xl: '24px' },
+        alignItems: 'start',
+      })}
+    >
+      <div className={css({ gridColumn: { xl: '1 / span 7' }, gridRow: { md: '1' } })}>
+        <CaseNarrative project={project} />
+      </div>
+      <div
+        className={css({
+          gridColumn: { xl: '9 / span 4' },
+          position: { md: 'sticky' },
+          top: { md: '24px' },
+        })}
+      >
+        <CaseSpec project={project} />
+      </div>
     </section>
-  )
-}
-
-export function CaseBody({ project }: { project: CaseItem }) {
-  if (project.depth === 'lightweight') return <BriefBody project={project} />
-  return (
-    <SplitGrid
-      main={
-        <>
-          <CaseNarrative project={project} />
-          <ClientRoll clients={project.clients ?? []} />
-        </>
-      }
-      aside={<FactBox project={project} />}
-    />
   )
 }
