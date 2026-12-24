@@ -168,7 +168,7 @@ describe('callVisionAgent', () => {
       expect(opts).toMatchObject({
         channel: 'cli-vision',
         maxTurns: 4,
-        model: 'claude-opus-5-5',
+        model: 'claude-opus-5-6',
         purpose: 'first',
         timeoutMs: 600000,
         stallTimeoutMs: 300000,

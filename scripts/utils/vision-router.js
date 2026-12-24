@@ -184,6 +184,7 @@ async function tryWriteImageFiles(agentName, contentBlocks) {
  * @param {Array<object>} opts.contentBlocks
  * @param {number} [opts.maxTokens]
  * @param {number} [opts.timeoutMs]
+ * @param {string} [opts.effort]
  * @param {string} [opts.purpose]
  * @returns {Promise<{ channel: 'sdk-vision', text: string } |
  *   { channel: 'sdk-vision-truncated', error: VisionTruncatedError } |
@@ -195,6 +196,7 @@ async function attemptSdkVision({
   contentBlocks,
   maxTokens,
   timeoutMs,
+  effort,
   purpose,
 }) {
   try {
@@ -204,6 +206,7 @@ async function attemptSdkVision({
     const text = await callClaudeSDK(agentName, systemPrompt, contentBlocks, {
       maxTokens,
       timeoutMs,
+      effort,
       purpose,
     })
     if (!text?.trim()) {
@@ -241,6 +244,7 @@ async function attemptSdkVision({
  * @param {number} [args.maxTokens]
  * @param {number} [args.timeoutMs]
  * @param {number} [args.stallTimeoutMs] - CLI path only
+ * @param {string} [args.effort] - thinking effort, on both paths
  * @param {string} [args.purpose] - why the call is made, for the ledger (`PURPOSES` in cost-ledger.js)
  * @param {(channel: string) => void} [args.onChannel] - told which channel
  *   actually answered: 'sdk-vision', 'sdk-vision-truncated' (the SDK saw the
@@ -258,8 +262,16 @@ async function attemptSdkVision({
  *   is thrown, never returned as text, so no caller can parse it as a verdict.
  */
 export async function callVisionAgent(args) {
-  const { agentName, systemPrompt, contentBlocks, maxTokens, timeoutMs, stallTimeoutMs, purpose } =
-    args
+  const {
+    agentName,
+    systemPrompt,
+    contentBlocks,
+    maxTokens,
+    timeoutMs,
+    stallTimeoutMs,
+    effort,
+    purpose,
+  } = args
   const onChannel = args.onChannel ?? (() => {})
   const imageCount = contentBlocks.filter((block) => block.type === 'image').length
 
@@ -288,6 +300,7 @@ export async function callVisionAgent(args) {
       contentBlocks,
       maxTokens,
       timeoutMs,
+      effort,
       purpose,
     })
     onChannel(result.channel)
@@ -301,7 +314,7 @@ export async function callVisionAgent(args) {
         `  [${agentName}] no ANTHROPIC_API_KEY — ${imageCount} screenshot(s) read from disk`
       )
       onChannel('cli-vision')
-      const cliOptions = { timeoutMs, stallTimeoutMs, purpose }
+      const cliOptions = { timeoutMs, stallTimeoutMs, effort, purpose }
       return await callCliWithImages({ agentName, systemPrompt, contentBlocks, files, cliOptions })
     }
     onChannel('cli-text-no-key')
@@ -314,6 +327,7 @@ export async function callVisionAgent(args) {
     model: modelFor(agentName),
     timeoutMs,
     stallTimeoutMs,
+    effort,
     channel: cliChannel,
     purpose,
   })

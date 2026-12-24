@@ -58,7 +58,7 @@ describe('a replay night reaches the mockup critic with its images', () => {
     expect(seen.bytes).toEqual([DESKTOP, PHONE])
     expect(seen.files.every((f) => path.dirname(f) === seen.opts.readableDir)).toBe(true)
     // The override moves the Art Director and designer only; the critic keeps prod.
-    expect(seen.opts).toMatchObject({ channel: 'cli-vision', model: 'claude-opus-5-5' })
+    expect(seen.opts).toMatchObject({ channel: 'cli-vision', model: 'claude-opus-5-6' })
     expect(existsSync(seen.opts.readableDir)).toBe(false)
   })
 })

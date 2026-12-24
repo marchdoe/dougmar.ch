@@ -17,8 +17,8 @@ beforeEach(() => {
 
 describe('estimateCostUsd', () => {
   it('prices input and output at the model rate', () => {
-    // 1M in + 1M out on Sonnet 5 = $2 + $10
-    const cost = estimateCostUsd('claude-sonnet-5', {
+    // 1M in + 1M out on Sonnet 5.6 = $2 + $10
+    const cost = estimateCostUsd('claude-sonnet-5-6', {
       input_tokens: 1_000_000,
       output_tokens: 1_000_000,
     })
@@ -49,7 +49,7 @@ describe('recordUsage', () => {
   it('prefers a reported cost over an estimate', () => {
     const rec = recordUsage({
       agent: 'art-director',
-      model: 'claude-sonnet-5',
+      model: 'claude-sonnet-5-6',
       costUsd: 0.42,
       usage: { input_tokens: 1_000_000, output_tokens: 1_000_000 },
     })
@@ -73,7 +73,7 @@ describe('recordUsage', () => {
     // A crashed CLI call (non-zero exit, no result event) hits this path.
     // Pricing it as $0 would read as "this call was free" and vanish from
     // the run's total instead of flagging the gap.
-    const rec = recordUsage({ agent: 'react-engineer', model: 'claude-sonnet-5' })
+    const rec = recordUsage({ agent: 'react-engineer', model: 'claude-sonnet-5-6' })
     expect(rec.cost_usd).toBeNull()
     expect(rec.estimated).toBe(false)
     expect(rec.input).toBeNull()
@@ -101,14 +101,14 @@ describe('recordUsage', () => {
   // engineer entry was a retry, a patch, a revision or a repair had to be
   // read off the call order.
   it.each(PURPOSES)('records the purpose %s', (purpose) => {
-    const rec = recordUsage({ agent: 'react-engineer', model: 'claude-sonnet-5', purpose })
+    const rec = recordUsage({ agent: 'react-engineer', model: 'claude-sonnet-5-6', purpose })
     expect(rec.purpose).toBe(purpose)
     expect(getUsageRecords()[0].purpose).toBe(purpose)
     expect(summarizeLedger().byAgent[0].purpose).toBe(purpose)
   })
 
   it('says unknown for a caller that gave no purpose, so old callers do not break', () => {
-    expect(recordUsage({ agent: 'a', model: 'claude-sonnet-5' }).purpose).toBe('unknown')
+    expect(recordUsage({ agent: 'a', model: 'claude-sonnet-5-6' }).purpose).toBe('unknown')
   })
 
   it('says unknown for a purpose it does not know, rather than storing a typo', () => {
@@ -157,7 +157,7 @@ describe('summarizeLedger', () => {
   })
 
   it('resetLedger clears records and retries', () => {
-    recordUsage({ agent: 'a', model: 'claude-sonnet-5', costUsd: 1 })
+    recordUsage({ agent: 'a', model: 'claude-sonnet-5-6', costUsd: 1 })
     noteRetry()
     resetLedger()
     const s = summarizeLedger()
@@ -166,7 +166,7 @@ describe('summarizeLedger', () => {
   })
 
   it('returns copies, so callers cannot mutate the ledger', () => {
-    recordUsage({ agent: 'a', model: 'claude-sonnet-5', costUsd: 1 })
+    recordUsage({ agent: 'a', model: 'claude-sonnet-5-6', costUsd: 1 })
     getUsageRecords()[0].cost_usd = 999
     summarizeLedger().byAgent[0].cost_usd = 999
     expect(summarizeLedger().total_usd).toBe(1)

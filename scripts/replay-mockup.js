@@ -65,7 +65,7 @@
  * Max-plan run. It runs HEAD, so commit a change before replaying with it.
  *
  * Usage:
- *   node scripts/replay-mockup.js --date YYYY-MM-DD --model opus-4-8|opus-5-5 --out <dir>
+ *   node scripts/replay-mockup.js --date YYYY-MM-DD --model opus-4-8|opus-5-5|opus-5-6 --out <dir>
  *     [--arm art-director|one-designer] [--prior <earlier replay dir>]... [--keep]
  */
 
@@ -92,8 +92,12 @@ import { parseModelOverride } from './utils/models.js'
 import { restoreInputs } from './utils/handoff.js'
 import { pickBuild } from './utils/archive-record.js'
 
-/** The two models the taste test compares, as MODEL_IDS tiers. */
-export const REPLAY_MODELS = Object.freeze({ 'opus-4-8': 'opus', 'opus-5-5': 'opus-5-5' })
+/** The models a replay can run, as MODEL_IDS tiers. */
+export const REPLAY_MODELS = Object.freeze({
+  'opus-4-8': 'opus',
+  'opus-5-5': 'opus-5-5',
+  'opus-5-6': 'opus-5-6',
+})
 
 /**
  * The arms, and the agents the model under test replaces in each. The critics

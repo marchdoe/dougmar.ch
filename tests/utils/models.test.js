@@ -39,10 +39,10 @@ describe('model tier resolution', () => {
     expect(modelFor('mockup-designer')).toBe(MODEL_IDS.opus) // full prod model
   })
 
-  it('resolves react-engineer to the opus-5-5 trial tier in prod, capped to sonnet in dev', () => {
+  it('resolves react-engineer to the opus-5-6 trial tier in prod, capped to sonnet in dev', () => {
     setEnv({ PIPELINE_TIER: 'prod' })
-    expect(modelFor('react-engineer')).toBe(MODEL_IDS['opus-5-5'])
-    expect(modelFor('react-engineer')).toBe('claude-opus-5-5')
+    expect(modelFor('react-engineer')).toBe(MODEL_IDS['opus-5-6'])
+    expect(modelFor('react-engineer')).toBe('claude-opus-5-6')
     setEnv({ PIPELINE_TIER: 'dev' })
     expect(modelFor('react-engineer')).toBe(MODEL_IDS.sonnet)
   })
@@ -77,10 +77,10 @@ describe('model tier resolution', () => {
 
   // Spec 11 1d: the mockup critic is a taste judge now; the floors it checked
   // on Haiku are measured in code (#671).
-  it('mockup-critic resolves to opus-5-5 in prod and is capped to sonnet in dev', () => {
+  it('mockup-critic resolves to opus-5-6 in prod and is capped to sonnet in dev', () => {
     setEnv({ PIPELINE_TIER: 'prod' })
-    expect(PROD_MODELS['mockup-critic']).toBe('opus-5-5')
-    expect(modelFor('mockup-critic')).toBe(MODEL_IDS['opus-5-5'])
+    expect(PROD_MODELS['mockup-critic']).toBe('opus-5-6')
+    expect(modelFor('mockup-critic')).toBe(MODEL_IDS['opus-5-6'])
     // screenshot-critic stays on sonnet
     expect(modelFor('screenshot-critic')).toBe(MODEL_IDS.sonnet)
     setEnv({})
@@ -102,7 +102,7 @@ describe('model tier resolution', () => {
   it('exposes the prod model map for reference', () => {
     expect(PROD_MODELS['mockup-designer']).toBe('opus')
     expect(PROD_MODELS['art-director']).toBe('opus')
-    expect(PROD_MODELS['react-engineer']).toBe('opus-5-5')
+    expect(PROD_MODELS['react-engineer']).toBe('opus-5-6')
   })
 })
 
@@ -110,19 +110,19 @@ describe('MODEL_OVERRIDE', () => {
   it('reads agent=tier pairs', () => {
     expect(parseModelOverride(undefined)).toEqual({})
     expect(parseModelOverride('  ')).toEqual({})
-    expect(parseModelOverride('art-director=opus-5-5, mockup-designer = opus-5-5')).toEqual({
-      'art-director': 'opus-5-5',
-      'mockup-designer': 'opus-5-5',
+    expect(parseModelOverride('art-director=opus-5-6, mockup-designer = opus-5-6')).toEqual({
+      'art-director': 'opus-5-6',
+      'mockup-designer': 'opus-5-6',
     })
   })
 
   it('refuses an unknown agent, an unknown tier, a malformed pair and a repeat', () => {
-    expect(() => parseModelOverride('art-directr=opus-5-5')).toThrow(/unknown agent "art-directr"/)
+    expect(() => parseModelOverride('art-directr=opus-5-6')).toThrow(/unknown agent "art-directr"/)
     expect(() => parseModelOverride('art-director=opus-5')).toThrow(/unknown tier "opus-5"/)
-    expect(() => parseModelOverride('art-director=claude-opus-5-5')).toThrow(/unknown tier/)
+    expect(() => parseModelOverride('art-director=claude-opus-5-6')).toThrow(/unknown tier/)
     expect(() => parseModelOverride('art-director')).toThrow(/is not agent=tier/)
     expect(() => parseModelOverride('art-director=opus=x')).toThrow(/is not agent=tier/)
-    expect(() => parseModelOverride('art-director=opus,art-director=opus-5-5')).toThrow(
+    expect(() => parseModelOverride('art-director=opus,art-director=opus-5-6')).toThrow(
       /named twice/
     )
   })
@@ -130,19 +130,19 @@ describe('MODEL_OVERRIDE', () => {
   it('moves only the named agents, without editing PROD_MODELS', () => {
     setEnv({
       PIPELINE_TIER: 'prod',
-      MODEL_OVERRIDE: 'art-director=opus-5-5,mockup-designer=opus-5-5',
+      MODEL_OVERRIDE: 'art-director=opus-5-6,mockup-designer=opus-5-6',
     })
-    expect(modelFor('art-director')).toBe('claude-opus-5-5')
-    expect(modelFor('mockup-designer')).toBe('claude-opus-5-5')
-    // The critic keeps its own prod tier (opus-5-5 since spec 11 1d), not the override.
+    expect(modelFor('art-director')).toBe('claude-opus-5-6')
+    expect(modelFor('mockup-designer')).toBe('claude-opus-5-6')
+    // The critic keeps its own prod tier (opus-5-6 since spec 11 1d), not the override.
     expect(modelFor('mockup-critic')).toBe(MODEL_IDS[PROD_MODELS['mockup-critic']])
-    expect(modelFor('react-engineer')).toBe('claude-opus-5-5')
+    expect(modelFor('react-engineer')).toBe('claude-opus-5-6')
     expect(modelFor('screenshot-critic')).toBe(MODEL_IDS.sonnet)
     expect(PROD_MODELS['art-director']).toBe('opus')
   })
 
   it('still caps an overridden agent in dev tier', () => {
-    setEnv({ PIPELINE_TIER: 'dev', MODEL_OVERRIDE: 'art-director=opus-5-5' })
+    setEnv({ PIPELINE_TIER: 'dev', MODEL_OVERRIDE: 'art-director=opus-5-6' })
     expect(modelFor('art-director')).toBe(MODEL_IDS.sonnet)
   })
 
@@ -169,15 +169,15 @@ describe('MODEL_CATALOG', () => {
 
   it('knows Haiku 4.5 rejects the thinking parameter', () => {
     expect(supportsAdaptiveThinking('claude-haiku-4-5')).toBe(false)
-    expect(supportsAdaptiveThinking('claude-sonnet-5')).toBe(true)
+    expect(supportsAdaptiveThinking('claude-sonnet-5-6')).toBe(true)
     expect(supportsAdaptiveThinking('claude-opus-4-8')).toBe(true)
   })
 
-  it('prices Opus 5.5 and knows its thinking is always on', () => {
-    // Opus 5.5 rejects an explicit thinking:null/disabled with a 400 at every
+  it('prices Opus 5.6 and knows its thinking is always on', () => {
+    // Opus 5.6 rejects an explicit thinking:null/disabled with a 400 at every
     // effort, so the flag it reports here must never be false.
-    expect(pricingFor('claude-opus-5-5')).toEqual({ input: 4, output: 20 })
-    expect(supportsAdaptiveThinking('claude-opus-5-5')).toBe(true)
+    expect(pricingFor('claude-opus-5-6')).toEqual({ input: 4, output: 20 })
+    expect(supportsAdaptiveThinking('claude-opus-5-6')).toBe(true)
   })
 
   it('prices an unknown model to null, never zero', () => {
