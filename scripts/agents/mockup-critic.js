@@ -1,6 +1,6 @@
 /**
  * Mockup Critic — blocking vision gate over the mockup screenshot, for what a
- * measurement cannot see. Since spec 11's 1d it is a taste judge on Opus 5.5
+ * measurement cannot see. Since spec 11's 1d it is a taste judge on Opus 5.6
  * with six judgments: freshness against recent nights, legibility,
  * hierarchy, the hero in the first fold at 1440 and 360, copy against the
  * work records, and the header, footer and ground declarations code does not

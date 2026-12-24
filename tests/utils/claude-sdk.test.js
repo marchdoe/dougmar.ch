@@ -127,7 +127,7 @@ describe('callClaudeSDK', () => {
   })
 
   it('requests adaptive thinking for claude-opus-5-6, never disables it', async () => {
-    // Opus 5.6 (react-engineer's one-week trial model, models.js) rejects an
+    // Opus 5.6 (the one designer's and react-engineer's model, models.js) rejects an
     // explicit thinking:null/disabled with a 400 at every effort. react-
     // engineer itself never calls the SDK path — it goes through the CLI's
     // `--effort` flag (claude-cli.js) — but any SDK caller that resolves to

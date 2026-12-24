@@ -54,7 +54,7 @@ describe('AGENT_BUDGETS', () => {
     }
   })
 
-  // #486 capped both vision critics at 6000. The screenshot critic is Sonnet 5
+  // #486 capped both vision critics at 6000. The screenshot critic is Sonnet 5.6
   // with adaptive thinking, which counts against max_tokens: 28 of 50 recorded
   // calls stopped at exactly 6000 with no verdict (#570), so it went back to
   // 16000, then to 32000 when half its re-judges stopped at that (#791). The
