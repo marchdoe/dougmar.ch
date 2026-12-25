@@ -1,0 +1,703 @@
+{
+  "date": "2026-12-25",
+  "startedAt": "2026-12-25T12:10:14.744Z",
+  "completedAt": "2026-12-25T12:29:00.169Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 0,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Friday",
+          "is_weekend": false,
+          "day_index": 5
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "Thysrael/Horizon/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "ccch1mneyyy/dsh-Go/stargazers",
+              "description": "",
+              "language": "Dart",
+              "stars": null
+            },
+            {
+              "name": "google-gemini/demolab/stargazers",
+              "description": "",
+              "language": "JavaScript",
+              "stars": null
+            },
+            {
+              "name": "alibaba/open-code-review/stargazers",
+              "description": "",
+              "language": "Go",
+              "stars": null
+            },
+            {
+              "name": "mlflow/mlflow/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "PGA Tour Q-School presented by Korn Ferry",
+          "status": "Final",
+          "leaders": [
+            {
+              "name": "Rico Hoey",
+              "position": "1",
+              "score": "-14"
+            },
+            {
+              "name": "Adrien Dumont de Chassart",
+              "position": "2",
+              "score": "-13"
+            },
+            {
+              "name": "Matthew Watkins",
+              "position": "3",
+              "score": "-11"
+            },
+            {
+              "name": "Thomas Ponder",
+              "position": "4",
+              "score": "-11"
+            },
+            {
+              "name": "Greyson Sigg",
+              "position": "5",
+              "score": "-11"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "Open-source AI backers are organizing for a Washington fight",
+              "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+              "score": 1657,
+              "by": "jorispeeters"
+            },
+            {
+              "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+              "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+              "score": 803,
+              "by": "pr337h4m"
+            },
+            {
+              "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+              "url": "https://yle.fi/a/74-20264001",
+              "score": 45,
+              "by": "Sami_Lehtinen"
+            },
+            {
+              "title": "Getting Started with Open Models",
+              "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+              "score": 1175,
+              "by": "abalashov"
+            },
+            {
+              "title": "What's New in Ruby 4.1",
+              "url": "https://nithinbekal.com/posts/ruby-4-1/",
+              "score": 191,
+              "by": "nithinbekal"
+            }
+          ]
+        },
+        "holidays": {
+          "today": "Christmas",
+          "upcoming": [
+            {
+              "name": "New Year's Day",
+              "date": "2027-01-01",
+              "days_away": 7
+            }
+          ]
+        },
+        "lunar": {
+          "phase": "waning gibbous",
+          "illumination": 0.953,
+          "days_into_cycle": 16.82
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "740.2300",
+          "change": "5.7900",
+          "change_percent": "0.7884%",
+          "direction": "up"
+        },
+        "music": {
+          "bands": [
+            "My Morning Jacket",
+            "Tobin Sprout",
+            "The War on Drugs"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect - NBC News",
+              "source": "NBC News",
+              "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934"
+            },
+            {
+              "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
+              "source": "Google News",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv"
+            },
+            {
+              "title": "‘Emily in Paris’ is dead. Long live ‘Emily in Paris’ - CNN",
+              "source": "CNN",
+              "url": "https://www.cnn.com/2026/12/24/entertainment/emily-in-paris-final-season"
+            },
+            {
+              "title": "Astronauts head out for urgent spacewalk to replace failed cooling loop on space station - CNN",
+              "source": "CNN",
+              "url": "https://www.cnn.com/2026/12/24/science/spacewalk-iss-cooling-loop-repair"
+            },
+            {
+              "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 - AP News",
+              "source": "Associated Press",
+              "url": "https://apnews.com/article/un-caretaker-secretary-general-pollard-guterres-0f15911af66bf8e17f5c923582916725"
+            }
+          ]
+        },
+        "quote": {
+          "text": "It ain't where you start in life, it's where you end up, and what you did along the way.",
+          "author": "Colin Powell"
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 25,
+          "day_of_year": 359,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "A language for nobody",
+              "url": "https://sidebar.io/out/50275",
+              "source": "sidebar.io",
+              "description": "Agents now fork Rust's compiler and build whole languages for other agents, raising the question of what happens to human language."
+            },
+            {
+              "title": "Nocamera: a MacBook that sees color through its screen",
+              "url": "https://sidebar.io/out/50276",
+              "source": "sidebar.io",
+              "description": "Hold anything against a MacBook's screen and nocamera tells you its color, read by the light sensor beside the camera. The camera stays off. Free and open source."
+            },
+            {
+              "title": "Books from the Steve Jobs archive",
+              "url": "https://sidebar.io/out/50277",
+              "source": "sidebar.io",
+              "description": "Includes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar."
+            },
+            {
+              "title": "Absorbing friction for others",
+              "url": "https://sidebar.io/out/50278",
+              "source": "sidebar.io",
+              "description": "Designers absorb friction so users don't feel it, which makes good design hard to notice, measure or reward compared to shipping code."
+            },
+            {
+              "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+              "url": "https://sidebar.io/out/50279",
+              "source": "sidebar.io",
+              "description": "How Brutalism and the Walkman shaped the look of Nothing's first AI product, a pair of earbuds, as covered by Dezeen."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:33",
+          "sunset": "16:48",
+          "daylight_hours": 9.3
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Clear",
+          "temp_f": 29.5,
+          "temp_c": -1.4,
+          "humidity": 65,
+          "wind_mph": 8.3,
+          "wind_dir": "W",
+          "feels_like_f": 21.6
+        },
+        "date": "2026-12-25"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-25T12:10:14.779Z"
+    },
+    {
+      "name": "one-designer",
+      "phase": 1,
+      "input": {
+        "revisions": 0
+      },
+      "output": {
+        "hero_copy": "Doug March",
+        "composition": {
+          "columns": "two-asymmetric",
+          "axis": "vertical",
+          "symmetry": "broken",
+          "hero_zone": "full-bleed",
+          "density": "measured",
+          "rhythm": "syncopated",
+          "shell_posture": "folded-into-hero",
+          "field_ratio": "drenched",
+          "collapse": "reorder",
+          "hero_object": "statement"
+        },
+        "chassisId": "unbounded-figtree",
+        "specLength": 3807,
+        "mockupLength": 19192,
+        "problems": "- I only saw the page at 1440 and 360. The render tool has no tablet width, and my attempt at a tablet preview was blocked by file permissions. The 700–1279 layout is worked out by arithmetic, so check it on the built site, especially the bow between the two name ribbons.\n- At 1440 the bow's left tail comes within about 10px of the statement. It does not touch, but there is little slack if the statement gets wider.\n- The sports signal lists all four Detroit teams as \"off season\" with no last game, although the Pistons played on 23 December. That looks like a feed failure, so I made no claim about the teams.\n- The statement contains an em dash, which the copy check bans. I kept it because the statement has to stay in Doug's own spelling.",
+        "form": {
+          "name": "a wrapped Christmas parcel",
+          "idea": "Doug's name is printed along the ribbon of a full-page parcel with the bow as the word space, and each project is its own wrapped box with its title printed on its ribbon."
+        }
+      },
+      "durationMs": 459793,
+      "timestamp": "2026-12-25T12:17:54.584Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 2878,
+        "briefLength": 6111,
+        "mockupLength": 19192
+      },
+      "output": {
+        "files": [
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/Bow.tsx",
+          "app/components/generated/NavBlocks.tsx",
+          "app/components/generated/HolidayTag.tsx",
+          "app/components/generated/HeroName.tsx",
+          "app/components/generated/Lid.tsx",
+          "app/components/generated/skins.tsx",
+          "app/components/generated/wraps.tsx",
+          "app/components/generated/WrappedBox.tsx",
+          "app/components/generated/Pile.tsx",
+          "app/components/generated/ParcelHead.tsx",
+          "app/components/generated/GiftTag.tsx",
+          "app/components/generated/FactRows.tsx",
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/JobStack.tsx",
+          "app/components/generated/AboutTags.tsx",
+          "app/components/generated/caseData.tsx",
+          "app/components/generated/ProjectTag.tsx",
+          "app/components/generated/ClientPanel.tsx",
+          "app/components/generated/StackList.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 336480,
+      "timestamp": "2026-12-25T12:23:31.185Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/AboutTags.tsx",
+          "app/components/generated/Bow.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientPanel.tsx",
+          "app/components/generated/FactRows.tsx",
+          "app/components/generated/GiftTag.tsx",
+          "app/components/generated/HeroName.tsx",
+          "app/components/generated/HolidayTag.tsx",
+          "app/components/generated/JobStack.tsx",
+          "app/components/generated/Lid.tsx",
+          "app/components/generated/NavBlocks.tsx",
+          "app/components/generated/ParcelHead.tsx",
+          "app/components/generated/Pile.tsx",
+          "app/components/generated/ProjectTag.tsx",
+          "app/components/generated/StackList.tsx",
+          "app/components/generated/WrappedBox.tsx",
+          "app/components/generated/caseData.tsx",
+          "app/components/generated/skins.tsx",
+          "app/components/generated/wraps.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutFacts.tsx",
+          "app/components/generated/AboutHead.tsx",
+          "app/components/generated/Bracketed.tsx",
+          "app/components/generated/CaseBody.tsx",
+          "app/components/generated/CaseClients.tsx",
+          "app/components/generated/CaseMissing.tsx",
+          "app/components/generated/CaseNarrative.tsx",
+          "app/components/generated/CaseSpec.tsx",
+          "app/components/generated/CaseTitle.tsx",
+          "app/components/generated/ClientCell.tsx",
+          "app/components/generated/Dim.tsx",
+          "app/components/generated/HomeBody.tsx",
+          "app/components/generated/HomeTop.tsx",
+          "app/components/generated/NameBlock.tsx",
+          "app/components/generated/ProofEnd.tsx",
+          "app/components/generated/ScoreNote.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/SiteFoot.tsx",
+          "app/components/generated/SpecList.tsx",
+          "app/components/generated/TimelineRow.tsx",
+          "app/components/generated/TimelineTable.tsx",
+          "app/components/generated/WorkIndex.tsx"
+        ]
+      },
+      "durationMs": 12,
+      "timestamp": "2026-12-25T12:23:31.197Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-25T12:23:45.936Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast-unresolved",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "key": "contrast-unresolved|div.pos_relative.as_start.min-w_0px.h_100% > ul.li-s_none.m_0px.p_0px > li|div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element)",
+            "detail": "<div.pos_relative.as_start.min-w_0px.h_100% > ul.li-s_none.m_0px.p_0px > li> \"Product Design\" (x22) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast-unresolved",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "key": "contrast-unresolved|dl > div.d_grid.cg_12px.ai_baseline.py_10px > dt.fs_14px.lh_1.4.c_fieldInkMuted|div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element)",
+            "detail": "<dl > div.d_grid.cg_12px.ai_baseline.py_10px > dt.fs_14px.lh_1.4.c_fieldInkMuted> \"School\" (x6) at 14px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast-unresolved",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "key": "contrast-unresolved|dl > div.d_grid.cg_12px.ai_baseline.py_10px > dd.ml_0px.fs_16px.xl:fs_18px.lh_1.4|div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element)",
+            "detail": "<dl > div.d_grid.cg_12px.ai_baseline.py_10px > dd.ml_0px.fs_16px.xl:fs_18px.lh_1.4> \"The University of Dayton\" (x6) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (179, 736) in the mockup to (179, 810) in the build; crossed the fold"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 50510,
+      "timestamp": "2026-12-25T12:24:36.481Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: At 360, fold 1 shows only a sliver of the tops of Work and About (they start about 630px down), and the statement's first line waits until fold 2, although `first_fold` requires both on the first screen. Recover about 120px by tightening the ribbon padding, the green bow gap between Doug and March, and the space above and below the role, keeping Work and About at 56px tall.\n- Section 5 — react-engineer: At 1440 the gift tag renders"
+      },
+      "durationMs": 61366,
+      "timestamp": "2026-12-25T12:25:37.847Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/AboutTags.tsx",
+          "app/components/generated/Bow.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientPanel.tsx",
+          "app/components/generated/FactRows.tsx",
+          "app/components/generated/GiftTag.tsx",
+          "app/components/generated/HeroName.tsx",
+          "app/components/generated/HolidayTag.tsx",
+          "app/components/generated/JobStack.tsx",
+          "app/components/generated/Lid.tsx",
+          "app/components/generated/NavBlocks.tsx",
+          "app/components/generated/ParcelHead.tsx",
+          "app/components/generated/Pile.tsx",
+          "app/components/generated/ProjectTag.tsx",
+          "app/components/generated/StackList.tsx",
+          "app/components/generated/WrappedBox.tsx",
+          "app/components/generated/caseData.tsx",
+          "app/components/generated/skins.tsx",
+          "app/components/generated/wraps.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 4,
+      "timestamp": "2026-12-25T12:26:40.263Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": false,
+        "engineerFaults": 0,
+        "feedback": "**Issues:**\n- Section 10 — react-engineer: At 360, fold 1 shows only a sliver of the tops of Work and About (they start about 630px down), and the statement's first line waits until fold 2, although `first_fold` requires both on the first screen. Recover about 120px by tightening the ribbon padding, the green bow gap between Doug and March, and the space above and below the role, keeping Work and About at 56px tall.\n- Section 5 — react-engineer: At 1440 the gift tag renders about 550px wide inst"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 3,
+        "written": 3,
+        "deleted": 0,
+        "merged": 26
+      },
+      "durationMs": 74244,
+      "timestamp": "2026-12-25T12:26:52.092Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast-unresolved",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "key": "contrast-unresolved|div.pos_relative.as_start.min-w_0px.h_100% > ul.li-s_none.m_0px.p_0px > li|div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element)",
+            "detail": "<div.pos_relative.as_start.min-w_0px.h_100% > ul.li-s_none.m_0px.p_0px > li> \"Product Design\" (x22) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast-unresolved",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "key": "contrast-unresolved|dl > div.d_grid.cg_12px.ai_baseline.py_10px > dt.fs_14px.lh_1.4.c_fieldInkMuted|div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element)",
+            "detail": "<dl > div.d_grid.cg_12px.ai_baseline.py_10px > dt.fs_14px.lh_1.4.c_fieldInkMuted> \"School\" (x6) at 14px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "contrast-unresolved",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "key": "contrast-unresolved|dl > div.d_grid.cg_12px.ai_baseline.py_10px > dd.ml_0px.fs_16px.xl:fs_18px.lh_1.4|div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element)",
+            "detail": "<dl > div.d_grid.cg_12px.ai_baseline.py_10px > dd.ml_0px.fs_16px.xl:fs_18px.lh_1.4> \"The University of Dayton\" (x6) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'i work at the intersection of design and engineering - not as a generalist but as someone who has gone deep in both ive spent my career closing the gap between what gets designed and what gets built making sure designs are technically feasible before a line of code is written and that what ships actually looks like what was designed' moved from (179, 736) in the mockup to (179, 676) in the build; crossed the fold"
+            }
+          ],
+          "briefed": []
+        }
+      },
+      "durationMs": 50670,
+      "timestamp": "2026-12-25T12:27:42.763Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "SHIP",
+        "feedback": "===VERDICT===\nSHIP\n===END===",
+        "channel": "sdk-vision"
+      },
+      "durationMs": 65935,
+      "timestamp": "2026-12-25T12:28:48.704Z"
+    }
+  ]
+}

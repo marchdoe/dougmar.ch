@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-25",
+  "era": "header-declared",
+  "generatedAt": "2026-12-25T12:28:58.814Z",
+  "buildId": "1798201731761",
+  "attempts": 1,
+  "brief": "Christmas morning as a full-page wrapped parcel in emerald, with Doug March printed along a red ribbon on either side of the bow and seven projects as seven wrapped boxes below.",
+  "rationale": "Today is Christmas, and nothing else in the signals comes close. A holiday beats the weather, and the sports feed has no games in it. The page had to be Christmas from across the room, so it is a present: green paper, red ribbon, a bow and a tag. The tag does what a tag does and gives the occasion, the date and the morning, 29.5°F and clear.\n\nThe form also does a job. A ribbon is a long flat band made to be printed on, so names go on ribbons and nothing else does. Doug's name runs edge to edge on the big one, with the bow tied exactly where the space falls. Every project follows the same rule on its own box. The ribbon that starts above Doug's name runs down behind the pile and ends at the callout, so the page is one object from top to bottom.\n\nIt is drawn flat and hard-edged to keep it off a greeting card shelf. There are no snowflakes, patterns, shadows or script lettering. Unbounded's wide round letters answer the curves of the bow, and Figtree keeps the same round construction in the statement. Three colour families do all the work.",
+  "filesChanged": [
+    "elements/preset.ts",
+    "app/components/Layout.tsx",
+    "app/components/Sidebar.tsx",
+    "app/components/generated/Bow.tsx",
+    "app/components/generated/NavBlocks.tsx",
+    "app/components/generated/HolidayTag.tsx",
+    "app/components/generated/HeroName.tsx",
+    "app/components/generated/Lid.tsx",
+    "app/components/generated/skins.tsx",
+    "app/components/generated/wraps.tsx",
+    "app/components/generated/WrappedBox.tsx",
+    "app/components/generated/Pile.tsx",
+    "app/components/generated/ParcelHead.tsx",
+    "app/components/generated/GiftTag.tsx",
+    "app/components/generated/FactRows.tsx",
+    "app/components/generated/AboutIntro.tsx",
+    "app/components/generated/JobStack.tsx",
+    "app/components/generated/AboutTags.tsx",
+    "app/components/generated/caseData.tsx",
+    "app/components/generated/ProjectTag.tsx",
+    "app/components/generated/ClientPanel.tsx",
+    "app/components/generated/StackList.tsx",
+    "app/components/generated/CaseStudy.tsx",
+    "app/routes/index.tsx",
+    "app/routes/about.tsx",
+    "app/routes/work.$slug.tsx",
+    "app/routes/og.tsx"
+  ],
+  "legacyArchetype": null,
+  "signals": {
+    "air_quality": {
+      "aqi_index": 1,
+      "uv_index": 0,
+      "air_quality_label": "Good"
+    },
+    "books": {
+      "currently_reading": []
+    },
+    "day_of_week": {
+      "day": "Friday",
+      "is_weekend": false,
+      "day_index": 5
+    },
+    "github": {
+      "repos": [
+        {
+          "name": "Thysrael/Horizon/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "ccch1mneyyy/dsh-Go/stargazers",
+          "description": "",
+          "language": "Dart",
+          "stars": null
+        },
+        {
+          "name": "google-gemini/demolab/stargazers",
+          "description": "",
+          "language": "JavaScript",
+          "stars": null
+        },
+        {
+          "name": "alibaba/open-code-review/stargazers",
+          "description": "",
+          "language": "Go",
+          "stars": null
+        },
+        {
+          "name": "mlflow/mlflow/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        }
+      ]
+    },
+    "golf": {
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "status": "Final",
+      "leaders": [
+        {
+          "name": "Rico Hoey",
+          "position": "1",
+          "score": "-14"
+        },
+        {
+          "name": "Adrien Dumont de Chassart",
+          "position": "2",
+          "score": "-13"
+        },
+        {
+          "name": "Matthew Watkins",
+          "position": "3",
+          "score": "-11"
+        },
+        {
+          "name": "Thomas Ponder",
+          "position": "4",
+          "score": "-11"
+        },
+        {
+          "name": "Greyson Sigg",
+          "position": "5",
+          "score": "-11"
+        }
+      ]
+    },
+    "hacker_news": {
+      "stories": [
+        {
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "score": 1657,
+          "by": "jorispeeters"
+        },
+        {
+          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+          "score": 803,
+          "by": "pr337h4m"
+        },
+        {
+          "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+          "url": "https://yle.fi/a/74-20264001",
+          "score": 45,
+          "by": "Sami_Lehtinen"
+        },
+        {
+          "title": "Getting Started with Open Models",
+          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+          "score": 1175,
+          "by": "abalashov"
+        },
+        {
+          "title": "What's New in Ruby 4.1",
+          "url": "https://nithinbekal.com/posts/ruby-4-1/",
+          "score": 191,
+          "by": "nithinbekal"
+        }
+      ]
+    },
+    "holidays": {
+      "today": "Christmas",
+      "upcoming": [
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01",
+          "days_away": 7
+        }
+      ]
+    },
+    "lunar": {
+      "phase": "waning gibbous",
+      "illumination": 0.953,
+      "days_into_cycle": 16.82
+    },
+    "market": {
+      "symbol": "SPY",
+      "price": "740.2300",
+      "change": "5.7900",
+      "change_percent": "0.7884%",
+      "direction": "up"
+    },
+    "music": {
+      "bands": [
+        "My Morning Jacket",
+        "Tobin Sprout",
+        "The War on Drugs"
+      ],
+      "rotation": true
+    },
+    "news": {
+      "headlines": [
+        {
+          "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect - NBC News",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934"
+        },
+        {
+          "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv"
+        },
+        {
+          "title": "‘Emily in Paris’ is dead. Long live ‘Emily in Paris’ - CNN",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/24/entertainment/emily-in-paris-final-season"
+        },
+        {
+          "title": "Astronauts head out for urgent spacewalk to replace failed cooling loop on space station - CNN",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/24/science/spacewalk-iss-cooling-loop-repair"
+        },
+        {
+          "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 - AP News",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/un-caretaker-secretary-general-pollard-guterres-0f15911af66bf8e17f5c923582916725"
+        }
+      ]
+    },
+    "quote": {
+      "text": "It ain't where you start in life, it's where you end up, and what you did along the way.",
+      "author": "Colin Powell"
+    },
+    "season": {
+      "season": "winter",
+      "month": 12,
+      "day": 25,
+      "day_of_year": 359,
+      "month_name": "December"
+    },
+    "sidebar": {
+      "links": [
+        {
+          "title": "A language for nobody",
+          "url": "https://sidebar.io/out/50275",
+          "source": "sidebar.io",
+          "description": "Agents now fork Rust's compiler and build whole languages for other agents, raising the question of what happens to human language."
+        },
+        {
+          "title": "Nocamera: a MacBook that sees color through its screen",
+          "url": "https://sidebar.io/out/50276",
+          "source": "sidebar.io",
+          "description": "Hold anything against a MacBook's screen and nocamera tells you its color, read by the light sensor beside the camera. The camera stays off. Free and open source."
+        },
+        {
+          "title": "Books from the Steve Jobs archive",
+          "url": "https://sidebar.io/out/50277",
+          "source": "sidebar.io",
+          "description": "Includes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar."
+        },
+        {
+          "title": "Absorbing friction for others",
+          "url": "https://sidebar.io/out/50278",
+          "source": "sidebar.io",
+          "description": "Designers absorb friction so users don't feel it, which makes good design hard to notice, measure or reward compared to shipping code."
+        },
+        {
+          "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+          "url": "https://sidebar.io/out/50279",
+          "source": "sidebar.io",
+          "description": "How Brutalism and the Walkman shaped the look of Nothing's first AI product, a pair of earbuds, as covered by Dezeen."
+        }
+      ]
+    },
+    "sports": {
+      "teams": [
+        {
+          "name": "Detroit Lions",
+          "league": "NFL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Red Wings",
+          "league": "NHL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Pistons",
+          "league": "NBA",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Tigers",
+          "league": "MLB",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        }
+      ]
+    },
+    "sun": {
+      "sunrise": "07:33",
+      "sunset": "16:48",
+      "daylight_hours": 9.3
+    },
+    "weather": {
+      "location": "Aldie, Virginia",
+      "conditions": "Clear",
+      "temp_f": 29.5,
+      "temp_c": -1.4,
+      "humidity": 65,
+      "wind_mph": 8.3,
+      "wind_dir": "W",
+      "feels_like_f": 21.6
+    },
+    "date": "2026-12-25"
+  },
+  "hero": {
+    "copy": "Doug March",
+    "rationale": "It is Christmas morning, so the page is a wrapped parcel seen from above. Emerald paper fills the screen, a red ribbon crosses it both ways, and Doug's name is printed on the ribbon with the bow as the space between Doug and March. The seven projects are seven smaller boxes, each with its title printed on its own ribbon. No recent night used a gift, a bright emerald ground, or a full-bleed cross that splits the first fold into four quarters.",
+    "source": null
+  },
+  "chassis": "unbounded-figtree",
+  "adBrief": {
+    "visualSpecification": "1. Color\n- Ground `bg` #006a3d, flat, with no grain and no pattern. One scheme: light and dark are the same.\n- `bgAlt` #003d22 is the callout band, the 15th Club paper, and the dougmar.ch and Twittertale ribbons.\n- `accent` #cf1230 is the main ribbon, the bow, the FishSticks and Twittertale papers, the Spaceman and 15th Club ribbons, and the footer. `accentText` #fdfbf6 is the type printed on it.\n- `accentAlt` #930a20 is the inside of the bow loops, the TeeTurn paper and the Politweets ribbon. The bow tails are red.600 #b10d28.\n- `field` #f7f3ea is the gift tag, the Work and About links, the Spaceman and Politweets papers, and the FishSticks and TeeTurn ribbons. `fieldInk` is #022718 and `fieldBorder` is #d3cdbe.\n- `textMuted` #d3eddf is the dougmar.ch paper, the year range and the archive link.\n- Every ribbon on the main parcel has a #fdfbf6 edge. That edge separates red from green, so never drop it.\n\n2. Typography\n- Unbounded 700 for display, Figtree for body.\n- The h1 uses the `hero` step: 81px at 360, 160px at 1440, tracking −0.045em, line-height 1.\n- At 1440 the project titles sit in the middle of the scale: Spaceman 82px, dougmar.ch 70px, FishSticks and 15th Club 60px, Twittertale 52px, Politweets 44px, TeeTurn 36px. At 360 they are 28px, with Spaceman at 32px.\n- \"Christmas\" is 56px at 1440 and 20px at 360. The nav is 48px and 20px. \"Projects\" is 48px and 22px.\n- The role is Unbounded 600 at 24px and 20px.\n- The statement is Figtree 400 at 21px/1.5 and 18px/1.55, 440px wide at 1440. Project captions are Figtree 600 at 18px and 15px.\n\n3. Layout, 1440\n- The side rail is 48px. The first parcel is 856px tall.\n- The horizontal ribbon is full bleed, y 282 to 486. The vertical ribbon is 176px wide, centred at 45.7% of the page width. It runs behind everything from the top of the page to the callout.\n- The h1 sits on the horizontal ribbon: \"Doug\" on the left rail, \"March\" on the right rail, the bow knot between them at y 372. The loops rise above the ribbon and the tails fall below it.\n- Bow layering: the loop may touch the top corner of the M, but the knot must stay clear of both words, and the tails must stay clear of the statement.\n- Top-left quarter: the mark at y 44 and the role at y 192. Top-right: the gift tag, 460px wide. Bottom-left: the statement at y 536. Bottom-right: Work and About, two 460 by 112px blocks.\n- \"Projects\" and \"2008–2026\" follow, then the boxes on a 12-column grid with 108px rows and 16px gaps.\n  - Spaceman: columns 1–7, rows 1–4.\n  - FishSticks: columns 8–12, rows 1–3.\n  - 15th Club: columns 8–12, rows 4–6.\n  - dougmar.ch: columns 1–7, rows 5–7.\n  - TeeTurn: columns 1–3, rows 8–9.\n  - Politweets: columns 4–7, rows 8–9.\n  - Twittertale: columns 8–12, rows 7–9.\n- The `<SiteCallout />` slot comes after the boxes, full width, 180px tall. The red footer follows with a white edge above and below.\n\nLayout, other widths\n- Below 1280 the name splits onto two horizontal ribbons, Doug left and March right, with a flat bow in the gap between them.\n- From 700 to 1279 the boxes use a 6-column grid, with the statement beside the role and links.\n- Below 700 everything is one column.\n\n4. Component character\n- Radius 0 everywhere. The only circles are the mark and the tag's hole.\n- No shadows. The tag has two clipped corners on its left side.\n- Each box is a flat paper colour, one vertical ribbon (two on dougmar.ch) and one horizontal ribbon carrying the title. Spaceman also gets a small bow.\n- Hover: Work and About flood red with #fdfbf6 type. A box underlines its title with a 4px rule. The focus ring is 3px #fdfbf6.\n\n5. Signals\n- Lead: the holiday. Christmas sets the emerald and red, the parcel form, and the gift tag with its name and date.\n- Second: 29.5°F and clear, on the same tag and in the callout. No other signal appears.",
+    "rationale": "Today is Christmas, and nothing else in the signals comes close. A holiday beats the weather, and the sports feed has no games in it. The page had to be Christmas from across the room, so it is a present: green paper, red ribbon, a bow and a tag. The tag does what a tag does and gives the occasion, the date and the morning, 29.5°F and clear.\n\nThe form also does a job. A ribbon is a long flat band made to be printed on, so names go on ribbons and nothing else does. Doug's name runs edge to edge on the big one, with the bow tied exactly where the space falls. Every project follows the same rule on its own box. The ribbon that starts above Doug's name runs down behind the pile and ends at the callout, so the page is one object from top to bottom.\n\nIt is drawn flat and hard-edged to keep it off a greeting card shelf. There are no snowflakes, patterns, shadows or script lettering. Unbounded's wide round letters answer the curves of the bow, and Figtree keeps the same round construction in the statement. Three colour families do all the work.",
+    "compositionRationale": "The ribbon cross is the grid. It makes four quarters, and each holds one thing: mark and role, the tag, the statement, the links. The cross sits left of centre because March is wider than Doug, so the knot lands in the real gap between the words. Below, the boxes pack at different sizes like parcels in a pile, with the full projects larger than most of the experiments."
+  },
+  "tokens": {
+    "colors": {
+      "ramps": {
+        "green": {
+          "50": "#eef8f2",
+          "100": "#d3eddf",
+          "200": "#b8e4cd",
+          "300": "#74c299",
+          "400": "#3da470",
+          "500": "#12854f",
+          "600": "#006a3d",
+          "700": "#00542f",
+          "800": "#003d22",
+          "900": "#022718"
+        },
+        "red": {
+          "50": "#fef0f0",
+          "100": "#fcd9da",
+          "200": "#f7aeb2",
+          "300": "#ef7a82",
+          "400": "#e34455",
+          "500": "#cf1230",
+          "600": "#b10d28",
+          "700": "#930a20",
+          "800": "#700718",
+          "900": "#480410"
+        },
+        "tissue": {
+          "50": "#fdfbf6",
+          "100": "#f7f3ea",
+          "200": "#eae5d8",
+          "300": "#d3cdbe",
+          "400": "#ada897",
+          "500": "#857f70",
+          "600": "#625e52",
+          "700": "#48453c",
+          "800": "#302e28",
+          "900": "#1c1b17"
+        }
+      },
+      "semantic": {
+        "bg": "{colors.green.600}",
+        "bgAlt": "{colors.green.800}",
+        "surface": "{colors.green.700}",
+        "text": "{colors.tissue.50}",
+        "textMuted": "{colors.green.100}",
+        "textFaint": "{colors.green.200}",
+        "accent": "{colors.red.500}",
+        "accentText": "{colors.tissue.50}",
+        "accentAlt": "{colors.red.700}",
+        "border": "{colors.green.400}",
+        "borderStrong": "{colors.tissue.50}",
+        "field": "{colors.tissue.100}",
+        "fieldInk": "{colors.green.900}",
+        "fieldInkMuted": "{colors.tissue.700}",
+        "fieldBorder": "{colors.tissue.300}"
+      }
+    },
+    "radii": {
+      "none": "0",
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "full": "9999px"
+    }
+  },
+  "colorScheme": {
+    "primary_hue": {
+      "h": 155,
+      "s": 100,
+      "l": 21,
+      "name": "wrapping emerald"
+    },
+    "secondary_accent": {
+      "h": 350,
+      "s": 84,
+      "l": 44,
+      "name": "ribbon red"
+    },
+    "neutral_family": {
+      "tinted_toward": "yellow",
+      "name": "tissue"
+    },
+    "mood_word": "festive",
+    "color_story": "Emerald paper covers the page, one red ribbon crosses it, and tissue white is kept for the ribbon edges, the gift tag and the type."
+  },
+  "shell": {
+    "nav": null,
+    "footer": "a full-width red ribbon with a white edge above and below, carrying the name, role, place, Work, About and email",
+    "brand_lockup": "mark-only-md",
+    "brand_color_mode": "original",
+    "ground_strategy": "drench",
+    "ground_material": "none"
+  },
+  "header": {
+    "placement": "folded-into-hero",
+    "height_px": 282,
+    "mark_px": 56,
+    "wordmark_step": "none",
+    "wordmark_weight": 700,
+    "role_line": "absent",
+    "nav_step": "2xl",
+    "nav_case": "title",
+    "nav_form": "labels",
+    "nav": "Work and About are two large tissue-white blocks in the lower-right quarter of the parcel, under the ribbon; the mark sits alone in the top-left quarter at 56px, and 48px on phones."
+  },
+  "verdicts": [
+    {
+      "critic": "mockup-precheck",
+      "round": 0,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1798201074584
+    },
+    {
+      "critic": "surface-gate",
+      "round": 1,
+      "verdict": "SHIP",
+      "feedback": "/about @360: <div.pos_relative.as_start.min-w_0px.h_100% > ul.li-s_none.m_0px.p_0px > li> \"Product Design\" (x22) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/about @360: <dl > div.d_grid.cg_12px.ai_baseline.py_10px > dt.fs_14px.lh_1.4.c_fieldInkMuted> \"School\" (x6) at 14px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/about @360: <dl > div.d_grid.cg_12px.ai_baseline.py_10px > dd.ml_0px.fs_16px.xl:fs_18px.lh_1.4> \"The University of Dayton\" (x6) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1798201476481
+    },
+    {
+      "critic": "screenshot-critic",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: At 360, fold 1 shows only a sliver of the tops of Work and About (they start about 630px down), and the statement's first line waits until fold 2, although `first_fold` requires both on the first screen. Recover about 120px by tightening the ribbon padding, the green bow gap between Doug and March, and the space above and below the role, keeping Work and About at 56px tall.\n- Section 5 — react-engineer: At 1440 the gift tag renders about 550px wide instead of 460px, so the bow's right loop covers its lower-left side and hides the lower clipped corner. Set the tag to 460px with its right edge unchanged, which restores the mockup's clear green gap between loop and tag.\n- Section 9 — react-engineer: In the 1440 header, \"Product Designer & Developer\" sits about 25px lower than in the mockup and nearly touches the white edge of the Doug March ribbon. Move it up to the specified y 192 below the site rail, so it has the mockup's roughly 30px of green beneath it.\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1798201537847
+    },
+    {
+      "critic": "surface-gate",
+      "round": 2,
+      "verdict": "SHIP",
+      "feedback": "/about @360: <div.pos_relative.as_start.min-w_0px.h_100% > ul.li-s_none.m_0px.p_0px > li> \"Product Design\" (x22) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/about @360: <dl > div.d_grid.cg_12px.ai_baseline.py_10px > dt.fs_14px.lh_1.4.c_fieldInkMuted> \"School\" (x6) at 14px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/about @360: <dl > div.d_grid.cg_12px.ai_baseline.py_10px > dd.ml_0px.fs_16px.xl:fs_18px.lh_1.4> \"The University of Dayton\" (x6) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1798201662763
+    },
+    {
+      "critic": "screenshot-critic",
+      "round": "final",
+      "verdict": "SHIP",
+      "feedback": "===VERDICT===\nSHIP\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1798201728704
+    }
+  ],
+  "composition": {
+    "columns": "two-asymmetric",
+    "axis": "vertical",
+    "symmetry": "broken",
+    "hero_zone": "full-bleed",
+    "density": "measured",
+    "rhythm": "syncopated",
+    "shell_posture": "folded-into-hero",
+    "field_ratio": "drenched",
+    "collapse": "reorder",
+    "hero_object": "statement"
+  },
+  "lane": {
+    "laneId": "one-designer",
+    "register": "open"
+  },
+  "cost": {
+    "total_usd": 3.853184,
+    "estimated": true,
+    "partial": false,
+    "calls": 5,
+    "retries": 1,
+    "byAgent": [
+      {
+        "agent": "one-designer",
+        "purpose": "first",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 22,
+        "output": 58957,
+        "cache_read": 751878,
+        "cache_write": 164535,
+        "cost_usd": 2.1522786000000003,
+        "estimated": false,
+        "ms": 445559,
+        "num_turns": 45
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "first",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 2,
+        "output": 44296,
+        "cache_read": 0,
+        "cache_write": 41877,
+        "cost_usd": 1.095313,
+        "estimated": false,
+        "ms": 335751,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "first",
+        "model": "claude-sonnet-5-6",
+        "source": "sdk",
+        "input": 16253,
+        "output": 5430,
+        "cache_read": 0,
+        "cache_write": 10925,
+        "cost_usd": 0.1141185,
+        "estimated": true,
+        "ms": 37213,
+        "num_turns": null
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 2,
+        "output": 7263,
+        "cache_read": 0,
+        "cache_write": 50263,
+        "cost_usd": 0.396583,
+        "estimated": false,
+        "ms": 61801,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "rejudge",
+        "model": "claude-sonnet-5-6",
+        "source": "sdk",
+        "input": 16453,
+        "output": 5980,
+        "cache_read": 10925,
+        "cache_write": 0,
+        "cost_usd": 0.094891,
+        "estimated": true,
+        "ms": 41712,
+        "num_turns": null
+      }
+    ]
+  },
+  "measurables": {
+    "declared": {
+      "canvas_utilization_min": 65,
+      "hero_scale": "160px",
+      "color_coverage_min": 85
+    },
+    "declaredAt": "2026-12-25T12:28:51.760Z",
+    "measured": {
+      "canvas_utilization": 100,
+      "color_coverage": 100,
+      "hero_px": 160
+    },
+    "measuredAt": "2026-12-25T12:28:58.811Z",
+    "method": "Measured at 1440x900 on a 20px grid over the viewport at scroll position zero. canvas_utilization: % of grid cells touched by an element carrying designed content (visible text, an image/SVG/video/canvas, a background colour distinct from the page background and not transparent, or a background image such as a gradient). A background set on html or body counts as painting the page, unless it is opaque white; ::before and ::after boxes count on the same terms. color_coverage: % of grid cells whose sampled background, background-image stops or text colour is chromatic (HSL saturation > 12%, lightness 8-92%). hero_px: the largest computed font-size among first-fold elements that set visible text."
+  },
+  "surfaceGate": {
+    "ran": true,
+    "error": null,
+    "round": null
+  }
+}

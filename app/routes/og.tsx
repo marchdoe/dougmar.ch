@@ -1,122 +1,103 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { css } from '../../styled-system/css'
 import { BrandLockup } from '../components/BrandLockup'
-import { Dim } from '../components/generated/Dim'
+import { Bow } from '../components/generated/Bow'
 import { identity } from '../content/about'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
 
-const crop = css({ position: 'absolute', width: '14px', height: '14px' })
+const cover = css({
+  position: 'fixed',
+  inset: '0',
+  zIndex: '9999',
+  display: 'flex',
+  alignItems: 'center',
+  justifyContent: 'center',
+  bg: 'bg',
+  color: 'text',
+})
+
+const card = css({
+  position: 'relative',
+  isolation: 'isolate',
+  flexShrink: '0',
+  width: '1200px',
+  height: '630px',
+  bg: 'bg',
+})
+
+const upright = css({
+  position: 'absolute',
+  top: '0px',
+  bottom: '0px',
+  left: '571px',
+  width: '132px',
+  marginLeft: '-66px',
+  bg: 'accent',
+  borderInlineWidth: '6px',
+  borderInlineStyle: 'solid',
+  borderInlineColor: 'borderStrong',
+})
+
+const phrase = css({
+  position: 'absolute',
+  left: '0px',
+  right: '0px',
+  top: '232px',
+  height: '176px',
+  display: 'flex',
+  alignItems: 'center',
+  justifyContent: 'space-between',
+  paddingInline: '56px',
+  bg: 'accent',
+  color: 'accentText',
+  borderBlockWidth: '6px',
+  borderBlockStyle: 'solid',
+  borderBlockColor: 'borderStrong',
+  fontFamily: 'display',
+  fontWeight: 'bold',
+  fontSize: '128px',
+  lineHeight: '1',
+  letterSpacing: '-0.045em',
+})
+
+const bow = css({
+  position: 'absolute',
+  left: '571px',
+  top: '320px',
+  width: '380px',
+  transform: 'translate(-50%, -47.14%)',
+})
+
+const mark = css({ position: 'absolute', left: '56px', top: '56px' })
+
+const role = css({
+  position: 'absolute',
+  left: '56px',
+  bottom: '56px',
+  width: '340px',
+  fontFamily: 'display',
+  fontWeight: '600',
+  fontSize: '26px',
+  lineHeight: '1.3',
+  letterSpacing: '-0.015em',
+})
 
 function OgCard() {
   return (
-    <div
-      className={css({
-        position: 'fixed',
-        inset: '0px',
-        zIndex: 9999,
-        bg: 'bg',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-      })}
-    >
-      <div
-        className={css({
-          boxSizing: 'border-box',
-          position: 'relative',
-          flex: 'none',
-          width: '1200px',
-          height: '630px',
-          bg: 'bg',
-          color: 'text',
-          fontFamily: 'body',
-          paddingInline: '72px',
-          paddingBlock: '64px',
-          display: 'flex',
-          flexDirection: 'column',
-          justifyContent: 'space-between',
-        })}
-      >
-        <span
-          aria-hidden="true"
-          className={`${crop} ${css({ top: '32px', left: '32px', borderTop: '1.5px solid', borderTopColor: 'borderStrong', borderLeft: '1.5px solid', borderLeftColor: 'borderStrong' })}`}
-        />
-        <span
-          aria-hidden="true"
-          className={`${crop} ${css({ top: '32px', right: '32px', borderTop: '1.5px solid', borderTopColor: 'borderStrong', borderRight: '1.5px solid', borderRightColor: 'borderStrong' })}`}
-        />
-        <span
-          aria-hidden="true"
-          className={`${crop} ${css({ bottom: '32px', left: '32px', borderBottom: '1.5px solid', borderBottomColor: 'borderStrong', borderLeft: '1.5px solid', borderLeftColor: 'borderStrong' })}`}
-        />
-        <span
-          aria-hidden="true"
-          className={`${crop} ${css({ bottom: '32px', right: '32px', borderBottom: '1.5px solid', borderBottomColor: 'borderStrong', borderRight: '1.5px solid', borderRightColor: 'borderStrong' })}`}
-        />
-        <div
-          className={css({
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'flex-start',
-          })}
-        >
+    <div className={cover}>
+      <div className={card}>
+        <div className={upright} aria-hidden="true" />
+        <h1 className={phrase}>
+          <span>Doug</span> <span>March</span>
+        </h1>
+        <div className={bow} aria-hidden="true">
+          <Bow variant="tied" />
+        </div>
+        <div className={mark}>
           <BrandLockup variant="mark-only-md" mode="original" />
-          <span
-            className={css({
-              fontFamily: 'display',
-              fontSize: '16px',
-              letterSpacing: '0.06em',
-              textTransform: 'uppercase',
-              color: 'accent',
-            })}
-          >
-            Proof 1, for review
-          </span>
         </div>
-        <div className={css({ display: 'flex', alignItems: 'flex-end', gap: '24px' })}>
-          <div className={css({ display: 'inline-block' })}>
-            <Dim>h1, Space Mono Bold</Dim>
-            <h1
-              className={css({
-                margin: '0px',
-                fontFamily: 'display',
-                fontWeight: 'bold',
-                fontSize: '128px',
-                lineHeight: '0.92',
-                letterSpacing: '-0.04em',
-                color: 'text',
-                whiteSpace: 'nowrap',
-              })}
-            >
-              {identity.name}
-            </h1>
-          </div>
-          <span
-            aria-hidden="true"
-            className={css({
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              flex: 'none',
-              width: '128px',
-              height: '128px',
-              marginLeft: 'auto',
-              marginRight: '8px',
-              marginBottom: '8px',
-              border: '3px solid',
-              borderColor: 'accent',
-              borderRadius: '50%',
-              color: 'accent',
-              fontFamily: 'display',
-              fontWeight: 'bold',
-              fontSize: '46px',
-              transform: 'rotate(-10deg)',
-            })}
-          >
-            OK
-          </span>
-        </div>
+        <p className={role}>{identity.role}</p>
       </div>
     </div>
   )

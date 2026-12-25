@@ -1,0 +1,39 @@
+[
+  {
+    "critic": "mockup-precheck",
+    "round": 0,
+    "verdict": "APPROVE",
+    "feedback": "",
+    "findings": [],
+    "ts": 1798201074584
+  },
+  {
+    "critic": "surface-gate",
+    "round": 1,
+    "verdict": "SHIP",
+    "feedback": "/about @360: <div.pos_relative.as_start.min-w_0px.h_100% > ul.li-s_none.m_0px.p_0px > li> \"Product Design\" (x22) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/about @360: <dl > div.d_grid.cg_12px.ai_baseline.py_10px > dt.fs_14px.lh_1.4.c_fieldInkMuted> \"School\" (x6) at 14px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/about @360: <dl > div.d_grid.cg_12px.ai_baseline.py_10px > dd.ml_0px.fs_16px.xl:fs_18px.lh_1.4> \"The University of Dayton\" (x6) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1798201476481
+  },
+  {
+    "critic": "screenshot-critic",
+    "verdict": "REVISE",
+    "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 10 — react-engineer: At 360, fold 1 shows only a sliver of the tops of Work and About (they start about 630px down), and the statement's first line waits until fold 2, although `first_fold` requires both on the first screen. Recover about 120px by tightening the ribbon padding, the green bow gap between Doug and March, and the space above and below the role, keeping Work and About at 56px tall.\n- Section 5 — react-engineer: At 1440 the gift tag renders about 550px wide instead of 460px, so the bow's right loop covers its lower-left side and hides the lower clipped corner. Set the tag to 460px with its right edge unchanged, which restores the mockup's clear green gap between loop and tag.\n- Section 9 — react-engineer: In the 1440 header, \"Product Designer & Developer\" sits about 25px lower than in the mockup and nearly touches the white edge of the Doug March ribbon. Move it up to the specified y 192 below the site rail, so it has the mockup's roughly 30px of green beneath it.\n===END===",
+    "channel": "sdk-vision",
+    "ts": 1798201537847
+  },
+  {
+    "critic": "surface-gate",
+    "round": 2,
+    "verdict": "SHIP",
+    "feedback": "/about @360: <div.pos_relative.as_start.min-w_0px.h_100% > ul.li-s_none.m_0px.p_0px > li> \"Product Design\" (x22) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/about @360: <dl > div.d_grid.cg_12px.ai_baseline.py_10px > dt.fs_14px.lh_1.4.c_fieldInkMuted> \"School\" (x6) at 14px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/about @360: <dl > div.d_grid.cg_12px.ai_baseline.py_10px > dd.ml_0px.fs_16px.xl:fs_18px.lh_1.4> \"The University of Dayton\" (x6) at 16px sits over div.pos_relative.as_start.min-w_0px.h_100%::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+    "ts": 1798201662763
+  },
+  {
+    "critic": "screenshot-critic",
+    "round": "final",
+    "verdict": "SHIP",
+    "feedback": "===VERDICT===\nSHIP\n===END===",
+    "channel": "sdk-vision",
+    "ts": 1798201728704
+  }
+]

@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March, Product Designer & Developer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Unbounded:wght@400;600;700;800&display=swap">
+<style>
+:root{
+  --bg:#006a3d; --bgAlt:#003d22; --surface:#00542f;
+  --text:#fdfbf6; --textMuted:#d3eddf; --textFaint:#b8e4cd;
+  --accent:#cf1230; --accentText:#fdfbf6; --accentAlt:#930a20;
+  --border:#3da470; --borderStrong:#fdfbf6;
+  --field:#f7f3ea; --fieldInk:#022718; --fieldInkMuted:#48453c; --fieldBorder:#d3cdbe;
+  --hero:clamp(5.0625rem, 3.415rem + 7.32vw, 10rem);
+  --rail:16px; --sel:4px;
+  --disp:'Unbounded',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:'Figtree',sans-serif;font-size:16px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--text);outline-offset:4px}
+svg{display:block}
+
+/* one parcel holds the page: the long ribbon runs behind everything */
+.wrap{position:relative;isolation:isolate}
+.long{position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:76px;margin-left:-38px;background:var(--accent);border-inline:var(--sel) solid var(--text)}
+
+/* ---- lid ---- */
+.lid{position:relative;display:grid;grid-template-columns:minmax(0,1fr)}
+.mark{position:absolute;left:var(--rail);top:20px;width:58px;z-index:3}
+.mark svg{width:auto;height:48px}
+.tag{justify-self:end;margin:14px var(--rail) 18px 0;position:relative;background:var(--field);color:var(--fieldInk);padding:9px 14px 10px 32px;clip-path:polygon(16px 0,100% 0,100% 100%,16px 100%,0 calc(100% - 16px),0 16px);z-index:3}
+.tag::before{content:"";position:absolute;left:11px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--bg)}
+.tag b{display:block;font-family:var(--disp);font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-.015em;color:var(--accent)}
+.tag div{display:flex;gap:10px;font-size:13px;line-height:1.3;font-weight:600}
+
+h1{font-family:var(--disp);font-weight:700;font-size:var(--hero);line-height:1;letter-spacing:-.045em;color:var(--accentText)}
+.strip{display:flex;align-items:center;height:116px;padding:0 var(--rail);background:var(--accent);border-block:var(--sel) solid var(--text)}
+.strip span{display:block;transform:translateY(-.02em)}
+.strip.march{justify-content:flex-end;margin-top:116px}
+.bow{position:absolute;pointer-events:none;z-index:2}
+.bow-wide{display:none}
+.bow-phone{left:50%;width:290px;margin-left:-145px;top:203px}
+
+.role{font-family:var(--disp);font-weight:600;font-size:20px;line-height:1.3;letter-spacing:-.015em}
+.under{position:relative;z-index:1;padding:0 var(--rail)}
+.under .role{background:var(--bg);padding:22px 0 16px}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--bg)}
+.links a{display:flex;align-items:center;justify-content:space-between;min-height:56px;padding:0 14px;background:var(--field);color:var(--fieldInk);font-family:var(--disp);font-weight:700;font-size:20px;letter-spacing:-.015em}
+.links svg{width:18px;height:18px;color:var(--accent)}
+.links a:hover{background:var(--accent);color:var(--accentText)}
+.links a:hover svg{color:var(--accentText)}
+.statement{background:var(--bg);padding:26px 0 34px;font-size:18px;line-height:1.55}
+
+/* ---- pile ---- */
+.pilehead{padding:64px var(--rail) 20px;display:flex;justify-content:space-between;align-items:baseline}
+.pilehead h2{font-family:var(--disp);font-weight:700;font-size:22px;line-height:1.1;letter-spacing:-.03em}
+.pilehead p{font-size:15px;font-weight:600;color:var(--textMuted)}
+.pile{display:grid;gap:12px;padding:0 var(--rail)}
+.box{--paper:var(--field);--rib:var(--accent);--edge:var(--field);--print:var(--accentText);--note:var(--fieldInk);--x:76%;--w:44px;--h:72px;
+  position:relative;display:grid;grid-template-rows:1fr auto 1fr;height:190px;background:var(--paper);color:var(--note);isolation:isolate}
+.box .v{position:absolute;z-index:-1;top:0;bottom:0;left:var(--x);width:var(--w);margin-left:calc(var(--w)/-2);background:var(--rib);border-inline:3px solid var(--edge)}
+.box .v2{left:calc(var(--x) + var(--w) + 14px)}
+.box h3{grid-row:2;display:flex;align-items:center;height:var(--h);padding:0 16px;background:var(--rib);border-block:3px solid var(--edge);color:var(--print);
+  font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.box p{grid-row:3;align-self:end;padding:0 16px 12px;font-size:15px;font-weight:600;line-height:1.3}
+.box.top p{grid-row:1;align-self:start;padding:12px 16px 0}
+.box .bow{z-index:1}
+.box:hover h3{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:.2em}
+.b1{--h:92px;height:252px;--x:83%;--w:52px}
+.b1 h3{font-size:32px}
+.b1 .bow{left:83%;top:50%;width:132px;transform:translate(-50%,-50%)}
+.b2{--paper:var(--accent);--rib:var(--field);--edge:var(--accentAlt);--print:var(--accent);--note:var(--accentText);--x:70%}
+.b3{--paper:var(--bgAlt);--rib:var(--accent);--edge:var(--field);--note:var(--text);height:220px;--x:84%}
+.b4{--paper:var(--textMuted);--rib:var(--bgAlt);--edge:var(--field);--print:var(--text);--note:var(--fieldInk);--x:68%;--w:34px;height:210px}
+.b5{--paper:var(--accentAlt);--rib:var(--field);--edge:var(--accent);--print:var(--accentAlt);--note:var(--accentText);--x:60%;height:160px}
+.b6{--paper:var(--field);--rib:var(--accentAlt);--edge:var(--accent);--x:82%;height:160px}
+.b7{--paper:var(--accent);--rib:var(--bgAlt);--edge:var(--field);--print:var(--text);--note:var(--accentText);--x:82%;height:180px}
+
+/* ---- callout, footer ---- */
+.callout{margin-top:72px;background:var(--bgAlt);min-height:280px;padding:36px var(--rail);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.callout p{font-size:18px;line-height:1.5;max-width:62ch}
+.callout div{display:flex;flex-wrap:wrap;gap:8px 28px}
+.callout a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:16px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.callout a + a{color:var(--textMuted)}
+footer{background:var(--accent);color:var(--accentText);border-block:var(--sel) solid var(--text);padding:26px var(--rail) 22px;display:grid;gap:12px}
+footer strong{display:block;font-family:var(--disp);font-weight:700;font-size:24px;line-height:1.2;letter-spacing:-.02em}
+footer p{font-size:15px}
+footer nav{display:flex;flex-wrap:wrap;gap:0 24px}
+footer nav a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-weight:700;font-size:16px}
+footer nav a:hover{text-decoration:underline;text-underline-offset:6px}
+
+@media (min-width:700px){
+  :root{--rail:32px;--sel:5px}
+  .long{width:120px;margin-left:-60px}
+  .mark{top:28px}.mark svg{height:56px}
+  .tag{margin:24px var(--rail) 26px 0;padding:12px 20px 14px 40px}
+  .tag b{font-size:28px}.tag div{font-size:15px}
+  .strip{height:172px}
+  .strip.march{margin-top:150px}
+  .bow-phone{width:380px;margin-left:-190px;top:278px}
+  .under{display:grid;grid-template-columns:1fr 1fr;column-gap:150px;padding-top:36px}
+  .under .role{padding:0 0 20px;font-size:24px;grid-column:2;grid-row:1;background:none}
+  .links{grid-column:2;grid-row:2;grid-template-columns:1fr;align-content:start;background:none}
+  .links a{min-height:72px;font-size:28px;padding:0 20px}
+  .statement{grid-column:1;grid-row:1/3;padding:0 0 40px;background:none}
+  .pilehead h2{font-size:36px}
+  .pile{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+  .b1{grid-column:1/-1;height:300px;--h:130px;--w:90px}.b1 h3{font-size:64px}
+  .b1 .bow{width:230px}
+  .b2,.b3{grid-column:span 3;height:240px}
+  .b4{grid-column:1/-1;height:240px;--w:48px;--h:96px}.b4 h3{font-size:48px}
+  .b5,.b6{grid-column:span 3;height:190px}.b7{grid-column:1/-1;height:190px}
+  .box h3{padding:0 20px}.box p{padding:0 20px 14px}.box.top p{padding:14px 20px 0}
+  .callout{min-height:180px}
+  footer{grid-template-columns:1fr auto;align-items:center}
+}
+
+@media (min-width:1280px){
+  :root{--rail:48px;--sel:6px}
+  .long{left:45.7%;width:176px;margin-left:-88px}
+  .lid{height:856px;display:block}
+  .mark{top:44px}
+  .tag{position:absolute;right:var(--rail);top:44px;margin:0;width:min(460px,32vw);padding:20px 28px 22px 60px;clip-path:polygon(32px 0,100% 0,100% 100%,32px 100%,0 calc(100% - 32px),0 32px)}
+  .tag::before{left:22px;width:18px;height:18px;margin-top:-9px}
+  .tag b{font-size:clamp(46px,3.9vw,56px);line-height:1.1;letter-spacing:-.045em}
+  .tag div{font-size:18px;gap:0;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:2px solid var(--fieldBorder)}
+  h1{position:absolute;left:0;right:0;top:282px;height:204px;display:flex;justify-content:space-between;background:var(--accent);border-block:var(--sel) solid var(--text)}
+  .strip,.strip.march{height:auto;margin:0;border:0;background:none;padding:0 var(--rail)}
+  .bow-phone{display:none}
+  .bow-wide{display:block;left:45.7%;top:372px;width:clamp(568px,44.4vw,640px);aspect-ratio:640/700;transform:translate(-50%,-47.14%)}
+  .under{display:block;position:static;padding:0}
+  .under .role{position:absolute;left:var(--rail);top:192px;width:360px;font-size:24px;line-height:1.25;padding:0}
+  .statement{position:absolute;left:var(--rail);top:536px;width:min(440px,31vw);padding:0;font-size:21px;line-height:1.5}
+  .links{position:absolute;right:var(--rail);top:544px;width:min(460px,32vw);gap:14px}
+  .links a{min-height:112px;font-size:48px;letter-spacing:-.035em;padding:0 28px}
+  .links svg{width:34px;height:34px}
+
+  .pilehead{padding:88px var(--rail) 28px}
+  .pilehead h2{font-size:48px}
+  .pilehead p{font-size:18px}
+  .pile{grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:108px;gap:16px}
+  .box,.b1,.b2,.b3,.b4,.b5,.b6,.b7{height:auto}
+  .box h3{padding:0 28px}.box p{padding:0 28px 20px;font-size:18px}.box.top p{padding:20px 28px 0}
+  .b1{grid-column:1/8;grid-row:1/5;--h:168px;--w:132px;--x:84%}.b1 h3{font-size:clamp(72px,5.7vw,82px);letter-spacing:-.045em}
+  .b1 .bow{left:84%;width:340px}
+  .b2{grid-column:8/13;grid-row:1/4;--h:116px;--w:84px;--x:80%}.b2 h3{font-size:clamp(52px,4.2vw,60px)}
+  .b3{grid-column:8/13;grid-row:4/7;--h:116px;--w:84px;--x:22%}.b3 h3{font-size:clamp(52px,4.2vw,60px);justify-content:flex-end}.b3 p{text-align:right}
+  .b4{grid-column:1/8;grid-row:5/8;--h:136px;--w:56px;--x:13%}.b4 h3{font-size:clamp(62px,4.9vw,70px);justify-content:flex-end;letter-spacing:-.04em}.b4 p{text-align:right}
+  .b5{grid-column:1/4;grid-row:8/10;--h:80px;--w:48px;--x:78%}.b5 h3{font-size:clamp(32px,2.6vw,36px)}
+  .b6{grid-column:4/8;grid-row:8/10;--h:80px;--w:56px;--x:80%}.b6 h3{font-size:clamp(38px,3.1vw,44px)}
+  .b7{grid-column:8/13;grid-row:7/10;--h:116px;--w:84px;--x:80%}.b7 h3{font-size:clamp(46px,3.7vw,52px)}
+
+  .callout{margin-top:104px;min-height:180px;padding:32px var(--rail);flex-direction:row;align-items:center;justify-content:space-between;gap:64px}
+  .callout p{font-size:20px}
+  .callout div{flex:none}
+  footer{padding:30px var(--rail)}
+  footer strong{font-size:32px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="loop">
+      <path d="M0 0C50 -78 150 -128 226 -92C282 -64 282 64 226 92C150 128 50 78 0 0Z" fill="#cf1230"/>
+      <path d="M92 0C126 -42 176 -62 212 -46C240 -32 240 32 212 46C176 62 126 42 92 0Z" fill="#930a20"/>
+      <path d="M14 -5C62 -72 150 -116 220 -84C270 -58 270 58 220 84C150 116 62 72 14 5" fill="none" stroke="#fdfbf6" stroke-width="5"/>
+      <path d="M92 0C126 -42 176 -62 212 -46C240 -32 240 32 212 46C176 62 126 42 92 0Z" fill="none" stroke="#fdfbf6" stroke-width="5"/>
+    </g>
+    <g id="tail">
+      <path d="M0 -26L300 -46L262 0L300 46L0 26Z" fill="#b10d28"/>
+      <path d="M0 -20L290 -39M0 20L290 39" fill="none" stroke="#fdfbf6" stroke-width="5"/>
+    </g>
+    <g id="knot">
+      <path d="M-46 -38Q0 -52 46 -38Q58 0 46 38Q0 52 -46 38Q-58 0 -46 -38Z" fill="#cf1230" stroke="#fdfbf6" stroke-width="5"/>
+      <path d="M-18 -32Q-10 0 -18 32M16 -32Q8 0 16 32" fill="none" stroke="#930a20" stroke-width="5"/>
+    </g>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <div class="long" aria-hidden="true"></div>
+
+  <header class="lid">
+    <a class="mark" href="/" aria-label="Doug March, home">
+      <svg viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg>
+    </a>
+
+    <div class="tag">
+      <b>Christmas</b>
+      <div><span>Fri 25 Dec 2026</span><span>29.5°F, clear</span></div>
+    </div>
+
+    <h1><span class="strip doug"><span>Doug</span></span> <span class="strip march"><span>March</span></span></h1>
+
+    <svg class="bow bow-phone" viewBox="-290 -140 580 280" aria-hidden="true">
+      <use href="#tail" transform="rotate(62) scale(.42)"/><use href="#tail" transform="rotate(118) scale(.42)"/>
+      <use href="#loop" transform="rotate(4)"/><use href="#loop" transform="rotate(176)"/>
+      <use href="#knot"/>
+    </svg>
+    <svg class="bow bow-wide" viewBox="-320 -330 640 700" aria-hidden="true">
+      <use href="#tail" transform="rotate(64) scale(1.02)"/><use href="#tail" transform="rotate(116) scale(1.02)"/>
+      <use href="#loop" transform="rotate(-48) scale(1.05)"/><use href="#loop" transform="rotate(-132) scale(1.05)"/>
+      <use href="#knot" transform="scale(1.35)"/>
+    </svg>
+
+    <div class="under">
+      <p class="role">Product Designer &amp; Developer</p>
+      <nav class="links" aria-label="Main">
+        <a href="/work">Work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M2 12H21M13 4L21 12L13 20"/></svg></a>
+        <a href="/about">About <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M2 12H21M13 4L21 12L13 20"/></svg></a>
+      </nav>
+      <p class="statement">I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="pilehead"><h2>Projects</h2><p>2008–2026</p></div>
+    <div class="pile">
+      <a class="box b1" href="/work/spaceman"><i class="v"></i><h3>Spaceman</h3><p>Founder, 2018</p>
+        <svg class="bow" viewBox="-190 -190 380 380" aria-hidden="true"><use href="#tail" transform="rotate(64) scale(.56)"/><use href="#tail" transform="rotate(116) scale(.56)"/><use href="#loop" transform="rotate(-48) scale(.66)"/><use href="#loop" transform="rotate(-132) scale(.66)"/><use href="#knot" transform="scale(.84)"/></svg>
+      </a>
+      <a class="box b2 top" href="/work/fishsticks"><i class="v"></i><h3>FishSticks</h3><p>SaaS, 2025</p></a>
+      <a class="box b3" href="/work/15th-club"><i class="v"></i><h3>15th Club</h3><p>AI, 2025</p></a>
+      <a class="box b4 top" href="/work/dougmar-ch"><i class="v"></i><i class="v v2"></i><h3>dougmar.ch</h3><p>AI, 2026</p></a>
+      <a class="box b5" href="/work/teeturn"><i class="v"></i><h3>TeeTurn</h3><p>Experiment, 2020</p></a>
+      <a class="box b6" href="/work/politweets"><i class="v"></i><h3>Politweets</h3><p>Experiment, 2008</p></a>
+      <a class="box b7 top" href="/work/twittertale"><i class="v"></i><h3>Twittertale</h3><p>Experiment, 2008</p></a>
+    </div>
+  </main>
+
+  <aside class="callout">
+    <p>It's Christmas, 29.5°F and clear. So this morning I wrapped the work: seven boxes, one for each project, and my name on either side of the bow.</p>
+    <div><a href="#">Read the white paper</a><a href="#">Archive</a></div>
+  </aside>
+</div>
+
+<footer>
+  <div><strong>Doug March</strong><p>Product Designer &amp; Developer, Ashburn, Virginia</p></div>
+  <nav aria-label="Footer"><a href="/work">Work</a><a href="/about">About</a><a href="mailto:hello@dougmar.ch">hello@dougmar.ch</a></nav>
+</footer>
+</body>
+</html>

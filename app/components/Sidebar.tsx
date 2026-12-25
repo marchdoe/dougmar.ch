@@ -1,83 +1,62 @@
 import { css } from '../../styled-system/css'
-import { BrandLockup } from './BrandLockup'
+import { identity } from '../content/about'
 
-const labCls = css({
-  display: 'block',
-  fontFamily: 'display',
-  fontSize: '13px',
-  lineHeight: '1.35',
-  letterSpacing: '0.06em',
-  textTransform: 'uppercase',
-  color: 'textMuted',
+const ribbon = css({
+  display: 'grid',
+  gridTemplateColumns: { base: 'minmax(0, 1fr)', md: 'minmax(0, 1fr) auto' },
+  alignItems: { md: 'center' },
+  gap: '12px',
+  paddingInline: 'var(--rail)',
+  paddingTop: { base: '26px', xl: '30px' },
+  paddingBottom: { base: '22px', xl: '30px' },
+  bg: 'accent',
+  color: 'accentText',
+  borderBlockWidth: 'var(--sel)',
+  borderBlockStyle: 'solid',
+  borderBlockColor: 'borderStrong',
 })
 
-const dateCls = css({
+const nameLine = css({
   display: 'block',
-  fontFamily: 'display',
-  fontSize: '13px',
-  lineHeight: '1.35',
-  letterSpacing: '0.06em',
-  textTransform: 'uppercase',
-  color: 'textFaint',
-})
-
-const cellCls = css({
-  display: 'flex',
-  alignItems: 'center',
-  justifyContent: 'space-between',
-  minHeight: '52px',
-  paddingInline: '14px',
   fontFamily: 'display',
   fontWeight: 'bold',
-  fontSize: '20px',
-  textDecoration: 'none',
-  color: 'text',
-  _hover: { bg: 'accent', color: 'accentText', '& span': { color: 'accentText' } },
+  fontSize: { base: '24px', xl: '32px' },
+  lineHeight: '1.2',
+  letterSpacing: '-0.02em',
 })
 
-const cellRuleCls = css({ borderLeft: '1px solid', borderLeftColor: 'borderStrong' })
+const links = css({ display: 'flex', flexWrap: 'wrap', columnGap: '24px' })
 
-const arrowCls = css({ fontWeight: 'normal', fontSize: '16px', color: 'accent' })
+const link = css({
+  display: 'inline-flex',
+  alignItems: 'center',
+  minHeight: '44px',
+  minWidth: '44px',
+  fontWeight: 'bold',
+  fontSize: '16px',
+  textUnderlineOffset: '6px',
+  _hover: { textDecorationLine: 'underline' },
+})
 
+/* The shell is folded into the hero, so this slot carries the foot ribbon. */
 export function Sidebar() {
   return (
-    <header
-      className={css({
-        bg: 'surface',
-        border: '1px solid',
-        borderColor: 'borderStrong',
-        display: 'grid',
-        gridTemplateColumns: 'auto 1fr',
-        columnGap: '14px',
-        rowGap: '12px',
-        padding: '14px',
-        width: { base: '100%', md: 'calc(50% - 20px)', xl: 'calc((100% - 264px) / 3 + 72px)' },
-      })}
-    >
-      <BrandLockup variant="mark-only-md" mode="original" />
-      <div className={css({ alignSelf: 'center' })}>
-        <span className={labCls}>Proof 1, for review</span>
-        <span className={dateCls}>Thu 24 Dec 2026</span>
+    <footer className={ribbon}>
+      <div>
+        <strong className={nameLine}>{identity.name}</strong>
+        <p className={css({ fontSize: '15px' })}>{identity.role}, Ashburn, Virginia</p>
       </div>
-      <nav
-        aria-label="Primary"
-        className={css({
-          gridColumn: '1 / -1',
-          display: 'grid',
-          gridTemplateColumns: '1fr 1fr',
-          borderTop: '1px solid',
-          borderTopColor: 'borderStrong',
-          marginInline: '-14px',
-          marginBottom: '-14px',
-        })}
-      >
-        <a href="/work" className={cellCls}>
-          Work <span className={arrowCls}>→</span>
+      <nav aria-label="Footer" className={links}>
+        <a href="/work" className={link}>
+          Work
         </a>
-        <a href="/about" className={`${cellCls} ${cellRuleCls}`}>
-          About <span className={arrowCls}>→</span>
+        <a href="/about" className={link}>
+          About
+        </a>
+        <a href={`mailto:${identity.email}`} className={link}>
+          {identity.email}
         </a>
       </nav>
-    </header>
+    </footer>
   )
 }
