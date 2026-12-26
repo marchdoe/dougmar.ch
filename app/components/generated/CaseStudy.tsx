@@ -1,66 +1,89 @@
 import { css } from '../../../styled-system/css'
-import { chaptersOf } from './caseData'
-import type { Project } from './caseData'
-import { ClientPanel } from './ClientPanel'
-import { ProjectTag } from './ProjectTag'
-import { StackList } from './StackList'
+import type { projects } from '../../content/projects'
+import { ClientWall } from './ClientWall'
+import { FactsPanel } from './FactsPanel'
+import { NextRun } from './NextRun'
+import { SectionHead, Snow } from './Snow'
 
-const page = css({
-  paddingInline: 'var(--rail)',
-  paddingTop: { base: '48px', md: '64px', xl: '88px' },
-  paddingBottom: { base: '72px', xl: '104px' },
-})
+type Project = (typeof projects)[number]
 
-/* The tag takes the seat beside the opening chapter; the chapters after it
-   pair up, so neither column runs empty. */
-const grid = css({
+const layout = css({
   display: 'grid',
-  gridTemplateColumns: { base: 'minmax(0, 1fr)', md: 'repeat(2, minmax(0, 1fr))' },
-  alignItems: 'start',
-  columnGap: { md: '40px', xl: '80px' },
-  rowGap: { base: '56px', xl: '88px' },
+  gridTemplateColumns: { base: 'minmax(0, 1fr)', xl: 'minmax(0, 1fr) 380px' },
+  columnGap: '64px',
+  rowGap: '48px',
 })
 
-const heading = css({
-  fontFamily: 'display',
-  fontWeight: 'bold',
-  fontSize: { base: '28px', xl: '36px' },
-  lineHeight: '1.15',
-  letterSpacing: '-0.03em',
-  marginBottom: '20px',
+// The heading track is as wide as the longest heading, and every chapter shares
+// it through subgrid, so a heading can never print over the copy beside it.
+const story = css({
+  gridColumn: { xl: '1' },
+  gridRow: { xl: '1' },
+  minWidth: '0',
+  display: 'grid',
+  gridTemplateColumns: { base: 'minmax(0, 1fr)', xl: 'max-content minmax(0, 1fr)' },
+  alignContent: 'start',
+  columnGap: '40px',
+  rowGap: { base: '48px', xl: '64px' },
 })
 
-const copy = css({
-  maxWidth: '50ch',
+const chapter = css({
+  gridColumn: '1 / -1',
+  display: 'grid',
+  gridTemplateColumns: { base: 'minmax(0, 1fr)', xl: 'subgrid' },
+  columnGap: '40px',
+  rowGap: '16px',
+  paddingTop: { xl: '24px' },
+  borderTopWidth: { base: '0px', xl: '1px' },
+  borderTopStyle: 'solid',
+  borderTopColor: 'fieldBorder',
+})
+
+const prose = css({
+  minWidth: '0',
+  maxWidth: '52ch',
   fontSize: '18px',
   lineHeight: '1.55',
-  whiteSpace: 'pre-line',
+  '& p': { margin: '0' },
+  '& p + p': { marginTop: '16px' },
 })
 
-function Chapter({ label, value }: { label: string; value: string }) {
+function Chapter({ title, body }: { title: string; body: string }) {
   return (
-    <section>
-      <h2 className={heading}>{label}</h2>
-      <p className={copy}>{value}</p>
+    <section className={chapter}>
+      <SectionHead>{title}</SectionHead>
+      <div className={prose}>
+        {body.split('\n\n').map((paragraph) => (
+          <p key={paragraph}>{paragraph}</p>
+        ))}
+      </div>
     </section>
   )
 }
 
+function chaptersFor(project: Project) {
+  return [
+    { title: 'Problem', body: project.problem ?? '' },
+    { title: 'Approach', body: project.approach ?? '' },
+    { title: 'Outcome', body: project.outcome ?? '' },
+  ].filter((entry) => entry.body !== '')
+}
+
 export function CaseStudy({ project }: { project: Project }) {
-  const chapters = chaptersOf(project)
   return (
-    <main className={page}>
-      <div className={grid}>
-        {chapters.slice(0, 1).map((chapter) => (
-          <Chapter key={chapter.label} label={chapter.label} value={chapter.value} />
-        ))}
-        <ProjectTag project={project} />
-        {chapters.slice(1).map((chapter) => (
-          <Chapter key={chapter.label} label={chapter.label} value={chapter.value} />
-        ))}
-      </div>
-      <ClientPanel clients={project.clients ?? []} />
-      <StackList items={project.stack ?? []} />
-    </main>
+    <>
+      <Snow>
+        <div className={layout}>
+          <FactsPanel project={project} />
+          <div className={story}>
+            {chaptersFor(project).map((entry) => (
+              <Chapter key={entry.title} title={entry.title} body={entry.body} />
+            ))}
+          </div>
+        </div>
+      </Snow>
+      {project.clients?.length ? <ClientWall clients={project.clients} /> : null}
+      <NextRun slug={project.slug} />
+    </>
   )
 }

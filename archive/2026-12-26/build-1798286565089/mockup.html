@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Doug March</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#9B0F57;color:#FFF6FA;font-family:Rubik,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+ol,ul{list-style:none}
+.d{font-family:'Alfa Slab One',serif;font-weight:400}
+.defs{position:absolute;width:0;height:0}
+.sky{position:relative;overflow-x:clip;background:#9B0F57}
+.scene{position:relative;width:100%;max-width:600px;margin:0 auto}
+.hill{position:relative}
+.map{display:block;width:100%;height:auto;overflow:visible}
+.map-wide{display:none}
+.hill>:not(.map){position:absolute}
+h1{left:20px;top:16px;font-size:clamp(72px,43px + 8.1vw,112px);line-height:.88;letter-spacing:-.015em}
+h1 span{display:block}
+.role{left:20px;top:11.9%;font-weight:500;font-size:16px;line-height:1.3}
+.report{left:20px;top:14.3%;display:flex;align-items:center;gap:12px}
+.temp{font-size:36px;line-height:1;color:#A9EEF7;letter-spacing:-.01em}
+.cond{font-size:14px;line-height:1.3;color:#FFD6E8}
+.cond span{display:block}
+.cond .more{display:none}
+.mark{height:44px;width:auto;left:79.4%;top:13.9%}
+nav{left:20px;top:20.9%;display:flex;gap:14px}
+nav a{position:relative;display:flex;align-items:center;justify-content:center;min-width:92px;height:48px;border-radius:6px;background:#FFF6FA;color:#360A2A;font-size:20px;line-height:1;border-bottom:5px solid #A9EEF7}
+nav a::before{content:'';position:absolute;left:50%;bottom:100%;width:3px;height:12px;margin-left:-1.5px;background:#FFB8DA}
+nav a:hover{background:#A9EEF7}
+.runs{inset:0}
+.run{position:absolute;transform:translateY(-50%) rotate(var(--a));transform-origin:left center;color:#360A2A;white-space:nowrap}
+.run a{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:10px;min-height:48px;padding:0 4px}
+.run .sym{height:24px;width:auto;grid-row:1/3}
+.run .name{font-size:28px;line-height:1;align-self:end}
+.run .meta{font-size:14px;line-height:1.25;font-weight:500;color:#8A0D4D;align-self:start}
+.run .meta b{font-weight:500}
+.run .meta i{font-style:normal}
+.run a:hover .name{color:#8A0D4D}
+.r-dougmar-ch{left:10.56%;top:35.12%;--a:12deg}
+.r-fishsticks{left:12.2%;top:48.53%;--a:-12deg}
+.r-15th-club{left:10.56%;top:52.79%;--a:12deg}
+.r-teeturn{left:12.2%;top:66.2%;--a:-12deg}
+.r-spaceman{left:10.56%;top:70.47%;--a:12deg}
+.r-politweets{left:12.2%;top:83.88%;--a:-12deg}
+.r-twittertale{left:10.56%;top:88.14%;--a:12deg}
+.statement{position:relative;background:#FFF6FA;color:#360A2A;box-shadow:0 0 0 100vmax #FFF6FA;clip-path:inset(0 -100vmax);padding:20px 20px 28px;font-size:17px;line-height:1.55}
+.base{position:relative;background:#FFF6FA;color:#360A2A}
+.base-in{max-width:600px;margin:0 auto;padding:4px 20px 44px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;border-top:3px solid #360A2A;padding-top:22px}
+.legend li{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:500}
+.legend .sym{height:24px;width:auto}
+.legend b{font-family:'Alfa Slab One',serif;font-weight:400;font-size:20px;line-height:1}
+.callout{position:relative;background:#6B0A3E}
+.callout-in{max-width:600px;margin:0 auto;padding:32px 20px;min-height:280px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.callout p{font-size:18px;line-height:1.5}
+.links{display:flex;flex-wrap:wrap;gap:0 28px}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration:underline;text-decoration-color:#A9EEF7;text-decoration-thickness:2px;text-underline-offset:5px}
+footer{background:#360A2A}
+.foot{max-width:600px;margin:0 auto;padding:32px 20px 40px}
+.foot .d{font-size:28px;line-height:1.1}
+.foot p{color:#FFD6E8;margin-top:6px}
+.foot div{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:16px}
+.foot a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-weight:500}
+@media (min-width:600px){
+ .role{font-size:24px}.temp{font-size:56px}.cond{font-size:18px}.mark{height:56px;left:81%;top:14.9%}
+ nav{gap:20px}nav a{min-width:128px;height:64px;font-size:28px}nav a::before{height:24px}
+ .run .name{font-size:40px}.run .sym{height:36px}.run .meta{font-size:18px}.run a{column-gap:16px}
+ .statement{font-size:20px}.callout-in{min-height:200px}
+ .legend{grid-template-columns:repeat(4,auto);justify-content:space-between}
+}
+@media (min-width:1280px){
+ .scene{max-width:1440px}
+ .map-wide{display:block}.map-phone{display:none}
+ h1{left:4.45%;top:40px;font-size:clamp(140px,11.11vw,160px)}
+ .role{left:4.45%;top:21.4%}
+ .statement{position:absolute;left:4.45%;top:24.4%;width:31.8%;padding:0;background:none;color:#FFF6FA;box-shadow:none;clip-path:none;font-size:clamp(18px,1.39vw,20px);line-height:1.5}
+ .report{left:auto;right:4.45%;top:18.76%;display:block;text-align:right}
+ .temp{font-size:96px}
+ .cond{font-size:18px;line-height:1.4;margin-top:8px}
+ .cond .more{display:block}
+ .mark{height:56px;left:57.75%;top:3.45%}
+ nav{left:69.4%;top:11.96%;gap:28px}
+ nav a{min-width:156px;height:72px;font-size:32px;border-bottom-width:7px}
+ nav a+a{top:-26px}
+ .run a{grid-template-columns:auto auto auto;column-gap:16px;min-height:64px}
+ .run .sym{height:40px;grid-row:auto}
+ .run .name{font-size:clamp(46px,3.61vw,52px);align-self:center}
+ .run .meta{font-size:18px;line-height:1.2;align-self:center}
+ .run .meta b{display:block}.run .meta i{display:none}
+ .r-spaceman .name{font-size:clamp(67px,5.28vw,76px)}.r-spaceman .sym{height:52px}
+ .r-dougmar-ch{left:64.44%;top:32.73%;--a:28deg}
+ .r-15th-club{left:64.44%;top:45.65%;--a:28deg}
+ .r-teeturn{left:64.44%;top:58.57%;--a:28deg}
+ .r-twittertale{left:63.75%;top:71.37%;--a:28deg}
+ .r-fishsticks{left:25.97%;top:53.52%;--a:-28deg}
+ .r-spaceman{left:18.19%;top:67.83%;--a:-28deg}
+ .r-politweets{left:20.42%;top:84.01%;--a:-28deg}
+ .base-in{max-width:1440px;padding:0 64px 52px}
+ .legend li{font-size:20px;gap:16px}.legend .sym{height:36px}.legend b{font-size:32px}
+ .legend{padding-top:32px}
+ .callout-in{max-width:1440px;padding:28px 64px;min-height:180px;flex-direction:row;align-items:center;justify-content:space-between;gap:96px}
+ .callout p{font-size:24px;line-height:1.4;max-width:34em}
+ .links{flex-direction:column;flex:none}
+ .foot{max-width:1440px;padding:40px 64px 48px;display:flex;align-items:center;gap:48px}
+ .foot .d{font-size:32px}.foot p{margin:0;flex:1}.foot div{margin:0}
+}
+</style></head><body>
+<svg class="defs" aria-hidden="true"><defs>
+<path id="row" d="M4 0l7.5 21h-3l6.3 19h-21.6l6.3-19h-3zM22 -6l10 28h-4l8.5 26h-29l8.5-26h-4zM44 2l6 17h-2.4l5 15h-17.2l5-15h-2.4zM60 -3l7.5 21h-3l6.3 19h-21.6l6.3-19h-3zM82 -9l10 28h-4l8.5 26h-29l8.5-26h-4zM103 0l7.5 21h-3l6.3 19h-21.6l6.3-19h-3zM119 4l6 17h-2.4l5 15h-17.2l5-15h-2.4zM138 -7l10 28h-4l8.5 26h-29l8.5-26h-4zM160 -1l7.5 21h-3l6.3 19h-21.6l6.3-19h-3zM179 -5l7.5 21h-3l6.3 19h-21.6l6.3-19h-3zM195 3l6 17h-2.4l5 15h-17.2l5-15h-2.4z"/>
+<path id="clump" d="M20 8l7.5 21h-3l6.3 19h-21.6l6.3-19h-3zM62 0l10 28h-4l8.5 26h-29l8.5-26h-4zM98 22l6 17h-2.4l5 15h-17.2l5-15h-2.4zM150 4l7.5 21h-3l6.3 19h-21.6l6.3-19h-3zM186 26l10 28h-4l8.5 26h-29l8.5-26h-4zM40 58l10 28h-4l8.5 26h-29l8.5-26h-4zM84 72l7.5 21h-3l6.3 19h-21.6l6.3-19h-3zM126 54l10 28h-4l8.5 26h-29l8.5-26h-4zM162 78l6 17h-2.4l5 15h-17.2l5-15h-2.4zM4 84l6 17h-2.4l5 15h-17.2l5-15h-2.4z"/>
+<g id="field"><use href="#clump"/><use href="#clump" x="214" y="34"/><use href="#clump" x="-6" y="140"/><use href="#clump" x="206" y="168"/></g>
+</defs></svg>
+<main>
+<section class="sky"><div class="scene"><div class="hill">
+
+<svg class="map map-phone" viewBox="0 0 360 1290" fill="none" aria-hidden="true">
+<path d="M308 250C220 270 120 268 0 256L-700 150" stroke="#FFB8DA" stroke-width="2"/>
+<path d="M308 242V222" stroke="#FFF6FA" stroke-width="3"/>
+<path d="M206 1200L206 384L224 352L240 330L262 300L284 270L308 238L322 262L340 280L360 306L390 330L416 364V1200z" fill="#FFF6FA"/>
+<path d="M308 238L322 262L340 280L360 306L390 330L416 364L330 356L318 326L326 302L306 280z" fill="#F3C3DB"/>
+<path d="M262 300L270 322L258 340L268 362L214 372L224 352L240 330z" fill="#F3C3DB"/>
+<path d="M-700 440L0 402L60 397L150 388L232 377L290 366L360 360L1060 434V1290H-700z" fill="#360A2A"/>
+<g fill="#360A2A">
+<use href="#row" transform="translate(-240 398) skewY(-3) scale(.6)"/><use href="#row" transform="translate(-122 391) skewY(-3) scale(.6)"/><use href="#row" transform="translate(-4 384) skewY(-4) scale(.6)"/><use href="#row" transform="translate(112 376) skewY(-7) scale(.6)"/><use href="#row" transform="translate(222 366) skewY(-7) scale(.6)"/><use href="#row" transform="translate(338 351) skewY(5) scale(.6)"/><use href="#row" transform="translate(456 359) skewY(5) scale(.6)"/><use href="#row" transform="translate(574 369) skewY(5) scale(.6)"/>
+</g>
+<g fill="#521342">
+<use href="#field" transform="translate(-300 500) scale(.75)"/><use href="#field" transform="translate(-300 760) scale(.75)"/><use href="#field" transform="translate(-300 1010) scale(.75)"/>
+<use href="#field" transform="translate(12 500) scale(.75)"/><use href="#field" transform="translate(10 740) scale(.75)"/><use href="#field" transform="translate(16 980) scale(.75)"/>
+<use href="#field" transform="translate(340 470) scale(.75)"/><use href="#field" transform="translate(340 730) scale(.75)"/><use href="#field" transform="translate(340 980) scale(.75)"/>
+</g>
+<path d="M284 340C262 392 312 428 298 500" stroke="#FFF6FA" stroke-width="40"/>
+<path d="M34 452L326 514C360 522 360 558 326 566L34 628C0 636 0 672 34 680L326 742C360 750 360 786 326 794L34 856C0 864 0 900 34 908L326 970C360 978 360 1014 326 1022L34 1084C0 1092 0 1128 34 1136L326 1198C370 1210 330 1250 250 1300" stroke="#FFF6FA" stroke-width="70" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#360A2A">
+<use href="#row" transform="translate(44 489) skewY(12) scale(.8)"/><use href="#row" transform="translate(44 717) skewY(12) scale(.8)"/><use href="#row" transform="translate(44 945) skewY(12) scale(.8)"/><use href="#row" transform="translate(44 1173) skewY(12) scale(.8)"/>
+<use href="#row" transform="translate(316 603) scale(-1 1) skewY(12) scale(.8)"/><use href="#row" transform="translate(316 831) scale(-1 1) skewY(12) scale(.8)"/><use href="#row" transform="translate(316 1059) scale(-1 1) skewY(12) scale(.8)"/>
+</g>
+<path d="M-700 1266C-200 1244 60 1250 160 1258C260 1266 300 1248 360 1250C600 1254 900 1244 1060 1254V1292H-700z" fill="#FFF6FA"/>
+</svg>
+
+<svg class="map map-wide" viewBox="0 0 1440 1610" fill="none" aria-hidden="true">
+<path d="M860 190C1010 196 1240 170 1440 96L2340 -300" stroke="#FFB8DA" stroke-width="3"/>
+<path d="M860 180V108" stroke="#FFF6FA" stroke-width="5"/>
+<path d="M600 1500V690L622 610L640 556L704 452L728 392L776 330L800 262L826 232L860 176L888 236L920 268L946 336L1004 398L1036 462L1082 540V1500z" fill="#FFF6FA"/>
+<path d="M860 176L888 236L920 268L946 336L1004 398L1036 462L1082 540L960 520L930 440L884 410L896 340L862 300L874 246z" fill="#F3C3DB"/>
+<path d="M776 330L800 372L786 420L826 470L800 520L700 540L704 452L728 392z" fill="#F3C3DB"/>
+<path d="M-900 912L0 862L190 828L380 786L520 734L600 672L640 584L700 530L770 505L850 520L930 495L1010 482L1100 526L1230 584L1440 644L2340 786V1610H-900z" fill="#360A2A"/>
+<g fill="#360A2A">
+<use href="#row" transform="translate(-602 876) skewY(-3)"/><use href="#row" transform="translate(-402 866) skewY(-3)"/><use href="#row" transform="translate(-202 855) skewY(-3)"/>
+<use href="#row" transform="translate(-4 844) skewY(-10)"/><use href="#row" transform="translate(192 808) skewY(-13)"/><use href="#row" transform="translate(386 760) skewY(-23)"/>
+<path d="M584 668l10 28h-4l8.5 26h-29l8.5-26h-4zM600 640l7.5 21h-3l6.3 19h-21.6l6.3-19h-3zM614 606l10 28h-4l8.5 26h-29l8.5-26h-4zM632 578l7.5 21h-3l6.3 19h-21.6l6.3-19h-3zM646 544l10 28h-4l8.5 26h-29l8.5-26h-4zM664 526l7.5 21h-3l6.3 19h-21.6l6.3-19h-3zM682 500l10 28h-4l8.5 26h-29l8.5-26h-4z"/>
+<use href="#row" transform="translate(698 498) skewY(-4)"/><use href="#row" transform="translate(948 482) skewY(-3) scale(.5 1)"/><use href="#row" transform="translate(1034 470) skewY(24)"/><use href="#row" transform="translate(1230 558) skewY(16)"/><use href="#row" transform="translate(1428 616) skewY(9)"/><use href="#row" transform="translate(1628 648) skewY(9)"/><use href="#row" transform="translate(1828 680) skewY(9)"/><use href="#row" transform="translate(2028 712) skewY(9)"/>
+</g>
+<g fill="#521342">
+<use href="#field" x="-440" y="960"/><use href="#field" x="-440" y="1230"/><use href="#field" x="-860" y="980"/><use href="#field" x="-860" y="1230"/>
+<use href="#field" x="-20" y="890"/><use href="#field" x="-20" y="1190"/>
+<use href="#field" x="230" y="1150"/><use href="#field" x="420" y="1240"/><use href="#field" x="380" y="850"/><use href="#clump" x="600" y="680"/><use href="#clump" x="300" y="1410"/><use href="#clump" x="560" y="1420"/>
+<use href="#field" x="910" y="640"/><use href="#field" x="930" y="860"/><use href="#field" x="930" y="1070"/><use href="#clump" x="960" y="1330"/><use href="#clump" x="1130" y="1400"/><use href="#clump" x="1190" y="820"/><use href="#clump" x="1190" y="1030"/><use href="#clump" x="1190" y="1240"/>
+<use href="#field" x="1440" y="720"/><use href="#field" x="1440" y="990"/><use href="#field" x="1440" y="1240"/><use href="#field" x="1870" y="800"/><use href="#field" x="1870" y="1100"/>
+</g>
+<g stroke="#FFF6FA" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="118" d="M850 440C840 520 776 580 792 660C812 760 872 800 846 900C824 990 776 1040 800 1120C824 1220 900 1330 880 1540"/>
+<path stroke-width="92" d="M850 486L1330 741C1398 780 1386 880 1376 960C1366 1060 1400 1240 1372 1540M850 694L1330 949L1360 965M850 902L1330 1157L1366 1176M840 1108L1330 1368L1366 1387M790 640L330 885C226 944 166 1010 158 1110C148 1250 190 1370 170 1540M790 1088L250 1376L186 1410"/>
+<path stroke-width="128" d="M800 806L232 1108L198 1126"/>
+</g>
+<g fill="#360A2A">
+<use href="#row" transform="translate(924 575) skewY(28)"/><use href="#row" transform="translate(1122 680) skewY(28) scale(.96)"/>
+<use href="#row" transform="translate(924 783) skewY(28)"/><use href="#row" transform="translate(1122 888) skewY(28) scale(.96)"/>
+<use href="#row" transform="translate(924 991) skewY(28)"/><use href="#row" transform="translate(1122 1096) skewY(28) scale(.96)"/>
+<use href="#row" transform="translate(934 1210) skewY(28)"/><use href="#row" transform="translate(1130 1314) skewY(28) scale(.96)"/>
+<use href="#row" transform="translate(722 728) scale(-1 1) skewY(28)"/><use href="#row" transform="translate(524 833) scale(-1 1) skewY(28)"/>
+<use href="#row" transform="translate(722 920) scale(-1 1) skewY(28)"/><use href="#row" transform="translate(524 1025) scale(-1 1) skewY(28)"/><use href="#row" transform="translate(326 1130) scale(-1 1) skewY(28) scale(.5)"/>
+<use href="#row" transform="translate(722 1176) scale(-1 1) skewY(28)"/><use href="#row" transform="translate(524 1281) scale(-1 1) skewY(28)"/><use href="#row" transform="translate(326 1386) scale(-1 1) skewY(28) scale(.5)"/>
+</g>
+<path d="M-900 1540C-300 1480 120 1504 420 1522C760 1542 1040 1486 1440 1514C1800 1540 2100 1510 2340 1530V1612H-900z" fill="#FFF6FA"/>
+<g fill="#360A2A"><use href="#row" transform="translate(300 1470) scale(1.5)"/><use href="#clump" transform="translate(570 1462)"/><use href="#row" transform="translate(990 1464) scale(1.5)"/></g>
+</svg>
+
+<h1 class="d"><span>Doug </span><span>March</span></h1>
+<p class="role">Product Designer &amp; Developer</p>
+<svg class="mark" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg>
+<div class="report"><div class="temp d">28.6°F</div><div class="cond"><span>Clear, Sat 26 Dec</span><span>Feels like 23.4°F</span><span class="more">Wind SW 4.7 mph</span></div></div>
+<nav aria-label="Main"><a class="d" href="/work">Work</a><a class="d" href="/about">About</a></nav>
+<ol class="runs">
+<li class="run r-spaceman"><a href="/work/spaceman"><svg class="sym" viewBox="0 0 46 24" aria-hidden="true"><path d="M12 0L24 12L12 24L0 12zM34 0L46 12L34 24L22 12z" fill="#360A2A"/></svg><span class="name d">Spaceman</span><span class="meta"><b>Founder</b><i>, </i><b>2018</b></span></a></li>
+<li class="run r-fishsticks"><a href="/work/fishsticks"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0L24 12L12 24L0 12z" fill="#360A2A"/></svg><span class="name d">FishSticks</span><span class="meta"><b>SaaS</b><i>, </i><b>2025</b></span></a></li>
+<li class="run r-15th-club"><a href="/work/15th-club"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" fill="#0A62B0"/></svg><span class="name d">15th Club</span><span class="meta"><b>AI</b><i>, </i><b>2025</b></span></a></li>
+<li class="run r-dougmar-ch"><a href="/work/dougmar-ch"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" fill="#0A62B0"/></svg><span class="name d">dougmar.ch</span><span class="meta"><b>AI</b><i>, </i><b>2026</b></span></a></li>
+<li class="run r-teeturn"><a href="/work/teeturn"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1B7F3B"/></svg><span class="name d">TeeTurn</span><span class="meta"><b>Experiment</b><i>, </i><b>2020</b></span></a></li>
+<li class="run r-politweets"><a href="/work/politweets"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1B7F3B"/></svg><span class="name d">Politweets</span><span class="meta"><b>Experiment</b><i>, </i><b>2008</b></span></a></li>
+<li class="run r-twittertale"><a href="/work/twittertale"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1B7F3B"/></svg><span class="name d">Twittertale</span><span class="meta"><b>Experiment</b><i>, </i><b>2008</b></span></a></li>
+</ol>
+</div>
+<p class="statement">I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</p>
+</div></section>
+<section class="base"><div class="base-in">
+<ul class="legend">
+<li><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1B7F3B"/></svg><span>Experiment</span><b>3</b></li>
+<li><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" fill="#0A62B0"/></svg><span>AI</span><b>2</b></li>
+<li><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0L24 12L12 24L0 12z" fill="#360A2A"/></svg><span>SaaS</span><b>1</b></li>
+<li><svg class="sym" viewBox="0 0 46 24" aria-hidden="true"><path d="M12 0L24 12L12 24L0 12zM34 0L46 12L34 24L22 12z" fill="#360A2A"/></svg><span>Founder</span><b>1</b></li>
+</ul>
+</div></section>
+<section class="callout"><div class="callout-in"><p>It's 28.6°F and clear this morning, a good day to ski. So my seven projects are runs on a trail map, the newest up by the summit and the two from 2008 down near the base.</p><div class="links"><a href="/work/dougmar-ch">Read the white paper</a><a href="/archive">Archive</a></div></div></section>
+</main>
+<footer><div class="foot"><span class="d">Doug March</span><p>Product Designer &amp; Developer, Ashburn, Virginia</p><div><a href="/work">Work</a><a href="/about">About</a><a href="mailto:hello@dougmar.ch">hello@dougmar.ch</a></div></div></footer>
+</body></html>

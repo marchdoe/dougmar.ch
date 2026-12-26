@@ -1,7 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { css } from '../../styled-system/css'
 import { BrandLockup } from '../components/BrandLockup'
-import { Bow } from '../components/generated/Bow'
+import { TreeSet } from '../components/generated/Trees'
 import { identity } from '../content/about'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
@@ -9,7 +9,7 @@ export const Route = createFileRoute('/og')({ component: OgCard })
 const cover = css({
   position: 'fixed',
   inset: '0',
-  zIndex: '9999',
+  zIndex: 9999,
   display: 'flex',
   alignItems: 'center',
   justifyContent: 'center',
@@ -19,85 +19,102 @@ const cover = css({
 
 const card = css({
   position: 'relative',
-  isolation: 'isolate',
   flexShrink: '0',
   width: '1200px',
   height: '630px',
   bg: 'bg',
 })
 
-const upright = css({
+const title = css({
   position: 'absolute',
-  top: '0px',
-  bottom: '0px',
-  left: '571px',
-  width: '132px',
-  marginLeft: '-66px',
-  bg: 'accent',
-  borderInlineWidth: '6px',
-  borderInlineStyle: 'solid',
-  borderInlineColor: 'borderStrong',
-})
-
-const phrase = css({
-  position: 'absolute',
-  left: '0px',
-  right: '0px',
-  top: '232px',
-  height: '176px',
-  display: 'flex',
-  alignItems: 'center',
-  justifyContent: 'space-between',
-  paddingInline: '56px',
-  bg: 'accent',
-  color: 'accentText',
-  borderBlockWidth: '6px',
-  borderBlockStyle: 'solid',
-  borderBlockColor: 'borderStrong',
+  left: '64px',
+  top: '56px',
   fontFamily: 'display',
-  fontWeight: 'bold',
-  fontSize: '128px',
-  lineHeight: '1',
-  letterSpacing: '-0.045em',
+  fontWeight: 'normal',
+  fontSize: '164px',
+  lineHeight: '0.88',
+  letterSpacing: '-0.015em',
 })
-
-const bow = css({
-  position: 'absolute',
-  left: '571px',
-  top: '320px',
-  width: '380px',
-  transform: 'translate(-50%, -47.14%)',
-})
-
-const mark = css({ position: 'absolute', left: '56px', top: '56px' })
 
 const role = css({
   position: 'absolute',
-  left: '56px',
-  bottom: '56px',
-  width: '340px',
-  fontFamily: 'display',
-  fontWeight: '600',
-  fontSize: '26px',
+  left: '64px',
+  top: '372px',
+  margin: '0',
+  fontSize: '28px',
   lineHeight: '1.3',
-  letterSpacing: '-0.015em',
+  fontWeight: '500',
 })
+
+const mark = css({
+  position: 'absolute',
+  left: '900px',
+  bottom: '478px',
+  transform: 'translateX(-42%)',
+  lineHeight: '0',
+})
+
+const ridge = [
+  'translate(-6 482) skewY(-3)',
+  'translate(194 472) skewY(1)',
+  'translate(394 474) skewY(-10)',
+  'translate(594 440) skewY(-7)',
+  'translate(960 414) skewY(4)',
+  'translate(1140 430) skewY(12)',
+]
+
+function Mountain() {
+  return (
+    <svg
+      viewBox="0 0 1200 630"
+      fill="none"
+      aria-hidden="true"
+      className={css({ position: 'absolute', inset: '0', width: '1200px', height: '630px' })}
+    >
+      <path
+        className={css({ stroke: 'borderStrong' })}
+        d="M900 196C1000 200 1100 176 1200 130"
+        strokeWidth="3"
+      />
+      <path className={css({ stroke: 'field' })} d="M900 190V148" strokeWidth="5" />
+      <path
+        className={css({ fill: 'field' })}
+        d="M560 630L622 540L690 470L736 400L790 340L822 270L860 236L900 180L930 240L966 272L996 342L1056 404L1100 470L1200 560V630z"
+      />
+      <path
+        className={css({ fill: 'fieldBorder' })}
+        d="M900 180L930 240L966 272L996 342L1056 404L1100 470L980 450L960 400L920 370L934 310L902 280L914 236z"
+      />
+      <path
+        className={css({ fill: 'surface' })}
+        d="M0 520L200 506L420 510L640 474L860 440L1040 452L1200 490V630H0z"
+      />
+      <TreeSet shape="row" at={ridge} />
+      <path
+        className={css({ stroke: 'field' })}
+        d="M880 420C850 500 940 550 900 650"
+        strokeWidth="84"
+      />
+    </svg>
+  )
+}
 
 function OgCard() {
   return (
     <div className={cover}>
       <div className={card}>
-        <div className={upright} aria-hidden="true" />
-        <h1 className={phrase}>
-          <span>Doug</span> <span>March</span>
+        <Mountain />
+        <h1 className={title}>
+          {identity.name.split(' ').map((word) => (
+            <span key={word} className={css({ display: 'block' })}>
+              {word}{' '}
+            </span>
+          ))}
         </h1>
-        <div className={bow} aria-hidden="true">
-          <Bow variant="tied" />
-        </div>
+        <p className={role}>{identity.role}</p>
         <div className={mark}>
           <BrandLockup variant="mark-only-md" mode="original" />
         </div>
-        <p className={role}>{identity.role}</p>
       </div>
     </div>
   )

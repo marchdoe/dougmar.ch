@@ -35,10 +35,10 @@ import { calloutLineFor, siteCallout } from '../content/callout'
  * archived page shows the line it shipped with.
  */
 
-const DESIGN_DATE = '2026-12-25'
+const DESIGN_DATE = '2026-12-26'
 const TODAY_LINE: string | null =
-  "It's Christmas, 29.5°F and clear. So this morning I wrapped the work: seven boxes, one for each project, and my name on either side of the bow."
-const ARCHIVE_COUNT = 229
+  "It's 28.6°F and clear this morning, a good day to ski. So my seven projects are runs on a trail map, the newest up by the summit and the two from 2008 down near the base."
+const ARCHIVE_COUNT = 230
 
 const root = css({
   display: 'block',

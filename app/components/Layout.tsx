@@ -1,10 +1,9 @@
 import type { ReactNode } from 'react'
 import { css } from '../../styled-system/css'
+import { TreeDefs } from './generated/Trees'
 import { Sidebar } from './Sidebar'
 
 const shell = css({
-  '--rail': { base: '16px', md: '32px', xl: '48px' },
-  '--sel': { base: '4px', md: '5px', xl: '6px' },
   minHeight: '100vh',
   bg: 'bg',
   color: 'text',
@@ -16,7 +15,8 @@ const shell = css({
 export function Layout({ children }: { children: ReactNode }) {
   return (
     <div className={shell}>
-      {children}
+      <TreeDefs />
+      <main>{children}</main>
       <Sidebar />
     </div>
   )
