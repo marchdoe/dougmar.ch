@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March, Product Designer &amp; Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700;900&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#C4240F;--bgAlt:#8F1607;--text:#FFF4E6;--muted:#FFE6DA;--ink:#1B0E0B;--blue:#B9DDFB}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Atkinson Hyperlegible',sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,nav,.role,.leaf b,.win,.loss,footer b{font-family:'Big Shoulders Display',sans-serif;font-weight:900;line-height:1}
+ul{list-style:none}
+
+/* the stage: every coordinate is a multiple of --u */
+.stage{position:relative;width:100%;max-width:1600px;margin:0 auto;container-type:inline-size}
+.stage *{--u:calc(100cqw / 360)}
+.fig,.mark,h1,.date,.role,nav,.win,.loss,.winlab,.losslab,.statement,.leaf{position:absolute}
+.fig{left:0;top:0;width:100%;height:100%;display:none}
+.wire{stroke:var(--ink);fill:none}
+.arm{stroke:var(--ink);fill:none;stroke-linecap:round;stroke-linejoin:round}
+.solid{fill:var(--ink)}
+.bone{fill:var(--text)}
+.mark{line-height:0}
+.mark svg{display:block;width:auto;height:42px}
+h1{text-transform:uppercase;line-height:.86;white-space:nowrap}
+h1 span{display:block}
+.date{color:var(--muted);line-height:1.3}
+.role{white-space:nowrap;font-weight:700}
+nav{display:flex}
+nav a{display:flex;align-items:center;min-height:44px;min-width:44px}
+nav a:hover,nav a:focus-visible{text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.14em}
+.win,.loss{transform:translate(-50%,-50%);white-space:nowrap}
+.win{color:var(--ink)}
+.winlab,.losslab{font-weight:700;line-height:1.22;white-space:nowrap}
+.winlab span,.losslab span{display:block;font-weight:400;color:var(--muted)}
+.statement{line-height:1.5}
+.leaf{display:block;aspect-ratio:200/110;white-space:nowrap;text-align:center}
+.leaf svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.leaf div{position:absolute;inset:8% 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.leaf span{line-height:1.25;margin-top:.22em}
+.k-ink{color:var(--text)} .k-ink .shape{fill:var(--ink)} .k-ink .hole{fill:var(--text)}
+.k-bone{color:var(--ink)} .k-bone .shape{fill:var(--text)} .k-bone .hole{fill:var(--ink)}
+.k-blue{color:var(--ink)} .k-blue .shape{fill:var(--blue)} .k-blue .hole{fill:var(--ink)}
+.leaf:hover b,.leaf:focus-visible b{text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.1em}
+
+/* 360 */
+.stage{height:calc(100vw * 1424 / 360)}
+.fig.p{display:block}
+.date{left:calc(20*var(--u));top:calc(24*var(--u));font-size:max(12px,calc(13*var(--u)))}
+.mark{left:calc(268*var(--u) - 21.3px);top:16px}
+h1{left:calc(16*var(--u));top:calc(65*var(--u));font-size:calc(93*var(--u))}
+.role{left:calc(100*var(--u));top:calc(245*var(--u));font-size:calc(19*var(--u))}
+nav{left:calc(100*var(--u));top:calc(272*var(--u));font-size:calc(33*var(--u));gap:.5em}
+.win{left:calc(308*var(--u));top:calc(354*var(--u));font-size:calc(27*var(--u))}
+.winlab{left:calc(254*var(--u));top:calc(405*var(--u));width:calc(104*var(--u));text-align:center;font-size:calc(14*var(--u))}
+.loss{left:calc(88*var(--u));top:calc(350*var(--u));font-size:calc(21*var(--u))}
+.losslab{left:calc(119*var(--u));top:calc(334*var(--u));font-size:calc(14*var(--u))}
+.statement{left:calc(20*var(--u));top:calc(474*var(--u));width:calc(320*var(--u));font-size:max(14px,calc(17*var(--u)))}
+.leaf b{font-size:calc(23*var(--u))}
+.leaf span{font-size:max(12px,calc(12*var(--u)))}
+.w5{width:calc(204*var(--u))} .w3{width:calc(160*var(--u))} .w2{width:calc(132*var(--u))}
+.w5 b{font-size:calc(39*var(--u))} .w3 b{font-size:calc(28*var(--u))}
+.w5 span,.w3 span{font-size:max(12px,calc(13*var(--u)))}
+.s1{left:calc(6*var(--u));top:calc(870*var(--u))}
+.s2{left:calc(196*var(--u));top:calc(828*var(--u))}
+.s3{left:calc(196*var(--u));top:calc(990*var(--u))}
+.s4{left:calc(11*var(--u));top:calc(1124*var(--u))}
+.s5{left:calc(223*var(--u));top:calc(1162*var(--u))}
+.s6{left:calc(77*var(--u));top:calc(1288*var(--u))}
+.s7{left:calc(225*var(--u));top:calc(1314*var(--u))}
+
+.callout{background:var(--bgAlt);padding:36px 20px;min-height:280px}
+.callout .in,footer .in{max-width:1344px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.callout p{font-size:18px;line-height:1.5;max-width:62ch}
+.callout .ln{display:flex;flex-direction:column;align-items:flex-start}
+.callout a{display:flex;align-items:center;min-height:44px;font-weight:700;white-space:nowrap;color:var(--blue);text-decoration:underline;text-underline-offset:.25em}
+footer{background:var(--ink);color:var(--text);padding:40px 20px 56px}
+footer b{display:block;font-size:48px;text-transform:uppercase;margin-bottom:8px}
+footer .ln{display:flex;flex-wrap:wrap;gap:0 28px}
+footer a{display:flex;align-items:center;min-height:44px;min-width:44px;font-weight:700}
+footer a:hover{text-decoration:underline;text-underline-offset:.25em}
+
+@media (min-width:600px){
+.stage{height:calc(100vw * 1846 / 800)}
+.stage *{--u:calc(100cqw / 800)}
+.fig.p{display:none}.fig.t{display:block}
+.mark svg{height:48px}
+.mark{left:calc(566*var(--u) - 24.3px);top:24px}
+.date{left:calc(56*var(--u));top:calc(36*var(--u));font-size:max(13px,calc(16*var(--u)))}
+h1{left:calc(52*var(--u));top:calc(134*var(--u));font-size:calc(103*var(--u))}
+h1 span{display:inline}
+.role{left:calc(152*var(--u));top:calc(252*var(--u));font-size:calc(34*var(--u))}
+nav{left:auto;right:calc(28*var(--u));top:26px;font-size:calc(30*var(--u));gap:.5em}
+.win{left:calc(674*var(--u));top:calc(396*var(--u));font-size:calc(60*var(--u))}
+.winlab{left:calc(570*var(--u));top:calc(514*var(--u));width:calc(208*var(--u));font-size:max(14px,calc(20*var(--u)))}
+.loss{left:calc(80*var(--u));top:calc(500*var(--u));font-size:calc(46*var(--u))}
+.losslab{left:calc(32*var(--u));top:calc(562*var(--u));font-size:max(13px,calc(18*var(--u)))}
+.statement{left:calc(152*var(--u));top:calc(306*var(--u));width:calc(390*var(--u));font-size:max(15px,calc(20*var(--u)))}
+.leaf b{font-size:calc(38*var(--u))}
+.leaf span,.w5 span,.w3 span{font-size:max(12px,calc(18*var(--u)))}
+.w5{width:calc(347*var(--u))} .w3{width:calc(272*var(--u))} .w2{width:calc(224*var(--u))}
+.w5 b{font-size:calc(66*var(--u))} .w3 b{font-size:calc(46*var(--u))}
+.s1{left:calc(104.2*var(--u));top:calc(904.2*var(--u))}
+.s2{left:calc(427.2*var(--u));top:calc(832.8*var(--u))}
+.s3{left:calc(427.2*var(--u));top:calc(1108.2*var(--u))}
+.s4{left:calc(112.7*var(--u));top:calc(1336*var(--u))}
+.s5{left:calc(473*var(--u));top:calc(1400.6*var(--u))}
+.s6{left:calc(225*var(--u));top:calc(1614.8*var(--u))}
+.s7{left:calc(476.5*var(--u));top:calc(1659*var(--u))}
+.callout{padding:44px 48px;min-height:180px}
+footer{padding:48px}
+footer .in{flex-direction:row;align-items:flex-end;justify-content:space-between}
+}
+
+@media (min-width:1100px){
+.stage{height:calc(min(100vw,1600px) * 1700 / 1440)}
+.stage *{--u:calc(100cqw / 1440)}
+.fig.t{display:none}.fig.d{display:block}
+.mark svg{height:54px}
+.mark{left:calc(892*var(--u) - 27.4px);top:20px}
+.date{left:calc(48*var(--u));top:calc(34*var(--u));font-size:max(14px,calc(17*var(--u)))}
+h1{left:calc(108*var(--u));top:calc(85*var(--u));font-size:calc(160*var(--u))}
+.role{left:calc(236*var(--u));top:calc(256*var(--u));font-size:calc(46*var(--u))}
+nav{right:calc(48*var(--u));top:calc(22*var(--u));font-size:calc(52*var(--u))}
+.win{left:calc(1064*var(--u));top:calc(430*var(--u));font-size:calc(88*var(--u))}
+.winlab{left:calc(1236*var(--u));top:calc(382*var(--u));width:auto;text-align:left;font-size:calc(26*var(--u))}
+.loss{left:calc(118*var(--u));top:calc(520*var(--u));font-size:calc(62*var(--u))}
+.losslab{left:calc(48*var(--u));top:calc(604*var(--u));font-size:max(14px,calc(20*var(--u)))}
+.winlab span{font-size:max(14px,calc(20*var(--u)));margin-top:.2em}
+.statement{left:calc(236*var(--u));top:calc(328*var(--u));width:calc(590*var(--u));font-size:max(15px,calc(22*var(--u)))}
+.leaf b{font-size:calc(42*var(--u))}
+.leaf span,.w5 span,.w3 span{font-size:max(12px,calc(17*var(--u)))}
+.w5{width:calc(374*var(--u))} .w3{width:calc(290*var(--u))} .w2{width:calc(237*var(--u))}
+.w5 b{font-size:calc(74*var(--u))} .w3 b{font-size:calc(50*var(--u))}
+.w5 span{font-size:calc(20*var(--u))}
+.s1{left:calc(171*var(--u));top:calc(684*var(--u))}
+.s2{left:calc(1106*var(--u));top:calc(776*var(--u))}
+.s3{left:calc(1106*var(--u));top:calc(1002*var(--u))}
+.s4{left:calc(325*var(--u));top:calc(1226*var(--u))}
+.s5{left:calc(1156.5*var(--u));top:calc(1274*var(--u))}
+.s6{left:calc(901*var(--u));top:calc(1480*var(--u))}
+.s7{left:calc(1157*var(--u));top:calc(1510*var(--u))}
+.callout .in{flex-direction:row;align-items:center;justify-content:space-between;gap:64px}
+.callout p{font-size:22px;line-height:1.45}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="l1" d="M96 5C142 -2 178 14 197 50C186 88 148 108 98 106C48 104 4 92 3 56C2 26 48 12 96 5Z"/>
+<path id="l2" d="M108 4C158 4 198 22 197 58C196 94 148 107 100 106C56 105 22 92 3 64C18 26 58 4 108 4Z"/>
+<path id="l3" d="M90 7C130 0 172 2 190 26C206 54 186 88 150 101C112 113 52 106 22 88C-2 72 -2 44 20 28C38 15 62 12 90 7Z"/>
+<path id="l4" d="M104 4C140 6 176 34 194 66C204 92 176 106 140 104C104 101 66 110 28 104C-4 98 -2 70 14 50C36 22 66 2 104 4Z"/>
+</defs></svg>
+<main>
+<div class="stage">
+
+<svg class="fig p" viewBox="0 0 360 1424" aria-hidden="true">
+<g class="wire" stroke-width="1.5"><path d="M268 50V226M88 226V332M308 226V312M196 744V770M108 779V880M225.3 774V800M276 808V840M212.6 803V962M276 970V1000M191.3 966V1096M91 1104V1134M241.3 1100V1136M289 1143V1172M217.4 1140V1258M143 1266V1298M291 1266V1324"/></g>
+<g class="solid"><path d="M18 226H314V231H18Z"/><path d="M87 231h2v5h-2zM107 231h2v5h-2zM127 231h2v5h-2zM147 231h2v5h-2zM167 231h2v5h-2zM187 231h2v5h-2zM207 231h2v5h-2zM227 231h2v5h-2zM247 231h2v5h-2zM287 231h2v5h-2zM307 231h2v5h-2z"/><circle cx="268" cy="228.5" r="6"/>
+<path d="M20 740H340V745H20Z"/><circle cx="88" cy="350" r="21.7"/></g>
+<g class="arm" stroke-width="4"><path d="M108 779Q152 770 196 770Q211 770 225.3 774"/><path d="M276 808Q250 800 225.3 800Q219 800 212.6 803"/><path d="M276 970Q244 962 212.6 962Q202 962 191.3 966"/><path d="M91 1104Q141 1096 191.3 1096Q216 1096 241.3 1100"/><path d="M289 1143Q265 1136 241.3 1136Q229 1136 217.4 1140"/><path d="M143 1266Q180 1258 217.4 1258Q254 1258 291 1266"/></g>
+<circle class="bone" cx="308" cy="354" r="46"/><circle class="solid" cx="308" cy="315" r="2"/><circle class="bone" cx="88" cy="333" r="1.5"/>
+</svg>
+
+<svg class="fig t" viewBox="0 0 800 1846" aria-hidden="true">
+<g class="wire" stroke-width="2"><path d="M566 64V222M80 222V455M674 222V296"/></g>
+<g class="solid"><path d="M56 222H682V230H56Z"/><path d="M79 230h2v8h-2zM133 230h2v8h-2zM187 230h2v8h-2zM241 230h2v8h-2zM295 230h2v8h-2zM349 230h2v8h-2zM403 230h2v8h-2zM457 230h2v8h-2zM511 230h2v8h-2zM619 230h2v8h-2zM673 230h2v8h-2z"/><circle cx="566" cy="226" r="10"/><path d="M48 684H752V692H48Z"/><circle cx="80" cy="500" r="49"/></g>
+<g transform="translate(94 -574.8) scale(1.7)"><g class="wire" stroke-width="1.2"><path d="M196 744V770M108 779V880M225.3 774V800M276 808V840M212.6 803V962M276 970V1000M191.3 966V1096M91 1104V1134M241.3 1100V1136M289 1143V1172M217.4 1140V1258M143 1266V1298M291 1266V1324"/></g>
+<g class="arm" stroke-width="3.6"><path d="M108 779Q152 770 196 770Q211 770 225.3 774"/><path d="M276 808Q250 800 225.3 800Q219 800 212.6 803"/><path d="M276 970Q244 962 212.6 962Q202 962 191.3 966"/><path d="M91 1104Q141 1096 191.3 1096Q216 1096 241.3 1100"/><path d="M289 1143Q265 1136 241.3 1136Q229 1136 217.4 1140"/><path d="M143 1266Q180 1258 217.4 1258Q254 1258 291 1266"/></g></g>
+<circle class="bone" cx="674" cy="396" r="104"/><circle class="solid" cx="674" cy="304" r="3"/><circle class="bone" cx="80" cy="459" r="2.5"/>
+</svg>
+
+<svg class="fig d" viewBox="0 0 1440 1700" aria-hidden="true">
+<g class="wire" stroke-width="2"><path d="M892 60V222M118 222V456M1064 222V288M892 222V640M358 660V704M1070 650V736M1251 752V796M1025 743V956M1251 976V1020M950 963V1180M470 1200V1246M1190 1191V1236M1275 1248V1290M1147.5 1243V1440M1019.5 1452V1496M1275.5 1452V1528"/></g>
+<g class="solid"><path d="M108 222H1074V230H108Z"/><path d="M117 230h2v9h-2zM203 230h2v9h-2zM289 230h2v9h-2zM375 230h2v9h-2zM461 230h2v9h-2zM547 230h2v9h-2zM633 230h2v9h-2zM719 230h2v9h-2zM805 230h2v9h-2zM977 230h2v9h-2zM1063 230h2v9h-2z"/><circle cx="892" cy="226" r="11"/><circle cx="118" cy="520" r="69.8"/></g>
+<g class="arm" stroke-width="7"><path d="M358 660Q625 640 892 640Q981 640 1070 650"/><path d="M1251 752Q1160 736 1070 736Q1047 736 1025 743"/><path d="M1251 976Q1138 956 1025 956Q987 956 950 963"/><path d="M470 1200Q710 1180 950 1180Q1070 1180 1190 1191"/><path d="M1275 1248Q1232 1236 1190 1236Q1168 1236 1147.5 1243"/><path d="M1019.5 1452Q1083 1440 1147.5 1440Q1211 1440 1275.5 1452"/></g>
+<circle class="bone" cx="1064" cy="430" r="148"/><circle class="solid" cx="1064" cy="295" r="3.5"/><circle class="bone" cx="118" cy="461" r="3"/>
+</svg>
+
+<div class="mark"><svg viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg></div>
+<p class="date">Sunday 27 December 2026</p>
+<h1><span>Doug</span> <span>March</span></h1>
+<p class="role">Product Designer &amp; Developer</p>
+<nav aria-label="Main"><a href="/work">Work</a><a href="/about">About</a></nav>
+<div class="win">115–106</div>
+<div class="winlab">Pistons<br>won by 9<span>2 marks out</span></div>
+<div class="loss">1–3</div>
+<div class="losslab">Red Wings<br>lost by 2<span>9 marks out</span></div>
+<p class="statement">I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</p>
+<ul>
+<li><a class="leaf w5 s1 k-ink" href="/work/spaceman"><svg viewBox="0 0 200 110" aria-hidden="true"><use class="shape" href="#l1"/><circle class="hole" cx="100" cy="12" r="1.8"/></svg><div><b>Spaceman</b><span>Founder, 2018</span></div></a></li>
+<li><a class="leaf w3 s2 k-blue" href="/work/fishsticks"><svg viewBox="0 0 200 110" aria-hidden="true"><use class="shape" href="#l3"/><circle class="hole" cx="100" cy="13" r="2"/></svg><div><b>FishSticks</b><span>SaaS, 2025</span></div></a></li>
+<li><a class="leaf w3 s3 k-bone" href="/work/15th-club"><svg viewBox="0 0 200 110" aria-hidden="true"><use class="shape" href="#l2"/><circle class="hole" cx="100" cy="12" r="2"/></svg><div><b>15th Club</b><span>AI, 2025</span></div></a></li>
+<li><a class="leaf w3 s4 k-bone" href="/work/dougmar-ch"><svg viewBox="0 0 200 110" aria-hidden="true"><use class="shape" href="#l1"/><circle class="hole" cx="100" cy="12" r="2"/></svg><div><b>dougmar.ch</b><span>AI, 2026</span></div></a></li>
+<li><a class="leaf w2 s5 k-ink" href="/work/teeturn"><svg viewBox="0 0 200 110" aria-hidden="true"><use class="shape" href="#l4"/><circle class="hole" cx="100" cy="12" r="2.4"/></svg><div><b>TeeTurn</b><span>Experiment, 2020</span></div></a></li>
+<li><a class="leaf w2 s6 k-blue" href="/work/politweets"><svg viewBox="0 0 200 110" aria-hidden="true"><use class="shape" href="#l2"/><circle class="hole" cx="100" cy="12" r="2.4"/></svg><div><b>Politweets</b><span>Experiment, 2008</span></div></a></li>
+<li><a class="leaf w2 s7 k-ink" href="/work/twittertale"><svg viewBox="0 0 200 110" aria-hidden="true"><use class="shape" href="#l3"/><circle class="hole" cx="100" cy="13" r="2.4"/></svg><div><b>Twittertale</b><span>Experiment, 2008</span></div></a></li>
+</ul>
+</div>
+<section class="callout"><div class="in"><p>Last night the Pistons won 115–106 and the Red Wings lost 1–3. A win by 9 and a loss by 2 hang level if you place them right, so this morning my work is a mobile.</p><div class="ln"><a href="/work/dougmar-ch">Read the white paper</a><a href="/archive">Archive · 231 designs</a></div></div></section>
+</main>
+<footer><div class="in"><div><b>Doug March</b>Product Designer &amp; Developer, Ashburn, Virginia</div><div class="ln"><a href="/work">Work</a><a href="/about">About</a><a href="mailto:hello@dougmar.ch">hello@dougmar.ch</a></div></div></footer>
+</body>
+</html>

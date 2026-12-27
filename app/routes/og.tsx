@@ -1,20 +1,22 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { css } from '../../styled-system/css'
 import { BrandLockup } from '../components/BrandLockup'
-import { TreeSet } from '../components/generated/Trees'
 import { identity } from '../content/about'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
 
 const cover = css({
   position: 'fixed',
-  inset: '0',
-  zIndex: 9999,
+  top: '0',
+  right: '0',
+  bottom: '0',
+  left: '0',
+  zIndex: '9999',
+  bg: 'bg',
+  color: 'text',
   display: 'flex',
   alignItems: 'center',
   justifyContent: 'center',
-  bg: 'bg',
-  color: 'text',
 })
 
 const card = css({
@@ -25,96 +27,67 @@ const card = css({
   bg: 'bg',
 })
 
-const title = css({
+const phrase = css({
   position: 'absolute',
-  left: '64px',
-  top: '56px',
+  left: '72px',
+  top: '228px',
   fontFamily: 'display',
-  fontWeight: 'normal',
-  fontSize: '164px',
-  lineHeight: '0.88',
-  letterSpacing: '-0.015em',
+  fontWeight: 'bold',
+  fontSize: '200px',
+  lineHeight: '0.86',
+  letterSpacing: '0',
+  textTransform: 'uppercase',
+  whiteSpace: 'nowrap',
 })
 
 const role = css({
   position: 'absolute',
-  left: '64px',
-  top: '372px',
-  margin: '0',
-  fontSize: '28px',
-  lineHeight: '1.3',
-  fontWeight: '500',
+  left: '240px',
+  top: '436px',
+  fontFamily: 'display',
+  fontWeight: 'bold',
+  fontSize: '48px',
+  lineHeight: '1',
+  whiteSpace: 'nowrap',
 })
 
 const mark = css({
   position: 'absolute',
-  left: '900px',
-  bottom: '478px',
-  transform: 'translateX(-42%)',
+  left: '1096px',
+  top: '56px',
+  width: 'max-content',
   lineHeight: '0',
+  transform: 'translateX(-42.1%)',
 })
-
-const ridge = [
-  'translate(-6 482) skewY(-3)',
-  'translate(194 472) skewY(1)',
-  'translate(394 474) skewY(-10)',
-  'translate(594 440) skewY(-7)',
-  'translate(960 414) skewY(4)',
-  'translate(1140 430) skewY(12)',
-]
-
-function Mountain() {
-  return (
-    <svg
-      viewBox="0 0 1200 630"
-      fill="none"
-      aria-hidden="true"
-      className={css({ position: 'absolute', inset: '0', width: '1200px', height: '630px' })}
-    >
-      <path
-        className={css({ stroke: 'borderStrong' })}
-        d="M900 196C1000 200 1100 176 1200 130"
-        strokeWidth="3"
-      />
-      <path className={css({ stroke: 'field' })} d="M900 190V148" strokeWidth="5" />
-      <path
-        className={css({ fill: 'field' })}
-        d="M560 630L622 540L690 470L736 400L790 340L822 270L860 236L900 180L930 240L966 272L996 342L1056 404L1100 470L1200 560V630z"
-      />
-      <path
-        className={css({ fill: 'fieldBorder' })}
-        d="M900 180L930 240L966 272L996 342L1056 404L1100 470L980 450L960 400L920 370L934 310L902 280L914 236z"
-      />
-      <path
-        className={css({ fill: 'surface' })}
-        d="M0 520L200 506L420 510L640 474L860 440L1040 452L1200 490V630H0z"
-      />
-      <TreeSet shape="row" at={ridge} />
-      <path
-        className={css({ stroke: 'field' })}
-        d="M880 420C850 500 940 550 900 650"
-        strokeWidth="84"
-      />
-    </svg>
-  )
-}
 
 function OgCard() {
   return (
-    <div className={cover}>
+    <div data-hung-head="" className={cover}>
       <div className={card}>
-        <Mountain />
-        <h1 className={title}>
-          {identity.name.split(' ').map((word) => (
-            <span key={word} className={css({ display: 'block' })}>
-              {word}{' '}
-            </span>
-          ))}
-        </h1>
-        <p className={role}>{identity.role}</p>
+        <svg
+          viewBox="0 0 1200 630"
+          aria-hidden="true"
+          className={css({
+            position: 'absolute',
+            left: '0',
+            top: '0',
+            width: '1200px',
+            height: '630px',
+          })}
+        >
+          <g className={css({ fill: 'borderStrong' })}>
+            <path d="M1095 90h2v310h-2z" />
+            <path d="M72 400H1128V410H72Z" />
+            <path d="M139 410h2v50h-2zM1011 410h2v30h-2z" />
+            <circle cx="140" cy="506" r="48" />
+          </g>
+          <circle cx="1012" cy="506" r="78" className={css({ fill: 'field' })} />
+        </svg>
         <div className={mark}>
           <BrandLockup variant="mark-only-md" mode="original" />
         </div>
+        <h1 className={phrase}>Doug March</h1>
+        <div className={role}>{identity.role}</div>
       </div>
     </div>
   )

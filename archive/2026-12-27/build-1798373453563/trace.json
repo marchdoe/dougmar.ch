@@ -1,0 +1,899 @@
+{
+  "date": "2026-12-27",
+  "startedAt": "2026-12-27T11:46:47.896Z",
+  "completedAt": "2026-12-27T12:11:01.599Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 0,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Sunday",
+          "is_weekend": true,
+          "day_index": 0
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "Thysrael/Horizon/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "0x0funky/agent-sprite-forge/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "Panniantong/Agent-Reach/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "sergebulaev/linkedin-skills/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "google/or-tools/stargazers",
+              "description": "",
+              "language": "C++",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "PGA Tour Q-School presented by Korn Ferry",
+          "status": "Final",
+          "leaders": [
+            {
+              "name": "Rico Hoey",
+              "position": "1",
+              "score": "-14"
+            },
+            {
+              "name": "Adrien Dumont de Chassart",
+              "position": "2",
+              "score": "-13"
+            },
+            {
+              "name": "Matthew Watkins",
+              "position": "3",
+              "score": "-11"
+            },
+            {
+              "name": "Thomas Ponder",
+              "position": "4",
+              "score": "-11"
+            },
+            {
+              "name": "Greyson Sigg",
+              "position": "5",
+              "score": "-11"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+              "url": "https://eprint.iacr.org/2026/3595",
+              "score": 39,
+              "by": "quantumauditlab"
+            },
+            {
+              "title": "Asahi Linux Progress Linux 7.4",
+              "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+              "score": 60,
+              "by": "hjun1052"
+            },
+            {
+              "title": "Dav1d 1.6.0 Concorde",
+              "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+              "score": 146,
+              "by": "ksec"
+            },
+            {
+              "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+              "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+              "score": 1063,
+              "by": "ksec"
+            },
+            {
+              "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+              "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+              "score": 358,
+              "by": "ndr"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": [
+            {
+              "name": "New Year's Day",
+              "date": "2027-01-01",
+              "days_away": 5
+            }
+          ]
+        },
+        "lunar": {
+          "phase": "waning gibbous",
+          "illumination": 0.826,
+          "days_into_cycle": 18.8
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "740.2300",
+          "change": "5.7900",
+          "change_percent": "0.7884%",
+          "direction": "up"
+        },
+        "music": {
+          "bands": [
+            "Guided by Voices",
+            "The War on Drugs",
+            "My Morning Jacket"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel - The New York Times",
+              "source": "Google News",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E"
+            },
+            {
+              "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died - AP News",
+              "source": "Associated Press",
+              "url": "https://apnews.com/article/chad-boko-haram-soldiers-killed-7d6c29d23b1cfffc204b7e7ec250dc31"
+            },
+            {
+              "title": "Ahead of 2028, Vance navigates the VP trap - NPR",
+              "source": "NPR",
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap"
+            },
+            {
+              "title": "Respiratory illnesses rise ahead of New Year: See where - USA Today",
+              "source": "USA Today",
+              "url": "https://www.usatoday.com/story/graphics/2026/12/26/flu-covid-19-and-rsv-cases-see-maps/93331124007/"
+            },
+            {
+              "title": "'Members Only' Star Ro-Mina Ustayev Asking For More Child Support - TMZ",
+              "source": "TMZ",
+              "url": "https://www.tmz.com/2026/12/26/ro-mina-ustayev-wants-higher-than-average-child-support/"
+            }
+          ]
+        },
+        "quote": {
+          "text": "Many a man has failed because he had his wishbone where his backbone should have been.",
+          "author": "Ronald Reagan"
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 27,
+          "day_of_year": 361,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "A language for nobody",
+              "url": "https://sidebar.io/out/50275",
+              "source": "sidebar.io",
+              "description": "Agents now fork Rust's compiler and build whole languages for other agents, raising the question of what happens to human language."
+            },
+            {
+              "title": "Nocamera: a MacBook that sees color through its screen",
+              "url": "https://sidebar.io/out/50276",
+              "source": "sidebar.io",
+              "description": "Hold anything against a MacBook's screen and nocamera tells you its color, read by the light sensor beside the camera. The camera stays off. Free and open source."
+            },
+            {
+              "title": "Books from the Steve Jobs archive",
+              "url": "https://sidebar.io/out/50277",
+              "source": "sidebar.io",
+              "description": "Includes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar."
+            },
+            {
+              "title": "Absorbing friction for others",
+              "url": "https://sidebar.io/out/50278",
+              "source": "sidebar.io",
+              "description": "Designers absorb friction so users don't feel it, which makes good design hard to notice, measure or reward compared to shipping code."
+            },
+            {
+              "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+              "url": "https://sidebar.io/out/50279",
+              "source": "sidebar.io",
+              "description": "How Brutalism and the Walkman shaped the look of Nothing's first AI product, a pair of earbuds, as covered by Dezeen."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": "2026-12-27T00:00Z",
+              "result": "loss",
+              "score": "1-3"
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": "2026-12-27T01:00Z",
+              "result": "win",
+              "score": "115-106"
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:33",
+          "sunset": "16:50",
+          "daylight_hours": 9.3
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Overcast",
+          "temp_f": 33.7,
+          "temp_c": 1,
+          "humidity": 75,
+          "wind_mph": 2.2,
+          "wind_dir": "N",
+          "feels_like_f": 28.8
+        },
+        "date": "2026-12-27"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-27T11:46:47.929Z"
+    },
+    {
+      "name": "one-designer",
+      "phase": 1,
+      "input": {
+        "revisions": 0
+      },
+      "output": {
+        "hero_copy": "Doug March",
+        "composition": {
+          "columns": "irregular-twelve",
+          "axis": "vertical",
+          "symmetry": "broken",
+          "hero_zone": "interleaved",
+          "density": "measured",
+          "rhythm": "syncopated",
+          "shell_posture": "folded-into-hero",
+          "field_ratio": "drenched",
+          "collapse": "reorder",
+          "hero_object": "statement"
+        },
+        "chassisId": "big-shoulders-atkinson",
+        "specLength": 3560,
+        "mockupLength": 19780,
+        "problems": "- The render tool only shoots 1440 and 360. I checked the 600 to 1099px layout by rendering its drawing scaled up at 1440. The nav ran off the right edge there, so I made it smaller and anchored it to the right margin, and I have not seen that fix rendered. Please check the nav at tablet width.\n- The archive count in the callout (231 designs) is yesterday's 230 plus one, not a number from the inputs. The site should use its own count.\n- The chassis catalogue doesn't list which weights load. The mockup asks for Big Shoulders Display at 700 and 900.\n- The statement contains an em dash and the copy check rejects em dashes. I kept the statement exactly as Doug wrote it, as past nights have.",
+        "form": {
+          "name": "a balanced hanging mobile",
+          "idea": "Doug's name stands on a beam that hangs level between last night's win and loss, and his seven projects hang below it as cut-metal leaves on balanced arms."
+        }
+      },
+      "durationMs": 765336,
+      "timestamp": "2026-12-27T11:59:33.276Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 2908,
+        "briefLength": 5827,
+        "mockupLength": 19780
+      },
+      "output": {
+        "files": [
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/NavWords.tsx",
+          "app/components/generated/SiteFoot.tsx",
+          "app/components/generated/HangingMobile.tsx",
+          "app/components/generated/MobileFigures.tsx",
+          "app/components/generated/HeroType.tsx",
+          "app/components/generated/Scores.tsx",
+          "app/components/generated/LeafFace.tsx",
+          "app/components/generated/LeafList.tsx",
+          "app/components/generated/PageHead.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/AboutDiscs.tsx",
+          "app/components/generated/AboutCredentials.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/CaseAside.tsx",
+          "app/components/generated/CaseText.tsx",
+          "app/components/generated/ClientPanel.tsx",
+          "app/components/generated/MissingProject.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 351282,
+      "timestamp": "2026-12-27T12:05:24.742Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutCredentials.tsx",
+          "app/components/generated/AboutDiscs.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/CaseAside.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/CaseText.tsx",
+          "app/components/generated/ClientPanel.tsx",
+          "app/components/generated/HangingMobile.tsx",
+          "app/components/generated/HeroType.tsx",
+          "app/components/generated/LeafFace.tsx",
+          "app/components/generated/LeafList.tsx",
+          "app/components/generated/MissingProject.tsx",
+          "app/components/generated/MobileFigures.tsx",
+          "app/components/generated/NavWords.tsx",
+          "app/components/generated/PageHead.tsx",
+          "app/components/generated/Scores.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/SiteFoot.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutIntro.tsx",
+          "app/components/generated/AboutSkills.tsx",
+          "app/components/generated/Cabins.tsx",
+          "app/components/generated/ClientWall.tsx",
+          "app/components/generated/FactsPanel.tsx",
+          "app/components/generated/HomeHero.tsx",
+          "app/components/generated/InnerSky.tsx",
+          "app/components/generated/Legend.tsx",
+          "app/components/generated/MissingRun.tsx",
+          "app/components/generated/NextRun.tsx",
+          "app/components/generated/PersonalFacts.tsx",
+          "app/components/generated/PhoneMap.tsx",
+          "app/components/generated/RunTitle.tsx",
+          "app/components/generated/Runs.tsx",
+          "app/components/generated/Snow.tsx",
+          "app/components/generated/TimelineRun.tsx",
+          "app/components/generated/TrailSymbol.tsx",
+          "app/components/generated/Trees.tsx",
+          "app/components/generated/WeatherReport.tsx",
+          "app/components/generated/WideMap.tsx"
+        ]
+      },
+      "durationMs": 13,
+      "timestamp": "2026-12-27T12:05:24.755Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-27T12:05:39.604Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 30,
+        "findings": [
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "running-copy",
+            "severity": "error",
+            "detail": "340 characters of running copy set at 52px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase."
+          },
+          {
+            "surface": "/about",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "running-copy",
+            "severity": "error",
+            "detail": "340 characters of running copy set at 52px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 208px wider than the 1440px viewport (scrollWidth 1648)"
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "running-copy",
+            "severity": "error",
+            "detail": "340 characters of running copy set at 110px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.min-w_0 > section.mt_7.pt_4.bd-t_8px_solid.bd-t-c_borderStrong > h2.textStyle_3xl.ff_display.fw_bold.mb_3> holds text wider than its own box: \"Education...\" needs 616px and the box is 360px, so 256px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 208px wider than the 1440px viewport (scrollWidth 1648)"
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "running-copy",
+            "severity": "error",
+            "detail": "340 characters of running copy set at 110px (over 48px) — \"I work at the intersection of design and engineering — not a...\" . A paragraph at display size is a wall, not a hero. Set prose on the body step and give the display step a phrase."
+          },
+          {
+            "surface": "/about",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<div.min-w_0 > section.mt_7.pt_4.bd-t_8px_solid.bd-t-c_borderStrong > h2.textStyle_3xl.ff_display.fw_bold.mb_3> holds text wider than its own box: \"Education...\" needs 616px and the box is 360px, so 256px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 7px wider than the 360px viewport (scrollWidth 367)"
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.d_block.max-w_1440px.mx_auto.px_20px > div.d_flex.ai_center.jc_space-between.min-h_80px > nav.d_flex.gap_0.5em.ff_display.fw_bold> is cut off: its right edge lands at 367px, 7px past the 360px viewport, severing \"WorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 7px wider than the 360px viewport (scrollWidth 367)"
+          },
+          {
+            "surface": "/work",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.d_block.max-w_1440px.mx_auto.px_20px > div.d_flex.ai_center.jc_space-between.min-h_80px > nav.d_flex.gap_0.5em.ff_display.fw_bold> is cut off: its right edge lands at 367px, 7px past the 360px viewport, severing \"WorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 7px wider than the 360px viewport (scrollWidth 367)"
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.d_block.max-w_1440px.mx_auto.px_20px > div.d_flex.ai_center.jc_space-between.min-h_80px > nav.d_flex.gap_0.5em.ff_display.fw_bold> is cut off: its right edge lands at 367px, 7px past the 360px viewport, severing \"WorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 7px wider than the 360px viewport (scrollWidth 367)"
+          },
+          {
+            "surface": "/experiments",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.d_block.max-w_1440px.mx_auto.px_20px > div.d_flex.ai_center.jc_space-between.min-h_80px > nav.d_flex.gap_0.5em.ff_display.fw_bold> is cut off: its right edge lands at 367px, 7px past the 360px viewport, severing \"WorkAbout...\". The document does not scroll here, so that content is gone, not merely offscreen. Scale the element to its column at this width instead of carrying a wider layout down."
+          },
+          {
+            "surface": "/elements",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 7px wider than the 360px viewport (scrollWidth 367)"
+          },
+          {
+            "surface": "/elements",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "overflow",
+            "severity": "error",
+            "detail": "document is 7px wider than the 360px viewport (scrollWidth 367)"
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"dougmar.ch...\" needs 313px and the box is 276px, so 37px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"dougmar.ch...\" needs 313px and the box is 276px, so 37px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"dougmar.ch...\" needs 535px and the box is 463px, so 72px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/dougmar-ch",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"dougmar.ch...\" needs 535px and the box is 463px, so 72px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"Politweets...\" needs 289px and the box is 276px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"Politweets...\" needs 289px and the box is 276px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"Politweets...\" needs 497px and the box is 463px, so 34px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/politweets",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"Politweets...\" needs 497px and the box is 463px, so 34px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"Twittertale...\" needs 309px and the box is 276px, so 33px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"Twittertale...\" needs 309px and the box is 276px, so 33px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "light",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"Twittertale...\" needs 531px and the box is 463px, so 68px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/work/twittertale",
+            "viewport": "tablet",
+            "width": 820,
+            "scheme": "dark",
+            "kind": "clipped",
+            "severity": "error",
+            "detail": "<header.pos_relative.max-w_1440px.mx_auto.pt_20px > div.pos_relative.d_flex.ai_flex-end.pt_76px > h1.textStyle_4xl.sm:textStyle_5xl.ff_display.fw_bold> holds text wider than its own box: \"Twittertale...\" needs 531px and the box is 463px, so 68px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap."
+          },
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast-unresolved",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "key": "contrast-unresolved|a.pos_absolute.d_block.asp_200_/_110 > div.pos_absolute.top_8%.right_0.bottom_0 > span.lh_1.25.mt_0.22em|svg.pos_absolute.left_0.top_0.w_100% (positioned svg)",
+            "detail": "<a.pos_absolute.d_block.asp_200_/_110 > div.pos_absolute.top_8%.right_0.bottom_0 > span.lh_1.25.mt_0.22em> \"Founder, 2018\" (x3) at 13px sits over svg.pos_absolute.left_0.top_0.w_100% (positioned svg); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [],
+          "briefed": []
+        }
+      },
+      "durationMs": 50251,
+      "timestamp": "2026-12-27T12:06:29.892Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "REVISE",
+        "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 9 — react-engineer: On `/work/spaceman` at 1440, the header's \"Work About\" is set at roughly three times the home page's size, spans over half the width and runs through the brand mark, so it outranks the page title. Use the home header's 52px nav step on inner pages and keep the mark clear of both words.\n- Section 10 — react-engineer: On `/about`, the statement is set as display type (52px at 360, filling folds 1 to 4; 110px at 1440, pushing the page "
+      },
+      "durationMs": 47867,
+      "timestamp": "2026-12-27T12:07:17.760Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutCredentials.tsx",
+          "app/components/generated/AboutDiscs.tsx",
+          "app/components/generated/AboutTimeline.tsx",
+          "app/components/generated/CaseAside.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/CaseText.tsx",
+          "app/components/generated/ClientPanel.tsx",
+          "app/components/generated/HangingMobile.tsx",
+          "app/components/generated/HeroType.tsx",
+          "app/components/generated/LeafFace.tsx",
+          "app/components/generated/LeafList.tsx",
+          "app/components/generated/MissingProject.tsx",
+          "app/components/generated/MobileFigures.tsx",
+          "app/components/generated/NavWords.tsx",
+          "app/components/generated/PageHead.tsx",
+          "app/components/generated/Scores.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/SiteFoot.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 3,
+      "timestamp": "2026-12-27T12:09:12.336Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "REVISE",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 20,
+        "feedback": "**Issues:**\n- Section 9 — react-engineer: On `/work/spaceman` at 1440, the header's \"Work About\" is set at roughly three times the home page's size, spans over half the width and runs through the brand mark, so it outranks the page title. Use the home header's 52px nav step on inner pages and keep the mark clear of both words.\n- Section 10 — react-engineer: On `/about`, the statement is set as display type (52px at 360, filling folds 1 to 4; 110px at 1440, pushing the page 208px sideways), which"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 10,
+        "written": 10,
+        "deleted": 0,
+        "merged": 24
+      },
+      "durationMs": 126394,
+      "timestamp": "2026-12-27T12:09:24.155Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "mobile",
+            "width": 360,
+            "scheme": "dark",
+            "kind": "contrast-unresolved",
+            "severity": "warning",
+            "owner": "react-engineer",
+            "key": "contrast-unresolved|a.pos_absolute.d_block.asp_200_/_110 > div.pos_absolute.top_8%.right_0.bottom_0 > span.lh_1.25.mt_0.22em|svg.pos_absolute.left_0.top_0.w_100% (positioned svg)",
+            "detail": "<a.pos_absolute.d_block.asp_200_/_110 > div.pos_absolute.top_8%.right_0.bottom_0 > span.lh_1.25.mt_0.22em> \"Founder, 2018\" (x3) at 13px sits over svg.pos_absolute.left_0.top_0.w_100% (positioned svg); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [],
+          "briefed": []
+        }
+      },
+      "durationMs": 49922,
+      "timestamp": "2026-12-27T12:10:14.077Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "SHIP",
+        "feedback": "===VERDICT===\nSHIP\n===END===",
+        "channel": "sdk-vision"
+      },
+      "durationMs": 36735,
+      "timestamp": "2026-12-27T12:10:50.817Z"
+    }
+  ]
+}
