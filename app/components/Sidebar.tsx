@@ -1,67 +1,53 @@
-import { css } from '../../styled-system/css'
+import { css, cx } from '../../styled-system/css'
+import { BrandLockup } from './BrandLockup'
+import { tileHover, tiles, wordType } from './generated/Tiles'
 
-const links = [
-  { href: '/work', label: 'Work' },
-  { href: '/about', label: 'About' },
-]
+const header = css({
+  '--c': '44px',
+  width: '100%',
+  maxWidth: '1536px',
+  marginInline: 'auto',
+  paddingTop: { base: '20px', lg: '28px' },
+  paddingInline: { base: '20px', sm: '32px', lg: '48px' },
+  display: 'flex',
+  alignItems: 'center',
+  justifyContent: 'space-between',
+  gap: '12px',
+})
 
-/**
- * The top corner of every page. It keeps its own height in the flow, so routes
- * that do not know about it start below it. The umbrella and the inner page
- * panels pull themselves up underneath with a matching negative margin.
- */
+const mark = css({
+  display: 'flex',
+  alignItems: 'center',
+  justifyContent: 'center',
+  flex: 'none',
+  width: { base: '88px', sm: '72px' },
+  height: { base: '88px', sm: '72px' },
+  bg: 'surface',
+})
+
+// Nine 44px squares do not fit beside the mark at 360, so the two words stack
+// there and keep their full size. They share one line from 640 up.
+const words = css({
+  display: 'flex',
+  flexDirection: { base: 'column', sm: 'row' },
+  alignItems: 'flex-start',
+  columnGap: '28px',
+  rowGap: '0',
+})
+
 export function Sidebar() {
   return (
-    <header
-      className={css({
-        position: 'relative',
-        zIndex: 2,
-        boxSizing: 'border-box',
-        width: '100%',
-        maxWidth: '1600px',
-        marginInline: 'auto',
-        height: { base: '48px', md: '132px' },
-        paddingTop: { base: '4px', md: '0' },
-        paddingInline: { base: '16px', md: '0' },
-        display: { base: 'flex', md: 'block' },
-        justifyContent: 'flex-end',
-        pointerEvents: 'none',
-      })}
-    >
-      <nav
-        aria-label="Main"
-        className={css({
-          display: 'flex',
-          pointerEvents: 'auto',
-          position: { base: 'static', md: 'absolute' },
-          right: { md: '32px', xl: '48px' },
-          top: { md: '20px', xl: '32px' },
-          flexDirection: { base: 'row', md: 'column' },
-          alignItems: { base: 'center', md: 'flex-end' },
-          gap: { base: '20px', md: '0' },
-        })}
-      >
-        {links.map((link) => (
-          <a
-            key={link.href}
-            href={link.href}
-            className={css({
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'flex-end',
-              minHeight: { base: '44px', xl: '50px' },
-              minWidth: '44px',
-              fontFamily: 'display',
-              fontWeight: 'bold',
-              fontSize: { base: '20px', md: '28px', xl: '40px' },
-              lineHeight: '1',
-              letterSpacing: { base: '-0.02em', md: '-0.035em' },
-              _hover: { textDecoration: 'underline' },
-            })}
-          >
-            {link.label}
-          </a>
-        ))}
+    <header data-inner-shell="" className={header}>
+      <a href="/" aria-label="Doug March, home" className={mark}>
+        <BrandLockup variant="mark-only-md" mode="original" />
+      </a>
+      <nav aria-label="Main" className={words}>
+        <a href="/work" aria-label="Work" className={cx(wordType, tileHover)}>
+          {tiles('Work', 'nav')}
+        </a>
+        <a href="/about" aria-label="About" className={cx(wordType, tileHover)}>
+          {tiles('About', 'nav')}
+        </a>
       </nav>
     </header>
   )

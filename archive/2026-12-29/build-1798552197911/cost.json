@@ -1,0 +1,93 @@
+{
+  "total_usd": 3.836186,
+  "estimated": true,
+  "partial": false,
+  "retries": 2,
+  "calls": 6,
+  "byAgent": [
+    {
+      "agent": "one-designer",
+      "purpose": "first",
+      "model": "claude-opus-5-6",
+      "source": "cli",
+      "input": 20,
+      "output": 63423,
+      "cache_read": 862047,
+      "cache_write": 165006,
+      "cost_usd": 2.2659794000000004,
+      "estimated": false,
+      "ms": 529594,
+      "num_turns": 40
+    },
+    {
+      "agent": "react-engineer",
+      "purpose": "first",
+      "model": "claude-opus-5-6",
+      "source": "cli",
+      "input": 2,
+      "output": 39265,
+      "cache_read": 0,
+      "cache_write": 40250,
+      "cost_usd": 0.986558,
+      "estimated": false,
+      "ms": 333448,
+      "num_turns": 1
+    },
+    {
+      "agent": "react-engineer",
+      "purpose": "repair",
+      "model": "claude-opus-5-6",
+      "source": "cli",
+      "input": 2,
+      "output": 711,
+      "cache_read": 0,
+      "cache_write": 44909,
+      "cost_usd": 0.23877299999999999,
+      "estimated": false,
+      "ms": 5677,
+      "num_turns": 1
+    },
+    {
+      "agent": "screenshot-critic",
+      "purpose": "first",
+      "model": "claude-sonnet-5-6",
+      "source": "sdk",
+      "input": 16165,
+      "output": 7055,
+      "cache_read": 0,
+      "cache_write": 10925,
+      "cost_usd": 0.1301925,
+      "estimated": true,
+      "ms": 47941,
+      "num_turns": null
+    },
+    {
+      "agent": "react-engineer",
+      "purpose": "revision",
+      "model": "claude-opus-5-6",
+      "source": "cli",
+      "input": 2,
+      "output": 2513,
+      "cache_read": 25460,
+      "cache_write": 19844,
+      "cost_usd": 0.15458,
+      "estimated": false,
+      "ms": 22696,
+      "num_turns": 1
+    },
+    {
+      "agent": "screenshot-critic",
+      "purpose": "rejudge",
+      "model": "claude-sonnet-5-6",
+      "source": "sdk",
+      "input": 16219,
+      "output": 2548,
+      "cache_read": 10925,
+      "cache_write": 0,
+      "cost_usd": 0.060103,
+      "estimated": true,
+      "ms": 17840,
+      "num_turns": null
+    }
+  ]
+}

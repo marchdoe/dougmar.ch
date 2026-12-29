@@ -1,0 +1,604 @@
+{
+  "date": "2026-12-29",
+  "era": "header-declared",
+  "generatedAt": "2026-12-29T13:50:04.650Z",
+  "buildId": "1798552197911",
+  "attempts": 1,
+  "brief": "A full-page crossword on flat pink where Doug's name, his links, his seven projects and Monday night's two Detroit wins, 17–10 and 6–2, share letters wherever they cross.",
+  "rationale": "Detroit won twice on Monday night. The Lions won 17–10 and the Red Wings won 6–2. Two results with real numbers are the strongest thing in today's signals, and they are something you fill in. Doug's own statement starts with the word that settles the form: he works at the intersection of design and engineering. In a crossword, an intersection is one square that has to be right in both directions.\n\nThe crossings are real ones. dougmar.ch runs down from the D of Doug. At 1440, Spaceman starts on the S of Red Wings, passes through the A of About and the M of March, and finishes on the N of Lions. 15th Club starts on a 1 in the Lions score. The clue list then gives each project its proper spelling, its type and its year, which is what a clue list is for.\n\nColour does the sorting. The name is solid ink, the links are outlined, the work is white, and each team has its own colour. Pink is new to the last two weeks and it holds the blue and the red equally well. The slab serifs help too, because a serifed I and 1 fill a square that a plain sans would leave half empty.",
+  "filesChanged": [
+    "elements/preset.ts",
+    "app/components/Layout.tsx",
+    "app/components/Sidebar.tsx",
+    "app/components/generated/Tiles.tsx",
+    "app/components/generated/Word.tsx",
+    "app/components/generated/answers.tsx",
+    "app/components/generated/Scores.tsx",
+    "app/components/generated/ClueNumbers.tsx",
+    "app/components/generated/PuzzleName.tsx",
+    "app/components/generated/Puzzle.tsx",
+    "app/components/generated/HomeStatement.tsx",
+    "app/components/generated/ClueList.tsx",
+    "app/components/generated/SiteFooter.tsx",
+    "app/components/generated/PageTitle.tsx",
+    "app/components/generated/Head.tsx",
+    "app/components/generated/FactList.tsx",
+    "app/components/generated/Timeline.tsx",
+    "app/components/generated/Capabilities.tsx",
+    "app/components/generated/HolesInOne.tsx",
+    "app/components/generated/AboutBody.tsx",
+    "app/components/generated/Narrative.tsx",
+    "app/components/generated/ProjectLinks.tsx",
+    "app/components/generated/ClientGrid.tsx",
+    "app/components/generated/CaseStudy.tsx",
+    "app/routes/index.tsx",
+    "app/routes/about.tsx",
+    "app/routes/work.$slug.tsx",
+    "app/routes/og.tsx"
+  ],
+  "legacyArchetype": null,
+  "signals": {
+    "air_quality": {
+      "aqi_index": 1,
+      "uv_index": 0,
+      "air_quality_label": "Good"
+    },
+    "books": {
+      "currently_reading": []
+    },
+    "day_of_week": {
+      "day": "Tuesday",
+      "is_weekend": false,
+      "day_index": 2
+    },
+    "github": {
+      "repos": [
+        {
+          "name": "0x0funky/agent-sprite-forge/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "BitterSecurity/Decepticon/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "Thysrael/Horizon/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "thisnick/agent-wechat/stargazers",
+          "description": "",
+          "language": "Rust",
+          "stars": null
+        },
+        {
+          "name": "shinyobjectz/raea/stargazers",
+          "description": "",
+          "language": "TypeScript",
+          "stars": null
+        }
+      ]
+    },
+    "golf": {
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "status": "Final",
+      "leaders": [
+        {
+          "name": "Rico Hoey",
+          "position": "1",
+          "score": "-14"
+        },
+        {
+          "name": "Adrien Dumont de Chassart",
+          "position": "2",
+          "score": "-13"
+        },
+        {
+          "name": "Matthew Watkins",
+          "position": "3",
+          "score": "-11"
+        },
+        {
+          "name": "Thomas Ponder",
+          "position": "4",
+          "score": "-11"
+        },
+        {
+          "name": "Greyson Sigg",
+          "position": "5",
+          "score": "-11"
+        }
+      ]
+    },
+    "hacker_news": {
+      "stories": [
+        {
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "score": 216,
+          "by": "g0xA52A2A"
+        },
+        {
+          "title": "Those times the US military tried to shoot down the planet Venus",
+          "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+          "score": 95,
+          "by": "vincengomes"
+        },
+        {
+          "title": "Removing a fraud prevention test from Claude",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "score": 839,
+          "by": "matthieu_bl"
+        },
+        {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "score": 164,
+          "by": "frabjoused"
+        },
+        {
+          "title": "OpenRouter for Uncensored Models",
+          "url": "https://openuncensored.com",
+          "score": 469,
+          "by": "mmh0000"
+        }
+      ]
+    },
+    "holidays": {
+      "today": null,
+      "upcoming": [
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01",
+          "days_away": 3
+        }
+      ]
+    },
+    "lunar": {
+      "phase": "last quarter",
+      "illumination": 0.634,
+      "days_into_cycle": 20.88
+    },
+    "market": {
+      "symbol": "SPY",
+      "price": "738.5800",
+      "change": "-1.6500",
+      "change_percent": "-0.2229%",
+      "direction": "down"
+    },
+    "music": {
+      "bands": [
+        "Radiohead",
+        "My Morning Jacket",
+        "Guided by Voices"
+      ],
+      "rotation": true
+    },
+    "news": {
+      "headlines": [
+        {
+          "title": "Got sick over the holidays? Here’s what you should do - CNN",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/28/health/respiratory-virus-holidays-what-to-do-wellness"
+        },
+        {
+          "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts - AP News",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ"
+        },
+        {
+          "title": "‘Harry Potter’ Star Kit Harington Says “People Have Very Strong Feelings” About J.K. Rowling Controversy: “Requires Passion and Nuance” - The Hollywood Reporter",
+          "source": "Hollywood Reporter",
+          "url": "http://www.hollywoodreporter.com/tv/tv-news/harry-potter-kit-harington-lockhart-jk-rowling-views-bond-1236786337/"
+        },
+        {
+          "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science? - NPR",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease"
+        },
+        {
+          "title": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache - CBS News",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+        }
+      ]
+    },
+    "quote": {
+      "text": "The quality of your life is the quality of your relationships.",
+      "author": "Tony Robbins"
+    },
+    "season": {
+      "season": "winter",
+      "month": 12,
+      "day": 29,
+      "day_of_year": 363,
+      "month_name": "December"
+    },
+    "sidebar": {
+      "links": [
+        {
+          "title": "A language for nobody",
+          "url": "https://sidebar.io/out/50275",
+          "source": "sidebar.io",
+          "description": "Agents now fork Rust's compiler and build whole languages for other agents, raising the question of what happens to human language."
+        },
+        {
+          "title": "Nocamera: a MacBook that sees color through its screen",
+          "url": "https://sidebar.io/out/50276",
+          "source": "sidebar.io",
+          "description": "Hold anything against a MacBook's screen and nocamera tells you its color, read by the light sensor beside the camera. The camera stays off. Free and open source."
+        },
+        {
+          "title": "Books from the Steve Jobs archive",
+          "url": "https://sidebar.io/out/50277",
+          "source": "sidebar.io",
+          "description": "Includes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar."
+        },
+        {
+          "title": "Absorbing friction for others",
+          "url": "https://sidebar.io/out/50278",
+          "source": "sidebar.io",
+          "description": "Designers absorb friction so users don't feel it, which makes good design hard to notice, measure or reward compared to shipping code."
+        },
+        {
+          "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+          "url": "https://sidebar.io/out/50279",
+          "source": "sidebar.io",
+          "description": "How Brutalism and the Walkman shaped the look of Nothing's first AI product, a pair of earbuds, as covered by Dezeen."
+        }
+      ]
+    },
+    "sports": {
+      "teams": [
+        {
+          "name": "Detroit Lions",
+          "league": "NFL",
+          "last_game": "2026-12-29T01:15Z",
+          "result": "win",
+          "score": "17-10"
+        },
+        {
+          "name": "Detroit Red Wings",
+          "league": "NHL",
+          "last_game": "2026-12-29T00:00Z",
+          "result": "win",
+          "score": "6-2"
+        },
+        {
+          "name": "Detroit Pistons",
+          "league": "NBA",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Tigers",
+          "league": "MLB",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        }
+      ]
+    },
+    "sun": {
+      "sunrise": "07:34",
+      "sunset": "16:51",
+      "daylight_hours": 9.3
+    },
+    "weather": {
+      "location": "Aldie, Virginia",
+      "conditions": "Sunny",
+      "temp_f": 37.3,
+      "temp_c": 2.9,
+      "humidity": 80,
+      "wind_mph": 9.2,
+      "wind_dir": "WNW",
+      "feels_like_f": 30.6
+    },
+    "date": "2026-12-29"
+  },
+  "hero": {
+    "copy": "Doug March",
+    "rationale": "The Lions and the Red Wings both won Monday night, so there were two results to write in, and a crossword is where you write answers in. Doug's statement opens with \"I work at the intersection of design and engineering\", and here his name, his links, his projects and the two scores cross each other letter by letter. The recent nights drew one object or one printed sheet and put the words on it. Tonight the words make the shape themselves, on a pink ground none of the last fourteen nights used.",
+    "source": null
+  },
+  "chassis": "zilla-worksans",
+  "adBrief": {
+    "visualSpecification": "1. Color. One scheme, the same in light and dark. Page ground `bg` #FFA6BC, flat. Project tiles `surface` #FFFFFF with `text` #1B1016 letters. Name tiles are `text` #1B1016 with `surface` #FFFFFF letters, and the name is the only solid ink answer in the puzzle. Work and About tiles are `bg` #FFA6BC with `text` #1B1016 letters and an inset ink outline, 2px below 1000 and 3px from 1000. Lions tiles are `accent` #005A94 with `accentText` #FFFFFF. Red Wings tiles are `field` #C00D2C with `fieldInk` #FFFFFF. Captions, date and clue metadata are `textMuted` #4F2233. Clue rules are `border` #D9718C. The callout is `bgAlt` #FFD6E0 with `accent` links and a 3px `borderStrong` #1B1016 top rule. The footer is `text` #1B1016 with #FFFFFF type.\n\n2. Typography. Zilla Slab 700 for every tile, the role, the clue titles and the footer name. Work Sans for everything else. Tile letters are uppercase by CSS only, so the DOM keeps \"Doug March\", \"FishSticks\" and \"dougmar.ch\" in Doug's spelling. Letter size is 0.88 of the cell: 74px at 1440, about 39px at 360. The h1 uses that same size. Zilla figures need `font-variant-numeric: lining-nums` in tiles and clue titles, because the default old-style figures drop below the line in the scores. Role is 32px at 1440 and 23px at 360, line-height 1.08. Clue titles are 26px and clue metadata 15px. Statement is 18px, 500 weight, line-height 1.5 at 1440 and 1.55 at 360. Captions and date are 15px from 1000, 12px from 640 to 999, and 14px below 640. Tile numbers are Work Sans 600, 12 to 14px, from 1000 up only.\n\n3. Layout. The whole puzzle is absolutely placed on a square cell unit `--c`, with a column and row per answer and a second set for phones.\n   - Below 640: `--c` is (100vw - 8px) / 8, so 44px at 360. 8 columns by 31 rows.\n   - 640 to 999: `--c` is (min(100vw, 1536px) - 64px) / 16. 16 columns by 18 rows, with the statement and a two-column clue list below the puzzle.\n   - From 1000: `--c` is (min(100vw, 1536px) - 96px) / 16, so 84px at 1440. Tile numbers and clue references appear.\n   - From 1360: the statement moves into the open area at columns 12 to 15, rows 1 to 5. The clue list moves into the open area at columns 3 to 10, rows 12 to 15.\n   - Wide positions (column, row, counted from 0; A is across, D is down): Red Wings 0,0 A. 6–2 9,0 A. Work 3,0 D. Spaceman 7,0 D. About 7,2 A. Doug 2,5 A. March 7,5 A. dougmar.ch 2,5 D. Lions 4,7 A. 17–10 10,7 A. 15th Club 13,7 D. Politweets 5,9 A. FishSticks 6,11 A. TeeTurn 11,11 D. Twittertale 5,16 A.\n   - Phone positions: Doug 0,0 A. March 0,4 A. dougmar.ch 0,0 D. Red Wings 0,6 A. Work 3,6 D. 6–2 5,8 A. About 7,10 D. Lions 0,11 A. 17–10 0,13 A. 15th Club 3,13 D. TeeTurn 0,15 A. FishSticks 0,18 D. Twittertale 6,19 D. Politweets 4,21 D. Spaceman 0,27 A.\n   - Stacking order at a crossing: name and score tiles on top, then nav, then projects. Each answer draws all of its own tiles, so a shared square is drawn twice in the same place.\n   - The h1 is row 5 at 1440, y 461 to 543. At 360 it is two lines, rows 0 and 4, joined by the down answer dougmar.ch.\n   - The mark is alone in a white square at the top right: one cell from 1240 up, two by two cells below that.\n   - The callout slot is full width under the puzzle and above the footer, about 180px at 1440 and 280px at 360.\n\n4. Component character. Radius 0 everywhere and no shadows. Tiles are separated by a border in the ground colour, 1px below 1000 and 1.5px from 1000. Hovering a linked answer turns all its tiles `bgAlt` with ink letters. Hovering a clue underlines its title at 3px. Focus is a 3px `accent` outline, offset 3px. Each project's tile answer and its clue row link to the same page.\n\n5. Signals. The lead is the double win: Lions 17–10 and Red Wings 6–2, both Monday night. Team names and scores are answers in the grid at the same size as Doug's name, captioned \"Won Monday, NFL\" and \"Won Monday, NHL\". 15th Club starts on the second 1 of 17–10 at both layouts. The date, Tuesday 29 Dec 2026, sits at the upper left. No other signal appears.",
+    "rationale": "Detroit won twice on Monday night. The Lions won 17–10 and the Red Wings won 6–2. Two results with real numbers are the strongest thing in today's signals, and they are something you fill in. Doug's own statement starts with the word that settles the form: he works at the intersection of design and engineering. In a crossword, an intersection is one square that has to be right in both directions.\n\nThe crossings are real ones. dougmar.ch runs down from the D of Doug. At 1440, Spaceman starts on the S of Red Wings, passes through the A of About and the M of March, and finishes on the N of Lions. 15th Club starts on a 1 in the Lions score. The clue list then gives each project its proper spelling, its type and its year, which is what a clue list is for.\n\nColour does the sorting. The name is solid ink, the links are outlined, the work is white, and each team has its own colour. Pink is new to the last two weeks and it holds the blue and the red equally well. The slab serifs help too, because a serifed I and 1 fill a square that a plain sans would leave half empty.",
+    "compositionRationale": "Every answer sits on one square unit, so the page has a strict grid but an uneven outline, and the open areas between answers hold the role, the statement and the clues. The two scores sit above and below the name, and the name is the only answer in solid ink, so it still reads first at the same letter size. Phones get their own 8-column puzzle because a shrunken 16-column one would leave squares too small to read or tap."
+  },
+  "tokens": {
+    "colors": {
+      "ramps": {
+        "white": "#FFFFFF",
+        "pink": {
+          "50": "#FFF0F4",
+          "100": "#FFD6E0",
+          "200": "#FFBFCF",
+          "300": "#FFA6BC",
+          "400": "#F08AA4",
+          "500": "#D9718C",
+          "600": "#B34F6B",
+          "700": "#8A3850",
+          "800": "#63283D",
+          "900": "#4F2233"
+        },
+        "blue": {
+          "50": "#EAF4FB",
+          "100": "#CBE3F3",
+          "200": "#9CCAE7",
+          "300": "#68ACD7",
+          "400": "#3D8FC4",
+          "500": "#1473AE",
+          "600": "#005A94",
+          "700": "#004878",
+          "800": "#00365A",
+          "900": "#00243D"
+        },
+        "red": {
+          "50": "#FDECEF",
+          "100": "#FACBD2",
+          "200": "#F39AA8",
+          "300": "#EB7588",
+          "400": "#E4566E",
+          "500": "#D42A47",
+          "600": "#C00D2C",
+          "700": "#990A23",
+          "800": "#72081A",
+          "900": "#4A0511"
+        },
+        "ink": {
+          "50": "#F8F3F5",
+          "100": "#E9DFE3",
+          "200": "#CDBDC4",
+          "300": "#AB96A0",
+          "400": "#87707B",
+          "500": "#67525C",
+          "600": "#4D3B44",
+          "700": "#372830",
+          "800": "#271920",
+          "900": "#1B1016"
+        }
+      },
+      "semantic": {
+        "bg": "{colors.pink.300}",
+        "bgAlt": "{colors.pink.100}",
+        "surface": "{colors.white}",
+        "text": "{colors.ink.900}",
+        "textMuted": "{colors.pink.900}",
+        "textFaint": "{colors.pink.800}",
+        "accent": "{colors.blue.600}",
+        "accentText": "{colors.white}",
+        "accentAlt": "{colors.blue.400}",
+        "border": "{colors.pink.500}",
+        "borderStrong": "{colors.ink.900}",
+        "field": "{colors.red.600}",
+        "fieldInk": "{colors.white}",
+        "fieldInkMuted": "{colors.pink.100}",
+        "fieldBorder": "{colors.red.400}"
+      }
+    },
+    "radii": {
+      "none": "0",
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "full": "9999px"
+    }
+  },
+  "colorScheme": {
+    "primary_hue": {
+      "h": 345,
+      "s": 100,
+      "l": 83,
+      "name": "rink pink"
+    },
+    "secondary_accent": {
+      "h": 350,
+      "s": 87,
+      "l": 40,
+      "name": "Red Wings red"
+    },
+    "neutral_family": {
+      "tinted_toward": "plum",
+      "name": "plum ink"
+    },
+    "mood_word": "buoyant",
+    "color_story": "A flat pink page lets a Lions blue answer and a Red Wings red answer both read at full strength, with Doug's name in solid ink and the work in white squares."
+  },
+  "shell": {
+    "nav": null,
+    "footer": "solid ink band with the name in Zilla Slab, Ashburn, Virginia, and links to Work, About and hello@dougmar.ch",
+    "brand_lockup": "mark-only-md",
+    "brand_color_mode": "original",
+    "ground_strategy": "drench",
+    "ground_material": "none"
+  },
+  "header": {
+    "placement": "folded-into-hero",
+    "height_px": 292,
+    "mark_px": 56,
+    "wordmark_step": "none",
+    "wordmark_weight": 700,
+    "role_line": "absent",
+    "nav_step": "4xl",
+    "nav_case": "upper",
+    "nav_form": "labels",
+    "nav": "Work runs down from the W of Red Wings and About runs across from the first A of Spaceman, both as outlined tiles at the puzzle's own cell-based letter size, with the mark in a white square at the top right."
+  },
+  "verdicts": [
+    {
+      "critic": "mockup-precheck",
+      "round": 0,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1798551584620
+    },
+    {
+      "critic": "surface-gate",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "/ @1440: <div.d_flow-root > div.pos_relative.mt_12px.sm:mt_28px.lg:mt_40px > span.pos_absolute.d_none.lg:d_block.z_4> \"1\" (x7) at 13.7px: #ffffff on #ffa6bc is 1.83:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1798551999051
+    },
+    {
+      "critic": "screenshot-critic",
+      "verdict": "SHIP",
+      "feedback": "===VERDICT===\nSHIP\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1798552070847
+    },
+    {
+      "critic": "surface-gate",
+      "round": 2,
+      "verdict": "SHIP",
+      "feedback": "app/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1798552153032
+    },
+    {
+      "critic": "screenshot-critic",
+      "round": "final",
+      "verdict": "SHIP",
+      "feedback": "===VERDICT===\nSHIP\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1798552195023
+    }
+  ],
+  "composition": {
+    "columns": "irregular-twelve",
+    "axis": "horizontal",
+    "symmetry": "broken",
+    "hero_zone": "interleaved",
+    "density": "dense",
+    "rhythm": "syncopated",
+    "shell_posture": "folded-into-hero",
+    "field_ratio": "drenched",
+    "collapse": "reorder",
+    "hero_object": "statement"
+  },
+  "lane": {
+    "laneId": "one-designer",
+    "register": "open"
+  },
+  "cost": {
+    "total_usd": 3.836186,
+    "estimated": true,
+    "partial": false,
+    "calls": 6,
+    "retries": 2,
+    "byAgent": [
+      {
+        "agent": "one-designer",
+        "purpose": "first",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 20,
+        "output": 63423,
+        "cache_read": 862047,
+        "cache_write": 165006,
+        "cost_usd": 2.2659794000000004,
+        "estimated": false,
+        "ms": 529594,
+        "num_turns": 40
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "first",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 2,
+        "output": 39265,
+        "cache_read": 0,
+        "cache_write": 40250,
+        "cost_usd": 0.986558,
+        "estimated": false,
+        "ms": 333448,
+        "num_turns": 1
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "repair",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 2,
+        "output": 711,
+        "cache_read": 0,
+        "cache_write": 44909,
+        "cost_usd": 0.23877299999999999,
+        "estimated": false,
+        "ms": 5677,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "first",
+        "model": "claude-sonnet-5-6",
+        "source": "sdk",
+        "input": 16165,
+        "output": 7055,
+        "cache_read": 0,
+        "cache_write": 10925,
+        "cost_usd": 0.1301925,
+        "estimated": true,
+        "ms": 47941,
+        "num_turns": null
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 2,
+        "output": 2513,
+        "cache_read": 25460,
+        "cache_write": 19844,
+        "cost_usd": 0.15458,
+        "estimated": false,
+        "ms": 22696,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "rejudge",
+        "model": "claude-sonnet-5-6",
+        "source": "sdk",
+        "input": 16219,
+        "output": 2548,
+        "cache_read": 10925,
+        "cache_write": 0,
+        "cost_usd": 0.060103,
+        "estimated": true,
+        "ms": 17840,
+        "num_turns": null
+      }
+    ]
+  },
+  "measurables": {
+    "declared": {
+      "canvas_utilization_min": 65,
+      "hero_scale": "74px",
+      "color_coverage_min": 50
+    },
+    "declaredAt": "2026-12-29T13:49:57.910Z",
+    "measured": {
+      "canvas_utilization": 100,
+      "color_coverage": 100,
+      "hero_px": 74
+    },
+    "measuredAt": "2026-12-29T13:50:04.647Z",
+    "method": "Measured at 1440x900 on a 20px grid over the viewport at scroll position zero. canvas_utilization: % of grid cells touched by an element carrying designed content (visible text, an image/SVG/video/canvas, a background colour distinct from the page background and not transparent, or a background image such as a gradient). A background set on html or body counts as painting the page, unless it is opaque white; ::before and ::after boxes count on the same terms. color_coverage: % of grid cells whose sampled background, background-image stops or text colour is chromatic (HSL saturation > 12%, lightness 8-92%). hero_px: the largest computed font-size among first-fold elements that set visible text."
+  },
+  "surfaceGate": {
+    "ran": true,
+    "error": null,
+    "round": null
+  }
+}

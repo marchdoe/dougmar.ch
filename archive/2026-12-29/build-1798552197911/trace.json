@@ -1,0 +1,848 @@
+{
+  "date": "2026-12-29",
+  "startedAt": "2026-12-29T13:30:42.437Z",
+  "completedAt": "2026-12-29T13:50:06.202Z",
+  "steps": [
+    {
+      "name": "signals-loaded",
+      "phase": 0,
+      "input": {
+        "providersAvailable": 18
+      },
+      "output": {
+        "air_quality": {
+          "aqi_index": 1,
+          "uv_index": 0,
+          "air_quality_label": "Good"
+        },
+        "books": {
+          "currently_reading": []
+        },
+        "day_of_week": {
+          "day": "Tuesday",
+          "is_weekend": false,
+          "day_index": 2
+        },
+        "github": {
+          "repos": [
+            {
+              "name": "0x0funky/agent-sprite-forge/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "BitterSecurity/Decepticon/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "Thysrael/Horizon/stargazers",
+              "description": "",
+              "language": "Python",
+              "stars": null
+            },
+            {
+              "name": "thisnick/agent-wechat/stargazers",
+              "description": "",
+              "language": "Rust",
+              "stars": null
+            },
+            {
+              "name": "shinyobjectz/raea/stargazers",
+              "description": "",
+              "language": "TypeScript",
+              "stars": null
+            }
+          ]
+        },
+        "golf": {
+          "tournament": "PGA Tour Q-School presented by Korn Ferry",
+          "status": "Final",
+          "leaders": [
+            {
+              "name": "Rico Hoey",
+              "position": "1",
+              "score": "-14"
+            },
+            {
+              "name": "Adrien Dumont de Chassart",
+              "position": "2",
+              "score": "-13"
+            },
+            {
+              "name": "Matthew Watkins",
+              "position": "3",
+              "score": "-11"
+            },
+            {
+              "name": "Thomas Ponder",
+              "position": "4",
+              "score": "-11"
+            },
+            {
+              "name": "Greyson Sigg",
+              "position": "5",
+              "score": "-11"
+            }
+          ]
+        },
+        "hacker_news": {
+          "stories": [
+            {
+              "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+              "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+              "score": 216,
+              "by": "g0xA52A2A"
+            },
+            {
+              "title": "Those times the US military tried to shoot down the planet Venus",
+              "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+              "score": 95,
+              "by": "vincengomes"
+            },
+            {
+              "title": "Removing a fraud prevention test from Claude",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+              "score": 839,
+              "by": "matthieu_bl"
+            },
+            {
+              "title": "Anthropic removes Claude feature that silently scanned your devices",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+              "score": 164,
+              "by": "frabjoused"
+            },
+            {
+              "title": "OpenRouter for Uncensored Models",
+              "url": "https://openuncensored.com",
+              "score": 469,
+              "by": "mmh0000"
+            }
+          ]
+        },
+        "holidays": {
+          "today": null,
+          "upcoming": [
+            {
+              "name": "New Year's Day",
+              "date": "2027-01-01",
+              "days_away": 3
+            }
+          ]
+        },
+        "lunar": {
+          "phase": "last quarter",
+          "illumination": 0.634,
+          "days_into_cycle": 20.88
+        },
+        "market": {
+          "symbol": "SPY",
+          "price": "738.5800",
+          "change": "-1.6500",
+          "change_percent": "-0.2229%",
+          "direction": "down"
+        },
+        "music": {
+          "bands": [
+            "Radiohead",
+            "My Morning Jacket",
+            "Guided by Voices"
+          ],
+          "rotation": true
+        },
+        "news": {
+          "headlines": [
+            {
+              "title": "Got sick over the holidays? Here’s what you should do - CNN",
+              "source": "CNN",
+              "url": "https://www.cnn.com/2026/12/28/health/respiratory-virus-holidays-what-to-do-wellness"
+            },
+            {
+              "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts - AP News",
+              "source": "Google News",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ"
+            },
+            {
+              "title": "‘Harry Potter’ Star Kit Harington Says “People Have Very Strong Feelings” About J.K. Rowling Controversy: “Requires Passion and Nuance” - The Hollywood Reporter",
+              "source": "Hollywood Reporter",
+              "url": "http://www.hollywoodreporter.com/tv/tv-news/harry-potter-kit-harington-lockhart-jk-rowling-views-bond-1236786337/"
+            },
+            {
+              "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science? - NPR",
+              "source": "NPR",
+              "url": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease"
+            },
+            {
+              "title": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache - CBS News",
+              "source": "CBS News",
+              "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+            }
+          ]
+        },
+        "quote": {
+          "text": "The quality of your life is the quality of your relationships.",
+          "author": "Tony Robbins"
+        },
+        "season": {
+          "season": "winter",
+          "month": 12,
+          "day": 29,
+          "day_of_year": 363,
+          "month_name": "December"
+        },
+        "sidebar": {
+          "links": [
+            {
+              "title": "A language for nobody",
+              "url": "https://sidebar.io/out/50275",
+              "source": "sidebar.io",
+              "description": "Agents now fork Rust's compiler and build whole languages for other agents, raising the question of what happens to human language."
+            },
+            {
+              "title": "Nocamera: a MacBook that sees color through its screen",
+              "url": "https://sidebar.io/out/50276",
+              "source": "sidebar.io",
+              "description": "Hold anything against a MacBook's screen and nocamera tells you its color, read by the light sensor beside the camera. The camera stays off. Free and open source."
+            },
+            {
+              "title": "Books from the Steve Jobs archive",
+              "url": "https://sidebar.io/out/50277",
+              "source": "sidebar.io",
+              "description": "Includes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar."
+            },
+            {
+              "title": "Absorbing friction for others",
+              "url": "https://sidebar.io/out/50278",
+              "source": "sidebar.io",
+              "description": "Designers absorb friction so users don't feel it, which makes good design hard to notice, measure or reward compared to shipping code."
+            },
+            {
+              "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+              "url": "https://sidebar.io/out/50279",
+              "source": "sidebar.io",
+              "description": "How Brutalism and the Walkman shaped the look of Nothing's first AI product, a pair of earbuds, as covered by Dezeen."
+            }
+          ]
+        },
+        "sports": {
+          "teams": [
+            {
+              "name": "Detroit Lions",
+              "league": "NFL",
+              "last_game": "2026-12-29T01:15Z",
+              "result": "win",
+              "score": "17-10"
+            },
+            {
+              "name": "Detroit Red Wings",
+              "league": "NHL",
+              "last_game": "2026-12-29T00:00Z",
+              "result": "win",
+              "score": "6-2"
+            },
+            {
+              "name": "Detroit Pistons",
+              "league": "NBA",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            },
+            {
+              "name": "Detroit Tigers",
+              "league": "MLB",
+              "last_game": null,
+              "result": "off season",
+              "score": null
+            }
+          ]
+        },
+        "sun": {
+          "sunrise": "07:34",
+          "sunset": "16:51",
+          "daylight_hours": 9.3
+        },
+        "weather": {
+          "location": "Aldie, Virginia",
+          "conditions": "Sunny",
+          "temp_f": 37.3,
+          "temp_c": 2.9,
+          "humidity": 80,
+          "wind_mph": 9.2,
+          "wind_dir": "WNW",
+          "feels_like_f": 30.6
+        },
+        "date": "2026-12-29"
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-29T13:30:42.472Z"
+    },
+    {
+      "name": "one-designer",
+      "phase": 1,
+      "input": {
+        "revisions": 0
+      },
+      "output": {
+        "hero_copy": "Doug March",
+        "composition": {
+          "columns": "irregular-twelve",
+          "axis": "horizontal",
+          "symmetry": "broken",
+          "hero_zone": "interleaved",
+          "density": "dense",
+          "rhythm": "syncopated",
+          "shell_posture": "folded-into-hero",
+          "field_ratio": "drenched",
+          "collapse": "reorder",
+          "hero_object": "statement"
+        },
+        "chassisId": "zilla-worksans",
+        "specLength": 4028,
+        "mockupLength": 15686,
+        "problems": "- I could only render at 1440 and 360. The 640 to 1359 layouts are written and sized by calculation, but I have not seen them. Check 768 first, especially the 12px captions and the three-line role beside Spaceman.\n- On the phone puzzle, 6–2, Lions and About do not cross another answer, and the four project answers at the bottom form a separate cluster. Eight columns did not leave room to join them all.\n- The clue references (\"3 Down\") and tile numbers match the wide puzzle only, so they are hidden below 1000.\n- The white paper and archive links in the mockup's callout use placeholder paths. `<SiteCallout />` supplies the real ones.",
+        "form": {
+          "name": "a filled-in crossword",
+          "idea": "Doug's name, his links, his seven projects and last night's two scores are answers in one full-page crossword, sharing letters where they cross, with the project details as the clue list."
+        }
+      },
+      "durationMs": 542134,
+      "timestamp": "2026-12-29T13:39:44.620Z"
+    },
+    {
+      "name": "react-engineer",
+      "phase": 3,
+      "input": {
+        "tokenContext": 3122,
+        "briefLength": 6465,
+        "mockupLength": 15686
+      },
+      "output": {
+        "files": [
+          "app/components/Layout.tsx",
+          "app/components/Sidebar.tsx",
+          "app/components/generated/Tiles.tsx",
+          "app/components/generated/Word.tsx",
+          "app/components/generated/answers.tsx",
+          "app/components/generated/Scores.tsx",
+          "app/components/generated/ClueNumbers.tsx",
+          "app/components/generated/PuzzleName.tsx",
+          "app/components/generated/Puzzle.tsx",
+          "app/components/generated/HomeStatement.tsx",
+          "app/components/generated/ClueList.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/PageTitle.tsx",
+          "app/components/generated/Head.tsx",
+          "app/components/generated/FactList.tsx",
+          "app/components/generated/Timeline.tsx",
+          "app/components/generated/Capabilities.tsx",
+          "app/components/generated/HolesInOne.tsx",
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/Narrative.tsx",
+          "app/components/generated/ProjectLinks.tsx",
+          "app/components/generated/ClientGrid.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/routes/index.tsx",
+          "app/routes/about.tsx",
+          "app/routes/work.$slug.tsx",
+          "app/routes/og.tsx"
+        ],
+        "rationale": ""
+      },
+      "durationMs": 334121,
+      "timestamp": "2026-12-29T13:45:18.864Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 3,
+      "input": {
+        "after": "react-engineer"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/Capabilities.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientGrid.tsx",
+          "app/components/generated/ClueList.tsx",
+          "app/components/generated/ClueNumbers.tsx",
+          "app/components/generated/FactList.tsx",
+          "app/components/generated/Head.tsx",
+          "app/components/generated/HolesInOne.tsx",
+          "app/components/generated/HomeStatement.tsx",
+          "app/components/generated/Narrative.tsx",
+          "app/components/generated/PageTitle.tsx",
+          "app/components/generated/ProjectLinks.tsx",
+          "app/components/generated/Puzzle.tsx",
+          "app/components/generated/PuzzleName.tsx",
+          "app/components/generated/Scores.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/Tiles.tsx",
+          "app/components/generated/Timeline.tsx",
+          "app/components/generated/Word.tsx",
+          "app/components/generated/answers.tsx"
+        ],
+        "removed": [
+          "app/components/generated/AboutStatement.tsx",
+          "app/components/generated/CanopyTall.tsx",
+          "app/components/generated/CanopyWide.tsx",
+          "app/components/generated/CaseNarrative.tsx",
+          "app/components/generated/ClientBand.tsx",
+          "app/components/generated/HubMark.tsx",
+          "app/components/generated/PanelHeader.tsx",
+          "app/components/generated/ProjectPanels.tsx",
+          "app/components/generated/Readings.tsx",
+          "app/components/generated/SectionHead.tsx",
+          "app/components/generated/ShaftStatement.tsx",
+          "app/components/generated/ShaftTimeline.tsx",
+          "app/components/generated/SkillsAndSchool.tsx",
+          "app/components/generated/UmbrellaHero.tsx",
+          "app/components/generated/WeatherCorner.tsx"
+        ]
+      },
+      "durationMs": 11,
+      "timestamp": "2026-12-29T13:45:18.876Z"
+    },
+    {
+      "name": "build-validation",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "success": false,
+        "error": "1 of 4 gates failed:\n\nThe build compiled but does not pass the checks CI runs on main.\nFix every error listed below; formatting has already been corrected.\n\nType errors (tsc --noEmit), 1 total, every one listed:\napp/routes/og.tsx(2,15): error TS6133: 'cx' is declared but its value is never read."
+      },
+      "durationMs": 0,
+      "timestamp": "2026-12-29T13:45:34.099Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer repair"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/Capabilities.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientGrid.tsx",
+          "app/components/generated/ClueList.tsx",
+          "app/components/generated/ClueNumbers.tsx",
+          "app/components/generated/FactList.tsx",
+          "app/components/generated/Head.tsx",
+          "app/components/generated/HolesInOne.tsx",
+          "app/components/generated/HomeStatement.tsx",
+          "app/components/generated/Narrative.tsx",
+          "app/components/generated/PageTitle.tsx",
+          "app/components/generated/ProjectLinks.tsx",
+          "app/components/generated/Puzzle.tsx",
+          "app/components/generated/PuzzleName.tsx",
+          "app/components/generated/Scores.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/Tiles.tsx",
+          "app/components/generated/Timeline.tsx",
+          "app/components/generated/Word.tsx",
+          "app/components/generated/answers.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 4,
+      "timestamp": "2026-12-29T13:45:40.493Z"
+    },
+    {
+      "name": "repair",
+      "phase": 5,
+      "input": {
+        "attempt": 1,
+        "error": "1 of 4 gates failed:\n\nThe build compiled but does not pass the checks CI runs on main.\nFix every error listed below; formatting has already been corrected.\n\nType errors (tsc --noEmit), 1 total, every one listed:\napp/routes/og.tsx(2,15): error TS6133: 'cx' is declared but its value is never read."
+      },
+      "output": {
+        "files": 1,
+        "written": 1,
+        "deleted": 0,
+        "merged": 27,
+        "success": true
+      },
+      "durationMs": 18559,
+      "timestamp": "2026-12-29T13:45:52.658Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 1
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 1,
+        "findings": [
+          {
+            "surface": "/",
+            "viewport": "desktop",
+            "width": 1440,
+            "scheme": "dark",
+            "kind": "contrast",
+            "severity": "error",
+            "owner": "react-engineer",
+            "ratio": 1.8368436225178348,
+            "key": "contrast|div.d_flow-root > div.pos_relative.mt_12px.sm:mt_28px.lg:mt_40px > span.pos_absolute.d_none.lg:d_block.z_4|#ffffff|#ffa6bc",
+            "detail": "<div.d_flow-root > div.pos_relative.mt_12px.sm:mt_28px.lg:mt_40px > span.pos_absolute.d_none.lg:d_block.z_4> \"1\" (x7) at 13.7px: #ffffff on #ffa6bc is 1.83:1, under 3:1. Set it in a token that clears 4.5:1 on its ground, or change the ground."
+          },
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 1,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'6-2' (74px in the mockup) has no match in the build",
+              "facts": {
+                "text": "6-2",
+                "mockupPx": 74,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'17-10' (74px in the mockup) has no match in the build",
+              "facts": {
+                "text": "17-10",
+                "mockupPx": 74,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'h' moved from (1182, 927) in the mockup to (1182, 927) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'6-2' (39px in the mockup) has no match in the build",
+              "facts": {
+                "text": "6-2",
+                "mockupPx": 39,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'17-10' (39px in the mockup) has no match in the build",
+              "facts": {
+                "text": "17-10",
+                "mockupPx": 39,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'t' moved from (334, 651) in the mockup to (334, 651) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: The mockup sets '6-2' at 74px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets '17-10' at 74px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 360px: The mockup sets '6-2' at 39px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 360px: The mockup sets '17-10' at 39px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+          ]
+        }
+      },
+      "durationMs": 46367,
+      "timestamp": "2026-12-29T13:46:39.051Z"
+    },
+    {
+      "name": "screenshot-critic",
+      "phase": 4,
+      "input": {},
+      "output": {
+        "verdict": "SHIP",
+        "feedback": "===VERDICT===\nSHIP\n===END==="
+      },
+      "durationMs": 71795,
+      "timestamp": "2026-12-29T13:47:50.847Z"
+    },
+    {
+      "name": "generated-sweep",
+      "phase": 5,
+      "input": {
+        "after": "React Engineer revision"
+      },
+      "output": {
+        "kept": [
+          "app/components/generated/AboutBody.tsx",
+          "app/components/generated/Capabilities.tsx",
+          "app/components/generated/CaseStudy.tsx",
+          "app/components/generated/ClientGrid.tsx",
+          "app/components/generated/ClueList.tsx",
+          "app/components/generated/ClueNumbers.tsx",
+          "app/components/generated/FactList.tsx",
+          "app/components/generated/Head.tsx",
+          "app/components/generated/HolesInOne.tsx",
+          "app/components/generated/HomeStatement.tsx",
+          "app/components/generated/Narrative.tsx",
+          "app/components/generated/PageTitle.tsx",
+          "app/components/generated/ProjectLinks.tsx",
+          "app/components/generated/Puzzle.tsx",
+          "app/components/generated/PuzzleName.tsx",
+          "app/components/generated/Scores.tsx",
+          "app/components/generated/SiteFooter.tsx",
+          "app/components/generated/Tiles.tsx",
+          "app/components/generated/Timeline.tsx",
+          "app/components/generated/Word.tsx",
+          "app/components/generated/answers.tsx"
+        ],
+        "removed": []
+      },
+      "durationMs": 3,
+      "timestamp": "2026-12-29T13:48:14.105Z"
+    },
+    {
+      "name": "revision",
+      "phase": 4,
+      "input": {
+        "round": 1,
+        "verdict": "SHIP",
+        "responsibleAgent": "react-engineer",
+        "gateForced": true,
+        "engineerFaults": 1,
+        "feedback": "## Measured layout faults\n\nThese are measurements taken from the live render, not observations from the images below.\nThey are exact. Do not re-litigate them against the screenshots, and do not count one fault\ntwice because it appears at more than one viewport.\n\n- [error] / at 1440px (dark): <div.d_flow-root > div.pos_relative.mt_12px.sm:mt_28px.lg:mt_40px > span.pos_absolute.d_none.lg:d_block.z_4> \"1\" (x7) at 13.7px: #ffffff on #ffa6bc is 1.83:1, under 3:1. Set it in a token that clears 4.5:1 o"
+      },
+      "output": {
+        "outcome": "rebuilt",
+        "replied": 1,
+        "written": 1,
+        "deleted": 0,
+        "merged": 27
+      },
+      "durationMs": 35789,
+      "timestamp": "2026-12-29T13:48:26.637Z"
+    },
+    {
+      "name": "surface-gate",
+      "phase": 4,
+      "input": {
+        "round": 2
+      },
+      "output": {
+        "measured": 73,
+        "errorCount": 0,
+        "findings": [
+          {
+            "surface": "app/content/about.ts",
+            "line": 27,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 40,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"timeline: '2018 — Present',\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 43,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma."
+          },
+          {
+            "surface": "app/content/projects.ts",
+            "line": 45,
+            "owner": "human",
+            "kind": "copy-tell",
+            "tell": "em-dash",
+            "severity": "warning",
+            "detail": "em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma."
+          }
+        ],
+        "mockupDrift": {
+          "round": 2,
+          "findings": [
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'6-2' (74px in the mockup) has no match in the build",
+              "facts": {
+                "text": "6-2",
+                "mockupPx": 74,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'17-10' (74px in the mockup) has no match in the build",
+              "facts": {
+                "text": "17-10",
+                "mockupPx": 74,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "desktop",
+              "width": 1440,
+              "detail": "'h' moved from (1182, 927) in the mockup to (1182, 927) in the build; crossed the fold"
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'6-2' (39px in the mockup) has no match in the build",
+              "facts": {
+                "text": "6-2",
+                "mockupPx": 39,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-missing",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'17-10' (39px in the mockup) has no match in the build",
+              "facts": {
+                "text": "17-10",
+                "mockupPx": 39,
+                "hidden": false
+              }
+            },
+            {
+              "surface": "/",
+              "scheme": "light",
+              "kind": "mockup-shift",
+              "severity": "warning",
+              "route": "/",
+              "viewport": "phone",
+              "width": 360,
+              "detail": "'t' moved from (334, 651) in the mockup to (334, 651) in the build; crossed the fold"
+            }
+          ],
+          "briefed": [
+            "- / at 1440px: The mockup sets '6-2' at 74px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 1440px: The mockup sets '17-10' at 74px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 360px: The mockup sets '6-2' at 39px; the build has nothing like it at a comparable size. Render it where and how the mockup does.",
+            "- / at 360px: The mockup sets '17-10' at 39px; the build has nothing like it at a comparable size. Render it where and how the mockup does."
+          ]
+        }
+      },
+      "durationMs": 46395,
+      "timestamp": "2026-12-29T13:49:13.032Z"
+    },
+    {
+      "name": "screenshot-critic-final",
+      "phase": 4,
+      "input": {
+        "remainingFaults": 0
+      },
+      "output": {
+        "verdict": "SHIP",
+        "feedback": "===VERDICT===\nSHIP\n===END===",
+        "channel": "sdk-vision"
+      },
+      "durationMs": 41985,
+      "timestamp": "2026-12-29T13:49:55.023Z"
+    }
+  ]
+}
