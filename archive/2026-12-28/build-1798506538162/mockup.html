@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#A89FEC;--bgAlt:#BDB6F3;--text:#1C1446;--muted:#30256B;--sun:#FFD02B;--field:#1C1446;--fieldInk:#F5F3FE;--fieldMuted:#D2CDF8;--border:#6A5DC4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Hanken Grotesk',sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover .t,.nav a:hover,.foot a:hover{text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.14em}
+.hero{position:relative;z-index:1}
+.top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:4px 16px 0}
+.nav{display:flex;gap:20px}
+.nav a{display:flex;align-items:center;justify-content:flex-end;min-height:44px;min-width:44px;font-weight:800;font-size:20px;line-height:1;letter-spacing:-.02em}
+.temp{display:flex;align-items:baseline;gap:8px}
+.temp b{font-weight:800;font-size:28px;line-height:1;letter-spacing:-.03em}
+.temp span{font-weight:600;font-size:14px;line-height:1.2}
+.wind{display:none}
+.stage{position:relative;width:100%;max-width:520px;aspect-ratio:360/590;margin:0 auto}
+.canopy{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.c-wide{display:none}
+.g-sun{fill:var(--sun)}.g-ink{fill:var(--field)}
+.nibs{fill:none;stroke:var(--text);stroke-linecap:round}
+.drops{fill:var(--fieldInk)}
+.hub{position:absolute;left:46.11%;top:38.31%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--field)}
+.mark{position:absolute;height:40px;width:auto;left:11.7px;top:12px}
+.name{position:absolute;left:48%;top:77.4%;transform:translate(-50%,-50%);text-align:center;width:max-content}
+h1{font-weight:800;font-size:64px;line-height:.9;letter-spacing:-.045em}
+h1 span{display:block;position:relative;left:.1em}
+h1 span:first-child{left:-.09em}
+.role{font-weight:600;font-size:14px;line-height:1.2;margin-top:11px}
+.panels{list-style:none}
+.panels li{position:absolute;transform:translate(-50%,-50%);font-size:14px;line-height:1.2;text-align:center;width:max-content}
+.panels a{display:flex;flex-direction:column;justify-content:center;min-height:48px;min-width:48px}
+.t{font-weight:800;font-size:20px;line-height:1.1;letter-spacing:-.03em}
+.m{font-size:13px;line-height:1.2;margin-top:3px}
+.m i{font-style:normal;display:block}
+.m u{display:none;text-decoration:none}
+.row .m i,.row .m u{display:inline}
+.on-ink{color:var(--fieldInk)}.on-sun{color:var(--text)}
+.p1{left:16.6%;top:60.8%}.p2{left:17.8%;top:39.6%}.p3{left:21.8%;top:24.8%}.p4{left:45.6%;top:17%}.p5{left:73.6%;top:22%}.p6{left:80.4%;top:39.6%}.p7{left:82.2%;top:62.4%}
+.under{position:relative;z-index:0;padding:44px 16px 48px}
+.shaft{position:absolute;right:0;top:-70px;width:100px;height:calc(100% + 46px)}
+.rod{fill:none;stroke:var(--text);stroke-width:7}
+.grip{fill:none;stroke:var(--sun);stroke-width:15;stroke-linecap:round}
+.s-wide{display:none}
+.statement{position:relative;font-size:18px;line-height:1.5;font-weight:600;letter-spacing:-.005em;width:248px}
+.read{position:relative;margin-top:32px;width:248px}
+.read div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--border)}
+.read dt{color:var(--muted);font-size:14px}.read dd{font-weight:600;font-size:14px}
+.callout{position:relative;background:var(--bgAlt);padding:36px 16px;min-height:280px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.callout p{font-size:18px;line-height:1.45;font-weight:600;max-width:60ch}
+.callout div{display:flex;gap:24px}
+.callout a{display:flex;align-items:center;min-height:44px;font-weight:600;font-size:14px}
+.callout a span{border-bottom:2px solid var(--text)}
+.foot{background:var(--field);color:var(--fieldInk);padding:40px 16px 44px}
+.foot b{display:block;font-weight:800;font-size:40px;letter-spacing:-.04em;line-height:1}
+.foot p{color:var(--fieldMuted);margin-top:10px;font-size:14px}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:20px}
+.foot nav a{display:flex;align-items:center;min-height:44px;min-width:44px;font-weight:600}
+@media (min-width:700px){
+.hero{container-type:inline-size;max-width:1600px;margin:0 auto}
+.top{position:absolute;inset:0;padding:0;display:block;pointer-events:none}
+.nav{position:absolute;right:32px;top:20px;flex-direction:column;gap:0;align-items:flex-end;pointer-events:auto}
+.nav a{font-size:28px;letter-spacing:-.035em}
+.wind{display:block;position:absolute;left:32px;top:24px;font-size:14px;line-height:1.3;font-weight:600}
+.wind b{display:block;font-weight:800;font-size:24px;line-height:1;letter-spacing:-.03em;margin-bottom:4px}
+.wind svg{display:block;width:40px;height:40px;margin-top:12px}
+.temp{position:absolute;left:32px;bottom:0;display:block}
+.temp b{display:block;font-size:48px}
+.temp span{display:block;margin-top:6px}
+.stage{aspect-ratio:auto;height:700px;max-width:none}
+.c-tall{display:none}.c-wide{display:block}
+.hub{left:45.83%;top:30.12%}
+.name{left:52.2%;top:67.2%}
+h1{font-size:max(64px,8.889cqw)}
+h1 span{left:.09em}h1 span:first-child{left:-.13em}
+.role{font-size:15px}
+.t{font-size:max(20px,2.778cqw)}
+.big .t{font-size:max(22px,3.333cqw)}
+.m{font-size:max(13px,1.18cqw);margin-top:4px}
+.m i,.m u{display:inline}
+.p1{left:25.9%;top:70%}.p2{left:18.3%;top:47.8%}.p3{left:31.5%;top:26.6%}.p4{left:45%;top:18.4%}.p5{left:69.6%;top:17.2%}.p6{left:80.6%;top:33.6%}.p7{left:77.4%;top:55.6%}
+.under{padding:56px 32px 80px;display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:32px 170px;max-width:1600px;margin:0 auto}
+.s-tall{display:none}
+.shaft.s-wide{display:block;right:auto;left:0;top:-140px;width:100%;height:calc(100% + 110px)}
+.s-wide .rod{stroke-width:9}.s-wide .grip{stroke-width:24}
+.statement{width:auto;font-size:20px;line-height:1.45}
+.read{width:auto;margin:0}
+.callout{padding:36px 32px;min-height:180px;flex-direction:row;align-items:center;justify-content:space-between;gap:48px}
+.callout div{flex:none}
+.foot{padding:48px 32px;display:grid;grid-template-columns:1fr auto;align-items:end}
+.foot nav{margin:0}
+}
+@media (min-width:1100px){
+.nav{right:48px;top:32px}.nav a{font-size:40px;min-height:50px}
+.wind{left:48px;top:40px;font-size:18px}.wind b{font-size:40px;margin-bottom:6px}.wind svg{width:72px;height:72px;margin-top:18px}
+.temp{left:48px}.temp b{font-size:80px;letter-spacing:-.05em;line-height:.9}.temp span{font-size:18px;margin-top:8px}
+.stage{height:850px}
+.hub{width:88px;height:88px;margin:-44px 0 0 -44px}.mark{height:56px;left:15.6px;top:16px}
+.role{font-size:20px;margin-top:14px}
+.under{padding:72px 48px 128px;grid-template-columns:minmax(0,760px) 280px;justify-content:space-between;gap:0}
+.statement{font-size:28px;line-height:1.36;letter-spacing:-.015em}
+.read dt,.read dd{font-size:16px}.read div{padding:12px 0}
+.callout{padding:36px 48px}.callout p{font-size:22px;line-height:1.4}.callout a{font-size:16px}
+.foot{padding:56px 48px}.foot b{font-size:56px}.foot p{font-size:16px}
+}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<header class="top">
+<p class="wind"><b>17.9 mph</b>Wind from NW
+<svg viewBox="0 0 72 72" fill="none" stroke="#1C1446" stroke-width="7" aria-hidden="true"><path d="M4 4L64 64M66 26V66H26"/></svg></p>
+<p class="temp"><b>39.9°F</b><span>Light drizzle</span></p>
+<nav class="nav" aria-label="Main"><a href="/work">Work</a><a href="/about">About</a></nav>
+</header>
+<div class="stage">
+<svg class="canopy c-tall" viewBox="0 0 360 590" preserveAspectRatio="none" aria-hidden="true">
+<g class="nibs" stroke-width="5"><path d="M316 556l5 9M36 572l-4 9M6 330l-3 1M12 152l-5 -3M92 60l-3 -7M240 46l3 -7M340 148l5 -4M354 324l3 1"/></g>
+<path class="g-sun" d="M166 226Q90 390 36 572Q176 536 316 556Q250 380 166 226Z"/>
+<path class="g-ink" d="M166 226Q90 390 36 572Q26 448 6 330Q95 268 166 226Z"/>
+<path class="g-sun" d="M166 226Q95 268 6 330Q18 240 12 152Q92 176 166 226Z"/>
+<path class="g-ink" d="M166 226Q92 176 12 152Q60 112 92 60Q124 136 166 226Z"/>
+<path class="g-sun" d="M166 226Q124 136 92 60Q166 66 240 46Q208 134 166 226Z"/>
+<path class="g-ink" d="M166 226Q208 134 240 46Q282 104 340 148Q248 172 166 226Z"/>
+<path class="g-sun" d="M166 226Q248 172 340 148Q338 236 354 324Q262 262 166 226Z"/>
+<path class="g-ink" d="M166 226Q262 262 354 324Q328 440 316 556Q250 380 166 226Z"/>
+<g class="drops"><path d="M342 500c1 7 7 10 7 16a7 7 0 0 1 -14 0c0 -6 6 -9 7 -16Z"/><path d="M344 566c1 5 5 7 5 12a5 5 0 0 1 -10 0c0 -5 4 -7 5 -12Z"/></g>
+</svg>
+<svg class="canopy c-wide" viewBox="0 0 1440 850" preserveAspectRatio="none" aria-hidden="true">
+<g class="nibs" stroke-width="8"><path d="M1072 705l10 14M498 795.500l-8 15M159 645.500l-14 7M126 385l-15 -2M424.600 138l-9 -12M897 54l5 -14M1288.500 190l14 -7M1348 458l15 1"/></g>
+<path class="g-sun" d="M660 256Q530 495 498 795.500Q770 712 1072 705Q925 425 660 256Z"/>
+<path class="g-ink" d="M660 256Q530 495 498 795.500Q345 694 159 645.500Q325 415 660 256Z"/>
+<path class="g-sun" d="M660 256Q325 415 159 645.500Q168 510 126 385Q330 262 660 256Z"/>
+<path class="g-ink" d="M660 256Q330 262 126 385Q300 272 424.600 138Q530 180 660 256Z"/>
+<path class="g-sun" d="M660 256Q530 180 424.600 138Q665 122 897 54Q765 135 660 256Z"/>
+<path class="g-ink" d="M660 256Q765 135 897 54Q1080 142 1288.500 190Q1010 165 660 256Z"/>
+<path class="g-sun" d="M660 256Q1010 165 1288.500 190Q1294 328 1348 458Q1040 305 660 256Z"/>
+<path class="g-ink" d="M660 256Q1040 305 1348 458Q1190 566 1072 705Q925 425 660 256Z"/>
+<g class="drops"><path d="M1118 742c2 14 13 20 13 33a13 13 0 0 1 -26 0c0 -11 11 -17 13 -33Z"/><path d="M1386 492c2 11 10 16 10 26a10 10 0 0 1 -20 0c0 -9 8 -13 10 -26Z"/><path d="M1190 806c1 8 8 12 8 20a8 8 0 0 1 -16 0c0 -7 6 -10 8 -20Z"/><path d="M524 818c1 9 8 13 8 21a8 8 0 0 1 -16 0c0 -7 6 -11 8 -21Z"/></g>
+</svg>
+<div class="hub"><svg class="mark" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg></div>
+<div class="name"><h1><span>Doug </span><span>March</span></h1><p class="role">Product Designer &amp; Developer</p></div>
+<ul class="panels">
+<li class="p1 on-ink big"><a href="/work/spaceman"><span class="t">Spaceman</span><span class="m"><i>Founder</i><u>, </u><i>2018</i></span></a></li>
+<li class="p2 on-sun big row"><a href="/work/fishsticks"><span class="t">FishSticks</span><span class="m"><i>SaaS</i><u>, </u><i>2025</i></span></a></li>
+<li class="p3 on-ink row"><a href="/work/15th-club"><span class="t">15th Club</span><span class="m"><i>AI</i><u>, </u><i>2025</i></span></a></li>
+<li class="p4 on-sun row"><a href="/work/dougmar-ch"><span class="t">dougmar.ch</span><span class="m"><i>AI</i><u>, </u><i>2026</i></span></a></li>
+<li class="p5 on-ink row"><a href="/work/teeturn"><span class="t">TeeTurn</span><span class="m"><i>Experiment</i><u>, </u><i>2020</i></span></a></li>
+<li class="p6 on-sun big"><a href="/work/politweets"><span class="t">Politweets</span><span class="m"><i>Experiment</i><u>, </u><i>2008</i></span></a></li>
+<li class="p7 on-ink big"><a href="/work/twittertale"><span class="t">Twittertale</span><span class="m"><i>Experiment</i><u>, </u><i>2008</i></span></a></li>
+</ul>
+</div>
+</section>
+<section class="under">
+<svg class="shaft s-tall" viewBox="0 0 100 640" preserveAspectRatio="none" aria-hidden="true"><path class="rod" d="M18 0L56 520"/><path class="grip" d="M50 446L56 566a14 14 0 0 0 28 -2"/></svg>
+<svg class="shaft s-wide" viewBox="0 0 1440 560" preserveAspectRatio="none" aria-hidden="true"><path class="rod" d="M855 0L1050 454"/><path class="grip" d="M1019 382L1070 502A40 40 0 0 0 1143.500 470"/></svg>
+<p class="statement">I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</p>
+<dl class="read">
+<div><dt>Date</dt><dd>Mon 28 Dec 2026</dd></div>
+<div><dt>Place</dt><dd>Aldie, Virginia</dd></div>
+<div><dt>Feels like</dt><dd>30.7°F</dd></div>
+<div><dt>Humidity</dt><dd>92%</dd></div>
+</dl>
+</section>
+<aside class="callout"><p>It's 39.9°F and drizzling this morning, with a 17.9 mph wind out of the northwest. So my work is on a golf umbrella tipped into the wind, one panel for me and seven for the projects.</p><div><a href="/work/dougmar-ch"><span>Read the white paper</span></a><a href="/archive"><span>Archive</span></a></div></aside>
+</main>
+<footer class="foot"><div><b>Doug March</b><p>Product Designer &amp; Developer, Ashburn, Virginia</p></div><nav aria-label="Footer"><a href="/work">Work</a><a href="/about">About</a><a href="mailto:hello@dougmar.ch">hello@dougmar.ch</a></nav></footer>
+</body>
+</html>
