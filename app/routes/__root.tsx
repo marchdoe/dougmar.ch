@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-12-27'
-const PREV_DATE: string | null = '2026-12-26'
-const ARCHIVE_COUNT = 232
+const DESIGN_DATE = '2026-12-28'
+const PREV_DATE: string | null = '2026-12-27'
+const ARCHIVE_COUNT = 233
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -79,23 +79,23 @@ export const Route = createRootRoute({
       {
         property: 'og:description',
         content:
-          "A hanging mobile on a flat red wall: Doug's name stands on a beam balanced between the Pistons' 9-point win and the Red Wings' 2-goal loss, and his seven projects hang below as cut-metal leaves on balanced arms.",
+          "A tipped golf umbrella: seen from above on a lilac ground and leaning into a 17.9 mph northwest wind, with Doug's name on the front yellow panel, his seven projects on the other panels, his mark as the cap, and his statement beside the shaft and handle.",
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-27.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-28.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
       { property: 'og:type', content: 'website' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: 'Doug March' },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-27.png' },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-28.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700;900&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,600;0,800;1,400;1,600;1,800&display=swap',
       },
     ],
     scripts: [{ children: THEME_INIT_SCRIPT }],
@@ -315,7 +315,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 232 designs
+            Archive · 233 designs
           </a>
         )}
         <ScrollRestoration />

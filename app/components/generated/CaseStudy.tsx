@@ -1,37 +1,63 @@
 import { css } from '../../../styled-system/css'
 import type { projects } from '../../content/projects'
-import { CaseAside } from './CaseAside'
-import { CaseText } from './CaseText'
-import { ClientPanel } from './ClientPanel'
+import { CaseNarrative } from './CaseNarrative'
+import { ClientBand } from './ClientBand'
+import { Readings } from './Readings'
 
 type Project = (typeof projects)[number]
 
-export function CaseStudy({ project }: { project: Project }) {
-  const clients = project.clients ?? []
+function CaseFacts({ project }: { project: Project }) {
+  const rows = [
+    { label: 'Type', value: project.type },
+    { label: 'Year', value: String(project.year) },
+    { label: 'Role', value: project.role },
+    { label: 'Timeline', value: project.timeline },
+    { label: 'Status', value: project.status },
+    { label: 'Stack', value: project.stack?.join(', ') },
+  ]
   return (
-    <div
+    <aside
       className={css({
-        maxWidth: '1440px',
-        marginInline: 'auto',
-        paddingInline: { base: '20px', sm: '48px' },
-        paddingBottom: { base: '64px', lg: '96px' },
+        gridColumn: { md: '2' },
+        gridRow: { md: '1' },
+        alignSelf: 'start',
+        position: { base: 'static', md: 'sticky' },
+        top: { md: '32px' },
       })}
     >
+      <Readings rows={rows} />
+    </aside>
+  )
+}
+
+export function CaseStudy({ project }: { project: Project }) {
+  return (
+    <>
       <div
         className={css({
+          boxSizing: 'border-box',
+          width: '100%',
+          maxWidth: '1600px',
+          marginInline: 'auto',
+          paddingTop: { base: '24px', md: '40px', xl: '48px' },
+          paddingBottom: { base: '56px', md: '80px', xl: '112px' },
+          paddingInline: { base: '16px', md: '32px', xl: '48px' },
           display: 'grid',
           gridTemplateColumns: {
             base: 'minmax(0, 1fr)',
-            lg: 'minmax(0, 1fr) minmax(0, 1fr)',
-            xl: 'minmax(0, 1fr) 400px',
+            md: 'minmax(0, 1fr) 240px',
+            xl: 'minmax(0, 1fr) 280px',
           },
-          columnGap: { lg: '64px' },
+          columnGap: { md: '48px', xl: '64px' },
+          rowGap: '40px',
         })}
       >
-        <CaseAside project={project} />
-        <CaseText project={project} />
+        <CaseFacts project={project} />
+        <div className={css({ minWidth: '0', gridColumn: { md: '1' }, gridRow: { md: '1' } })}>
+          <CaseNarrative project={project} />
+        </div>
       </div>
-      {clients.length > 0 ? <ClientPanel clients={clients} /> : null}
-    </div>
+      {project.clients ? <ClientBand clients={project.clients} /> : null}
+    </>
   )
 }

@@ -1,38 +1,68 @@
 import { css } from '../../styled-system/css'
-import { BrandLockup } from './BrandLockup'
-import { NavWords } from './generated/NavWords'
 
-// The shell is folded into the hero. Pages that hang their own beam carry
-// data-hung-head, and this plain beam steps aside for them.
+const links = [
+  { href: '/work', label: 'Work' },
+  { href: '/about', label: 'About' },
+]
+
+/**
+ * The top corner of every page. It keeps its own height in the flow, so routes
+ * that do not know about it start below it. The umbrella and the inner page
+ * panels pull themselves up underneath with a matching negative margin.
+ */
 export function Sidebar() {
   return (
     <header
       className={css({
-        display: 'block',
-        maxWidth: '1440px',
+        position: 'relative',
+        zIndex: 2,
+        boxSizing: 'border-box',
+        width: '100%',
+        maxWidth: '1600px',
         marginInline: 'auto',
-        paddingInline: { base: '20px', sm: '48px' },
-        '&:has(+ main [data-hung-head])': { display: 'none' },
+        height: { base: '48px', md: '132px' },
+        paddingTop: { base: '4px', md: '0' },
+        paddingInline: { base: '16px', md: '0' },
+        display: { base: 'flex', md: 'block' },
+        justifyContent: 'flex-end',
+        pointerEvents: 'none',
       })}
     >
-      <div
+      <nav
+        aria-label="Main"
         className={css({
           display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          minHeight: '80px',
+          pointerEvents: 'auto',
+          position: { base: 'static', md: 'absolute' },
+          right: { md: '32px', xl: '48px' },
+          top: { md: '20px', xl: '32px' },
+          flexDirection: { base: 'row', md: 'column' },
+          alignItems: { base: 'center', md: 'flex-end' },
+          gap: { base: '20px', md: '0' },
         })}
       >
-        <a
-          href="/"
-          aria-label="Doug March, home"
-          className={css({ display: 'flex', alignItems: 'center', minHeight: '44px' })}
-        >
-          <BrandLockup variant="mark-only-md" mode="original" />
-        </a>
-        <NavWords className={css({ fontSize: { base: '28px', sm: '33px', xl: '52px' } })} />
-      </div>
-      <div className={css({ height: '8px', bg: 'borderStrong' })} />
+        {links.map((link) => (
+          <a
+            key={link.href}
+            href={link.href}
+            className={css({
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'flex-end',
+              minHeight: { base: '44px', xl: '50px' },
+              minWidth: '44px',
+              fontFamily: 'display',
+              fontWeight: 'bold',
+              fontSize: { base: '20px', md: '28px', xl: '40px' },
+              lineHeight: '1',
+              letterSpacing: { base: '-0.02em', md: '-0.035em' },
+              _hover: { textDecoration: 'underline' },
+            })}
+          >
+            {link.label}
+          </a>
+        ))}
+      </nav>
     </header>
   )
 }
