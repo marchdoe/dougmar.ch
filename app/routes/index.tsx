@@ -1,40 +1,44 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { css } from '../../styled-system/css'
+import { BlueLine } from '../components/generated/BlueLine'
+import { FarEnd } from '../components/generated/FarEnd'
+import { Ice } from '../components/generated/Ice'
+import { NameCircles } from '../components/generated/NameCircles'
+import { NeutralZone } from '../components/generated/NeutralZone'
+import { RoleStatement } from '../components/generated/RoleStatement'
 import { SiteCallout } from '../components/SiteCallout'
-import { ClueList } from '../components/generated/ClueList'
-import { HomeStatement } from '../components/generated/HomeStatement'
-import { Puzzle } from '../components/generated/Puzzle'
+import { projects } from '../content/projects'
 
 export const Route = createFileRoute('/')({ component: HomePage })
 
-// --c is one square: 8 to a row on phones, 16 from 640 up.
-const sheet = css({
-  '--c': {
-    base: 'calc((100vw - 8px) / 8)',
-    sm: 'calc((min(100vw, 1536px) - 64px) / 16)',
-    lg: 'calc((min(100vw, 1536px) - 96px) / 16)',
-  },
-  // Contains the puzzle's top margin so it never collapses out of the sheet.
-  display: 'flow-root',
-  '@media (min-width: 1360px)': {
-    position: 'relative',
-    width: 'calc(var(--c) * 16)',
-    marginInline: 'auto',
-    marginBottom: '64px',
-    // The statement and clue list are placed from the puzzle's own top edge.
-    display: 'block',
-  },
-})
+// Each project has a fixed spot on the ice, so they are picked by slug.
+function pick(slugs: string[]) {
+  return slugs.flatMap((slug) => projects.filter((project) => project.slug === slug))
+}
+
+const neutralSpots = pick(['fishsticks', '15th-club'])
+const farCircles = pick(['dougmar-ch', 'teeturn'])
+const farCorners = pick(['politweets', 'twittertale'])
 
 function HomePage() {
   return (
     <>
-      <div className={sheet}>
-        <Puzzle />
-        <HomeStatement />
-        <ClueList />
+      <Ice home>
+        <NameCircles />
+        <RoleStatement />
+        <BlueLine />
+        <NeutralZone spots={neutralSpots} />
+        <BlueLine />
+        <FarEnd circles={farCircles} corners={farCorners} />
+      </Ice>
+      <div
+        className={css({
+          marginTop: { base: '24px', xl: '32px' },
+          marginInline: { base: '-12px', xl: '-22px' },
+        })}
+      >
+        <SiteCallout />
       </div>
-      <SiteCallout />
     </>
   )
 }

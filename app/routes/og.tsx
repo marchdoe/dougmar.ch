@@ -1,69 +1,103 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { css } from '../../styled-system/css'
 import { BrandLockup } from '../components/BrandLockup'
-import { tiles, wordType } from '../components/generated/Tiles'
-import { identity } from '../content/about'
+import { RingMarks, ringClass } from '../components/generated/Ring'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
 
 const cover = css({
   position: 'fixed',
   inset: '0',
-  zIndex: 9999,
-  display: 'grid',
-  placeItems: 'center',
+  zIndex: '9999',
   bg: 'bg',
+  display: 'flex',
+  alignItems: 'center',
+  justifyContent: 'center',
 })
 
-// Six 176px squares across, 72px in from either side.
 const card = css({
-  '--c': '176px',
   position: 'relative',
-  flex: 'none',
+  flexShrink: '0',
   width: '1200px',
   height: '630px',
   bg: 'bg',
   color: 'text',
 })
 
-const name = css({ position: 'absolute', left: '72px', top: '72px', margin: '0' })
-
-const mark = css({
+const goalLine = css({
   position: 'absolute',
-  left: '952px',
-  top: '72px',
-  width: '176px',
-  height: '176px',
-  display: 'flex',
-  alignItems: 'center',
-  justifyContent: 'center',
-  bg: 'surface',
+  left: '0',
+  right: '0',
+  top: '28px',
+  height: '8px',
+  bg: 'accent',
 })
 
-const role = css({
+const crease = css({
+  boxSizing: 'border-box',
   position: 'absolute',
-  left: '72px',
-  top: '478px',
-  margin: '0',
+  left: '482px',
+  top: '36px',
+  width: '236px',
+  height: '120px',
+  paddingTop: '22px',
+  display: 'flex',
+  justifyContent: 'center',
+  alignItems: 'flex-start',
+  bg: 'surface',
+  borderStyle: 'solid',
+  borderColor: 'accent',
+  borderTopWidth: '0px',
+  borderLeftWidth: '8px',
+  borderRightWidth: '8px',
+  borderBottomWidth: '8px',
+  borderBottomLeftRadius: '118px',
+  borderBottomRightRadius: '118px',
+})
+
+const phrase = css({
+  '--ring': '420px',
+  '--ey': '86px',
+  position: 'absolute',
+  left: '60px',
+  right: '60px',
+  top: '124px',
+  marginTop: '0px',
+  marginBottom: '0px',
+  display: 'flex',
+  justifyContent: 'space-between',
   fontFamily: 'display',
-  fontWeight: 'bold',
-  fontSize: '48px',
-  lineHeight: '1.1',
-  whiteSpace: 'nowrap',
+  fontWeight: 'normal',
+  fontSize: '132px',
+  lineHeight: '1',
+})
+
+const blueLine = css({
+  position: 'absolute',
+  left: '0',
+  right: '0',
+  bottom: '0',
+  height: '40px',
+  bg: 'borderStrong',
 })
 
 function OgCard() {
   return (
     <div className={cover}>
       <div className={card}>
-        <h1 className={name}>
-          <span className={wordType}>{tiles('Doug', 'name')}</span>{' '}
-          <span className={wordType}>{tiles('March', 'name')}</span>
-        </h1>
-        <div className={mark}>
+        <div aria-hidden="true" className={goalLine} />
+        <div className={crease}>
           <BrandLockup variant="mark-only-md" mode="original" />
         </div>
-        <p className={role}>{identity.role}</p>
+        <h1 className={phrase}>
+          <span className={ringClass}>
+            <RingMarks>Doug</RingMarks>
+          </span>{' '}
+          <span className={ringClass}>
+            <RingMarks>March</RingMarks>
+          </span>
+        </h1>
+        <div aria-hidden="true" className={blueLine} />
       </div>
     </div>
   )

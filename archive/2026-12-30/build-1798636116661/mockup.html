@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March, Product Designer &amp; Developer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --bg:#F5FAFC; --bgAlt:#DCEBF2; --surface:#E4F2F9; --text:#0F1B2B; --muted:#3A4B60; --faint:#50627A;
+  --accent:#C4122F; --accentDeep:#8F0C22; --accentText:#FFFFFF; --blue:#123F9E; --kick:#F4C430; --outInk:#F5FAFC; --outMuted:#B4C6D3;
+  --r:84px; --line:8px; --goal:84px; --ring:246px; --pad:20px;
+  --hero:clamp(81px, calc(54.7px + 7.31vw), 160px);
+  --t4:clamp(56px, calc(32px + 4.7vw), 100px);
+  --t3:clamp(34px, calc(19px + 4.17vw), 79px);
+  --t2:clamp(32px, calc(24px + 2.2vw), 56px);
+  --t1:clamp(24px, calc(21px + .8vw), 32px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--text);color:var(--text);font-family:"Inter Tight",sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.d{font-family:"Anton",sans-serif;font-weight:400;line-height:1.08}
+.meta{font-size:14px;font-weight:600;color:var(--muted);line-height:1.35}
+/* the sheet of ice, its yellow kick plate and its white boards */
+.rink{max-width:1440px;margin:0 auto;padding:12px 8px}
+.ice{position:relative;background:var(--bg);border:4px solid var(--kick);border-radius:var(--r);box-shadow:0 0 0 5px #FFFFFF}
+/* behind the net */
+.end{position:relative;height:var(--goal);display:flex;justify-content:space-between;align-items:center;padding:0 24px}
+.end::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:6px;background:var(--accent)}
+.end>a{display:flex;align-items:center;min-height:48px;min-width:64px;font-size:var(--t1)}
+.end>a:last-of-type{justify-content:flex-end}
+a.d:hover{color:var(--accent)}
+.net{position:absolute;left:50%;bottom:0;width:128px;transform:translateX(-50%);display:block;z-index:1}
+.crease{position:absolute;left:50%;top:var(--goal);width:136px;height:76px;transform:translateX(-50%);background:var(--surface);border:5px solid var(--accent);border-top:0;border-radius:0 0 68px 68px;display:flex;justify-content:center;padding-top:7px}
+.mark{height:56px;width:auto;display:block}
+/* face-off circles */
+.ring{position:relative;flex-shrink:0;width:var(--ring);height:var(--ring);border:var(--line) solid var(--accent);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.ring::before,.ring::after{content:"";position:absolute;top:50%;width:13px;height:26px;margin-top:-13px;border:solid var(--accent);border-width:5px 0}
+.ring::before{left:calc(-12px - var(--line))} .ring::after{right:calc(-12px - var(--line))}
+.ell{position:absolute;width:26px;height:18px;border:0 solid var(--accent)}
+.ell.a{right:calc(50% + 14px);bottom:calc(50% + var(--ey));border-width:0 4px 4px 0}
+.ell.b{left:calc(50% + 14px);bottom:calc(50% + var(--ey));border-width:0 0 4px 4px}
+.ell.c{right:calc(50% + 14px);top:calc(50% + var(--ey));border-width:4px 4px 0 0}
+.ell.e{left:calc(50% + 14px);top:calc(50% + var(--ey));border-width:4px 0 0 4px}
+h1{font-family:"Anton",sans-serif;font-weight:400;font-size:var(--hero);line-height:1;display:flex;flex-direction:column;height:476px;margin-bottom:82px;padding:82px 14px 0;--ey:56px}
+h1 .ring:nth-of-type(2){align-self:flex-end;margin-top:-16px}
+.ring b{font-weight:400;display:block}
+.slot{position:absolute;right:10px;top:calc(var(--goal) + 74px);text-align:right;width:74px}
+.slot .n{font-size:48px;line-height:1.1;color:var(--accent);white-space:nowrap}
+.slot strong{color:var(--text);font-weight:700;display:block;white-space:nowrap}
+.words{padding:40px var(--pad) 48px;display:grid;gap:16px}
+.role{font-size:var(--t2);line-height:1.12}
+.words p{font-size:18px;line-height:1.55;max-width:62ch}
+.blue{height:18px;background:var(--blue)}
+/* neutral zone */
+.neutral{position:relative;padding:28px 0 32px}
+.spot{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.spot::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--accent);margin-bottom:2px}
+.day{font-size:20px;color:var(--muted)}
+.pair{display:grid;grid-template-columns:1fr 1fr;padding:0 10px}
+.centre{position:relative;display:flex;justify-content:center;margin:26px 0 32px}
+.centre::before{content:"";position:absolute;left:0;right:0;top:50%;height:18px;margin-top:-9px;background:var(--accent)}
+.disc{position:relative;width:290px;height:290px;border-radius:50%;background:var(--accent);color:var(--accentText);border:9px solid var(--bg);box-shadow:0 0 0 9px var(--blue);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.disc .d{font-size:var(--t4)}
+.disc .meta{color:var(--accentText);font-size:16px}
+.proj{font-size:var(--t3);white-space:nowrap}
+a:hover .proj{color:var(--accent)}
+a.disc:hover{background:var(--accentDeep)}
+/* far end */
+.far{position:relative;padding-top:36px}
+.far .rings{display:flex;flex-direction:column;padding:0 14px;--ring:222px;--ey:54px}
+.far li:nth-child(2){align-self:flex-end;margin-top:-22px}
+.far .ring{gap:2px}
+.slot2{position:absolute;right:14px;top:48px;width:92px;text-align:right}
+.slot2 .n{font-size:48px;line-height:1.1;color:var(--accent)}
+.low{position:relative;left:50%;width:136px;height:70px;margin-top:16px;transform:translateX(-50%);background:var(--surface);border:5px solid var(--accent);border-bottom:0;border-radius:68px 68px 0 0}
+.last{position:relative;padding:88px 22px 32px;display:grid;grid-template-columns:1fr 1fr}
+.last::before{content:"";position:absolute;left:0;right:0;top:-3px;height:6px;background:var(--accent)}
+.last .net{bottom:auto;top:0;transform:translateX(-50%) scaleY(-1)}
+.last a{display:block;min-height:48px;text-align:center}
+.last .proj{font-size:28px;display:block}
+.last .meta{display:block;margin-top:4px}
+/* callout band and footer */
+.callout{background:var(--bgAlt);color:var(--text);min-height:280px;padding:36px 28px;display:grid;gap:20px;align-content:center;margin-top:12px}
+.callout p{font-size:18px;line-height:1.5;max-width:62ch}
+.callout div{display:flex;flex-wrap:wrap;gap:4px 28px}
+.callout a{min-height:44px;display:inline-flex;align-items:center;font-weight:600;font-size:16px;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:6px}
+.callout a+a{color:var(--muted);text-decoration-color:var(--faint)}
+footer{color:var(--outInk);padding:28px 28px 36px;display:flex;flex-direction:column;gap:12px}
+footer .meta{color:var(--outMuted)}
+footer nav{display:flex;flex-wrap:wrap;gap:0 28px}
+footer nav a{min-height:44px;min-width:44px;display:inline-flex;align-items:center;font-weight:600}
+@media (min-width:600px){
+  :root{--ring:min(56vw,520px);--line:14px;--r:160px;--pad:56px}
+  h1{height:auto;margin-bottom:0;padding:120px 40px 0;--ey:82px}
+  h1 .ring:nth-of-type(2){margin-top:-9vw}
+  .slot{right:56px;width:190px;top:calc(var(--goal) + 110px)}
+  .slot .n,.slot2 .n{font-size:88px}
+  .end{padding:0 104px}
+  .end::after{left:18px;right:18px}
+  .far .rings{flex-direction:row;justify-content:space-between;--ring:min(42vw,460px);padding:0 24px;--ey:64px}
+  .far li:nth-child(2){margin-top:0;align-self:auto}
+  .slot2{position:static;margin:20px auto 0;text-align:center;width:auto}
+  .day{font-size:28px}
+  .disc{width:420px;height:420px}
+  .last{padding:104px 60px 48px}
+  .last .proj{font-size:48px}
+}
+@media (min-width:1200px){
+  :root{--r:300px;--goal:150px;--line:18px;--ring:clamp(427px, 35.6vw, 512px);--pad:clamp(72px,6.25vw,90px)}
+  .rink{padding:16px}
+  .ice{border-width:6px;box-shadow:0 0 0 8px #FFFFFF}
+  .end{padding:26px 200px 0}
+  .end>a{font-size:48px}
+  .end::after{left:40px;right:40px;height:8px;bottom:-4px}
+  .net{width:236px}
+  .crease{width:268px;height:124px;border-width:8px;border-top:0;border-radius:0 0 130px 130px;padding-top:22px}
+  h1{flex-direction:row;justify-content:space-between;padding:44px clamp(52px,4.7vw,68px) 0;--ey:104px}
+  h1 .ring:nth-of-type(2){margin-top:0;align-self:auto}
+  .ring::before,.ring::after{width:26px;height:52px;margin-top:-26px;border-width:9px 0}
+  .ring::before{left:calc(-25px - var(--line))} .ring::after{right:calc(-25px - var(--line))}
+  .ell{width:56px;height:34px}
+  .ell.a{right:calc(50% + 22px);border-width:0 8px 8px 0}
+  .ell.b{left:calc(50% + 22px);border-width:0 0 8px 8px}
+  .ell.c{right:calc(50% + 22px);border-width:8px 8px 0 0}
+  .ell.e{left:calc(50% + 22px);border-width:8px 0 0 8px}
+  .slot{left:50%;right:auto;transform:translateX(-50%);text-align:center;width:180px;top:calc(var(--goal) + 160px)}
+  .slot .n{font-size:clamp(96px,8.4vw,120px)}
+  .words{grid-template-columns:5fr 7fr;gap:40px;padding-top:56px;padding-bottom:84px}
+  .words p{font-size:22px;line-height:1.5}
+  .day{font-size:32px}
+  .blue{height:40px}
+  .neutral{height:760px;padding:0}
+  .pair{position:absolute;left:0;right:0;z-index:1;pointer-events:none;padding:0 2.2vw;justify-content:space-between;grid-template-columns:34% 34%}
+  .pair a{pointer-events:auto}
+  .pair.top{top:48px}
+  .pair.bot{bottom:56px}
+  .spot::before{width:44px;height:44px;margin-bottom:6px}
+  .centre{position:absolute;inset:0;margin:0;align-items:center}
+  .centre::before{height:40px;margin-top:-20px}
+  .disc{width:clamp(444px,37vw,530px);height:clamp(444px,37vw,530px);border-width:16px;box-shadow:0 0 0 18px var(--blue)}
+  .meta{font-size:16px}
+  .disc .meta{font-size:18px}
+  .far{padding-top:64px}
+  .far .rings{--ring:clamp(427px, 35.6vw, 512px);padding:0 clamp(52px,4.7vw,68px);--ey:84px}
+  .far .ring{gap:8px}
+  .slot2{position:absolute;left:50%;right:auto;top:190px;transform:translateX(-50%);margin:0;width:180px}
+  .slot2 .n{font-size:clamp(96px,8.4vw,120px)}
+  .low{width:268px;border-width:8px;border-bottom:0;height:124px;border-radius:130px 130px 0 0;margin-top:-90px}
+  .last{padding:34px clamp(80px,9vw,130px) 64px;gap:260px}
+  .last::before{left:18px;right:18px;height:8px;top:-4px}
+  .last .proj{font-size:clamp(56px,5vw,72px)}
+  .callout{min-height:180px;grid-template-columns:1fr auto;gap:80px;align-items:center;padding:36px max(106px, calc(50vw - 614px));margin-top:16px}
+  .callout p{font-size:20px}
+  .callout div{flex-direction:column}
+  footer{flex-direction:row;justify-content:space-between;align-items:center;padding:28px max(106px, calc(50vw - 614px))}
+}
+</style></head><body>
+<main class="rink"><div class="ice">
+  <header>
+    <nav class="end" aria-label="Main"><a class="d" href="/work">Work</a>
+      <svg class="net" viewBox="0 0 220 104" role="img" aria-label="Five pucks in the Red Wings net"><path d="M10 110 V52 Q10 6 58 6 H162 Q210 6 210 52 V110" fill="#DCEBF2" stroke="#C4122F" stroke-width="10"/><g fill="#0F1B2B"><circle cx="46" cy="68" r="14"/><circle cx="82" cy="38" r="14"/><circle cx="111" cy="74" r="14"/><circle cx="146" cy="44" r="14"/><circle cx="176" cy="74" r="14"/></g></svg>
+      <a class="d" href="/about">About</a></nav>
+    <div class="crease"><a href="/" aria-label="Doug March, home"><svg class="mark" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg></a></div>
+  </header>
+  <h1><span class="ring"><i class="ell a"></i><i class="ell b"></i><i class="ell c"></i><i class="ell e"></i><b>Doug</b></span> <span class="ring"><i class="ell a"></i><i class="ell b"></i><i class="ell c"></i><i class="ell e"></i><b>March</b></span></h1>
+  <div class="slot"><div class="d n">4–5</div><div class="meta"><strong>Red Wings</strong>29 Dec, lost by 1</div></div>
+  <section class="words"><h2 class="d role">Product Designer &amp;&nbsp;Developer</h2>
+  <p>I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</p></section>
+  <div class="blue"></div>
+  <section class="neutral" aria-label="Work">
+    <div class="pair top"><div class="spot day d">Wed 30 Dec 2026</div><div class="spot day d">35.5°F, clear</div></div>
+    <div class="centre"><a class="disc" href="/work/spaceman"><span class="d">Spaceman</span><span class="meta">Founder, 2018</span></a></div>
+    <ul class="pair bot">
+      <li><a class="spot" href="/work/fishsticks"><span class="d proj">FishSticks</span><span class="meta">SaaS, 2025</span></a></li>
+      <li><a class="spot" href="/work/15th-club"><span class="d proj">15th Club</span><span class="meta">AI, 2025</span></a></li>
+    </ul>
+  </section>
+  <div class="blue"></div>
+  <section class="far" aria-label="More work">
+    <ul class="rings">
+      <li><a class="ring" href="/work/dougmar-ch"><i class="ell a"></i><i class="ell b"></i><i class="ell c"></i><i class="ell e"></i><span class="d proj">dougmar.ch</span><span class="meta">AI, 2026</span></a></li>
+      <li><a class="ring" href="/work/teeturn"><i class="ell a"></i><i class="ell b"></i><i class="ell c"></i><i class="ell e"></i><span class="d proj">TeeTurn</span><span class="meta">Experiment, 2020</span></a></li>
+    </ul>
+    <div class="slot2"><div class="d n">4</div><div class="meta">Red Wings goals</div></div>
+    <div class="low"></div>
+    <div class="last">
+      <svg class="net" viewBox="0 0 220 104" role="img" aria-label="Four pucks in the other net"><path d="M10 110 V52 Q10 6 58 6 H162 Q210 6 210 52 V110" fill="#DCEBF2" stroke="#C4122F" stroke-width="10"/><g fill="#0F1B2B"><circle cx="48" cy="46" r="14"/><circle cx="90" cy="72" r="14"/><circle cx="130" cy="40" r="14"/><circle cx="172" cy="66" r="14"/></g></svg>
+      <a href="/work/politweets"><span class="d proj">Politweets</span><span class="meta">Experiment, 2008</span></a>
+      <a href="/work/twittertale"><span class="d proj">Twittertale</span><span class="meta">Experiment, 2008</span></a>
+    </div>
+  </section>
+</div></main>
+<aside class="callout"><p>The Red Wings lost 4–5 last night. So this morning my work is painted on the ice, with five pucks in the net at the top, four in the net at the bottom, and my logo in goal.</p>
+<div><a href="/white-paper">Read the white paper</a><a href="/archive">Archive</a></div></aside>
+<footer><div class="meta">Doug March, Ashburn, Virginia</div><nav aria-label="Footer"><a href="/work">Work</a><a href="/about">About</a><a href="mailto:hello@dougmar.ch">hello@dougmar.ch</a></nav></footer>
+</body></html>
