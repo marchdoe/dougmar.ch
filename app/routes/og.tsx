@@ -1,18 +1,17 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { css } from '../../styled-system/css'
 import { BrandLockup } from '../components/BrandLockup'
-import { RingMarks, ringClass } from '../components/generated/Ring'
 
 export const Route = createFileRoute('/og')({ component: OgCard })
 
 const cover = css({
   position: 'fixed',
-  inset: '0',
-  zIndex: '9999',
-  bg: 'bg',
+  inset: '0px',
+  zIndex: 9999,
   display: 'flex',
   alignItems: 'center',
   justifyContent: 'center',
+  bg: 'bg',
 })
 
 const card = css({
@@ -21,83 +20,57 @@ const card = css({
   width: '1200px',
   height: '630px',
   bg: 'bg',
-  color: 'text',
 })
 
-const goalLine = css({
+const winningBar = css({
   position: 'absolute',
-  left: '0',
-  right: '0',
-  top: '28px',
-  height: '8px',
+  left: '0px',
+  top: '72px',
+  bottom: '0px',
+  width: '740px',
   bg: 'accent',
+  color: 'accentText',
 })
 
-const crease = css({
-  boxSizing: 'border-box',
+const losingBar = css({
   position: 'absolute',
-  left: '482px',
-  top: '36px',
-  width: '236px',
-  height: '120px',
-  paddingTop: '22px',
-  display: 'flex',
-  justifyContent: 'center',
-  alignItems: 'flex-start',
-  bg: 'surface',
-  borderStyle: 'solid',
-  borderColor: 'accent',
-  borderTopWidth: '0px',
-  borderLeftWidth: '8px',
-  borderRightWidth: '8px',
-  borderBottomWidth: '8px',
-  borderBottomLeftRadius: '118px',
-  borderBottomRightRadius: '118px',
+  left: '740px',
+  right: '0px',
+  top: '400px',
+  bottom: '0px',
+  bg: 'field',
 })
 
+// Zero margin: the browser's own h1 margin lifts the name into the mark.
 const phrase = css({
-  '--ring': '420px',
-  '--ey': '86px',
   position: 'absolute',
-  left: '60px',
-  right: '60px',
-  top: '124px',
-  marginTop: '0px',
-  marginBottom: '0px',
-  display: 'flex',
-  justifyContent: 'space-between',
+  margin: '0px',
+  left: '56px',
+  bottom: '48px',
   fontFamily: 'display',
-  fontWeight: 'normal',
-  fontSize: '132px',
+  fontWeight: 'bold',
+  fontSize: '184px',
   lineHeight: '1',
+  letterSpacing: '-0.035em',
+  whiteSpace: 'nowrap',
+  color: 'accentText',
 })
 
-const blueLine = css({
-  position: 'absolute',
-  left: '0',
-  right: '0',
-  bottom: '0',
-  height: '40px',
-  bg: 'borderStrong',
-})
+const line = css({ display: 'block' })
 
 function OgCard() {
   return (
     <div className={cover}>
       <div className={card}>
-        <div aria-hidden="true" className={goalLine} />
-        <div className={crease}>
-          <BrandLockup variant="mark-only-md" mode="original" />
+        <div className={winningBar}>
+          <div className={css({ position: 'absolute', left: '64px', top: '44px' })}>
+            <BrandLockup variant="mark-only-md" mode="original" />
+          </div>
+          <h1 className={phrase}>
+            <span className={line}>Doug</span> <span className={line}>March</span>
+          </h1>
         </div>
-        <h1 className={phrase}>
-          <span className={ringClass}>
-            <RingMarks>Doug</RingMarks>
-          </span>{' '}
-          <span className={ringClass}>
-            <RingMarks>March</RingMarks>
-          </span>
-        </h1>
-        <div aria-hidden="true" className={blueLine} />
+        <div className={losingBar} />
       </div>
     </div>
   )

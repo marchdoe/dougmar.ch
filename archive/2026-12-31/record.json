@@ -1,0 +1,577 @@
+{
+  "date": "2026-12-31",
+  "era": "header-declared",
+  "generatedAt": "2026-12-31T13:25:17.046Z",
+  "buildId": "1798723510590",
+  "attempts": 1,
+  "brief": "A two-bar chart of the Pistons' 115–97 win in cobalt and ink on acid lime, with Doug's name on the winning bar and his seven projects hung at their years in the 18-point gap.",
+  "rationale": "It is the last day of the year and the Pistons won 115–97 last night. The margin is 18. Doug's work list runs from 2008 to 2026, which is also 18. That match decided the page. I drew the score as two bars, and the space between their tops became the timeline, one point to a year. The 2008 projects sit on the opponent's bar at 97, and dougmar.ch hangs from the top line at 115.\n\nThe words fit the chart without being changed. The statement is about closing the gap between what gets designed and what gets built, and it sits in the gap, in the empty years between Spaceman and Politweets. Doug's name stands on the winning bar with its baseline on the 97 line. At 1440 the name, role, statement, links and all seven projects are visible in the first fold.\n\nThe colour is lime, cobalt and ink. None of the last fourteen nights used a lime ground, and it is loud enough for a win on a sunny 31.7°F morning. Bitter is a sturdy slab with good numerals, so the score and the project titles share one voice, and it keeps the capitals in FishSticks and the lower case in dougmar.ch.",
+  "filesChanged": [
+    "elements/preset.ts",
+    "app/components/Layout.tsx",
+    "app/components/Sidebar.tsx",
+    "app/components/generated/AxisCut.tsx",
+    "app/components/generated/BarFigure.tsx",
+    "app/components/generated/HomeChart.tsx",
+    "app/components/generated/ChartBars.tsx",
+    "app/components/generated/BarLabel.tsx",
+    "app/components/generated/ChartScale.tsx",
+    "app/components/generated/ProjectHangers.tsx",
+    "app/components/generated/ChartGap.tsx",
+    "app/components/generated/BarPage.tsx",
+    "app/components/generated/BarTitle.tsx",
+    "app/components/generated/HangingSection.tsx",
+    "app/components/generated/InkBand.tsx",
+    "app/components/generated/AboutName.tsx",
+    "app/components/generated/AboutTimeline.tsx",
+    "app/components/generated/AboutSkills.tsx",
+    "app/components/generated/AboutPersonal.tsx",
+    "app/components/generated/CaseMeta.tsx",
+    "app/components/generated/CaseStudy.tsx",
+    "app/components/generated/CaseLinks.tsx",
+    "app/components/generated/OtherProjects.tsx",
+    "app/components/generated/ClientBand.tsx",
+    "app/components/generated/NextProject.tsx",
+    "app/components/generated/MissingProject.tsx",
+    "app/routes/index.tsx",
+    "app/routes/about.tsx",
+    "app/routes/work.$slug.tsx",
+    "app/routes/og.tsx"
+  ],
+  "legacyArchetype": null,
+  "signals": {
+    "air_quality": {
+      "aqi_index": 1,
+      "uv_index": 0,
+      "air_quality_label": "Good"
+    },
+    "books": {
+      "currently_reading": []
+    },
+    "day_of_week": {
+      "day": "Thursday",
+      "is_weekend": false,
+      "day_index": 4
+    },
+    "github": {
+      "repos": [
+        {
+          "name": "0x0funky/agent-sprite-forge/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "sponsors/mattpocock",
+          "description": "",
+          "language": "Shell",
+          "stars": null
+        },
+        {
+          "name": "KeygraphHQ/shannon/stargazers",
+          "description": "",
+          "language": "TypeScript",
+          "stars": null
+        },
+        {
+          "name": "opendatalab/MinerU/stargazers",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        },
+        {
+          "name": "sponsors/soxoj",
+          "description": "",
+          "language": "Python",
+          "stars": null
+        }
+      ]
+    },
+    "golf": {
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "status": "Final",
+      "leaders": [
+        {
+          "name": "Rico Hoey",
+          "position": "1",
+          "score": "-14"
+        },
+        {
+          "name": "Adrien Dumont de Chassart",
+          "position": "2",
+          "score": "-13"
+        },
+        {
+          "name": "Matthew Watkins",
+          "position": "3",
+          "score": "-11"
+        },
+        {
+          "name": "Thomas Ponder",
+          "position": "4",
+          "score": "-11"
+        },
+        {
+          "name": "Greyson Sigg",
+          "position": "5",
+          "score": "-11"
+        }
+      ]
+    },
+    "hacker_news": {
+      "stories": [
+        {
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "score": 560,
+          "by": "jacquesm"
+        },
+        {
+          "title": "Tell HN: Happy New Year",
+          "score": 217,
+          "by": "pranshuchittora"
+        },
+        {
+          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+          "score": 102,
+          "by": "_ZeD_"
+        },
+        {
+          "title": "Performance Prompts",
+          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+          "score": 14,
+          "by": "mfrw"
+        },
+        {
+          "title": "Cryptographic Algorithm Transitions",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions",
+          "score": 627,
+          "by": "jacobedawson"
+        }
+      ]
+    },
+    "holidays": {
+      "today": null,
+      "upcoming": [
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01",
+          "days_away": 1
+        }
+      ]
+    },
+    "lunar": {
+      "phase": "last quarter",
+      "illumination": 0.425,
+      "days_into_cycle": 22.86
+    },
+    "market": {
+      "symbol": "SPY",
+      "price": "729.6100",
+      "change": "-6.6600",
+      "change_percent": "-0.9046%",
+      "direction": "down"
+    },
+    "music": {
+      "bands": [
+        "My Morning Jacket",
+        "Tobin Sprout"
+      ],
+      "rotation": true
+    },
+    "news": {
+      "headlines": [
+        {
+          "title": "Gucci faces backlash after executives say customers were ‘ripped off’ and milked 'like cows' - ABC News - Breaking News, Latest News and Videos",
+          "source": "Abcnews.com",
+          "url": "https://abcnews.com/Business/wireStory/gucci-faces-backlash-after-executives-customers-ripped-off-139256697"
+        },
+        {
+          "title": "One woman’s unlikely tool to fight measles among the Amish: A coloring book - The Washington Post",
+          "source": "The Washington Post",
+          "url": "https://www.washingtonpost.com/health/2026/12/30/one-womans-unlikely-tool-fight-measles-among-amish-coloring-book/"
+        },
+        {
+          "title": "At least 6 dead as powerful nor’easter brings floods, high winds to the East Coast - NBC News",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0J0SUJXR3FVTkVpdkpBRV9kbFNTU01kLVg0cnNUcHp2RDc4SkR6QTZfdFRDRTlGdERuYjE3cXZOdXZzTW1WQzdOdkl4T3F6QVctQlRQQ1J0UFlTamV4Q3pRRWlJd1VXREstdjlEbFI0R2NubWhMUGpwVGV1UnV4cGw0OFpYQWstUWgzdlJMVkZIY1AtTGVxVno4RFlSeTFpMXMwUEJ3VGVsdklCMzcyRGZ..."
+        },
+        {
+          "title": "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row - Variety",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/"
+        },
+        {
+          "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - AP News",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Life begins where fear ends.",
+      "author": "Osho"
+    },
+    "season": {
+      "season": "winter",
+      "month": 12,
+      "day": 31,
+      "day_of_year": 365,
+      "month_name": "December"
+    },
+    "sidebar": {
+      "links": [
+        {
+          "title": "A language for nobody",
+          "url": "https://sidebar.io/out/50275",
+          "source": "sidebar.io",
+          "description": "Agents now fork Rust's compiler and build whole languages for other agents, raising the question of what happens to human language."
+        },
+        {
+          "title": "Nocamera: a MacBook that sees color through its screen",
+          "url": "https://sidebar.io/out/50276",
+          "source": "sidebar.io",
+          "description": "Hold anything against a MacBook's screen and nocamera tells you its color, read by the light sensor beside the camera. The camera stays off. Free and open source."
+        },
+        {
+          "title": "Books from the Steve Jobs archive",
+          "url": "https://sidebar.io/out/50277",
+          "source": "sidebar.io",
+          "description": "Includes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar."
+        },
+        {
+          "title": "Absorbing friction for others",
+          "url": "https://sidebar.io/out/50278",
+          "source": "sidebar.io",
+          "description": "Designers absorb friction so users don't feel it, which makes good design hard to notice, measure or reward compared to shipping code."
+        },
+        {
+          "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+          "url": "https://sidebar.io/out/50279",
+          "source": "sidebar.io",
+          "description": "How Brutalism and the Walkman shaped the look of Nothing's first AI product, a pair of earbuds, as covered by Dezeen."
+        }
+      ]
+    },
+    "sports": {
+      "teams": [
+        {
+          "name": "Detroit Lions",
+          "league": "NFL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Red Wings",
+          "league": "NHL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Pistons",
+          "league": "NBA",
+          "last_game": "2026-12-31T00:00Z",
+          "result": "win",
+          "score": "115-97"
+        },
+        {
+          "name": "Detroit Tigers",
+          "league": "MLB",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        }
+      ]
+    },
+    "sun": {
+      "sunrise": "07:34",
+      "sunset": "16:52",
+      "daylight_hours": 9.3
+    },
+    "weather": {
+      "location": "Aldie, Virginia",
+      "conditions": "Sunny",
+      "temp_f": 31.7,
+      "temp_c": -0.1,
+      "humidity": 66,
+      "wind_mph": 6.7,
+      "wind_dir": "NW",
+      "feels_like_f": 25.3
+    },
+    "date": "2026-12-31"
+  },
+  "hero": {
+    "copy": "Doug March",
+    "rationale": "The Pistons won 115–97, a gap of 18 points. Doug's first project is from 2008 and his newest is from 2026, a gap of 18 years. So the page is a two-bar chart of the final score, and the space between the two bar tops is his timeline, one point to a year. The recent nights were mostly objects with names printed on them. This one is a plain chart in acid lime, cobalt and ink, with a stepped first fold and no picture of anything.",
+    "source": null
+  },
+  "chassis": "bitter-mulish",
+  "adBrief": {
+    "visualSpecification": "1. Color\n- Ground `bg` #C4EC35 is the strip above the bars, the whole gap and the footer.\n- The Pistons bar is `accent` #1B37AE. Its text is `accentText` #F6FCDF.\n- The opponent bar is `field` #0E1433. Its titles and the figure 97 are `fieldInk` #C4EC35, and its captions are `fieldInkMuted` #DCE3F5.\n- Project titles, nav and the statement are `text` #0E1433. Captions and the date are `textMuted` #2B3554.\n- The figures 115 and 18, the project rules and the dimension arrow are `accent` #1B37AE.\n- The callout band is `bgAlt` #E3F69A with a 2px `borderStrong` #0E1433 top rule.\n- Light and dark schemes are identical.\n\n2. Typography\n- Bitter for display, Mulish for body.\n- The h1 is Bitter 800 at the `5xl` step: 160px at 1440 with line height 1.04 and tracking -0.035em, set as \"Doug\" over \"March\".\n- Figures: 18 is about 128px, 115 and 97 are about 112px, all Bitter 800.\n- Project titles are Bitter 700, about 43px at 1440 and 30px at 360.\n- Nav is Bitter 800, 32px at 1440 and 22px at 360.\n- The role is Bitter 700, 28px at 1440.\n- The statement is Mulish 400, 20px on 30px at 1440, 22px on 34px on tablet, 16px on 25px at 360.\n- Captions, scale labels and dates are Mulish 600 to 700, 13 to 15px.\n\n3. Layout at 1440\n- One chart, 1062px tall. A 120px lime strip sits on top. The 115 line is at y=120 and the 97 line is at y=732, so one point or one year is 34px.\n- The Pistons bar runs from x=0 to 40vw (576px), from y=120 down. The opponent bar fills x=576 to 1440, from y=732 down.\n- The bar edge at x=576 is the axis. Points 115 to 97 sit inside the cobalt edge, years 2026 to 2008 sit on the lime side, and a 16px tick crosses the edge at each year. The 2008 label is lime because it lies on the ink bar.\n- The gap has three equal 248px columns starting at x=648. Each project hangs under a 2px cobalt rule at its year:\n  - 2026: dougmar.ch, column 3\n  - 2025: FishSticks, column 1, and 15th Club, column 2\n  - 2020: TeeTurn, column 2\n  - 2018: Spaceman, column 1\n  - 2008: Politweets, column 1, and Twittertale, column 2, on top of the ink bar with no rule\n- The rules start at x=648 and run to the end of the project's column, so each title connects back to its year.\n- The statement sits in the empty years below Spaceman, at x=648, about 524px wide.\n- A dimension arrow runs down x=1392 from the 115 line to the 97 line. The figure 18 hangs beside it with the caption \"points ahead / years of projects\".\n- The h1 is on the cobalt bar at x=48, with the baseline of \"March\" exactly on the 97 line. The role is above it. The mark is at the top of the bar at x=48, y=156, 56px tall.\n- 115 stands on top of the cobalt bar in the strip. The date sits above the gap. Work and About are top right.\n- Below 97, both bars run on to a diagonal lime axis-break cut, then to stubs labelled Pistons and Opponent.\n- The callout is full width directly under the chart, 180px tall. The footer is under it.\n\nTablet, 700 to 1279\n- The bar is 216px wide with the name set vertically at 128px, and one point is 66px.\n- The two 2025 projects sit side by side, and so do the two 2008 projects.\n\nPhone, 360\n- The bar is 112px wide with the mark, then the name set vertically at 72px, then the role, also vertical. One point is 60px.\n- Only ticks show on the axis, with no numbers. Projects hang in a single column.\n- In the 2025 and 2008 groups the second project is stacked 58px under the first.\n\n4. Component character\n- Radius 0 everywhere, no shadows, no cards.\n- Rules are 2px. Hover on a title or nav link is a 3px underline.\n- The axis break is one inline SVG path, and so is the arrow.\n\n5. Signals\n- Lead signal: Pistons 115–97, played Wed 30 Dec, won by 18. It sets the height of both bars, the length of the axis and the size of the gap.\n- Second signal: Thu 31 Dec 2026, day 365 of 365, as the date label above the gap.",
+    "rationale": "It is the last day of the year and the Pistons won 115–97 last night. The margin is 18. Doug's work list runs from 2008 to 2026, which is also 18. That match decided the page. I drew the score as two bars, and the space between their tops became the timeline, one point to a year. The 2008 projects sit on the opponent's bar at 97, and dougmar.ch hangs from the top line at 115.\n\nThe words fit the chart without being changed. The statement is about closing the gap between what gets designed and what gets built, and it sits in the gap, in the empty years between Spaceman and Politweets. Doug's name stands on the winning bar with its baseline on the 97 line. At 1440 the name, role, statement, links and all seven projects are visible in the first fold.\n\nThe colour is lime, cobalt and ink. None of the last fourteen nights used a lime ground, and it is loud enough for a win on a sunny 31.7°F morning. Bitter is a sturdy slab with good numerals, so the score and the project titles share one voice, and it keeps the capitals in FishSticks and the lower case in dougmar.ch.",
+    "compositionRationale": "Every position on the page comes from the score or from a year, so the uneven spacing between projects is real data. The name sits low in the bar so its baseline lands on the opponent's 97, which makes the 18 points above that line visible. The statement talks about closing a gap, so it goes in the widest empty stretch of the gap, between 2018 and 2008."
+  },
+  "tokens": {
+    "colors": {
+      "ramps": {
+        "lime": {
+          "50": "#F6FCDF",
+          "100": "#EDF9BF",
+          "200": "#E3F69A",
+          "300": "#D5F266",
+          "400": "#C4EC35",
+          "500": "#ABD125",
+          "600": "#8FB31C",
+          "700": "#6B8716",
+          "800": "#485B10",
+          "900": "#29340A"
+        },
+        "cobalt": {
+          "50": "#EEF1FC",
+          "100": "#DCE3F5",
+          "200": "#B5C2EE",
+          "300": "#8499E2",
+          "400": "#5570D4",
+          "500": "#3150C6",
+          "600": "#1B37AE",
+          "700": "#142A8A",
+          "800": "#101F66",
+          "900": "#0B1544"
+        },
+        "ink": {
+          "50": "#F2F4F8",
+          "100": "#DDE1EA",
+          "200": "#B9C0D0",
+          "300": "#8C96AE",
+          "400": "#626E89",
+          "500": "#3F4A5E",
+          "600": "#3A4570",
+          "700": "#2B3554",
+          "800": "#1B2443",
+          "900": "#0E1433"
+        }
+      },
+      "semantic": {
+        "bg": "{colors.lime.400}",
+        "bgAlt": "{colors.lime.200}",
+        "surface": "{colors.lime.50}",
+        "text": "{colors.ink.900}",
+        "textMuted": "{colors.ink.700}",
+        "textFaint": "{colors.ink.500}",
+        "accent": "{colors.cobalt.600}",
+        "accentText": "{colors.lime.50}",
+        "accentAlt": "{colors.cobalt.700}",
+        "border": "{colors.lime.600}",
+        "borderStrong": "{colors.ink.900}",
+        "field": "{colors.ink.900}",
+        "fieldInk": "{colors.lime.400}",
+        "fieldInkMuted": "{colors.cobalt.100}",
+        "fieldBorder": "{colors.ink.600}"
+      }
+    },
+    "radii": {
+      "none": "0",
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "full": "9999px"
+    }
+  },
+  "colorScheme": {
+    "primary_hue": {
+      "h": 73,
+      "s": 83,
+      "l": 57,
+      "name": "acid lime"
+    },
+    "secondary_accent": {
+      "h": 229,
+      "s": 73,
+      "l": 39,
+      "name": "Pistons cobalt"
+    },
+    "neutral_family": {
+      "tinted_toward": "blue",
+      "name": "midnight ink"
+    },
+    "mood_word": "winning",
+    "color_story": "A bright lime ground is the open gap, a cobalt bar is the Pistons at 115, and a midnight ink bar is the opponent stopped at 97."
+  },
+  "shell": {
+    "nav": null,
+    "footer": "one quiet lime row under the callout with name and place on the left, and Work, About and email on the right",
+    "brand_lockup": "mark-only-md",
+    "brand_color_mode": "original",
+    "ground_strategy": "split-field",
+    "ground_material": "none"
+  },
+  "header": {
+    "placement": "top-bar",
+    "height_px": 120,
+    "mark_px": 56,
+    "wordmark_step": "none",
+    "wordmark_weight": 700,
+    "role_line": "absent",
+    "nav_step": "2xl",
+    "nav_case": "title",
+    "nav_form": "labels",
+    "nav": "Work and About sit top right in the lime strip above the gap, level with the 115 that stands on the Pistons bar. The mark is inside the top of the cobalt bar, not in the strip."
+  },
+  "verdicts": [
+    {
+      "critic": "mockup-precheck",
+      "round": 0,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1798722711625
+    },
+    {
+      "critic": "surface-gate",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "/ @820: <section.--u_60px.md:--u_66px.xl:--u_34px.--foot_380px > div.pos_absolute.left_0px.bottom_0px.bg_accent > h1.pos_absolute.left_21px.md:left_44px.xl:left_41px> holds text wider than its own box: \"Doug March...\" needs 141px and the box is 128px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @820: <section.--u_60px.md:--u_66px.xl:--u_34px.--foot_380px > div.pos_absolute.left_0px.bottom_0px.bg_accent > h1.pos_absolute.left_21px.md:left_44px.xl:left_41px> holds text wider than its own box: \"Doug March...\" needs 141px and the box is 128px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <section.--u_60px.md:--u_66px.xl:--u_34px.--foot_380px > div.pos_absolute.left_0px.bottom_0px.bg_accent > h1.pos_absolute.left_21px.md:left_44px.xl:left_41px> holds text wider than its own box: \"Doug March...\" needs 79px and the box is 72px, so 7px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <section.--u_60px.md:--u_66px.xl:--u_34px.--foot_380px > div.pos_absolute.left_0px.bottom_0px.bg_accent > h1.pos_absolute.left_21px.md:left_44px.xl:left_41px> holds text wider than its own box: \"Doug March...\" needs 79px and the box is 72px, so 7px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.min-w_0px.d_flex > h1.ml_21px.md:ml_52px.xl:ml_41px.writing-mode_vertical-rl> holds text wider than its own box: \"Doug March...\" needs 79px and the box is 72px, so 7px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.min-w_0px.d_flex > h1.ml_21px.md:ml_52px.xl:ml_41px.writing-mode_vertical-rl> holds text wider than its own box: \"Doug March...\" needs 79px and the box is 72px, so 7px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.min-w_0px.d_flex > h1.ml_21px.md:ml_52px.xl:ml_41px.writing-mode_vertical-rl> holds text wider than its own box: \"Doug March...\" needs 123px and the box is 112px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/about @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.min-w_0px.d_flex > h1.ml_21px.md:ml_52px.xl:ml_41px.writing-mode_vertical-rl> holds text wider than its own box: \"Doug March...\" needs 123px and the box is 112px, so 11px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Spaceman...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Spaceman...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Spaceman...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Spaceman...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"FishSticks...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"FishSticks...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"FishSticks...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"FishSticks...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"15th Club...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"15th Club...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"15th Club...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"15th Club...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"dougmar.ch...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"dougmar.ch...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"dougmar.ch...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"dougmar.ch...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"TeeTurn...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"TeeTurn...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"TeeTurn...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"TeeTurn...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Politweets...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Politweets...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Politweets...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Politweets...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Twittertale...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @360: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Twittertale...\" needs 70px and the box is 64px, so 6px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Twittertale...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @820: <div.pos_relative.d_grid.grid-tr_auto_1fr > div.grid-c_1.grid-r_1_/_span_2.md:grid-r_1.min-w_0px > h1.ml_24px.md:ml_60px.xl:ml_46px.xl:mr_20px> holds text wider than its own box: \"Twittertale...\" needs 105px and the box is 96px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.pos_absolute.w_0px > div.pos_absolute.left_0px.before:content_\"\".before:pos_absolute > span.d_none.xl:d_block.pos_absolute.fw_bold> \"115\" (x19) at 13px bold sits over div.pos_absolute.left_0px.bottom_0px.bg_accent (positioned background); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/ @1440: <div.pos_absolute.w_0px > div.pos_absolute.left_0px.before:content_\"\".before:pos_absolute > span.d_none.xl:d_block.pos_absolute.fw_bold> \"2008\" at 13px bold sits over div.pos_absolute.right_0px.bottom_0px.bg_field (positioned background); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/ @360: <main > section.--u_60px.md:--u_66px.xl:--u_34px.--foot_380px > div.pos_absolute.left_16px.md:left_32px.xl:left_42px> \"115\" at 46px over div.pos_absolute.left_0px.top_0px.bg_accent (positioned background): #1b37ae is under 3:1 across 100% of one pixel row through its glyphs (1.00:1 on #1b37ae). Give the text a flat ground that clears the ratio (a background on its own box), or stop the lines, image or layer behind it short of the text. Also on / at 1440px.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1798723139064
+    },
+    {
+      "critic": "screenshot-critic",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 3 — react-engineer: At 1440 the \"Product Designer & Developer\" role line is printed straight through \"Doug\", so the role is unreadable and the name is damaged. The h1 sits about 110px too high; put the baseline of \"March\" exactly on the 97 line, as in the mockup, which leaves the role clear above \"Doug\".\n- Section 10 — react-engineer: At 360 and 820 the vertical \"Doug March\" is wider than the cobalt bar, so the near-white letter edges vanish into the lime gap, and at 820 they also run into the opening lines of the statement. Size the name to sit wholly inside the bar with a margin at both widths, and apply the same fix to the vertical h1 on `/about` and the case studies, which the measured faults show is also clipped.\n- Section 5 — react-engineer: The figure 115 is sunk into the Pistons bar at 1440, 820 and 360, with a raised cobalt step behind it that swallows the bottoms of the digits in cobalt on cobalt. Remove the step and stand the baseline of 115 on top of a flat bar edge at the 115 line, fully on lime.\n- Section 10 — react-engineer: On `/about` at 360 the empty cobalt bar runs down all 18 folds and, with the indent beside it, squeezes the experience bullets into a column of about 170px, roughly 20 characters a line. Keep the wide bar for the masthead fold only, then narrow it to a thin edge stripe or drop it, so body copy gets nearly the full width with 20px margins.\n- Section 5 — react-engineer: In the Clients block on `/work/spaceman`, the mark beside \"Jeffrey Zeldman\" renders as a solid white square that reads as a broken image. Show that client's logo legibly on the ink ground, or set the client's name as text as is done for \"WorkAround\".\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1798723194484
+    },
+    {
+      "critic": "surface-gate",
+      "round": 2,
+      "verdict": "SHIP",
+      "feedback": "/ @1440: <div.pos_absolute.w_0px > div.pos_absolute.left_0px.before:content_\"\".before:pos_absolute > span.d_none.xl:d_block.pos_absolute.fw_bold> \"115\" (x19) at 13px bold sits over div.pos_absolute.left_0px.bottom_0px.bg_accent (positioned background); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/ @1440: <div.pos_absolute.w_0px > div.pos_absolute.left_0px.before:content_\"\".before:pos_absolute > span.d_none.xl:d_block.pos_absolute.fw_bold> \"2008\" at 13px bold sits over div.pos_absolute.right_0px.bottom_0px.bg_field (positioned background); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1798723457966
+    },
+    {
+      "critic": "screenshot-critic",
+      "round": "final",
+      "verdict": "SHIP",
+      "feedback": "===VERDICT===\nSHIP\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1798723507823
+    }
+  ],
+  "composition": {
+    "columns": "two-asymmetric",
+    "axis": "vertical",
+    "symmetry": "broken",
+    "hero_zone": "lower-third",
+    "density": "measured",
+    "rhythm": "syncopated",
+    "shell_posture": "standard",
+    "field_ratio": "balanced",
+    "collapse": "stack",
+    "hero_object": "statement"
+  },
+  "lane": {
+    "laneId": "one-designer",
+    "register": "open"
+  },
+  "cost": {
+    "total_usd": 4.448857,
+    "estimated": true,
+    "partial": false,
+    "calls": 5,
+    "retries": 1,
+    "byAgent": [
+      {
+        "agent": "one-designer",
+        "purpose": "first",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 24,
+        "output": 64608,
+        "cache_read": 1335708,
+        "cache_write": 171141,
+        "cost_usd": 2.4151026000000004,
+        "estimated": false,
+        "ms": 528138,
+        "num_turns": 47
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "first",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 2,
+        "output": 42931,
+        "cache_read": 0,
+        "cache_write": 39996,
+        "cost_usd": 1.058608,
+        "estimated": false,
+        "ms": 362865,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "first",
+        "model": "claude-sonnet-5-6",
+        "source": "sdk",
+        "input": 19686,
+        "output": 4807,
+        "cache_read": 0,
+        "cache_write": 10925,
+        "cost_usd": 0.1147545,
+        "estimated": true,
+        "ms": 32440,
+        "num_turns": null
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 2,
+        "output": 24664,
+        "cache_read": 0,
+        "cache_write": 53561,
+        "cost_usd": 0.7610929999999999,
+        "estimated": false,
+        "ms": 202883,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "rejudge",
+        "model": "claude-sonnet-5-6",
+        "source": "sdk",
+        "input": 15628,
+        "output": 4073,
+        "cache_read": 0,
+        "cache_write": 10925,
+        "cost_usd": 0.0992985,
+        "estimated": true,
+        "ms": 27107,
+        "num_turns": null
+      }
+    ]
+  },
+  "measurables": {
+    "declared": {
+      "canvas_utilization_min": 80,
+      "hero_scale": "160px",
+      "color_coverage_min": 90
+    },
+    "declaredAt": "2026-12-31T13:25:10.590Z",
+    "measured": {
+      "canvas_utilization": 100,
+      "color_coverage": 100,
+      "hero_px": 160
+    },
+    "measuredAt": "2026-12-31T13:25:17.044Z",
+    "method": "Measured at 1440x900 on a 20px grid over the viewport at scroll position zero. canvas_utilization: % of grid cells touched by an element carrying designed content (visible text, an image/SVG/video/canvas, a background colour distinct from the page background and not transparent, or a background image such as a gradient). A background set on html or body counts as painting the page, unless it is opaque white; ::before and ::after boxes count on the same terms. color_coverage: % of grid cells whose sampled background, background-image stops or text colour is chromatic (HSL saturation > 12%, lightness 8-92%). hero_px: the largest computed font-size among first-fold elements that set visible text."
+  },
+  "surfaceGate": {
+    "ran": true,
+    "error": null,
+    "round": null
+  }
+}
