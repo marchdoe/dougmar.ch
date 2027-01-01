@@ -59,9 +59,9 @@ const archiveLink = css({
  * scripts/utils/archive-count.js), or null, which renders no `‹`.
  * renderRootTemplate checks both against YYYY-MM-DD before writing them here.
  */
-const DESIGN_DATE = '2026-12-31'
-const PREV_DATE: string | null = '2026-12-30'
-const ARCHIVE_COUNT = 236
+const DESIGN_DATE = '2027-01-01'
+const PREV_DATE: string | null = '2026-12-31'
+const ARCHIVE_COUNT = 237
 
 const THEME_INIT_SCRIPT = `(function(){
   var s=localStorage.getItem('theme');
@@ -79,23 +79,23 @@ export const Route = createRootRoute({
       {
         property: 'og:description',
         content:
-          "A two-bar chart of the Pistons' 115–97 win in cobalt and ink on acid lime, with Doug's name on the winning bar and his seven projects hung at their years in the 18-point gap.",
+          "A 2027 wall calendar for New Year's Day: Doug March is the heading of March, January 1 is flooded red, and seven projects fill June to December with the day for each one's year circled.",
       },
-      { property: 'og:image', content: 'https://dougmar.ch/og/2026-12-31.png' },
+      { property: 'og:image', content: 'https://dougmar.ch/og/2027-01-01.png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:url', content: 'https://dougmar.ch' },
       { property: 'og:type', content: 'website' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: 'Doug March' },
-      { name: 'twitter:image', content: 'https://dougmar.ch/og/2026-12-31.png' },
+      { name: 'twitter:image', content: 'https://dougmar.ch/og/2027-01-01.png' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;900&family=Mulish:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap',
       },
     ],
     scripts: [{ children: THEME_INIT_SCRIPT }],
@@ -315,7 +315,7 @@ function RootDocument({
         {children}
         {bare || !showArchiveLink ? null : (
           <a href="/archive" className={archiveLink} data-archive-link>
-            Archive · 236 designs
+            Archive · 237 designs
           </a>
         )}
         <ScrollRestoration />

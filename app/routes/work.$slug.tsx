@@ -1,36 +1,34 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { BarPage } from '../components/generated/BarPage'
-import { BarTitle } from '../components/generated/BarTitle'
+import { CaseMasthead } from '../components/generated/CaseMasthead'
 import { CaseStudy } from '../components/generated/CaseStudy'
-import { ClientBand } from '../components/generated/ClientBand'
-import { MissingProject } from '../components/generated/MissingProject'
-import { NextProject } from '../components/generated/NextProject'
-import { OtherProjects } from '../components/generated/OtherProjects'
+import { march } from '../components/generated/months'
+import { TitleSheet } from '../components/generated/TitleSheet'
 import { WhitePaper } from '../components/WhitePaper'
+import { identity } from '../content/about'
 import { projects } from '../content/projects'
 
 export const Route = createFileRoute('/work/$slug')({ component: WorkDetailPage })
 
+function MissingProject() {
+  return (
+    <TitleSheet
+      month={march}
+      ground="surface"
+      title="Not found"
+      meta="2027"
+      note={`${identity.name}, ${identity.role}`}
+    />
+  )
+}
+
 function WorkDetailPage() {
   const { slug } = Route.useParams()
-  const project = projects.find((p) => p.slug === slug)
+  const project = projects.find((entry) => entry.slug === slug)
   if (!project) return <MissingProject />
-
   return (
     <>
-      <BarPage figure={project.year} heading={<BarTitle title={project.title} />}>
-        {project.slug === 'dougmar-ch' ? (
-          <OtherProjects slug={project.slug} />
-        ) : (
-          <CaseStudy project={project} />
-        )}
-      </BarPage>
-      {project.slug === 'dougmar-ch' ? (
-        <WhitePaper />
-      ) : (
-        <ClientBand clients={project.clients ?? []} />
-      )}
-      <NextProject slug={project.slug} />
+      <CaseMasthead project={project} />
+      {project.slug === 'dougmar-ch' ? <WhitePaper /> : <CaseStudy project={project} />}
     </>
   )
 }

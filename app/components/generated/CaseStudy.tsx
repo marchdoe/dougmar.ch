@@ -1,46 +1,32 @@
-import { css } from '../../../styled-system/css'
-import type { projects } from '../../content/projects'
+import { CaseFacts } from './CaseFacts'
 import { CaseLinks } from './CaseLinks'
-import { CaseMeta } from './CaseMeta'
-import { HangingSection } from './HangingSection'
+import { ClientGrid } from './ClientGrid'
+import type { CaseProject } from './months'
+import { Prose } from './Prose'
+import { SheetRow } from './SheetRow'
 
-type Project = (typeof projects)[number]
+const CHAPTERS = [
+  { head: 'The project', key: 'description' },
+  { head: 'Problem', key: 'problem' },
+  { head: 'Approach', key: 'approach' },
+  { head: 'Outcome', key: 'outcome' },
+] as const
 
-const body = css({
-  gridColumn: '2',
-  gridRow: { base: '2', md: '1 / span 2' },
-  minWidth: '0px',
-  paddingBottom: { base: '56px', md: '80px' },
-  '& > section:first-child': { marginTop: { base: '40px', md: '0px' } },
-})
-
-const copy = css({
-  maxWidth: '56ch',
-  fontSize: { base: '16px', md: '18px' },
-  lineHeight: { base: '25px', md: '28px' },
-  whiteSpace: 'pre-line',
-})
-
-export function CaseStudy({ project }: { project: Project }) {
-  const parts = [
-    { title: 'The project', text: project.description },
-    { title: 'Problem', text: project.problem },
-    { title: 'Approach', text: project.approach },
-    { title: 'Outcome', text: project.outcome },
-  ]
+export function CaseStudy({ project }: { project: CaseProject }) {
+  const chapters = CHAPTERS.flatMap(({ head, key }) => {
+    const text = project[key]
+    return text ? [{ head, text }] : []
+  })
   return (
     <>
-      <CaseMeta project={project} />
-      <div className={body}>
-        {parts.map(({ title, text }) =>
-          text ? (
-            <HangingSection key={title} title={title}>
-              <p className={copy}>{text}</p>
-            </HangingSection>
-          ) : null
-        )}
-        <CaseLinks liveUrl={project.liveUrl ?? project.externalUrl} githubUrl={project.githubUrl} />
-      </div>
+      {chapters.map((chapter, index) => (
+        <SheetRow key={chapter.head} head={chapter.head}>
+          <Prose text={chapter.text} lead={index === 0} />
+        </SheetRow>
+      ))}
+      <ClientGrid project={project} />
+      <CaseFacts project={project} />
+      <CaseLinks project={project} />
     </>
   )
 }

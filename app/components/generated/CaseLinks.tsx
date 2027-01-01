@@ -1,40 +1,36 @@
 import { css } from '../../../styled-system/css'
+import type { CaseProject } from './months'
+import { SheetRow } from './SheetRow'
 
-const row = css({
-  display: 'flex',
-  flexWrap: 'wrap',
-  columnGap: '28px',
-  rowGap: '4px',
-  marginTop: '32px',
-  paddingLeft: { base: '18px', md: '28px', xl: '72px' },
-  paddingRight: { base: '16px', md: '32px', xl: '48px' },
-})
+const list = css({ display: 'flex', flexWrap: 'wrap', columnGap: '28px', rowGap: '4px' })
 
 const link = css({
   display: 'inline-flex',
   alignItems: 'center',
   minHeight: '44px',
-  fontSize: '16px',
-  fontWeight: 'bold',
-  color: 'text',
+  fontSize: '18px',
+  fontWeight: '600',
+  textDecoration: 'underline',
+  textDecorationColor: 'accent',
+  textDecorationThickness: '2px',
+  textUnderlineOffset: '5px',
 })
 
-const underline = css({ borderBottom: '2px solid', borderBottomColor: 'accent' })
-
-export function CaseLinks({ liveUrl, githubUrl }: { liveUrl?: string; githubUrl?: string }) {
+export function CaseLinks({ project }: { project: CaseProject }) {
   const links = [
-    { label: 'Visit the live site', href: liveUrl },
-    { label: 'Source on GitHub', href: githubUrl },
-  ]
+    { label: `Visit ${project.title}`, url: project.liveUrl ?? project.externalUrl },
+    { label: 'Code on GitHub', url: project.githubUrl },
+    { label: 'All work', url: '/work' },
+  ].filter((entry) => entry.url)
   return (
-    <div className={row}>
-      {links.map(({ label, href }) =>
-        href ? (
-          <a key={label} href={href} className={link}>
-            <span className={underline}>{label}</span>
+    <SheetRow head="Links" ground="surface">
+      <div className={list}>
+        {links.map((entry) => (
+          <a key={entry.label} href={entry.url} className={link}>
+            {entry.label}
           </a>
-        ) : null
-      )}
-    </div>
+        ))}
+      </div>
+    </SheetRow>
   )
 }

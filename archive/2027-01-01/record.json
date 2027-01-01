@@ -1,0 +1,597 @@
+{
+  "date": "2027-01-01",
+  "era": "header-declared",
+  "generatedAt": "2027-01-01T14:02:37.348Z",
+  "buildId": "1798812150192",
+  "attempts": 1,
+  "brief": "A 2027 wall calendar for New Year's Day: Doug March is the heading of March, January 1 is flooded red, and seven projects fill June to December with the day for each one's year circled.",
+  "rationale": "Today is January 1, and a holiday beats every other signal. The thing people do on New Year's Day is hang a new calendar. Doug's last name is one of the twelve months, and that made the choice. His name doesn't sit above the calendar as a title. It is the March heading, and his role, the dates and his mark fill out the sheet below it.\n\nThe rest of the words fit the year. January is today, in red, with the holiday printed in the first week and last night's 3–5 and this morning's 31.6°F at the foot. February holds the two links. The statement about closing the gap sits beside April and May, which run together with no gap between them. Then seven projects take the seven months left. Each one has a day circled for its year, so Spaceman is June 18 for 2018 and the two 2008 experiments are both on the 8th.\n\nThe colour is a printed wall calendar: turquoise, white and ink, with red where calendars use it, for the holiday and Sundays. The type is Bebas Neue for names and dates and IBM Plex Sans for anything you read as a sentence. The mark takes the empty cell after March 31, well away from the name, so it stands alone.",
+  "filesChanged": [
+    "elements/preset.ts",
+    "app/components/Layout.tsx",
+    "app/components/Sidebar.tsx",
+    "app/components/generated/grounds.tsx",
+    "app/components/generated/months.tsx",
+    "app/components/generated/MonthGrid.tsx",
+    "app/components/generated/MonthHead.tsx",
+    "app/components/generated/JanuarySheet.tsx",
+    "app/components/generated/FebruarySheet.tsx",
+    "app/components/generated/MarchSheet.tsx",
+    "app/components/generated/TodayBand.tsx",
+    "app/components/generated/SpringSheet.tsx",
+    "app/components/generated/ProjectMonthGrid.tsx",
+    "app/components/generated/ProjectSheet.tsx",
+    "app/components/generated/NavSheet.tsx",
+    "app/components/generated/TitleSheet.tsx",
+    "app/components/generated/SheetRow.tsx",
+    "app/components/generated/Prose.tsx",
+    "app/components/generated/CaseMasthead.tsx",
+    "app/components/generated/CaseFacts.tsx",
+    "app/components/generated/CaseLinks.tsx",
+    "app/components/generated/ClientGrid.tsx",
+    "app/components/generated/CaseStudy.tsx",
+    "app/components/generated/TimelineSheet.tsx",
+    "app/components/generated/CapabilitiesSheet.tsx",
+    "app/components/generated/EducationSheet.tsx",
+    "app/components/generated/PersonalSheet.tsx",
+    "app/routes/index.tsx",
+    "app/routes/about.tsx",
+    "app/routes/work.$slug.tsx",
+    "app/routes/og.tsx"
+  ],
+  "legacyArchetype": null,
+  "signals": {
+    "air_quality": {
+      "aqi_index": 3,
+      "uv_index": 0,
+      "air_quality_label": "Unhealthy for sensitive"
+    },
+    "books": {
+      "currently_reading": []
+    },
+    "day_of_week": {
+      "day": "Friday",
+      "is_weekend": false,
+      "day_index": 5
+    },
+    "github": {
+      "repos": [
+        {
+          "name": "physicsdolphin/nv-uefi-unlocker/stargazers",
+          "description": "",
+          "language": "Rust",
+          "stars": null
+        },
+        {
+          "name": "sponsors/mattpocock",
+          "description": "",
+          "language": "Shell",
+          "stars": null
+        },
+        {
+          "name": "firecrawl/firecrawl/stargazers",
+          "description": "",
+          "language": "TypeScript",
+          "stars": null
+        },
+        {
+          "name": "t8y2/motty/stargazers",
+          "description": "",
+          "language": "Go",
+          "stars": null
+        },
+        {
+          "name": "sponsors/AlexsJones",
+          "description": "",
+          "language": "Rust",
+          "stars": null
+        }
+      ]
+    },
+    "golf": {
+      "tournament": "The American Express",
+      "status": "Scheduled",
+      "leaders": []
+    },
+    "hacker_news": {
+      "stories": [
+        {
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "score": 622,
+          "by": "aiunpacks"
+        },
+        {
+          "title": "localhost has automatic subdomains",
+          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+          "score": 48,
+          "by": "michalc"
+        },
+        {
+          "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+          "url": "https://thelastshelf.org/",
+          "score": 723,
+          "by": "rzk"
+        },
+        {
+          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+          "score": 149,
+          "by": "felineflock"
+        },
+        {
+          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+          "score": 284,
+          "by": "Jimmc414"
+        }
+      ]
+    },
+    "holidays": {
+      "today": "New Year's Day",
+      "upcoming": []
+    },
+    "lunar": {
+      "phase": "last quarter",
+      "illumination": 0.32,
+      "days_into_cycle": 23.88
+    },
+    "market": {
+      "symbol": "SPY",
+      "price": "723.4100",
+      "change": "-6.2000",
+      "change_percent": "-0.8498%",
+      "direction": "down"
+    },
+    "music": {
+      "bands": [
+        "Guided by Voices",
+        "Radiohead"
+      ],
+      "rotation": true
+    },
+    "news": {
+      "headlines": [
+        {
+          "title": "4 tiny tweaks to help you get back into an old hobby - NPR",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby"
+        },
+        {
+          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says - CNN",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/31/asia/indian-kashmir-avalanche-snow-incident-intl"
+        },
+        {
+          "title": "Meteor showers, supermoons and eclipses to watch for in 2027 - CNN",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/31/science/celestial-events-supermoons-meteor-showers-2027"
+        },
+        {
+          "title": "Heavily armed police secure Sydney’s biggest New Year’s Eve fireworks - AP News",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/new-years-eve-fireworks-sydney-australia-8c0870b9549ec039b8c807495641ce02"
+        },
+        {
+          "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates - CNBC",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Education breeds confidence. Confidence breeds hope. Hope breeds peace.",
+      "author": "Confucius"
+    },
+    "season": {
+      "season": "winter",
+      "month": 1,
+      "day": 1,
+      "day_of_year": 1,
+      "month_name": "January"
+    },
+    "sidebar": {
+      "links": [
+        {
+          "title": "A language for nobody",
+          "url": "https://sidebar.io/out/50275",
+          "source": "sidebar.io",
+          "description": "Agents now fork Rust's compiler and build whole languages for other agents, raising the question of what happens to human language."
+        },
+        {
+          "title": "Nocamera: a MacBook that sees color through its screen",
+          "url": "https://sidebar.io/out/50276",
+          "source": "sidebar.io",
+          "description": "Hold anything against a MacBook's screen and nocamera tells you its color, read by the light sensor beside the camera. The camera stays off. Free and open source."
+        },
+        {
+          "title": "Books from the Steve Jobs archive",
+          "url": "https://sidebar.io/out/50277",
+          "source": "sidebar.io",
+          "description": "Includes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar."
+        },
+        {
+          "title": "Absorbing friction for others",
+          "url": "https://sidebar.io/out/50278",
+          "source": "sidebar.io",
+          "description": "Designers absorb friction so users don't feel it, which makes good design hard to notice, measure or reward compared to shipping code."
+        },
+        {
+          "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+          "url": "https://sidebar.io/out/50279",
+          "source": "sidebar.io",
+          "description": "How Brutalism and the Walkman shaped the look of Nothing's first AI product, a pair of earbuds, as covered by Dezeen."
+        }
+      ]
+    },
+    "sports": {
+      "teams": [
+        {
+          "name": "Detroit Lions",
+          "league": "NFL",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Red Wings",
+          "league": "NHL",
+          "last_game": "2026-12-31T19:00Z",
+          "result": "loss",
+          "score": "3-5"
+        },
+        {
+          "name": "Detroit Pistons",
+          "league": "NBA",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        },
+        {
+          "name": "Detroit Tigers",
+          "league": "MLB",
+          "last_game": null,
+          "result": "off season",
+          "score": null
+        }
+      ]
+    },
+    "sun": {
+      "sunrise": "07:34",
+      "sunset": "16:53",
+      "daylight_hours": 9.3
+    },
+    "weather": {
+      "location": "Aldie, Virginia",
+      "conditions": "Smoky haze",
+      "temp_f": 31.6,
+      "temp_c": -0.2,
+      "humidity": 73,
+      "wind_mph": 2.2,
+      "wind_dir": "SSW",
+      "feels_like_f": 26.8
+    },
+    "date": "2027-01-01"
+  },
+  "hero": {
+    "copy": "Doug March",
+    "rationale": "It is New Year's Day and Doug's last name is a month, so the page is a 2027 wall calendar and his name is the heading of March. Seven projects fill the seven months from June to December, which finishes the year with nothing left over. Recent nights drew single objects or scenes, such as a gap chart, a rink, a crossword and an umbrella. This is a dated grid in turquoise, holiday red and white, and its first fold is three month sheets of different widths.",
+    "source": null
+  },
+  "chassis": "bebas-plex",
+  "adBrief": {
+    "visualSpecification": "1. Color. One scheme that does not flip.\n- Page ground `bg` #2FCFC5. It carries February, April, July, August, September and the statement.\n- `surface` #FFFFFF: March, May, October, November, December.\n- `accent` #C4122F with `accentText` #FFFFFF: the whole January sheet, the circled days, and the Sunday column on March, October, November and December.\n- `field` #04191A with `fieldInk` #66DED5 and `fieldInkMuted` #9DEDE6: June (Spaceman) and the footer.\n- `bgAlt` #C9F6F1: the callout.\n- `text` #04191A. `textFaint` #0A4B49 for weekday letters. `borderStrong` #04191A for the 3px rules.\n- All grounds are flat, with no grain and no pattern.\n\n2. Typography. Bebas Neue for display, IBM Plex Sans for body.\n- h1: the hero step, 160px at 1440 and about 85px at 360, on one line, line-height .78.\n- Spaceman: 160px at 1440. The \"1\" of January 1 is also 160px. Other project titles are 100px at 1440, and all project titles are about 80px at 360.\n- Work and About: 112px at 1440, 52px at 360.\n- March dates: 56px at 1440, 32px at 360. June dates 32px. Other dates 24 to 26px at 1440.\n- \"New Year's Day\": about 48px. Month names: 40px at 1440, 28px at 360.\n- Signal figures: 40px.\n- Role: Plex 600, 26px at 1440, 17px at 360.\n- Statement: Plex 500, 22px at 1440 with 1.55 leading, 19px at 360.\n- Type and year labels: Plex 600, 17px at 1440, 15px at 360. Signal captions 14px. Weekday letters 14px, 12px at 360.\n- Titles keep Doug's spelling in the markup. Bebas Neue draws them as capitals.\n\n3. Layout. Twelve columns at 1440, full bleed, no gutters. The sheets touch.\n- Row one is about 646px tall. January spans columns 1 to 3, February 4 to 6, March 7 to 12. The h1 sits at the top of March, at x 760.\n- The role is on its own line under the h1, then the March grid.\n- The mark stands alone in the empty Saturday cell after March 31, 48px tall, about 400px below the name. At 360 it sits at the right end of that same last row. No name is set beside or under it.\n- Work and About are at the foot of February. The temperature and the Red Wings score are at the foot of January.\n- Row two: the statement and a continuous April to May run in columns 1 to 6, June (Spaceman) in columns 7 to 12.\n- Row three: July, August, September. Row four: October, November, December. Each spans four columns.\n- The callout is full width between December and the footer, about 180px tall at 1440 and 280px at 360.\n- The footer holds \"Ashburn, Virginia\", Work, About and the email. It does not repeat the name.\n- At 700px: January beside February, March full width, the statement beside April and May, June full width, then months in pairs.\n\n4. Component character. Radius 0 on every sheet. The only rounds are the circled days: 36px, and 50px on June at 1440. Rules are 3px solid `borderStrong` between sheets. No shadows. Each project sheet is one link, and hover underlines its title. Work and About underline on hover. Focus is a 3px currentColor outline set inside the sheet.\n\n5. Signals. The lead is the holiday: \"New Year's Day\" is printed in the first week of January beside an oversized 1, on the Friday, and it floods the sheet red. Also in January: 31.6°F, smoky haze, Aldie, Virginia, and the Red Wings' 3–5 loss on Thu 31 Dec. Every month is drawn with its real 2027 weekdays.",
+    "rationale": "Today is January 1, and a holiday beats every other signal. The thing people do on New Year's Day is hang a new calendar. Doug's last name is one of the twelve months, and that made the choice. His name doesn't sit above the calendar as a title. It is the March heading, and his role, the dates and his mark fill out the sheet below it.\n\nThe rest of the words fit the year. January is today, in red, with the holiday printed in the first week and last night's 3–5 and this morning's 31.6°F at the foot. February holds the two links. The statement about closing the gap sits beside April and May, which run together with no gap between them. Then seven projects take the seven months left. Each one has a day circled for its year, so Spaceman is June 18 for 2018 and the two 2008 experiments are both on the 8th.\n\nThe colour is a printed wall calendar: turquoise, white and ink, with red where calendars use it, for the holiday and Sundays. The type is Bebas Neue for names and dates and IBM Plex Sans for anything you read as a sentence. The mark takes the empty cell after March 31, well away from the name, so it stands alone.",
+    "compositionRationale": "The months run in order, but they don't get equal space. March takes half the first row because it is Doug's name, June takes half the second because Spaceman is the founding work, and the other six projects share two even rows. The statement sits beside April and May, which run as one unbroken string of days with no gap between the months."
+  },
+  "tokens": {
+    "colors": {
+      "ramps": {
+        "white": "#FFFFFF",
+        "teal": {
+          "50": "#E8FBF9",
+          "100": "#C9F6F1",
+          "200": "#9DEDE6",
+          "300": "#66DED5",
+          "400": "#2FCFC5",
+          "500": "#1FB0A7",
+          "600": "#158A83",
+          "700": "#0F6A65",
+          "800": "#0A4B49",
+          "900": "#073634"
+        },
+        "red": {
+          "50": "#FDECEF",
+          "100": "#FACDD4",
+          "200": "#F39BA8",
+          "300": "#EA6678",
+          "400": "#DC354D",
+          "500": "#D11E39",
+          "600": "#C4122F",
+          "700": "#9E0D25",
+          "800": "#760A1C",
+          "900": "#4D0612"
+        },
+        "ink": {
+          "50": "#F1F6F6",
+          "100": "#DCE7E7",
+          "200": "#B8CCCC",
+          "300": "#8CA9A9",
+          "400": "#628484",
+          "500": "#456666",
+          "600": "#2F4D4D",
+          "700": "#1D3B3B",
+          "800": "#0E2A2B",
+          "900": "#04191A"
+        }
+      },
+      "semantic": {
+        "bg": "{colors.teal.400}",
+        "bgAlt": "{colors.teal.100}",
+        "surface": "{colors.white}",
+        "text": "{colors.ink.900}",
+        "textMuted": "{colors.teal.900}",
+        "textFaint": "{colors.teal.800}",
+        "accent": "{colors.red.600}",
+        "accentText": "{colors.white}",
+        "accentAlt": "{colors.red.700}",
+        "border": "{colors.teal.700}",
+        "borderStrong": "{colors.ink.900}",
+        "field": "{colors.ink.900}",
+        "fieldInk": "{colors.teal.300}",
+        "fieldInkMuted": "{colors.teal.200}",
+        "fieldBorder": "{colors.ink.600}"
+      }
+    },
+    "radii": {
+      "none": "0",
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "full": "9999px"
+    }
+  },
+  "colorScheme": {
+    "primary_hue": {
+      "h": 176,
+      "s": 63,
+      "l": 50,
+      "name": "calendar turquoise"
+    },
+    "secondary_accent": {
+      "h": 350,
+      "s": 83,
+      "l": 42,
+      "name": "holiday red"
+    },
+    "neutral_family": {
+      "tinted_toward": "teal",
+      "name": "printer's ink"
+    },
+    "mood_word": "fresh",
+    "color_story": "A printed calendar in turquoise, white and near-black teal ink, with red kept for the holiday, the Sundays on the white sheets and the circled days."
+  },
+  "shell": {
+    "nav": null,
+    "footer": "a near-black teal band with Ashburn, Virginia on the left and Work, About and the email on the right",
+    "brand_lockup": "mark-only-md",
+    "brand_color_mode": "original",
+    "ground_strategy": "split-field",
+    "ground_material": "none"
+  },
+  "header": {
+    "placement": "folded-into-hero",
+    "height_px": 646,
+    "mark_px": 48,
+    "wordmark_step": "none",
+    "wordmark_weight": 400,
+    "role_line": "absent",
+    "nav_step": "4xl",
+    "nav_case": "upper",
+    "nav_form": "labels",
+    "nav": "Work and About are stacked at the foot of the February sheet in Bebas Neue, 112px at 1440 and 52px at 360; the mark sits alone in the empty Saturday cell after March 31, in the same fold."
+  },
+  "verdicts": [
+    {
+      "critic": "mockup-precheck",
+      "round": 0,
+      "verdict": "REVISE",
+      "feedback": "[check 4] The lockup is declared mark-only-md (mark only), but \"Doug March\" is set under the mark. Remove the name from the lockup.",
+      "findings": [
+        {
+          "check": 4,
+          "key": "lockup",
+          "gap": 1
+        }
+      ],
+      "ts": 1798811148944
+    },
+    {
+      "critic": "mockup-precheck",
+      "round": 1,
+      "verdict": "APPROVE",
+      "feedback": "",
+      "findings": [],
+      "ts": 1798811469523
+    },
+    {
+      "critic": "surface-gate",
+      "round": 1,
+      "verdict": "REVISE",
+      "feedback": "/ @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @820: <div.d_grid.ai_end.--dot_36px.xl:--dot_50px > span.ff_display.fs_22px.xl:fs_32px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @820: <div.d_grid.ai_end.--dot_36px.xl:--dot_50px > span.ff_display.fs_22px.xl:fs_32px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div.d_grid.ai_end.--dot_36px.xl:--dot_50px > span.ff_display.fs_22px.xl:fs_32px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: no brand mark inside the first fold at 360 (dark): nearest mark at y=697, viewport 640 tall\n/ @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div.d_grid.ai_end.--dot_36px.xl:--dot_50px > span.ff_display.fs_22px.xl:fs_32px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: no brand mark inside the first fold at 360 (light): nearest mark at y=697, viewport 640 tall\n/ @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 10px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 10px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.ai_end.--dot_36px.xl:--dot_50px > span.ff_display.fs_22px.xl:fs_32px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 38px and the box is 26px, so 12px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 10px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 10px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @1440: <div.d_grid.ai_end.--dot_36px.xl:--dot_50px > span.ff_display.fs_22px.xl:fs_32px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 38px and the box is 26px, so 12px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 28px and the box is 20px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/spaceman @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"18...\" needs 28px and the box is 20px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 28px and the box is 20px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/fishsticks @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 28px and the box is 20px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 28px and the box is 20px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"26...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/15th-club @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"25...\" needs 28px and the box is 20px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"26...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"26...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"26...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"26...\" needs 28px and the box is 20px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"20...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"20...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/dougmar-ch @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"26...\" needs 28px and the box is 20px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"20...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"20...\" needs 27px and the box is 18px, so 9px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"20...\" needs 28px and the box is 20px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/teeturn @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"20...\" needs 28px and the box is 20px, so 8px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 10px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/politweets @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 10px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @820: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 9px, so 14px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/work/twittertale @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 10px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/og @1200: og: <span> line 1 '1' starts 36px from the card's left edge, inside the 40px safe margin. Fit the headline to the 1200x630 card and step the type down for a long phrase rather than letting it run out; keep the whole lockup inside the safe margin; never rely on overflow: hidden to hide text.\n/work/twittertale @1440: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> holds text wider than its own box: \"8...\" needs 23px and the box is 10px, so 13px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div.d_grid.ai_end.--dot_36px.xl:--dot_50px > span.ff_display.fs_22px.xl:fs_32px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> \"18\" at 22px sits over span.d_inline-block.pos_relative.z_1.c_accentText::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground.\n/ @360: <div.d_grid.ai_end > span.ff_display.fs_22px.xl:fs_24px.h_38px > span.d_inline-block.pos_relative.z_1.c_accentText> \"25\" (x3) at 22px sits over span.d_inline-block.pos_relative.z_1.c_accentText::before (painted pseudo-element); contrast is not measured because the ground is not a flat colour. Keep small text on a flat ground. Also on /work/spaceman, /work/fishsticks, /work/15th-club, /work/dougmar-ch, /work/teeturn, /work/politweets, /work/twittertale.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1798811837752
+    },
+    {
+      "critic": "screenshot-critic",
+      "verdict": "REVISE",
+      "feedback": "===VERDICT===\nREVISE\n\n**Issues:**\n- Section 2 — react-engineer: At 1440 the first row (January, February, March) is about 850px tall instead of the mockup's 646px. \"DOUG MARCH\" floats about 140px below the top of March with about 120px of blank before the role, which pushes the statement, April and Spaceman off the first screen; the same float appears at 820. Remove whatever is stretching or distributing that row (viewport min-height or space-between), put the h1 at the top of March about 35px down, set the role about 30px under it, and let the row end near 646px.\n- Section 10 — react-engineer: At 360 the first fold (fold 1) stops partway through the March dates, and the mark after the 31st falls into fold 2 (y=697 against a 640px viewport), which contradicts the declared `first_fold`. Cut the large blank bands above and below \"DOUG MARCH\" to about 16–24px and tighten the March date rows if needed, so the whole mark lands above 640px (at least 105px higher).\n- Section 5 — react-engineer: The circled project dates (8, 18, 20, 25, 26), which carry each project's year, hold content wider than their clipped boxes on the home page and every case study at all widths. Size the inner span to its content so nothing is cut; if the extra width is a screen-reader label, move it into a proper visually-hidden element outside the clipped box.\n- Section 5 — react-engineer: On the 1200×630 OG card, the \"1\" starts 36px from the left edge, inside the 40px safe margin. Move or scale the lockup so every element sits at least 40px in.\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1798811899996
+    },
+    {
+      "critic": "surface-gate",
+      "round": 2,
+      "verdict": "REVISE",
+      "feedback": "/ @360: <div.d_grid > section.bg_surface.min-w_0.pt_14px.md:pt_32px > h1.ff_display.fw_normal.tt_uppercase.ta_left> holds text wider than its own box: \"Doug March...\" needs 333px and the box is 331px, so 2px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\n/ @360: <div.d_grid > section.bg_surface.min-w_0.pt_14px.md:pt_32px > h1.ff_display.fw_normal.tt_uppercase.ta_left> holds text wider than its own box: \"Doug March...\" needs 333px and the box is 331px, so 2px of it is cut off. The box does not scroll, and nothing moved to make room, so the end of the word is gone. The column is the right width; the type is not. Set it at a size that fits this column at this width, or let it wrap.\napp/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1798812031264
+    },
+    {
+      "critic": "surface-gate",
+      "round": 3,
+      "verdict": "SHIP",
+      "feedback": "app/content/about.ts:27: em dash: \"\"I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap betw\". Use a period or a comma.\napp/content/projects.ts:40: em dash: \"timeline: '2018 — Present',\". Use a period or a comma.\napp/content/projects.ts:43: em dash: \"\"Independent design and engineering work doesn't always fit neatly inside a company. Some of the best work happens at the edges — between studios, between disci\". Use a period or a comma.\napp/content/projects.ts:45: em dash: \"\"Spaceman is the LLC I've operated under for the past decade, partnering with companies and studios across industries. The work spans product design, frontend e\". Use a period or a comma.",
+      "ts": 1798812101983
+    },
+    {
+      "critic": "screenshot-critic",
+      "round": "final",
+      "verdict": "SHIP",
+      "feedback": "===VERDICT===\nSHIP\n===END===",
+      "channel": "sdk-vision",
+      "ts": 1798812147150
+    }
+  ],
+  "composition": {
+    "columns": "irregular-twelve",
+    "axis": "horizontal",
+    "symmetry": "right-weighted",
+    "hero_zone": "edge-bound",
+    "density": "dense",
+    "rhythm": "syncopated",
+    "shell_posture": "folded-into-hero",
+    "field_ratio": "balanced",
+    "collapse": "stack",
+    "hero_object": "statement"
+  },
+  "lane": {
+    "laneId": "one-designer",
+    "register": "open"
+  },
+  "cost": {
+    "total_usd": 5.871305,
+    "estimated": true,
+    "partial": false,
+    "calls": 7,
+    "retries": 3,
+    "byAgent": [
+      {
+        "agent": "one-designer",
+        "purpose": "first",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 28,
+        "output": 63420,
+        "cache_read": 1200468,
+        "cache_write": 169528,
+        "cost_usd": 2.3562456,
+        "estimated": false,
+        "ms": 486307,
+        "num_turns": 49
+      },
+      {
+        "agent": "one-designer",
+        "purpose": "revision",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 30,
+        "output": 42935,
+        "cache_read": 1058010,
+        "cache_write": 122016,
+        "cost_usd": 1.680502,
+        "estimated": false,
+        "ms": 308377,
+        "num_turns": 37
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "first",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 2,
+        "output": 40617,
+        "cache_read": 0,
+        "cache_write": 41990,
+        "cost_usd": 1.0222980000000002,
+        "estimated": false,
+        "ms": 307894,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "first",
+        "model": "claude-sonnet-5-6",
+        "source": "sdk",
+        "input": 22953,
+        "output": 5570,
+        "cache_read": 0,
+        "cache_write": 10925,
+        "cost_usd": 0.1289185,
+        "estimated": true,
+        "ms": 37672,
+        "num_turns": null
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 2,
+        "output": 9037,
+        "cache_read": 0,
+        "cache_write": 54796,
+        "cost_usd": 0.454728,
+        "estimated": false,
+        "ms": 74403,
+        "num_turns": 1
+      },
+      {
+        "agent": "react-engineer",
+        "purpose": "revision",
+        "model": "claude-opus-5-6",
+        "source": "cli",
+        "input": 2,
+        "output": 1853,
+        "cache_read": 25460,
+        "cache_write": 24002,
+        "cost_usd": 0.16216999999999998,
+        "estimated": false,
+        "ms": 14105,
+        "num_turns": 1
+      },
+      {
+        "agent": "screenshot-critic",
+        "purpose": "rejudge",
+        "model": "claude-sonnet-5-6",
+        "source": "sdk",
+        "input": 17444,
+        "output": 2937,
+        "cache_read": 10925,
+        "cache_write": 0,
+        "cost_usd": 0.06644300000000002,
+        "estimated": true,
+        "ms": 20494,
+        "num_turns": null
+      }
+    ]
+  },
+  "measurables": {
+    "declared": {
+      "canvas_utilization_min": 80,
+      "hero_scale": "160px",
+      "color_coverage_min": 60
+    },
+    "declaredAt": "2027-01-01T14:02:30.191Z",
+    "measured": {
+      "canvas_utilization": 100,
+      "color_coverage": 100,
+      "hero_px": 160
+    },
+    "measuredAt": "2027-01-01T14:02:37.345Z",
+    "method": "Measured at 1440x900 on a 20px grid over the viewport at scroll position zero. canvas_utilization: % of grid cells touched by an element carrying designed content (visible text, an image/SVG/video/canvas, a background colour distinct from the page background and not transparent, or a background image such as a gradient). A background set on html or body counts as painting the page, unless it is opaque white; ::before and ::after boxes count on the same terms. color_coverage: % of grid cells whose sampled background, background-image stops or text colour is chromatic (HSL saturation > 12%, lightness 8-92%). hero_px: the largest computed font-size among first-fold elements that set visible text."
+  },
+  "surfaceGate": {
+    "ran": true,
+    "error": null,
+    "round": null
+  }
+}

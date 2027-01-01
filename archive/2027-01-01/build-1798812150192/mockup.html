@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doug March, Product Designer &amp; Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#2FCFC5;--bgAlt:#C9F6F1;--surface:#FFFFFF;--text:#04191A;--faint:#0A4B49;--accent:#C4122F;--accentText:#FFFFFF;
+--borderStrong:#04191A;--field:#04191A;--fieldInk:#66DED5;--fieldMuted:#9DEDE6;
+--display:'Bebas Neue',sans-serif;--body:'IBM Plex Sans',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+p{text-wrap:pretty}
+a:focus-visible{outline:3px solid currentColor;outline-offset:-6px}
+h1,h2,.month,dd,.nav a,.fig{font-family:var(--display);font-weight:400;line-height:1}
+.year{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.sheet{padding:14px 16px 16px;min-width:0}
+.month{font-size:28px;letter-spacing:.01em}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+dl{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:end}
+dt{font-size:12px;font-weight:600;line-height:1;color:var(--faint)}
+dd{font-size:16px;height:18px;line-height:18px}
+.c1{grid-column-start:2}.c2{grid-column-start:3}.c3{grid-column-start:4}.c4{grid-column-start:5}.c5{grid-column-start:6}.c6{grid-column-start:7}
+
+/* January: today */
+.jan{background:var(--accent);color:var(--accentText)}
+.jan dt,.feb dt{display:none}
+.jan dl,.feb dl{margin-top:10px}
+.jan dd{height:22px;line-height:22px}
+.jan dd.hol{grid-column:1/6;grid-row:1;align-self:end;font-size:25px;line-height:.92;height:auto;padding-bottom:3px}
+.jan dd.today1{font-size:84px;height:65px;line-height:69px;margin-left:-11px}
+.today{grid-column:1/-1;background:var(--accent);color:var(--accentText);padding:18px 16px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fig{font-size:40px;display:block}
+.cap{display:block;font-size:14px;line-height:1.35;margin-top:4px}
+
+/* February: links */
+.feb{display:flex;flex-direction:column}
+.nav{display:flex;flex-direction:column;margin-top:auto}
+.nav a{font-size:52px;height:50px;line-height:54px;display:block}
+
+/* March: the name on top, the mark in the empty cells after the 31st */
+.mar{grid-column:1/-1;background:var(--surface);padding:14px 16px 14px}
+h1{font-size:min(160px,calc(25.8vw - 8px));line-height:.78;padding-top:5px;margin-left:-3px;white-space:nowrap}
+.role{font-size:17px;line-height:1.2;font-weight:600;margin-top:7px}
+.mar dl{margin-top:12px;align-items:center}
+.mar dt{margin-bottom:3px}
+.mar dd{font-size:32px;height:36px;line-height:38px}
+dd.s,.mar dt:first-child,.white dt:first-child{color:var(--accent)}
+.mar dd.mk{grid-column:5/8;justify-self:end;height:auto;line-height:1}
+.mark{height:48px;width:auto;display:block}
+
+/* April and May: the statement beside one unbroken run of days */
+.spring{grid-column:1/-1;padding:32px 16px}
+.spring p{font-size:19px;line-height:1.5;font-weight:500}
+.spring dl{margin-top:28px}
+.spring dt{padding:0 0 8px 8px}
+.spring dd{font-size:24px;height:40px;line-height:42px;padding-left:8px}
+.may1,.may1~dd{background:var(--surface)}
+.spring dd.a{grid-column:1/5;grid-row:2;font-size:40px}
+.spring dd.m{grid-column:3/8;font-size:40px}
+
+/* June to December: the work */
+.proj{grid-column:1/-1;display:block;padding:26px 16px 28px;border-top:3px solid var(--borderStrong)}
+.meta{font-size:15px;font-weight:600}
+h2{font-size:min(100px,calc(24.6vw - 8px));line-height:.82;margin:12px 0 12px -2px;padding-top:4px;white-space:nowrap}
+.proj dd{font-size:22px;height:38px;line-height:38px}
+.proj dt{margin-bottom:4px}
+.proj b{font-weight:400;display:inline-block;position:relative;z-index:1;color:var(--accentText)}
+.proj b::before{content:'';position:absolute;z-index:-1;width:36px;height:36px;border-radius:50%;background:var(--accent);left:50%;top:50%;transform:translate(-50%,-53%)}
+.jun{background:var(--field);color:var(--fieldInk);border-top:0}
+.jun dt,.jun .meta{color:var(--fieldMuted)}
+.white{background:var(--surface)}
+.proj:hover h2{text-decoration:underline;text-decoration-thickness:6px;text-underline-offset:.08em}
+.nav a:hover{text-decoration:underline;text-decoration-thickness:5px}
+
+.callout{background:var(--bgAlt);border-top:3px solid var(--borderStrong);padding:32px 16px;min-height:280px}
+.callout p{font-size:18px;line-height:1.5;font-weight:500;max-width:60ch}
+.links{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:16px}
+.links a{min-height:44px;display:inline-flex;align-items:center;font-weight:600;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:5px}
+footer{background:var(--field);color:var(--fieldInk);padding:28px 16px 32px}
+footer p{font-size:15px}
+footer nav{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:8px}
+footer nav a{min-height:44px;min-width:44px;display:inline-flex;align-items:center;font-weight:600}
+
+/* tablet: January beside February, March full width, projects in pairs after June */
+@media (min-width:700px){
+ .sheet,.mar,.spring,.proj{padding-left:28px;padding-right:28px}
+ .month{font-size:40px}
+ dt{font-size:14px}
+ dd,.jan dd{font-size:22px;height:32px;line-height:32px}
+ .jan dt,.feb dt{display:block;margin-bottom:10px}
+ .jan dt{color:var(--accentText)}
+ .jan dd.hol{font-size:48px;grid-row:2}
+ .jan dd.today1{font-size:160px;height:120px;line-height:128px;margin-left:-24px}
+ .nav{padding-top:16px}.nav a{font-size:96px;height:80px;line-height:86px}
+ .mar{padding-top:32px;padding-bottom:28px}
+ h1{font-size:160px;margin-left:-6px}
+ .role{font-size:26px;margin-top:14px}
+ .mar dl{margin-top:24px}
+ .mar dd{font-size:48px;height:66px;line-height:70px}
+ .mar dd.mk{grid-column:7;justify-self:start}
+ .today{padding:24px 28px}
+ .spring{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+ .spring dl{margin-top:0;align-content:start}
+ .proj{grid-column:auto}
+ .proj h2{font-size:min(100px,calc(12.3vw - 15px))}
+ .aug,.oct,.dec{border-left:3px solid var(--borderStrong)}
+ .proj.jun{grid-column:1/-1}
+ .jun h2{font-size:160px}
+ .callout{padding:36px 28px;min-height:180px}footer{padding-left:28px;padding-right:28px}
+}
+/* desktop: twelve columns, March takes half the first row, projects in threes after June */
+@media (min-width:1200px){
+ .year{grid-template-columns:repeat(12,minmax(0,1fr))}
+ .sheet,.mar,.spring,.proj,.today{padding-left:32px;padding-right:32px}
+ dt{margin-bottom:6px}
+ .jan{grid-column:1/4;grid-row:1;padding-top:32px;padding-bottom:0}
+ .today{grid-column:1/4;grid-row:2;align-content:end;padding-bottom:28px;padding-top:16px}
+ .feb{grid-column:4/7;grid-row:1/3;padding-top:32px;padding-bottom:22px}
+ .mar{grid-column:7/13;grid-row:1/3;padding-left:40px;padding-right:40px}
+ h1{font-size:min(160px,calc(12.8vw - 21px))}
+ .jan dl,.feb dl{margin-top:22px}
+ .jan dt,.feb dt{margin-bottom:12px}
+ .jan dd,.feb dd{height:42px;line-height:42px;font-size:26px}
+ .jan dd.hol{font-size:min(48px,3.3vw)}
+ .nav a{font-size:min(112px,calc(8.4vw - 9px));height:92px;line-height:100px}
+ .mar dd{font-size:56px;height:74px;line-height:79px}
+ .spring{grid-column:1/7;padding-top:36px;padding-bottom:40px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;border-top:3px solid var(--borderStrong)}
+ .spring p{font-size:22px;line-height:1.55}
+ .spring dd{height:42px;line-height:44px}
+ .proj{grid-column:span 4;padding-top:30px;padding-bottom:36px}
+ .proj h2{font-size:min(100px,calc(8.2vw - 17px))}
+ .proj dd{height:42px;line-height:42px;font-size:24px}
+ .oct{border-left:0}
+ .aug,.sep,.nov,.dec{border-left:3px solid var(--borderStrong)}
+ .proj.jun{grid-column:7/13;padding:34px 40px 36px}
+ .jun h2{font-size:min(160px,calc(12.8vw - 21px));margin:18px 0 22px -4px}
+ .jun dd{font-size:32px;height:48px;line-height:48px}
+ .jun b::before{width:50px;height:50px}
+ .meta{font-size:17px}
+ .callout{padding:40px 32px;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}
+ .callout p{font-size:20px}.links{margin:0}
+ footer{display:flex;justify-content:space-between;align-items:center;padding:24px 32px}
+ footer nav{margin:0}
+}
+</style></head><body>
+<main class="year">
+<section class="sheet jan">
+  <div class="head"><span class="month">January</span><span class="month">2027</span></div>
+  <dl><dt>S<dt>M<dt>T<dt>W<dt>T<dt>F<dt>S<dd class="hol">New Year's<br>Day<dd class="today1 c5">1<dd>2<dd>3<dd>4<dd>5<dd>6<dd>7<dd>8<dd>9<dd>10<dd>11<dd>12<dd>13<dd>14<dd>15<dd>16<dd>17<dd>18<dd>19<dd>20<dd>21<dd>22<dd>23<dd>24<dd>25<dd>26<dd>27<dd>28<dd>29<dd>30<dd>31</dl>
+</section>
+<section class="sheet feb">
+  <span class="month">February</span>
+  <dl><dt>S<dt>M<dt>T<dt>W<dt>T<dt>F<dt>S<dd class="c1">1<dd>2<dd>3<dd>4<dd>5<dd>6<dd>7<dd>8<dd>9<dd>10<dd>11<dd>12<dd>13<dd>14<dd>15<dd>16<dd>17<dd>18<dd>19<dd>20<dd>21<dd>22<dd>23<dd>24<dd>25<dd>26<dd>27<dd>28</dl>
+  <nav class="nav" aria-label="Main"><a href="/work">Work</a><a href="/about">About</a></nav>
+</section>
+<section class="sheet mar">
+  <h1>Doug March</h1>
+  <p class="role">Product Designer &amp; Developer</p>
+  <dl><dt>S<dt>M<dt>T<dt>W<dt>T<dt>F<dt>S<dd class="c1">1<dd>2<dd>3<dd>4<dd>5<dd>6<dd class="s">7<dd>8<dd>9<dd>10<dd>11<dd>12<dd>13<dd class="s">14<dd>15<dd>16<dd>17<dd>18<dd>19<dd>20<dd class="s">21<dd>22<dd>23<dd>24<dd>25<dd>26<dd>27<dd class="s">28<dd>29<dd>30<dd>31<dd class="mk"><svg class="mark" viewBox="0 0 71 59" fill="none" xmlns="http://www.w3.org/2000/svg" data-brand-mark="">
+<title>Doug March logo</title>
+<path d="M29.8924 0.440186C13.8749 0.440186 0.889618 13.4254 0.889618 29.443C0.889618 45.4613 13.8749 58.4466 29.8924 58.4466C45.9108 58.4466 58.896 45.4613 58.896 29.443C58.8952 13.4254 45.91 0.440186 29.8924 0.440186Z" fill="white"/>
+<path d="M29.8925 0.440186C45.91 0.440257 58.8956 13.4256 58.8965 29.4431C58.8964 45.4614 45.9108 58.4469 29.8925 58.447C13.8751 58.447 0.889689 45.4614 0.889618 29.4431C0.889618 13.4256 13.875 0.440186 29.8925 0.440186ZM29.8935 5.97729C16.9329 5.97729 6.42673 16.4841 6.42673 29.4431C6.4268 42.4021 16.9329 52.9099 29.8935 52.9099C42.8532 52.9098 53.3583 42.402 53.3584 29.4431C53.3584 16.4842 42.854 5.97745 29.8935 5.97729Z" fill="#7AC042"/>
+<circle cx="30.0829" cy="29.3002" r="0.98668" fill="#BBBDBF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8611 29.3418C47.8611 39.1396 39.9198 47.0816 30.1214 47.0816C20.3244 47.0816 12.3823 39.1396 12.3823 29.3418C12.3823 19.5463 20.3244 11.6013 30.1214 11.6013C39.9198 11.6013 47.8611 19.5463 47.8611 29.3418Z" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="18.8911" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="20.033" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3415" r="21.1098" stroke="#DADADA" stroke-width="0.25"/>
+<circle cx="30.1217" cy="29.3416" r="22.114" stroke="#DADADA" stroke-width="0.25"/>
+<path d="M68.9722 9.76277C68.1324 8.9222 66.8896 8.48386 65.2438 8.44856C65.2922 6.88646 64.8416 5.63053 63.8902 4.67997C62.9667 3.7565 61.8454 3.30913 60.523 3.33293C59.2022 3.35838 58.0612 3.85254 57.0967 4.81706L52.8331 9.08227L52.8134 9.06175L31.8666 30.0094C30.7215 31.1553 29.7373 31.317 28.914 30.4937C28.5708 30.1506 28.396 29.7385 28.387 29.2542C28.3787 28.7707 28.5413 28.3627 28.8721 28.0311C29.2169 27.6872 29.6281 27.5148 30.1108 27.5074C30.5918 27.5025 30.9989 27.665 31.333 27.9999C31.5957 28.2626 31.7599 28.6287 31.8239 29.0917L35.3553 25.5611C34.999 25.1499 34.7265 24.8494 34.5377 24.6631C33.3491 23.4737 31.8789 22.8835 30.1313 22.895C28.382 22.9056 26.9053 23.5139 25.7011 24.7181C24.4575 25.9625 23.8426 27.4508 23.8607 29.182C23.8788 30.9148 24.5248 32.4154 25.7988 33.6893C26.4399 34.3296 27.2024 34.8156 28.0923 35.1431C28.9821 35.4706 29.8604 35.5954 30.7297 35.5149C32.2385 35.3762 33.6487 34.653 34.958 33.3429L56.0247 12.2763L56.0091 12.2598L59.5298 8.73833C59.8647 8.40424 60.1569 8.21133 60.4138 8.14731C60.6987 8.03485 60.9425 8.07343 61.1403 8.27126C61.3332 8.46334 61.3997 8.66773 61.3389 8.8828C61.2774 9.09787 61.0705 9.38353 60.7143 9.7406L55.7398 14.7142C56.5213 16.0998 57.1944 17.552 57.7444 19.0664L63.8007 13.0101C64.1348 12.6752 64.4287 12.4807 64.6856 12.4199C64.9704 12.3074 65.2134 12.3444 65.4104 12.5414C65.6017 12.7302 65.6649 12.9338 65.5984 13.1423C65.5336 13.3541 65.3251 13.6381 64.9688 13.9943L58.2763 20.6868C58.7902 22.418 59.1513 24.2149 59.3336 26.0676L68.4796 16.9207C69.6436 15.7584 70.2757 14.6165 70.3734 13.501C70.5088 12.0768 70.0409 10.8307 68.9722 9.76277Z" fill="#008ED3"/>
+</svg></dl>
+</section>
+<div class="today">
+  <div><span class="fig">31.6°F</span><span class="cap">Smoky haze<br>Aldie, Virginia</span></div>
+  <div><span class="fig">3–5</span><span class="cap">Red Wings lost<br>Thu 31 Dec</span></div>
+</div>
+<section class="sheet spring">
+  <p>I work at the intersection of design and engineering — not as a generalist, but as someone who has gone deep in both. I've spent my career closing the gap between what gets designed and what gets built: making sure designs are technically feasible before a line of code is written, and that what ships actually looks like what was designed.</p>
+  <dl><dt>S<dt>M<dt>T<dt>W<dt>T<dt>F<dt>S<dd class="a">April<dd class="c4">1<dd>2<dd>3<dd>4<dd>5<dd>6<dd>7<dd>8<dd>9<dd>10<dd>11<dd>12<dd>13<dd>14<dd>15<dd>16<dd>17<dd>18<dd>19<dd>20<dd>21<dd>22<dd>23<dd>24<dd>25<dd>26<dd>27<dd>28<dd>29<dd>30<dd class="may1">1<dd>2<dd>3<dd>4<dd>5<dd>6<dd>7<dd>8<dd>9<dd>10<dd>11<dd>12<dd>13<dd>14<dd>15<dd>16<dd>17<dd>18<dd>19<dd>20<dd>21<dd>22<dd>23<dd>24<dd>25<dd>26<dd>27<dd>28<dd>29<dd>30<dd>31<dd class="m">May</dl>
+</section>
+<a class="sheet proj jun" href="/work/spaceman">
+  <span class="head"><span class="month">June</span><span class="meta">Founder, 2018</span></span>
+  <h2>Spaceman</h2>
+  <dl><dt>S<dt>M<dt>T<dt>W<dt>T<dt>F<dt>S<dd class="c2">1<dd>2<dd>3<dd>4<dd>5<dd>6<dd>7<dd>8<dd>9<dd>10<dd>11<dd>12<dd>13<dd>14<dd>15<dd>16<dd>17<dd><b>18</b><dd>19<dd>20<dd>21<dd>22<dd>23<dd>24<dd>25<dd>26<dd>27<dd>28<dd>29<dd>30</dl>
+</a>
+<a class="sheet proj jul" href="/work/fishsticks">
+  <span class="head"><span class="month">July</span><span class="meta">SaaS, 2025</span></span>
+  <h2>FishSticks</h2>
+  <dl><dt>S<dt>M<dt>T<dt>W<dt>T<dt>F<dt>S<dd class="c4">1<dd>2<dd>3<dd>4<dd>5<dd>6<dd>7<dd>8<dd>9<dd>10<dd>11<dd>12<dd>13<dd>14<dd>15<dd>16<dd>17<dd>18<dd>19<dd>20<dd>21<dd>22<dd>23<dd>24<dd><b>25</b><dd>26<dd>27<dd>28<dd>29<dd>30<dd>31</dl>
+</a>
+<a class="sheet proj aug" href="/work/15th-club">
+  <span class="head"><span class="month">August</span><span class="meta">AI, 2025</span></span>
+  <h2>15th Club</h2>
+  <dl><dt>S<dt>M<dt>T<dt>W<dt>T<dt>F<dt>S<dd>1<dd>2<dd>3<dd>4<dd>5<dd>6<dd>7<dd>8<dd>9<dd>10<dd>11<dd>12<dd>13<dd>14<dd>15<dd>16<dd>17<dd>18<dd>19<dd>20<dd>21<dd>22<dd>23<dd>24<dd><b>25</b><dd>26<dd>27<dd>28<dd>29<dd>30<dd>31</dl>
+</a>
+<a class="sheet proj sep" href="/work/dougmar-ch">
+  <span class="head"><span class="month">September</span><span class="meta">AI, 2026</span></span>
+  <h2>dougmar.ch</h2>
+  <dl><dt>S<dt>M<dt>T<dt>W<dt>T<dt>F<dt>S<dd class="c3">1<dd>2<dd>3<dd>4<dd>5<dd>6<dd>7<dd>8<dd>9<dd>10<dd>11<dd>12<dd>13<dd>14<dd>15<dd>16<dd>17<dd>18<dd>19<dd>20<dd>21<dd>22<dd>23<dd>24<dd>25<dd><b>26</b><dd>27<dd>28<dd>29<dd>30</dl>
+</a>
+<a class="sheet proj white oct" href="/work/teeturn">
+  <span class="head"><span class="month">October</span><span class="meta">Experiment, 2020</span></span>
+  <h2>TeeTurn</h2>
+  <dl><dt>S<dt>M<dt>T<dt>W<dt>T<dt>F<dt>S<dd class="c5">1<dd>2<dd class="s">3<dd>4<dd>5<dd>6<dd>7<dd>8<dd>9<dd class="s">10<dd>11<dd>12<dd>13<dd>14<dd>15<dd>16<dd class="s">17<dd>18<dd>19<dd><b>20</b><dd>21<dd>22<dd>23<dd class="s">24<dd>25<dd>26<dd>27<dd>28<dd>29<dd>30<dd class="s">31</dl>
+</a>
+<a class="sheet proj white nov" href="/work/politweets">
+  <span class="head"><span class="month">November</span><span class="meta">Experiment, 2008</span></span>
+  <h2>Politweets</h2>
+  <dl><dt>S<dt>M<dt>T<dt>W<dt>T<dt>F<dt>S<dd class="c1">1<dd>2<dd>3<dd>4<dd>5<dd>6<dd class="s">7<dd><b>8</b><dd>9<dd>10<dd>11<dd>12<dd>13<dd class="s">14<dd>15<dd>16<dd>17<dd>18<dd>19<dd>20<dd class="s">21<dd>22<dd>23<dd>24<dd>25<dd>26<dd>27<dd class="s">28<dd>29<dd>30</dl>
+</a>
+<a class="sheet proj white dec" href="/work/twittertale">
+  <span class="head"><span class="month">December</span><span class="meta">Experiment, 2008</span></span>
+  <h2>Twittertale</h2>
+  <dl><dt>S<dt>M<dt>T<dt>W<dt>T<dt>F<dt>S<dd class="c3">1<dd>2<dd>3<dd>4<dd class="s">5<dd>6<dd>7<dd><b>8</b><dd>9<dd>10<dd>11<dd class="s">12<dd>13<dd>14<dd>15<dd>16<dd>17<dd>18<dd class="s">19<dd>20<dd>21<dd>22<dd>23<dd>24<dd>25<dd class="s">26<dd>27<dd>28<dd>29<dd>30<dd>31</dl>
+</a>
+</main>
+<aside class="callout"><p>It's New Year's Day, and my last name is a month. So this morning my work is a 2027 wall calendar, with January 1 in red and a circled day on each project for its year: the 18th is 2018.</p>
+<div class="links"><a href="#">Read the white paper</a><a href="#">Archive</a></div></aside>
+<footer><p>Ashburn, Virginia</p><nav aria-label="Footer"><a href="/work">Work</a><a href="/about">About</a><a href="mailto:hello@dougmar.ch">hello@dougmar.ch</a></nav></footer>
+</body></html>
